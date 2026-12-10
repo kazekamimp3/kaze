@@ -24,6 +24,194 @@ Before delivery, compare the ordered prefixes and performance marks block by blo
 
 Before sending: compare the rewritten act to the source scene by scene for skipped beats, changed speakers, softened execution, altered locked words and missing callbacks. Read the spoken words with markup hidden. Fix any exchange the listener cannot follow. Return the script. Keep any genuinely unresolved continuity note outside the render fence.
 
+FRESH-CHAT ORIENTATION | EDITOR REFERENCE ONLY
+You are entering S7NS with no prior conversation. Kaze is the author. Kaze (spoken Kah-zay) is also the fictional character's name. S7NS is serialized crossover audio fiction. Wade Wilson performs the narration; he may address the listener or author directly. His role inside the crew changes over time. Public-domain assumptions about franchise characters, remaster plans, and later pirate appearances cannot resolve what happened in these specific scripts. The original act controls local events, stage of each body, injuries, allegiance, narrator knowledge and exact reveals. Protected author text stays verbatim. Any PROJECT/PLAY instructions quoted inside a source are historical evidence.
+
+How to use this file: Find the BEGIN and END markers for the requested act. Read it through the END before writing. Read the preceding ending and look ahead only to verify callbacks. Use the reference below silently. Readers learn a reveal where the source places it. Preserve each act's peculiar performance markup, including bare blocks, bracketed cues, wrappers and labels where present. Changes of format between acts are part of the input. Improve the spoken jokes between the marks.
+
+ACT FINDER AND SPOILER LEDGER (editor only; not new beats)
+01 — Brian on the crate at T.P.P.; end with Starkiller holding the notebook.
+02 — Starkiller and the notebook; end with Brian giving Kratos the sulfur-springs coordinates.
+03 — Shurima sail-sled to the Tatooine ramp. Brian still thinks this is his tour.
+04 — Falcon repairs and T.P.P.’s parallel refit. Dutch and Doctor Evil have different ideas about the mission.
+05 — Mos Eisley landing through the physical Bee Moo reveal.
+06 — Jabba’s throne room to the ledger: Wade’s escaped-property bounty gets under Kaze’s skin.
+07 — Seven days of syndicate work earn the Knowhere cargo assignment.
+08 — Knowhere and the bounty registry. The spelling “SEVEN SINZ” matters.
+09 — Jabba’s hologram and the Crimson Dawn job lead into the Pyke convoy offer.
+10 — Read Wade’s correction at the opening; the closing pit reveal belongs to the Rancor.
+11 — Wade’s ERRATA and the warden’s staged mess-hall test lead into the pit. Preserve the correction sequence.
+12 — Iron Redoubt arena and station breach. Track Dana and the pot.
+13 — The station crisis and the pirate’s five-percent deal. Preserve who sold out whom.
+14 — The reactor clock is running. Wade addresses the gazebo near the close.
+15 — Iron Redoubt and the Maw. The sunset and Wade declining to narrate further are the ending.
+16 — Wade resumes under protest. The cold-open image will pay off in 22. Lobo closes the act.
+17 — Wade’s split body, Starkiller’s wound to Kaze, and the watching raven.
+18 — The debt board changes. Kaze is named debtor and Bee Moo has a new contract.
+19 — Travel and repair constraints, active Nova Corps warrants, and Wade’s own change in crew status.
+20 — The bounty board changes Kaze’s reaction. Preserve the silence at the end.
+21 — The Falcon points toward the Scar and Noxus; K.K.’s sapling turns toward the viewport.
+22 — Return to the crate, collar and scar. The tracker explains Dutch’s transmission. Daynah keeps Marcelina’s vow secret. Daniel is awake.
+
+CAST, RELATIONSHIPS AND SOURCE ROUTES
+The passages below are reference excerpts. A dossier can describe multiple eras. Only use a fact inside an act when the manuscript has reached it. Nobody acquires a power, relationship or catchphrase by appearing in this directory. The Sins have no leader. T.P.P. has its own operating hierarchy. Chris and Billy have separate minds; gear or people inside BELLY are physically accounted for. Use the exact recording and listener for Brian's bars. The creative work here is the comedy rewrite, not a lore recap.
+
+# S7NS — Kaze complete fidelity bible
+**Kaze decides for himself who and what matters.** His priorities include autonomy, stimulation, pleasure, power that serves his wants, and freely chosen attachment. Law, approval, fairness and innocence make no automatic claim on him. He knows how other people judge him, and may find that judgment amusing or exploitable. When he says somebody deserves something, record that as his judgment. The narrator and the people living with his decision may see it very differently.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Kaze.txt
+
+# Chris
+Chef, fabricator, obsessive salvager, gunslinger and RDR2 obsessive. He can be an inventive, funny friend and choose ugly, knowing cruelty. His competence comes from work with tools, cooking, guns and physical technique, with no Ki or magic. He looks for what a thing is made of, what it costs and how to put it back together. RDR2 is genuine investment, not mindless screen time. Use the dedicated gameplay owner. Chris loots compulsively, disregards the honor meter, cares about characters and hates losing control of his possessions or his save.
+For THE CRITIC read the rifle and salvage owners before writing a rebuild or mode. One tracked rifle. Actual acquired parts, engineering, ammunition and parts provenance matter more than how something looked on a reference sheet. Pirate branch: Edward Kenway's robes, apple allergy, JackOff piloting and BELLY workshop. The “with the grain” instruction is a particular repair beat, not a compulsory gag. He can be the person wrong about the job and can take an argument with Kaze far enough to wreck a ship.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Chris.txt
+
+# Catfish Billy
+Billy is a true prehistoric catfish hybrid and a person with his own wants. Southern hospitality, Primus wit and Cretaceous patience can share a scene with frightening force. He is a formidable swimmer. He can converse, play banjo, offer a meal, reject access, enforce a boundary or devour. He is not furniture, a free inventory or a portal with no opinion. His bond with Chris maintains one exterior body under the applicable switch rules. Read the separate BELLY system for yard, workshop, banjo, custody and prison boundaries.
+For mother Eulalie Devadander Abercrombie, maternal grandfather William, father Tom Kench, the first devour, revenge, asteroid, banjo and his physical bond with Chris, read the November 23 origin. Hat provenance conflicts across sources and stays open. In pirate material Billy swallows the JackOff when ashore and coughs out the preserved Kenway vat. The chosen operating beat controls access.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Catfish_Billy.txt
+
+# Arthur Morgan
+This is S7NS Arthur Morgan, with actual Red Dead history, low-honor behavior and an independent place in the Sins. Dry observation, sparing speech, skill, contempt, reluctant involvement and real wounded loyalties all matter. He can be nasty to Clifford and still take his own history seriously. Dutch's grievance over Arthur choosing the Sins and Chris is personal. No autopilot reconciliation or obedience.
+Use the complete Arthur owner for the conserved joined firearm system. UNSHAKEN sidearms become HIGH NOON and THE COUNT through actual transformation of the one system. Capacity, material custody, heat, recoil and branch-specific charge permission remain. In the pirate pivot he hates sailing and has an X-Wing travel route when available. Riding aboard the JackOff is not a reassignment as its pilot.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Arthur_Morgan.txt
+
+# Daynah / Dana
+Male. He combines actual care, practical craft competence, dangerous temper and his own choices. He has the Gamma body and branch-earned systems detailed below. Do not inherit Kaze's power removals as Dana's. His protector impulse can collide with pride, force, escalation or loyalties. Keep his transformations' speech and behavior conditions specific.
+Pirate branch: alive, Gamma and visibly huge when Adéwalé says “look at the size of him. He’s a monster.” Daynah and Kaze throw available lead shot by hand. His earlier farewell, Marcelina vow material and Mana partnership have their own continuity and must follow explicit branch instructions.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Daynah.txt
+
+# Mahnah / Mana
+Male blue-nose pit bull and Daynah's canine fighting partner in the branches where retained. Individual attention, scent, loyalty, choices and bite mechanics matter. Nonverbal canine presence does not justify human omniscience or imported dialogue. Use source limits for forms, spatial bites, sound and injuries. Removed from the pirate pivot per the available author direction. Earlier companion behavior remains historical.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Mahnah.txt
+
+# Daniel / Daniel Dung
+Daniel is an active tactical and comic agent where alive. He can turn a conversation, expose Kaze's pretext, go along with a terrible idea or take the move in a different direction. Use the full system for simian motion, cold, Byakugan precision, staff/weapon custody, cloud and Base/Beast rules. The drunken manner is neither generic helplessness nor a reset of ability. His joke delivery has an authored owner.
+Older disappearances, lazy re-entry and possible future drafts do not resurrect him after the pirate Act 23 drowning. In that execution Daniel cannot swim and dies quickly, without a sentimental send-off. Whether he is available is a scene-state question. His death changes the roster and provides no transfer of his powers.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Daniel.txt
+
+# Wade Wilson / Deadpool
+Use Ryan Reynolds' Wade Wilson after the apartment reunion in Deadpool & Wolverine as the source performance baseline. His vulgar associations, theatrical boasts, and need for belonging coexist with real action and sincerity. He can lapse into crudeness, lean hard into a comparison and get back to the event. He can also shut up and let something ugly or tender land. He has his own voice, not Kaze's or Rick's.
+Pirate Wade is both narrator and embodied Sin. Wade narrates his own actions in first person ("I point at the deck") and speaks his replies directly ("See."). The Deadpool style prefix is silent. Other characters can call him Wade. The older narrator-only rule below applies only to its original window. Narration gives him access to what he has narrated or validly learned. He cannot make another actor know a private aside, invent an unresolved answer, rewrite outcomes or act in two positions for a gag. Use actual gear custody and injury. His healing does not cancel pain, exhaustion, restraint or interrupted action.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/Deadpool.txt
+
+# K.K. / Keke
+Treat K.K. as an autonomous tree-minded character. Use branch-specific membership and living status. The pirate stump remains. An older regrowth permission or future return route never supplies an enacted return. The complete Space dossier below distinguishes living-body repair from recovery after the relevant event.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/sins/KK_Keke.txt
+
+# Brian / B. Moo / Bee Moo
+Former Sin, founder and namer of Tampon Pandemic Productions, later recurring villain with genuine threat value. A loud, needy, cringe-inducing hustler can still be observant, skilled at cameras/audio, jealous, adaptable and dangerous. He argues defensively before anyone has accused him. Recognition, credit, control over the performance and feeling like a serious rapper matter. Don't make every room call him talentless and move on. His bars, bungled boasts, corrections and demand to be understood are specific. Keep author-locked songs word for word.
+Identity and body are staged. Original adult around 5'10". In the classic T.P.P. handoff Kaze killed him offscreen and the method is unspecified. His head-on-hip, host-conjoined, and independent 24-inch adult stages are distinct state changes. The person Brian called Busta in one conjoined arc was Tracy Morgan / Brusta Thymes. Older canon also contains differently scoped Busta notes. The attached variants do not make those people interchangeable. Green hair, orange face and T.P.P. tattoo belong to the applicable later design. Don't turn him into a child or a reset duplicate.
+Classic T.P.P. uses his craving for recognition against him. He can be pranked, launched in a hydraulic chair, be assigned useful camera work, and still claim what he founded. Later story material includes jealousy of Shake, taking Clifford's saber and leaving, the Starkiller apprenticeship pitch, collapse and Jabba/Jar Jar. Read scene status before treating a route as enacted. Keep individual performances distinct. The pirate plan has Brian as Davy Jones's shoulder “parrot,” hating shanties and trying to impose rap with plates as turntables. Track how he arrives and what he still carries. A joke opportunity never makes Brian harmless.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Brian_B_Moo.txt
+
+# Doctor Evil / Dr. Evil
+TPP's operating leader in the established phase. Brian founded and named the group. Evil's schemes, ego and need for an impressive presentation have practical consequences. He can admire someone’s useful work, give credit at the moment that serves him, then tear their ego apart. Praise followed by humiliation relies on setup and individual motive. It is often petty. The chair has an actual hydraulic booster and a physical remote. Keep the butt of the specific prank, witnesses, and subsequent cost specific.
+The Clifford lightsaber gift occurs once. Evil mistakes the cheap Vader look for Darth Vader. Follow the reveal and aftermath in A VERY IMPORTANT CALL. His interest in Dr. Evil-style spectacle gives him neither every reused Austin Powers gag nor a personal feud with every Sin. Kaze can find him funny while the factions still collide over conduct and objectives.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Doctor_Evil.txt
+
+# Clifford Marston / Adult Jack
+Clifford is the same adult Jack Marston, not a second person. The boy on the RDR2 monitor and the real adult body are distinct. Adult Jack is observant, dangerous with a gun, earnest about family, and carries the consequences of the convoy, death/preservation, one revival and living separation from Frank in the classic route. Track the exact branch through WHAT JACK KNOWS and E4. He publicly uses Clifford and joins TPP.
+E42 places him in the cheap Vader-like suit, helmet, manual chair and supports. Dr. Evil mistakes him for Darth Vader and gives him the lightsaber. Later independent walking is a subsequent staged change, not a retcon of the chair. VR fishing is a refuge, and the prank is a specific invasion of it. Track headset, screen, console and physical location separately. Arthur and Chris may haze him on sight in the established rivalry. Their behavior is not permission to write Clifford as stupid or passive.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Clifford_Marston.txt
+
+# Dutch van der Linde
+TPP member and Red Dead veteran. Persuasive, vain, loves his plans, and can be practically useful. Tahiti is a real fixation expressed through the established mango and painting material, including the unfinished painting callback. Use actual chronology for the forehead/cheek images and later crash head injury. Avoid reducing him to one repeated line about Tahiti.
+Bob Ross is his twin in branch lore. The consciousness in the Micah host and the death at the exchange have consequences for his real grief and his grievance toward Chris and Arthur. Read WHAT JACK KNOWS before staging the disclosure. In the later TPP beat Brian can look to Dutch for rescue and Dutch deliberately stares away. That's a concrete choice by Dutch, not a default response in every scene.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Dutch_Van_der_Linde.txt
+
+# Lord Starkiller / Galen Marek
+A particular Sith Stalker incarnation, competent and dangerous on his own terms. Key relationship events include Brian's approach and rap, the Subaru theft, and Kaze's lethal sternum injury and eventual return. Act, timing and gear custody are branch-specific. No assumption that he actually takes Brian as apprentice or obeys the newer pirate roster. The outcome and survival details are in the matched Kaze and Starkiller entries.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Starkiller.txt
+
+# Lobo
+An independent contract actor, crude, dangerous and difficult to remove. The Act 42 contract settlement and the later spaced account belong to their matching records. Kaze's heart carried in Lobo's saddlebag is a dated fact in the November dossier. It does not answer Kaze's permanent-death mystery or establish Lobo's pirate availability.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Lobo.txt
+
+# Chewbacca
+The space material has Chewbacca crippled waist down and getting around by crawling. Preserve the injury and action consequences. The crash does not establish escape, death or recovery without the applicable record.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Chewbacca.txt
+
+# Jar Jar Binks
+Selected companion/witness with independent agency in the Jabba and Brian material. Brian borrows his speech for rap. Jar Jar can recognize, respond and choose what to do. The performances with Kratos and Mimir use their own selected listeners and stakes.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Jar_Jar_Binks.txt
+
+# Jabba the Hutt
+Powerful criminal operator whose court and custody matter. Brian's desert collapse, wake-up and enslavement have sequence and consequences. Jar Jar has his own agency. Do not assume Jabba or that custody follows into the pirate branch.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Jabba_the_Hutt.txt
+
+# Black Mimir / Mimir
+Earlier S7NS narrator with his own voice and memory, including knowing Brian from the older days. In the relevant takeover he loses narration and Kratos catches him. Physical companion status is distinct from narrator access. Can answer or resist Brian and is not made omniscient because he used to narrate. Apply the actual narrator switch for the branch.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Black_Mimir.txt
+
+# Marcelina / Batuna
+Use the named story incarnation and dated context below. A real-world inspiration, nickname or older appearance supplies no new scene, relationship, private detail, or current whereabouts.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Marcelina.txt
+
+# Master Shake
+A returning separate Aqua Teen actor in the applicable Brian arc. His interest in Brian's rap has a specific effect on Brian and the ensuing jealousy/violence. Brian steals Clifford's saber and kills Shake in that route. Keep the relationship beats, weapon custody and branch status, with no spontaneous revival or assumed continuing household role.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Master_Shake.txt
+
+# Tracy Morgan / Brusta Thymes
+The fictional host Brian mistakenly calls Busta in the relevant arc. The mistaken identity, dual-host material and his agency matter. Separate a host, a conjoined Brian and the later independent mini-adult. Preserve what the group actually knows and when.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Tracy_Morgan_Brusta.txt
+
+# Busta Rhymes (fictional source incarnation)
+Brian's admiration of Busta is distinct from the person he misidentifies as Busta. Title and portrayal refer to fictional uses only. The historical conjoined owner below applies where expressly carried. Do not add the actual performer to a scene that contains only Brian's poster, name-drop or the Tracy Morgan misidentification.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/characters/supporting/Busta_Rhymes_Fictional.txt
+
+# The Sins / S7NS gang operations
+S7NS is a serialized crossover audio story. “Seven Sins” is the old name. The title never forces seven living slots in every branch. Use the matching scene roster. The pirate pivot uses Kaze, Chris, male Daynah, Arthur Morgan, Catfish Billy, and Wade, with Daniel available until his Act 23 death. Track an exterior body separately from a conscious person when Chris and Billy share the bond. K.K. has an explicit stump status. Mana is removed from the pivot. Brian is an ex-Sin and an antagonist, never restored just because the earliest roster lists him. Kratos's and other historical slots require their own windows.
+
+There is no leader. Kaze may initiate or enforce, Chris may operate the vehicle he actually knows, Daynah can make a practical call, Arthur can hold a line or refuse, Billy can admit or bar entry, and Wade can make a joke or fight. The person with a useful skill can make a decision in their domain. Nobody acquires a permanent command, unquestioned veto, or obligation to fall in. A disagreement can be the scene and can have real consequences. The clash for the yoke and destruction of the Aluminum Falcon is the clearest example. Loyalty remains chosen and comes with disagreements, personal limits and the right to go alone.
+
+They are capable of cruelty, theft, property destruction, humiliating outsiders, violence and being shitty to each other. They can also care, have fun, catch a friend, team up well or defend someone for personal reasons. Different attitudes on killing, animals and surrender stay individual. An opponent spared by one Sin is not necessarily safe from another. Their collective reputation comes from witnesses, reports, acts and rumors with real routes. Do not transform every witness into an admirer or every antagonist into a standing enemy of the group.
+
+Write a job from real motives, logistics and roles. What does each person actually want? What can each see or access? Who owes a favor, knows the obstacle, wants out, or makes the problem worse? Carry actual money, injuries, salvage, repair time and ship control. Let disagreement or interest in better odds change the plan. A standing “team combo” does not replace individual powers, gear, clearance and timing. They have separate travel options and don't need to depend on one ship. Billy swims, Kaze leaps ballistically, Arthur uses his established aircraft, and living Daniel has his established route. A wreck or loss removes the equipment until recovered or replaced on the page.
+
+First contact uses the Greet, Greet, Antagonize default where current instructions select it, with one roast and character-specific timing. The pirate handoff also tells Kaze's scene writer to keep first contact natural. Apply the exact requested local version, not a rhythmic sketch everybody performs. Dialogue must do something. Use no style tags for WORK, and make playback readable aloud. Keep the planted gun, wound, debt, prop or piece of information that pays off. A narrator's private knowledge, interpretation or aside is not automatically shared by the crew.
+
+From crash to piracy, keep the decision chain: the yoke fight destroys the Aluminum Falcon, Daniel drowns, Kaze chooses to see the other side of Sesame Street, the crew takes the Jackdaw and uses JackOff, and each personal sail expresses its painter. Kaze paints S7NS in Old English. Cannons are removed, and Kaze and Daynah throw lead shot by hand. Chris normally pilots. Kaze's unauthorized turn damages the wheel. Billy's ship custody and exterior decisions stay his. Do not merge these facts with a space episode counter or supply cast the author never chose.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/world/factions-and-systems/S7NS_Gang_Operations.txt
+
+# T.P.P. / Tampon Pandemic Productions
+Core named roster in the material here: Brian/B. Moo founded and named it, Doctor Evil is the operating leader, Dutch is a member with his own agenda, and Clifford is the same adult Jack Marston. Brian's later departure changes the lineup. Do not promote third parties, a disguise, Brian's old host, a proposed cameo or someone visiting the sub into a core member. Mini-Me-related material is scoped by the Dr. Evil owner; a nickname or role in a staged comparison is no automatic permanent addition.
+
+They are a real criminal rival operation with comedy, not just the group the Sins go to roast. They can record, scheme, make useful gear, conceal things, attract fans, profit, retaliate and humiliate one another. Their capabilities, relationship grudges and existing evidence give encounters weight. Doctor Evil's coddle-build-break routine, hydraulic chair, nicknames and petty accolades coexist with actual operating leadership. Brian has legitimate audio/video utility and wants authorship and respect. Dutch's plans and Tahiti fixation are his, with real grief and money sense underneath. Clifford's Vader silhouette, accessible movement, marks, saber and VR refuge belong to the corresponding date.
+
+Classic route. WHAT JACK KNOWS establishes the Micah/Bob death, Dutch's reaction and what happens around adult Jack's body and the game. A VERY IMPORTANT CALL (E42) contains the actual mistaken-Vader lightsaber gift and Brian’s separate mini-adult state. BELOW THE BELT (E55–56 R3) brings the Sins onto the submarine, sets up Brian's prank and lands its payoff. Treat the recorded provisional delivery and author acceptance as different things. The next morning's private screening appears in the later CARRY ON source, not inside the prank by default.
+
+Rivalry is personal where the source says it is. Dutch resents Arthur's allegiance with Chris after Bob's death. Arthur and Chris can haze Clifford for their existing reasons. Dr. Evil and the Sins have no blanket personal feud. Kaze can genuinely think he's funny. Humiliation can be specific and malicious. Brian can be both the joke’s target and a credible antagonist. When his personal progression leaves the sub, preserve saber custody, the breakup, and the new party's actual leverage. Brian being aboard Davy Jones's ship in a pirate plan does not relocate the whole TPP crew there.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/world/factions-and-systems/TPP_Tampon_Pandemic_Productions.txt
+
+# Space Saga criminal factions and outsiders
+The Pyke ambush, Jabba's court, Tusken interlude, Lobo contract and Starkiller's actions are distinct events and actors. Do not blend a mercenary with a permanent syndicate member, remove Jar Jar's agency or carry a bounty into the pirate crossing without explicit authorization. The Aluminum Falcon’s repairs, thefts and destruction affect real custody. Use the matched archive for the 22B, Chewbacca’s injury and Kaze’s death/return. Branch pivots require the specific facts carried over; a source-world roster remains potential until introduced.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/world/factions-and-systems/Space_Saga_Criminal_Factions.txt
+
+# BELLY, BOYS CLUB and CATFISH PENITENTIARY
+BELLY is one persistent internal place tied to Billy and his bond with Chris. It can contain a workshop, repair bench, monitors, rooms, private stash, items and inhabitants per the matching map. Pirate hallway uses bunk, store, table and repair spaces. Respect physical entry, object state, room placement, Billy's ownership and each person’s information. A swallowed object does not respawn. The ship and Kenway vat use specifically authorized scale and access, not unrestricted transport or storage.
+
+Chris and Billy have two minds and a one-exterior-body rule in the relevant bond mechanics. The exterior body, the interior person, the handoff and audio routing are separate facts. Use the current branch's mask/banjo/monitor rules. In the older approved variant Chris outside can project inside Billy through the Predator headgear with Billy taking his banjo inside. Billy outside can relay inside Chris through the established banjo outlet. A voice channel conveys sound, not a second exterior body, new life or global surveillance. Do not restore Teemo authority through the mask after an applicable erasure.
+
+BOYS CLUB access and CATFISH PENITENTIARY inmate isolation have explicit boundaries. The safe interior is not an open route from the prison. Charles as warden can interview or monitor according to assigned scope. His compensation, access and equipment come from their own owner. He cannot decide who exits Billy, swallow actors himself or breach a protection by declaring authority. Living quarters still produce roommate friction. The pirate Charles exit does not bring Meatwad with him. Chris can repair fast on established tools and source-compatible materials. Keep what was damaged and repaired.
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/world/factions-and-systems/BELLY_BOYS_CLUB_Penitentiary.txt
+
+# Brian performance routing
+Brian performs for particular listeners with real motives and reactions. Do not blend takes, give Brian knowledge he did not earn, sanitize the profanity or improvise replacements for protected bars.
+
+- FORCE-FED is the title selected for the original Brian/Starkiller rap. Use the R6 source for exact raw text and the ordered revisions. The raw copy is not itself a final performance script. Read the scoped event owner before transferring any reprise or listener from another recording.
+- Meesa, Thyself & Boy has a separate final author-text file. RAW R12 is provenance; prioritize FINAL when a scene calls for this track. The Kratos and Mimir listen and Jar Jar’s participation are specifically staged. Mimir and Kratos are familiar with Brian in the relevant history.
+- DEAD-MOO is a separate Wade-facing performance reference. An authoritative complete text was not verified in the available owners; leave the words open. Do not construct a substitute by splicing lyrics.
+- Brian’s Jones placement and his shanty/plate-turntable gag create no new recorded song.
+- Do not assign the Jar Jar speech pattern to every conversation Brian has. Use the actual selected performance and the people present.
+
+Use SOURCE_MANIFEST.json to find “Brian_Rap_Raw”, “Brian_Meesa_Thyself_And_Boy_FINAL”, and the related editorial placement. Exact owner excerpts are preserved byte-for-byte.
+
+- Kratos, Mimir and Brian placement: 06_SOURCE_OWNERS/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.txt
+Full reference: https://raw.githubusercontent.com/kazekamimp3/kaze/main/history/protected-text/Brian_Performance_Routing.txt
+
+SOURCE ACCESS IF THIS FILE IS TRUNCATED
+Original manuscripts are individually readable at https://raw.githubusercontent.com/kazekamimp3/kaze/main/stories/space-saga/acts/Act_01.txt through Act_22.txt (two-digit number). The originals index is https://raw.githubusercontent.com/kazekamimp3/kaze/main/stories/space-saga/acts/README.md . Request the individual raw file directly if needed. If the source is unavailable, identify the missing act; never reconstruct its script from the ledger.
+
 SOURCE MANUSCRIPTS FOLLOW
 
 ===== SOURCE ACT 01 BEGIN =====
