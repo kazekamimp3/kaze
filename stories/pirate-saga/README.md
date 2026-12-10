@@ -32,3 +32,5 @@ The December 6 author-supplied handoff reports Acts 23–38 written and rendered
 Kaze objected to Thatch, Pell/Pellow and Odessa as introduced in the earlier AI draft. The chat-pasted drafts preserve their original wording. Treat those introductions as disputed archival material. Resolve named Blackbeard appearances from the selected branch. Earlier project discussions had a different proposed cutoff around Act 22. For December 6 work use the handoff and script versions above.
 
 The only recovered “LOW WATER” text is an opening fragment cut off midline. No complete post-38 pirate manuscript or later accepted endpoint was verified in these sources.
+
+See the [Gemini 3.8 Flash TTS and listening checks](../../production/pirate-saga/tagpass/AIStudio_tagpass_instructions_v10.txt) for pirate script drafts and repairs.
