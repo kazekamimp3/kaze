@@ -32,6 +32,12 @@ Adult-Nick edit is applied in plan, rw_parts and tag pass v10.
    - Custom Instructions "Pirate Saga Master Handoff" must be ON. Paste MASTER_HANDOFF_PROMPT.md there if you're starting fresh.
    - ONE fresh chat per act. Paste rw_part1, wait for the full reply, then part2, then part3.
    - Save each reply. Target about 1,800 spoken words per part, in same-line format: `Deadpool (style: "..."): line`.
+Every spoken block, including Wade's narration and one-word replies, must carry a 2-6 word delivery style and at least one approved inline expression or pause cue. One speaker per line. Place the cue where the breath catches, the thought turns or the punchline needs a beat. Use at most two cues per sentence and never stack them. Let Wade confide, interrupt himself, rush through chaos or drop to deadpan as the words warrant. Keep profanity, punchlines and locked wording intact.
+
+Read the spoken words alone, with the labels, styles and cues hidden. Can a first-time listener tell who speaks next, where they are, and what just happened? Have Wade identify the next speaker by name and a specific gesture before the voice changes. When action changes hands, name who did what to whom and give the audible result. At a cut or rewind, use Wade's spoken words to locate us in time and place, then reconnect us to the interrupted action on return. Resolve an ambiguous "he" or "they" where the listener would lose track.
+
+Before delivery, check every spoken line for the styled prefix, an allowed cue, and one speaker. Compare the beginning, joins and ending against the full input for skipped or repeated blocks. During a tag-only repair preserve the spoken words and their order. Flag any attribution that would require new narration separately from the render script.
+
 3. AUDIT (do it yourself): strip the ``` fences and rejoin any speaker blocks split across two lines. Check the hard rules (Kah-zay's voice, sex at parity, word rule, no burps, open items unset).
    - Length: 5,000-5,600 spoken words, which is about 30-33 min at ~170 wpm. Trim filler if it's long.
    - If sex or Kah-zay is weak, ask Venice for a punch-up of just those blocks in a fresh chat.
