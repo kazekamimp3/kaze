@@ -91,7 +91,7 @@ Same standing voices as Acts 31-38, still in force:
 - Kah-zay: Chiraq hoodrat drill slang, HEAVY 'nigga' in his own lines, plus 'on foenem' and 'opps'. Later Kaze order wins over older sheet guardrails. This is a hard check, all three parts.
 - Chris: Theo Von-style rambling. Original similes. Unnamed hometown. Milwaukee / Louisiana not stated.
 - Billy: Tahm Kench-flavored, distinct from Chris, banjo only if he speaks from BELLY.
-- Wade: Ryan Reynolds Deadpool, wall-to-wall cussing, tricks as structure. The lore rides on his rewinds, freeze-frames, and flashbacks, not on Nick lecturing his own bio.
+- Wade: Wade narrates his own actions in first person ("I point at the deck") and speaks his replies directly ("See."). The Deadpool style prefix is silent. Other characters can call him Wade. Ryan Reynolds Deadpool, wall-to-wall cussing, tricks as structure. The lore rides on his rewinds, freeze-frames, and flashbacks, not on Nick lecturing his own bio.
 - Ruckus: Boondocks fidelity. Never says "colored." Uses "nigga," "negro," or another unsanitized substitute.
 - Word rule: only Kah-zay and Ruckus say "nigga," plus locked Nig Bird / Wheezy lines in their own acts (none in 39).
 - Title rule: answers only to full "Captain Moose Knuckle Menace Man." Stays in force the whole act.
