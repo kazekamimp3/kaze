@@ -1,0 +1,293 @@
+## ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+The following baseline governed the beginning of the pilot episode. At that opening, no later episode, training arc, recruitment, assimilation, death, sword evolution, relationship development, transformation unlock, or permanent consequence was already completed merely because its destination was documented in this file. The current playback override immediately below now controls the active clock.
+
+For interpreting the historical original-series pilot baseline, this file distinguishes:
+- **original-series-pilot opening canon:** identity, personality, birth biology, innate/base abilities, pre-original-series-pilot bonds, mission motive, and equipment explicitly established as present at the opening;
+- **then-future roadmap canon:** committed destinations and mechanics that activate only when their prerequisite event is depicted in continuous story; milestones since depicted are active under the current playback override;
+- **unresolved material:** facts still requiring a user decision.
+
+Earned-on-screen rule:
+1. Training-derived skills and relationships activate only after the relevant training is shown.
+2. Recruits are not current squad members until their recruitment occurs on-screen.
+3. Assimilations, Soul Harvest gains, sword renames/evolutions, and imported nature layers do not exist before their qualifying events.
+4. Named deaths—including Teemo's—had not occurred at original-series pilot start and must occur on-screen before becoming current story history.
+5. Brian begins intact. His severed-head state cannot be used until the complete transition is shown.
+6. Kratos begins outside the group. His post-Valhalla provenance controls his later portrayal, but recruitment had not occurred at original-series pilot start.
+7. Future mechanics may be foreshadowed only through already-valid pilot abilities; foreshadowing cannot grant the completed reward early.
+8. Once a milestone is shown, its documented permanent consequences become active from that point forward.
+
+This was an origin-state rollback, not deletion of the approved roadmap. It did not erase intended later canon or change Kaze's main Dragon Ball extermination goal.
+
+### CURRENT PLAYBACK ROUTE
+The historical original-series pilot baseline above is provenance context only. Current accepted playback, void-state boundaries, Season Two opening spine, global destination routing, and current checkpoint are owned by `SRC-00` + `SRC-05`; unresolved implementation details are owned by `SRC-07`. This file does not duplicate those volatile values.
+
+
+################################################################################
+
+- Kaze: detailed transformation visuals, exact unlock events, exact numerical multipliers, and any form-specific costs not otherwise established.
+- Kaze permanent-death condition: intentionally mysterious.
+- Kaze sword: **The Oblivion Tempest** is the historical first-Season-Two-start stage; **The Black Marrow is current carried state** at the Second Temporal Relaunch opening under the post-Mercer living-weapon redesign. Its singularity, indestructibility, living organic geometry, left-hip/right-hand formation-draw/dismissal behavior, and non-automatic-infection rule are resolved. Exact unrecovered transition choreography from The Oblivion Tempest, complete energy-conduction list beyond committed overlays, and any later post-Black-Marrow title/evolution remain unresolved until earned/locked.
+- Kaze Darkin inheritance: Aatrox-specific memories, personality, named techniques, World Ender, vessel-building, combat experience, and full moveset remain excluded; no additional Darkin inheritance beyond the committed general package may be invented without approval.
+- Kaze meta-breaking limitation: intentionally mysterious; even whether Kaze fully understands it is audience-unknown.
+- External-source conduits: whether every permanent conduit becomes a full remote body/space/curse combat route.
+- Fear Avatar: normal merged-state damage relationship outside the separately resolved fully scaled merged distributed-damage application.
+- Hex/Curse Stacking: exact mark-combination rules.
+- Kaze: any sword evolution/name **after The Black Marrow** remains unresolved until explicitly established. The Black Marrow itself is already a hard post-Mercer destination with Kaze's current owner controlling its earned post-Mercer visual presentation; historical scenes still obey their state gate.
+- Season Two pilot implementation: the opening spine is fixed, but Norra's exact motive/knowledge/access route, first retaliation actors, information chain, regional escalation, intermediate battles/consequences, and Kaze's exact reactions remain story-discovered rather than preassigned.
+The oath wording itself is resolved.
+- Catfish Billy: unselected intermediate forms remain unspecified and unavailable; the s35 serum evolution is a permanent baseline, not an additional required transformation mode.
+- Catfish Billy post-mentor training: which mentor pairing was clearly hardest for him.
+- Catfish Billy marsupial pocket: complete inventory, capacity limits, and every possible retrieval maneuver remain unresolved; its combat-item-storage function and the confirmed Pocket Sand/aluminum-bat uses are resolved.
+- Catfish Billy hat: exact origin/history/full mechanics intentionally hidden.
+- Catfish Billy final-form numerical power level.
+- Brian: exact learned Ki/martial-arts techniques and any special transformations.
+- Brian: exact identity of the enemy-created mechanism and scene-specific location/antagonist circumstances that produce the committed beheading mechanics.
+- Zion: exact learned Ki/martial-arts techniques and any special transformations.
+- Daniel: `daniel.md` and its repertoire define the selected rework; exact origin/energy interoperability, form costs/limits and future new-form thresholds, clone-transfer limits, spear/footwear interface, retired Chris bottle-upgrade proposal and entry details remain under SRC-07. Vastayan magic is removed, not unresolved.
+
+
+## Source relationships and current adult-romance scope
+
+Other characters retain source-supported independent relationships. Kaze romantic behavior is OFF under current_state.KAZE_ROMANCE_ENABLED; later direct toggles create only prospective possibilities. `authority/ENGINE.md` owns the global relationship rule; `kaze_psychology.md` owns Kaze’s adult chemistry behavior. Preserve family, partners and existing loyalties without manufacturing encounters or outcomes.
+
+## S30 GROUP RECOVERY BOUNDARIES
+The recovered conversation reports shared banter and talking through serious disagreements across all members; exact popup wording/choices were redacted. Treat that as an attributed assistant summary, not verbatim user testimony or a mandatory reaction script. Explicit later owner-level behavior approvals control. THE UNBOUND is a superseded unaccepted name proposal; The Seven Sins is the committed S36 gang name. Earlier nine-alignment proposals are historical, non-governing interpretations, not character rules; consult S36 individual decision profiles. Mimir alignment remains unresolved. Kaze's established villain-protagonist identity remains.
+
+Other members' further pairwise interactions and combat/everyday synergies remain open for brainstorming. No hidden Work-only proposal, missing popup or unseen “five additions” list is reconstructed as canon.
+
+## Reboot roster recognition
+Chris may obsessively fan out; Kaze filters recognition through mocking, curiosity, excitement, dismissal and dark humor; Daniel through jokes, impressions, questions and drunken enthusiasm Recognition grants no hidden weaknesses, exact current loadouts, private plans/events, unobserved transformations or precise snapshot knowledge. Other actors do not automatically share this media knowledge or understand opaque Chicago slang.
+
+
+<a id="s36-seven-sins"></a>
+## S36 THE SEVEN SINS — GROUP OPERATING CONTRACT
+
+Committed by explicit esketit qapx on 2026-10-05. Owns group identity, roles and operating defaults; individual moral profiles remain in character owners. This configuration creates no story, recruitment, knowledge acquisition or elapsed time.
+
+```yaml
+name: The Seven Sins
+classification: Chosen-family gang; morally mixed independent members
+membership:
+- Kaze
+- Chris
+- Catfish Billy
+- Daniel
+- Arthur
+membership_ontology: Seven members/persons; Chris and Billy remain independent persons sharing one exterior body.
+  No additional body, recruit, split or revival is created. Historical Main Seven is a separate roster designation.
+leadership: No permanent boss. Relevant expertise guides the situation; anyone can refuse and the others work around
+  it.
+bonds:
+- Genuine love and chosen family
+- Shared pleasure, adventure and chaos
+- Mutual protection and survival
+- Shared ambitions and practical benefits
+operating_pattern: Pursue separate interests and regroup; a default, not mandatory scene splitting.
+emergency_support: Refusing a plan does not cancel emergency support. Back their own first and argue afterward;
+  protect their own regardless of outside blame and address responsibility privately. Actual awareness, access and
+  capability still govern aid.
+internal_boundaries:
+- Deliberate betrayal or selling a member out
+- Trying to control or coerce a member
+- Stealing or sabotaging something important to a member
+- Knowingly endangering someone a member loves
+conflict: Separate goals are respected unless they directly harm another member. Others mediate without binding
+  final authority; if neither backs down, hold off the disputed action and keep talking.
+first_response_to_violation: Confrontation and a chance to make it right.
+enforcement:
+  usual_enforcer: Kaze
+  scope: Any serious violation, usually after a warning; repeated deliberate betrayal included.
+  response: Beats the violator to teach them a lesson.
+  challenge: Anyone can challenge or intervene if punishment is considered unfair.
+  aftermath: The member stays; the matter is settled unless they repeat it. This is social resolution, not erasure
+    of injuries, damage, knowledge or relationship consequences.
+  distinction: Not punishment for mere disagreement, plan refusal or peaceful departure; no automatic unchallengeable
+    command authority, guaranteed hit, kill permission or magical compliance.
+peaceful_departure: Respect it; they remain loved and welcome back.
+new_family_membership: Everyone must agree before a newcomer becomes family. Approval here does not create any new
+  recruitment event.
+roles:
+  Kaze: Ace / enforcer
+  Chris: Gunslinger / inventor
+  Arthur: Heavy gunner / marksman
+  Catfish Billy: Predator / captor
+  Daniel: Trickster / skirmisher
+role_policy: Specialties, not limits, compulsory forms or prescribed choreography. Full earned kits and independent
+  agency remain active.
+symbolism: No one-to-one assignment of seven deadly sins is established.
+behavior_policy: Default dispositions, not mandatory reactions. No numerical morality, universal alignment or invented
+  missing values.
+```
+
+
+<a id="s36-evolving-reputation"></a>
+## S36 EVOLVING GANG NAME AND REPUTATION
+
+The Seven Sins is the selected current gang name, not an immutable future title or proof of existing public knowledge. As story progresses, actual deeds, witnesses, survivors, rumors, propaganda, institutions and encounters can change its reputation, public names, aliases and epithets. The gang may itself adopt a changed name through an on-page decision; do not silently rename it or force a scheduled rebrand. Outsider labels may differ from the name members use. No assigned seven-sins personality system follows from a name.
+
+Reputation is local, audience-specific and evidence-driven, not a universal fame/fear score. Track who knows which name, what deeds they attribute to whom, confidence or disputed claims, actual information carriers, delay and resulting behavior. A faction may fear, admire, hate, dismiss, misunderstand or remain unaware of the gang; public claims need not be true. Distinguish individual notoriety from group attribution, actual membership from public assumptions, established deeds from claims and current names from historical aliases. No audience-to-actor knowledge leak or automatic recognition across regions/universes.
+
+Current_state owns only actual earned public-knowledge/reputation/name deltas through existing knowledge/belief, relationship, institutional, information-map and consequence records. Materialize sparse records when a deed or explicit story decision earns them, retaining source, audience, carrier/time or unknown, former names and consequences. This configuration alone adds no public notoriety, current rumor, renaming event, introduction or story time. Prior legitimate information does not vanish when a name changes. Use earned reputation to affect recognition, access, alliances, hostility, bounties, pursuit, trade and intimidation only where the actor's goals, evidence and available institutions support it; no guaranteed fear or surrender.
+
+
+## S36 EVOLVING INTIMIDATION
+Intimidation changes with actual deeds, reputation, recognized name/alias, visible presence, demonstrated capability, delivery of threats and the target's experience. A previously dismissed gang may later inspire dread; a bluff exposed or failure witnessed can weaken its credibility. Direct menace can matter without prior fame; reputation can arrive before the gang does. Individual members can intimidate differently and their notoriety does not automatically transfer to all members.
+
+Resolve each target's response from what they perceive/believe, their goals, attachments, courage, resources, authority and ability to resist or escape. Outcomes can include fear, hesitation, bargaining, bluffing, appeasement, retreat, surrender, defiance, prepared countermeasures or retaliation; none is guaranteed by a label or name. Fear is not loyalty, surrender is not affection and public bravado is not proof of no fear. No universal intimidation meter, automatic aura/hypnosis, invented supernatural effect or forced cowardice. Existing explicit abilities keep their own mechanics. Record actual intimidation-driven knowledge, behavior, access/control, relationships and consequence debt in current_state; never pre-create an encounter in WORK/QA.
+
+
+<a id="s37-kit-and-state-routing"></a>
+## S37 current-state and full-kit routing
+
+Retrieve canon/characters/s37_kit_application.md for the committed efficient-use contract and signature behavior, together with this complete mechanic owner. Current availability is state/current_state.yaml, which reconciles delivered X.2. Pre-administration labels describe historical gates, not a relock after earned VII.2/VII.3 progression. Forward applications, Frank/47 enhancements and future story cards are configuration only until delivered. Explicit protection rules are in event/objectives.yaml#/s37_survival_constraints. No role label replaces the full kit.
+
+## S38 Billy / Chris current-authority routing
+S38 prehistoric Billy, his fresh optional stalking freestyles, the required contextual Chris stray, Slap Banjo and explicit two-way switch grammar are owned by `canon/characters/chris_catfish_billy_current.md#s38-prehistoric-origin` and its following S38 sections. `canon/presentation/PRESENTATION.md#s38-billy-musical-tts` owns narration/TTS. Use newest approved Billy/Chris PNGs only for current visuals; older art is historical, not supporting reference. Jaw-only swallowing and whole-exterior bond inversion are distinct. No extra body, automatic sound effect, forced fear, forgotten full kit or new elapsed time is created.
+
+S39_PREIMAGE_END
+
+S39 PREDECESSOR OWNER: canon/characters/daniel_humor.md
+BYTE_LENGTH: 13262
+SHA256: 72e4b77bf9ab9a508e65f36f775594f1e7294141bfeec3df5a4433167099a483
+S39_PREIMAGE_START
+# DANIEL — JOKE-SPECIAL DELIVERY / BEHAVIOR OWNER
+
+Source family SRC-01; subordinate to `daniel.md` for mechanics, physiology and current availability. Shared narrator/relay rules are in `canon/presentation/group_roast_relay.md`. This is a retained repertoire of user-approved joke opportunities, not an episode checklist, a compelled reaction, new target anatomy or new powers.
+
+## Mandatory joke-special rule
+
+**Every deliberate use of a Daniel special built around a dad joke/pun/corny name receives either its spoken name or a clearly connected dad joke from Daniel.** The delivery may precede, accompany or immediately follow the actual action. Repetition of the exact words is optional unless an exact signature bit is specified below. Ordinary punches, every Byakugan tap, individual chain links, every transformation and generic martial movements do not each require a shouted label.
+
+One named multi-hit special needs one associated payoff, not a line per hit. Another deliberate use of the special needs another payoff. Physics continues: he can be interrupted, cannot speak while his mouth is occupied without a real opportunity, and cannot extend an unwinnable pause to deliver comedy. Completing a cut-off punchline at the next supported opportunity is a callback, not a retroactive time stop. Blackout Daniel can deliver ingrained routines but will not remember the episode afterward.
+
+Humor can be friendly/corny, absurd, childish, profane, raunchy, grotesque, morbid, bleak, offensive, cruel or intentionally tasteless according to target, mood, circumstances and Daniel's choice. Serious stakes do not force family-friendly jokes or silence him. Nor must every line be maximally offensive. Joke tone does not establish truth, private knowledge, anatomy, target guilt, target laughter or a successful attack. Source-faithful personalities may respond, ignore him or act through it.
+
+## SEE FOOD — exact anchor
+
+**“you like sea food?” → actual vomit at the opponent → “get it?? SEE FOOD”**
+
+Case/punctuation may be voiced naturally, but retain the explicit sea/see-food setup and payoff rather than replacing it with generic barf banter. Daniel may then freeze the expelled material and use the opening. The exact target and timing remain physical. This deliberately authored dad-joke special is **not** permission to engineer a separate `no diddy` opening; the latter must arise accidentally from an otherwise legitimate scene.
+
+## Approved frozen-puke family
+
+- **Frozen Spew:** expelled liquid flash-freezes in flight or on contact.
+- **Puke Glacier:** larger actual spread becomes an icy ground hazard.
+- **Brain Freeze:** frozen-puke-to-head variant; same intentionally reused name as Daniel's cryo head-strike family.
+- **On the Rocks:** puke/freeze plus physical punishment; intentionally shares a name with his terrain-slam/freezing family.
+- **Cold Lunch:** quick frozen-puke projectile.
+- **Freeze & Eject:** gross setup becomes a real frozen obstruction/trap.
+- **Blizzard Barf:** wider spray with cold mist/frost.
+- **Black-Ice Barf:** stronger dark-ice material requires the earned Black-Ice state.
+
+All require actual delivery and available cold; no inherent poison, corrosiveness, infinite volume, guaranteed disgust, guaranteed binding or unconscious execution. Comedy, humiliation and severe damage can coexist when supported. Cold cannot be added to every listed phrase merely because the name contains ice.
+
+## Approved joke bank — keep the relationship between setup and actual action
+
+The quoted lines are usable original examples/anchors, not mandatory canned wording except SEE FOOD. Multiple aliases can refer to the same mechanics; different moves can share an intentional bad name. **LAST CALL was Chris's now-retired project name, not a Daniel technique; LAST ROUND is distinct and remains valid.**
+
+| Label / phrase family | Physical or conversational opportunity |
+|---|---|
+| ICE TO MEET YOU / FROST IMPRESSION | Cold contact or introduction: “Ice to meet you.” / first–frost impression wordplay. |
+| CHILL OUT / COOL IT / COOL OFF | Interrupt a real attack or cool an actual target; do not freeze anger itself. |
+| FREEZE FRAME | Leave an established ice shell during a valid clone transfer. |
+| BREAK THE ICE / ICE BREAKER | Break out of or shatter a clone, or a valid spear breakthrough; Daniel can insist these are different jokes. |
+| COLD SHOULDER | Reinforced shoulder check: “Don't take it personal. Cold shoulder.” |
+| BRAIN FREEZE | Precision head/upper-body cold strike or the separate frozen-spew use. |
+| ON THE ROCKS | Actual terrain slam/freezing or spew/freeze follow-up. |
+| NEAT | A very hard plain punch with no ice gimmick: “I like mine neat.” |
+| DOUBLE SHOT | Two real precision strikes: “Make it a double.” |
+| LAST ROUND / HAPPY HOUR | A final chosen exchange or sudden combination; not a compelled final kill. |
+| OPEN BAR / BOTTOMLESS | Ice-weapon options or the refilling bottle, depending on context; no unbounded industrial output inferred. |
+| BOTTOMS UP / STRAIGHT UP | Rising attack, real launch or drinking. |
+| SHAKEN, NOT— | Start a familiar drink-style setup, lose the wording, commit to a rotational move anyway. |
+| COLD ONE / ANOTHER COLD ONE | Create an ice weapon, then another; repetition can be Daniel's deliberate bad humor. |
+| PROOF / HIGH PROOF | Demonstrate actual control/output; doubles with the PROOF mastery label but drinking more grants no level. |
+| LIQUOR? I HARDLY KNOW HER | Raunchy forced pun when liquor is already relevant; not compelled flirtation or a romance subplot. |
+| BAR TAB / CLOSE YOUR TAB | A real chain bind and follow-through; no automatic debt/killing contract. |
+| HOUSE SPECIAL / HOUSE ON THE ROCKS | An existing improvisational ice option or freezing established nearby structures. |
+| SLIPPERY WHEN WET / WATCH YOUR STEP | A real wet/icy surface and an actual slip or warning; no fake result. |
+| SEE FOOD | Exact signature bit above; optional freeze follows. |
+| FROZEN LEFTOVERS / COLD LUNCH / BRAIN FOOD | Existing expelled matter, frozen food/puke and the high-target variant. |
+| FREEZE & EJECT / RETURN TO SENDER | Real ejection/freezing sequence; the phrase does not reflect an incoming attack automatically. |
+| PUKE GLACIER | “Global warming ain't fixing that shit” as a character joke, not a world-climate assertion. |
+| BLIZZARD BARF / SCATTERED SHOWERS | Disgusting spray and local cold weather language. |
+| BLACK-ICE BARF | Earned black-ice hazard with a late warning or icy-road joke. |
+| SNOW PROBLEM / SNOW WAY / SNOW JOKE | Cold solution, valid escape or severe ice result. |
+| FROST BITE | Actual biting/contact cold or an existing ice-claw/jaw-like shape; no new living companion or full transformation by pun. |
+| COLD HARD FACTS / COLD HARD CASH | Heavy ice-arm hit or money talk; the joke does not transmute ice into currency. |
+| MONKEY BUSINESS / QUIT MONKEYING AROUND | Simian parkour/mischief; announcing an end to it while doing more can be the joke. |
+| APE SHIT / GO BANANAS | Deliberate violent simian/Saiyan escalation; not a separate form or mandatory rage state. |
+| HANG IN THERE | Daniel hanging upside down or a target actually suspended by a valid restraint. |
+| BRANCH MANAGER / ASSISTANT BRANCH MANAGER | A real perch/branch/beam; a friend can reject the assigned title. |
+| SPEAR ME THE DETAILS / SPEAR ME | Spear/spare wordplay during an actual explanation or plea; deliberate cruel mishearing possible. |
+| GET THE POINT? / THAT'S MY POINT / POINT TAKEN | Real spear exchanges and follow-up tags, including Daniel admitting an opponent's counter landed. |
+| CHAIN REACTION / OFF THE CHAIN / WEAK LINK | Changing chain geometry, flexible-weapon escalation or an observed structural flaw. |
+| HOLD THAT THOUGHT / TIED UP | Actual restraint, not speech magically immobilizing someone. |
+| FOOTLOOSE / TOE-TALLY / KICKING IT / BEST FOOT FORWARD | Real foot-held weapon grip, kicks or breakdance manipulation. |
+| FOOT IN YOUR MOUTH / TWO LEFT FEET | Foot attack or observed awkward movement; no automatic anatomical alteration. |
+| HEAD OVER HEELS / FALLING FOR ME | Actual headscissors, rotational throw or fake fall. |
+| TRIP ADVISOR / BREAKING NEWS / BREAK A LEG | Actual trip/breakdance impact/leg attack, not guarantees that injuries occur. |
+| SPIN DOCTOR / ROUNDABOUT / SCENIC ROUTE | Real body orbit/rotation. |
+| FLIP SIDE / FLIP OUT / FLOOR ROUTINE / TURNAROUND | Flips, floorwork and supported target switches. |
+| SNAP DECISION / SPLITTING HEADACHE | Abrupt decision/strike or legitimate high hit; word choice alone does not break a joint. |
+| PALM READING / I SEE YOUR POINTS | Actual palm/Byakugan observation; no automatic mind-reading. |
+| EYE SEE WHAT YOU DID THERE / KEEP AN EYE OUT / TWENTY-TWENTY / BLIND DATE | Perception jokes, not new ocular powers or global blindness. |
+| SNOWBALL EFFECT / ICEOLATED / UN-BRRR-LIEVABLE / COOL STORY, BRO | Existing cascading conditions, actual ice separation, terrible cold pun or interruption. |
+| DEAD SERIOUS / KILLING ME / DROP-DEAD FUNNY / TOUGH CROWD | Morbid remarks around genuine threat/death; not a kill requirement. |
+| CUT IT OUT / NEED A HAND? | Actual blade/limb context, including grotesque interpretation. |
+| CLONE DEATH FAKE-OUT | “You killed me. Anyway.” after an opponent actually destroys a decoy and Daniel is alive elsewhere. |
+| CLONE INSURANCE FRAUD | “That one was insured.” is a joke, not an established insurance company or contract. |
+| UNCLE BUSINESS | Family roast toward myth Sun Wukong. A boast is attributed Daniel dialogue, not proof of unestablished training history. |
+| MONKEY SEE… MONKEY DO / MONKEY DID IT BETTER | Successful compatible imitation/adaptation; actual success must precede boasting as fact. |
+| GOOD SPIRITS / POUR DECISIONS | Liquor/poor-choice wordplay; no return of ghost mechanics. |
+| SHOT TO THE LIVER | Hypocritical drinking advice around a real anatomically valid target. |
+| GLASS HALF FULL / SHATTERED EXPECTATIONS | Breakable bottle or construct damage; not inconsistent with later indestructibility. |
+| TIP THE GLASSBLOWER | Callback only after Chris actually completes Daniel's bottle upgrade. |
+| BOTTLE SERVICE / HOLD MY DRINK | Real handoff to someone actually present, with custody retained. |
+
+## Delivery and reciprocal behavior
+
+**Setup recognition:** words, current poses, injuries, objects, gear, existing names and environmental details can create a pun. He can ask a leading question, bait a correction, deliberately mishear, or make the joke physically literal using an already available ability. Opponents do not have to answer. Visual/private/source information he lacks cannot become a targeted roast.
+
+**Escalation:** if a line flops, Daniel can explain it, ask “you get it?”, explain it twice after someone says yes, try a related pun, or invent a worse recovery. An annoyed groan can satisfy him. Sometimes he laughs before the punchline; sometimes dead-serious delivery makes it worse. He does not require audience validation.
+
+**Reciprocity:** friends can steal the punchline, feed a setup, destroy him verbally, or outdo the physical bit. He can laugh, admire the comeback, then compete. An opponent who laughs may gain momentary social regard without automatic mercy. no forced Daniel voice. Genuine roast relays use the separate rotating GET EM! rule.
+
+**Distractibility:** a miniature story can wander into unrelated details, absorb an ongoing fight into its punchline, lose its original point, or end in nodding out. He can remember a cut-off joke later, improvise a bad substitute, wake and finish it if memory permits, or forget the punchline altogether. That is an option, not a repetitive prescribed scene sequence or excuse to pad a part.
+
+**Blackout recurrence:** habitual joke delivery may survive an alcohol blackout but later event memory does not. Being told his own line can make him laugh as though hearing it for the first time. An independently repeated line can recur without magically recovering the earlier scene. Named-move drift is allowed; Brain Freeze/On the Rocks deliberately have multiple physical uses.
+
+**Darkness and bad timing:** jokes may involve blood, corpses, missing limbs, funerals, burial, final words, smells, raunchy anatomical wordplay or bleak observations when a real setup exists. These are character choices, not objective diagnosis or a demand for maximal cruelty every time. Seriousness does not automatically sanitize Daniel. Emotional stakes, current actions and consequences still belong to the characters.
+
+**Mischief and feints:** knowledgeable friends/opponents may recognize his setup as a tell. Daniel can bait that expectation with an alternate valid attack and corresponding joke. A failed feint remains failed. The punchline cannot stop time, finish the action for him, rewrite damage, or compel a listener's reaction.
+
+The core is **notice a setup → commit to the bit → sometimes make it physically literal → accept/compete with the reaction → keep acting**. Repeated use preserves history while varying circumstance, timing, meaning and consequence; no copy-paste episode routine.
+
+S39_PREIMAGE_END
+
+BYTE_LENGTH: 69732
+SHA256: eaf89e4d3a721a867d1cb7f01e9a9f32d898e71be09334ccd56ea779538c3f5b
+S39_PREIMAGE_START
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+### SUPER SAIYAN / GAMMA PROGRESSION
+
+All stages must be earned through natural physiological/emotional pressure: stress, protection, intense fights, pain/injury, escalating physical demand, genuine emotional pressure and adaptation. if successive thresholds are genuinely completed during one sustained crisis/battle, multiple stages may legitimately emerge in that same crisis. These remain distinct states with their established mechanics; carrying them does not duplicate-stack a repeated Snap. Post-Sovereign branches remain future until earned. The initial Infinity-Stone gamma origin remains unchanged. A near-threshold event may fail when the actual conditions do not complete the transformation, but repeated near-threshold failure may not be used as an artificial pacing device after the threshold has genuinely been exceeded. No episode number or need for a larger fight supplies a missing condition.
+
+- Super Saiyan 2;
+- Super Saiyan 3.
+
+Gamma and Saiyan states initially remain separate enough to stack:
+
+No white, platinum, silver, or blonde transformation-hair state is active canon.
+
+- green skin;
+- **black/deep-charcoal naturally coiled hair**;
+- white-gold Saiyan aura;
+- green-white gamma veins.
+
+SSJ2 differentiates through more aggressive lift/volume and electrical pressure; SSJ3 differentiates through a dramatically longer, cascading **black coiled mane**, greater energy leakage, and greater biological strain rather than a hair-color change.
+

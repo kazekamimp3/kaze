@@ -1,0 +1,8 @@
+# RUNETERRA — STRUCTURED REGIONAL ENTITY OWNER — GEN-II s30 LIVING WORLD
+
+This replaces the former compact 172-entry index, retained verbatim in archive/full_history_and_provenance.md. Source provenance, regional routes, canonical identity ownership and layer contracts are in reference/runeterra/core.md. Piltover/Zaun-local records are in key_profiles.md. This owner contains the remaining regional identities exactly once.
+
+No record establishes an actor’s current location, activity, knowledge or survival over controlling branch truth. Read CURRENT_KAZE_BRANCH_STATUS and the global B/C routing before deployment. Entity class, aliases, source snapshot, role, relationships, resources, motives, communications, consequences and protected unknowns form a single structured record. An empty relation category means no additional supported named relation recorded.
+
+<!-- RUNETERRA_REGIONAL_ENTITY_REGISTRY:BEGIN -->
+```json

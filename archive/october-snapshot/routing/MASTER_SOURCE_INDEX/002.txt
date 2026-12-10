@@ -1,0 +1,2108 @@
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Chris_Billy_BELLY_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Chris_Billy_BELLY_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2759222,
+      "byte_length": 1375,
+      "sha256": "75215cebc4ec067c521010853db6fb1dc6fa13d8655d28239e43edf9a94a512b",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Chris_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Chris_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2760818,
+      "byte_length": 2552,
+      "sha256": "e8744f5692fb4695070cbeea176afb0739958d26eaf2085d20970d1065a02eaa",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Christopher_Reeve_South_Park_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Christopher_Reeve_South_Park_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2763611,
+      "byte_length": 976,
+      "sha256": "fcbff5c6433b1ea9725d81b752ce702dea4dd6a8ed2c635d23754ac0c967a224",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Colm_ODriscoll_Individual_Duel_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Colm_ODriscoll_Individual_Duel_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2764843,
+      "byte_length": 746,
+      "sha256": "d485f9200bae0c071e335825a73784b60286878856b2224388e4a66b7d397a44",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Corki_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Corki_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2765822,
+      "byte_length": 736,
+      "sha256": "b0c3a5235571a7543e413b71de11bc0ae1aedc69736cbce592cbf6563d147efb",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Daniel_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Daniel_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2766777,
+      "byte_length": 2418,
+      "sha256": "774fe0492a826b899ae751a1c0f4de4866913e51e29a834f4a4c3f06ef7a69d9",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Darius_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Darius_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2769416,
+      "byte_length": 712,
+      "sha256": "77bf01db4f62afb43175e8e8cf7041f990a788ba0354ca031801e010141f5c46",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2770351,
+      "byte_length": 716,
+      "sha256": "488c1e3df4cdf7174a94b7e37303fca57a09d64771cd234721b12d19a642a794",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Dr_Mundo_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Dr_Mundo_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2771291,
+      "byte_length": 727,
+      "sha256": "38f281d946daaac23bb814d641dd6358596b2ffd298d6fdd60704adc74817823",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Draven_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Draven_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2772240,
+      "byte_length": 712,
+      "sha256": "62e0b7c87ebdd7a4aac06ecae72434ba87f463de01d1862fffc4bcbd78ac693d",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Elise_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Elise_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2773172,
+      "byte_length": 710,
+      "sha256": "c130a3f5be1725f98f675195856b3cdab07480313b6ec2bb35ead29c670eb566",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Enakai_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Enakai_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2774101,
+      "byte_length": 722,
+      "sha256": "15ad5e1e7c7c8d306c6ce4dc4b5dabb2ddee0d7ffd47eb25750a397ea45c1344",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Eyehole_Man_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Eyehole_Man_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2775047,
+      "byte_length": 732,
+      "sha256": "857d44485a781717c128ffc38c17f16b65ebe30d582493c0c7a9a9846ae900bb",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Falkor_Luckdragon_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Falkor_Luckdragon_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2776014,
+      "byte_length": 768,
+      "sha256": "7cf353a7f7994ff4d8d213b699bc473a384f3b836aba4a0cba7ef253fe99c26a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Fiddlesticks_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Fiddlesticks_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2777018,
+      "byte_length": 734,
+      "sha256": "f313d78041893a97e47548bd6221107e3b2c51bd83f5a3ea127f5586bd03b1bb",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Frank_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Frank_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2777977,
+      "byte_length": 1753,
+      "sha256": "349bb2eee494589a757a89e7403ba6c4b0d2f905d5fccb271ea9edecbe704289",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Galio_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Galio_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2779948,
+      "byte_length": 720,
+      "sha256": "8cbc6f4246fbede1aaaac7e29e8e9996398fef9af4db374ad76b90035d780b72",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Gangplank_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Gangplank_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2780889,
+      "byte_length": 728,
+      "sha256": "7b40c1b9fd5baccc5b61647fe3f242a6af82149481457d30bb7efd0e3f849e8c",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Gragas_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Gragas_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2781839,
+      "byte_length": 722,
+      "sha256": "5b11dd731944a60d958a1ffed1b9adc5b9cfa7746a96b8e947843e74fd6b557b",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Graves_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Graves_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2782780,
+      "byte_length": 722,
+      "sha256": "1ca620657d193f97e104fd960453d5a405f68e6d6d1934d7de7427456ed5d6a1",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Heimdall_GOW_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Heimdall_GOW_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2783728,
+      "byte_length": 953,
+      "sha256": "30771c62023ee4c3ddf04de33ff6b2811f0b121a49abf0602006236ee940eb70",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Heisenberg_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Heisenberg_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2784912,
+      "byte_length": 822,
+      "sha256": "b2506151d456ef04fa8d0ff23b0b1b8c6df0b8a10c1a3e07823b4b39ff0ccb1e",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Horazi_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Horazi_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2785958,
+      "byte_length": 722,
+      "sha256": "723b4f85e8bc84fb7784d007b1d4af821352fd2ebc4ed661a339f5d31aef3b27",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Ibaaros_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Ibaaros_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2786900,
+      "byte_length": 724,
+      "sha256": "613b6e025a25c0b40cf449b45f16520e40cb51678d6f54b00aa7896fa92bb410",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Illaoi_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Illaoi_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2787844,
+      "byte_length": 722,
+      "sha256": "b265bfad33b9ccc72ba57a1c75c26bc593b5fd9b44456d2789c1eafa2504e0ab",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Jack_Marston_RDR1_Adult_1914_Duel_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Jack_Marston_RDR1_Adult_1914_Duel_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2788803,
+      "byte_length": 959,
+      "sha256": "1f184c8e68ca739e801c25ff940860a51824507fa0759f9f77f312e841b8a1ef",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Jesse_Pinkman_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Jesse_Pinkman_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2790007,
+      "byte_length": 946,
+      "sha256": "4a1a3aef60a2b5fba6164ac18e95efd894c0c03ec207e480df3b758d82e8d89c",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Jhin_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Jhin_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2791178,
+      "byte_length": 734,
+      "sha256": "20f9a493ce7769000d63e3523fb28da02d5aa3589ebc6c8d552beeb15a8d61ed",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Joraal_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Joraal_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2792129,
+      "byte_length": 722,
+      "sha256": "9b2883d935f8336f7369f9a21f01ca7569529622f17c2fcd65deae171325fc34",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Jormungandr_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Jormungandr_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2793076,
+      "byte_length": 950,
+      "sha256": "bd5d215984c90df5d9f6914bc205e2a5406745c9e9383f4c08e43f3155e72905",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Kalista_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Kalista_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2794252,
+      "byte_length": 724,
+      "sha256": "05eb5fec8415b1108c084daf9d363d7acf95f96a99f7e23206e5887c70ae0f87",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Katarina_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Katarina_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2795199,
+      "byte_length": 716,
+      "sha256": "f73a675fd3c1de4d5748fce19806a0bf84c93fcf5fe909ddb9b28c5c6ef9b440",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Kayn_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Kayn_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2796135,
+      "byte_length": 718,
+      "sha256": "ebc5ad2a73443e7cdca916000bb7e7f22e228b7cbf41e8cd117a0fcee188dadc",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Kaze_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Kaze_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2797069,
+      "byte_length": 2245,
+      "sha256": "44334812e5393655b2e840a097b0dbb73bc552ca26b9d8aab212202d51b0b3ac",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/KhaZix_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/KhaZix_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2799532,
+      "byte_length": 725,
+      "sha256": "7dd551361f3f2bf677cb84877f1c82ac5e1b469c1d62daddbc83f159d6c9c621",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/LeBlanc_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/LeBlanc_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2800478,
+      "byte_length": 714,
+      "sha256": "475e9ca8287be29b45b068104f9efeca1cae202b568d76dd74b23109b53f564a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Lee_Sin_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Lee_Sin_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2801414,
+      "byte_length": 724,
+      "sha256": "07b981bfe2c53d2df94fb24aa03cb1a481e97f1710556d67cdec4b755ebf84a8",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Lord_Starkiller_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Lord_Starkiller_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2802368,
+      "byte_length": 924,
+      "sha256": "34b26f2b0e7be8fb6f1b740ae0e1641abe93354927ee3763848082b3d38459d8",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Lucian_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Lucian_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2803521,
+      "byte_length": 722,
+      "sha256": "824ee8a24cc7a59dabbfae20e5a77dd1dd7ad24d1da07d8163b30ecb7c30140a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Magneto_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Magneto_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2804464,
+      "byte_length": 714,
+      "sha256": "6f050639aa5986d89aff51538b934a51cbbf446c479c957d07eb56a78c185385",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Malphite_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Malphite_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2805401,
+      "byte_length": 726,
+      "sha256": "1085c66259b9e17a2ef322f48a014ee11df42604495c2c003daa73104c6dda79",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Matt_Murdock_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Matt_Murdock_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2806355,
+      "byte_length": 951,
+      "sha256": "617abf386d4c62768b1664002c1421b5252e6ff0cab3865a35b29457a4c4178e",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Maul_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Maul_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2807531,
+      "byte_length": 708,
+      "sha256": "9b74d2afa8e3a71205dabd1afc684af53424368e9600b79a7410755baf5997c4",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Meatwad_ATHF_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Meatwad_ATHF_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2808463,
+      "byte_length": 754,
+      "sha256": "00b674c7db1942cf8ae4b6da947f898fa4ede1cc4d5daa18138c960aa13fe8a4",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Micah_Bell_Individual_Duel_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Micah_Bell_Individual_Duel_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2809453,
+      "byte_length": 737,
+      "sha256": "95f3b8a7b7fe0913dbd61c244ebe6bf2745d60065125573d8a28f805243d2e41",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Miss_Fortune_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Miss_Fortune_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2810426,
+      "byte_length": 734,
+      "sha256": "ff3b8c27c2fe1f55d7102f4e15fbda8558815564f84a295346caa6cad2a91655",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Mordekaiser_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Mordekaiser_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2811390,
+      "byte_length": 732,
+      "sha256": "2af493e5c7a5469ded213ca4c4cdd87a8ad1a24be5604b2f499ee949cd742498",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Mr_Nimbus_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Mr_Nimbus_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2812349,
+      "byte_length": 729,
+      "sha256": "66b1fb43b568799d850c27ad5719c6bb6d139a39f6a93120ed468d4b94b2f873",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Naafiri_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Naafiri_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2813301,
+      "byte_length": 724,
+      "sha256": "980c3f0dd05c975869f28f0a6f799540be73765d70bbc17cb798f9ab8f2b7ad3",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Naganeka_of_Zuretta_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Naganeka_of_Zuretta_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2814258,
+      "byte_length": 748,
+      "sha256": "cb7fae3bd3ab33ee3a8579b73a2d270078dcd9a2d6e3aa31fa0cd5e81b548563",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Nami_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Nami_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2815236,
+      "byte_length": 718,
+      "sha256": "4ab7200e52785e8db04eeebddd30e1b2dcab06d2411ef1f6faf960779da69656",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Nautilus_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Nautilus_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2816173,
+      "byte_length": 726,
+      "sha256": "38f1e4809426e86dd910d6b776d75646cafa54e82a1a4d1f084a8daaf196d4d9",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Nidalee_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Nidalee_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2817121,
+      "byte_length": 724,
+      "sha256": "f415f8bd4d8e85af5fb3e7d0edc3c7095f6f77fd458abd8bfd4c78393a27347c",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Porkchop_Doug_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Porkchop_Doug_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2818072,
+      "byte_length": 738,
+      "sha256": "c947ff8453f9fbda4f60986c46c2d47327e798ef815aa1fbfec287998cd1bc7f",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Praa_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Praa_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2819034,
+      "byte_length": 718,
+      "sha256": "1282158dd2bff82507dc385a57369ee7163f0794c6496f7535dc38e0d974f871",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Pyke_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Pyke_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2819967,
+      "byte_length": 718,
+      "sha256": "1bf19a0c95334b350e9ef4a72f63b24666f79bdae046233ffa0beb41e9878f55",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/RekSai_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/RekSai_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2820902,
+      "byte_length": 725,
+      "sha256": "52f0f8a97bfb9dfbb584d1630bd95438c8303c9bd5b5592c8acb57f75f86098a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Rengar_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Rengar_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2821846,
+      "byte_length": 722,
+      "sha256": "ddc45856a2a516ae8e0ce6d0bc24e329a3b12fe3054906b2bcee1d4e582e93e0",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Rhaast_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Rhaast_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2822787,
+      "byte_length": 722,
+      "sha256": "8f0e4683a4243dbcfc93ae436d238fc4aad837bf3a29ae7548eb9c7f8f85e260",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Riddick_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Riddick_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2823730,
+      "byte_length": 714,
+      "sha256": "bcc3d3d8678df05f0b0dd533c4514d01ff9d40ebd63337ba53aea588fb5a6c61",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Riven_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Riven_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2824665,
+      "byte_length": 710,
+      "sha256": "b579e225a8f292e080636396f48a69ebc0fab9126a9c104ea8d2c4255eddf974",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Ryuk_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Ryuk_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2825593,
+      "byte_length": 819,
+      "sha256": "899c177a68ed8343f48f6f9585dbc7c1ea6b51e6f91fab49b6c827a293d11bb5",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Samira_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Samira_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2826631,
+      "byte_length": 712,
+      "sha256": "620064b934526ad9cbfa7df97e3e16774127a201f406fe1b11ce310a2963eafd",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Sett_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Sett_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2827561,
+      "byte_length": 718,
+      "sha256": "7ce7dd6c03d13945678f163da218e8d6c6ca0fbab20aa5046918e9b360937aeb",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Shabaka_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Shabaka_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2828497,
+      "byte_length": 724,
+      "sha256": "858b15f48770fa3cf76e805b4c42317570989ff58c2e04a8aec88c2ec0d30678",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Shabake_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Shabake_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2829442,
+      "byte_length": 724,
+      "sha256": "5b428ea0cb8a22f845f7e0522d186a4eb5312d6ce55d2c097a0df81f5637834b",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Shang_Tsung_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Shang_Tsung_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2830392,
+      "byte_length": 722,
+      "sha256": "6ffe9fcb4fa89788c81d1502aa136577dde5a69338eca0759b410c69a495ffd2",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Sins_Group_and_Reputation_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Sins_Group_and_Reputation_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2831349,
+      "byte_length": 980,
+      "sha256": "57e1301324f9fefc5ccd4f8e8880a0a30a8c86a96c511c5f07362b621d76d320",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Sion_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Sion_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2832557,
+      "byte_length": 708,
+      "sha256": "a712e3f1cefd1e00b6a59639eeb53d4e49249a262f734fd79ca09bcbf79b5906",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Skarner_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Skarner_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2833484,
+      "byte_length": 724,
+      "sha256": "dae9f61071c03f0e0846faefe7d94a6b2088412865bc7bfb9d5fed24c53949a1",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2834459,
+      "byte_length": 787,
+      "sha256": "dbe400160ac0a68b9e2de00bc29aee9f3e0622089078b55039c010156369d427",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Stephen_Hawking_Fictional_Disguise_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Stephen_Hawking_Fictional_Disguise_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2835515,
+      "byte_length": 750,
+      "sha256": "c0b7cf79cef39afeb61ff16c256e14f82aaebaaf2b8dd985454817d5cdfd3fdc",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Styraatu_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Styraatu_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2836505,
+      "byte_length": 726,
+      "sha256": "9a0ae801a4f7f1d4372431ba99c660420536f22ede292223a4a13535c4e762d2",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Swain_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Swain_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2837452,
+      "byte_length": 710,
+      "sha256": "369f5a1c9e757ef5a926c1581261db283c5647c80969a42068a6364b314e70a6",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Syphax_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Syphax_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2838381,
+      "byte_length": 722,
+      "sha256": "2a1089f1287d64eb4978a15f463858f2cd87fa36e38f4e393cad3c6016d64abd",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Taanari_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Taanari_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2839323,
+      "byte_length": 727,
+      "sha256": "eff628cd411369f6e8cfa4c57c29fb5c45026896e4dfb2bc66e50cbf3373f133",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Taarosh_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Taarosh_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2840271,
+      "byte_length": 724,
+      "sha256": "16c01ac20f9f38120f56f167d87df52f972971df0ffa0d9075408e92b3e45681",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Tahm_Kench_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Tahm_Kench_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2841219,
+      "byte_length": 730,
+      "sha256": "90437655649c9795d8aebb2796774d4690dd8bb93c7f80c89cd0078ef189e3c3",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Tai_Lung_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Tai_Lung_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2842175,
+      "byte_length": 716,
+      "sha256": "21ba7db908a4edfe0a2cf46076d3d5f7f3da28775391d64dfe3082560112ea53",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Talon_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Talon_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2843113,
+      "byte_length": 710,
+      "sha256": "2654379f511a6275c60f380a4f66bf9ace02460758672a065dc8494bffa9e09f",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Teemo_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Teemo_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2844042,
+      "byte_length": 1056,
+      "sha256": "1b6a971803dfce17a080ed3b46e5a81d79f8b9b4c6321b51a48f9028accf9172",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Thor_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Thor_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2845316,
+      "byte_length": 1160,
+      "sha256": "ca9784f81994a2fb53cca3a02f426b805a8f46621348dbaa6b548ca09f55944b",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Twisted_Fate_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Twisted_Fate_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2846700,
+      "byte_length": 734,
+      "sha256": "6ce15edad6b68c4c3b90291b66245fee1f0ee54a5bbfc805baf0540deeca21c3",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Twitch_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Twitch_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2847659,
+      "byte_length": 738,
+      "sha256": "cc31f81eb959858f211c34fdebe516205d8963843b1ed512fd44bf4531743845",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Urgot_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Urgot_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2848615,
+      "byte_length": 720,
+      "sha256": "8cb12344ed99717d43409610bc68641c8257eff3bcc66df9a343c46196d2d424",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Valeeva_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Valeeva_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2849554,
+      "byte_length": 724,
+      "sha256": "572194c78678271ce15bcc0daf5f8d5c6d7fe6e0edb116f5a3a87d8fb5a7d3b6",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Van_der_Linde_Dutch_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Van_der_Linde_Dutch_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2850502,
+      "byte_length": 908,
+      "sha256": "c285ace26f65cce0e9333fe4f2dfe6dbb4ab9499d484a9cb5ff1ad1c8c711545",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Vayne_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Vayne_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2851632,
+      "byte_length": 720,
+      "sha256": "97abf2a8421445c201e86901cae7475905b7dce3281b6f085cf88903718d8d8c",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Vladimir_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Vladimir_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2852573,
+      "byte_length": 716,
+      "sha256": "a61555411e2d77a25393aa904cf3a60e26e8294ce5672102dd3a96cc55009280",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Wishbone_PBS_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Wishbone_PBS_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2853517,
+      "byte_length": 745,
+      "sha256": "faaf1199f4bc2d0311949e349c44220dc9f54a17fa1e6633fd9b686c2e459d87",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Wukong_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Wukong_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2854487,
+      "byte_length": 722,
+      "sha256": "c079719189e31b2e434b67db3c90f5c45544e480b16bc8134f9cfd7076597967",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Xolaani_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Xolaani_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2855429,
+      "byte_length": 724,
+      "sha256": "ffa1b2fec949fc57ac77de1578f0a338bf203d92be1b38de71a466ece69dcbe7",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Xuuyan_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Xuuyan_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2856373,
+      "byte_length": 722,
+      "sha256": "52f3d0d61f3bc3144bc211b7ca715f18a0a4112c4c43541bbf89a1000747ec56",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Yone_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Yone_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2857312,
+      "byte_length": 718,
+      "sha256": "f531ff68ce83ca3f2d30af04c5903119c71e48309fcf006671e1ef920c9424cf",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Zaahen_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Zaahen_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2858247,
+      "byte_length": 722,
+      "sha256": "77123b8a4002c4efe50fe6d1cacb2b6eae1700d851af963a217cb88763de0995",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Zigantus_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Zigantus_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2859190,
+      "byte_length": 726,
+      "sha256": "ecd26e15b83db5feacab4ff131a6d714dc031c858281a16a738acba8efade8e4",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Ziggs_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Ziggs_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2860136,
+      "byte_length": 736,
+      "sha256": "7c84cc013697c7c19c6cd0fdd825f135080694ebde4970e009396e1fc61421dc",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/ACCESS_INDEX.json": {
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3256948,
+      "byte_length": 112004,
+      "sha256": "6faf8f98da30cb6fe08e7f459f42b31d240405a1496223f518f76fff51144906",
+      "role": "derived_retrieval_view"
+    },
+    "complete_sources/START_HERE.txt": {
+      "module": "complete_sources/START_HERE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2973167,
+      "byte_length": 1780,
+      "sha256": "becda21d105c68d70a80fd32d07da16823f1c50a9214ce423c38a930eb9a87c4",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Arcane_Alliance_and_Hexgate_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Arcane_Alliance_and_Hexgate_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2975142,
+      "byte_length": 739,
+      "sha256": "a850261f01a455e07cecf394bfb4efbee903ca2ae5cc561c74221684cf469f15",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Capability_and_Speech_Overrides_COMPLETE.txt": {
+      "module": "complete_sources/topics/Capability_and_Speech_Overrides_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2976113,
+      "byte_length": 733,
+      "sha256": "ce5d6f0ce72e71a3b72433ac9bb3bc989b14bf885e0c6a6788df969df356f7a6",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Character_Application_Routes_COMPLETE.txt": {
+      "module": "complete_sources/topics/Character_Application_Routes_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2977072,
+      "byte_length": 727,
+      "sha256": "b5fdd576b5184b857dd43c1a05e17536714ecdb705563806cf290237ee54c00d",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Chris_Post_Five_Duels_Charles_Hawking_Arc_COMPLETE.txt": {
+      "module": "complete_sources/topics/Chris_Post_Five_Duels_Charles_Hawking_Arc_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2978035,
+      "byte_length": 753,
+      "sha256": "abb7f7315f628cd5c77455f24ffc1a57970a81248b3d9bdbb8bd1d47569791fb",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Chris_RDR2_Play_Behavior_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Chris_RDR2_Play_Behavior_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2979027,
+      "byte_length": 733,
+      "sha256": "5d2c5e35f41868eab7863e2937e3b83c7a77680bb9f8ebeb5308e81993fc4fa0",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Combat_Geography_and_Fatal_Outcomes_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Combat_Geography_and_Fatal_Outcomes_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2980000,
+      "byte_length": 755,
+      "sha256": "3945d110696e6c5c7845dfd320a2cfbfd86bd93ad6b03bfeb7463f6118a9e9e7",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Continuity_Supersessions_COMPLETE.txt": {
+      "module": "complete_sources/topics/Continuity_Supersessions_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2980988,
+      "byte_length": 828,
+      "sha256": "94c2a2601ac87e327f40f1bac766fc75efa64b1cda87d5b469848081496b6b5d",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Crossover_Entry_and_Snapshot_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Crossover_Entry_and_Snapshot_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2982042,
+      "byte_length": 954,
+      "sha256": "656d9777a916e68e9c53f7ca8ec96acc7977749b01e8180393448e32c59d3bf5",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Current_Continuity_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Current_Continuity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2983223,
+      "byte_length": 1003,
+      "sha256": "3cd89987a3a61655ed3535cad21a3a9e3c657fa778326cbb333f4c2dc9381ea7",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Darkin_Continuity_and_Deployment_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Darkin_Continuity_and_Deployment_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2984457,
+      "byte_length": 969,
+      "sha256": "2b9d7c7e5674736f391b4f3a8e4047bf98f3fd8dd218dc346fadec375b3a595a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Death_Note_and_Heisenberg_Operations_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Death_Note_and_Heisenberg_Operations_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2985675,
+      "byte_length": 1216,
+      "sha256": "cc70bbc4e476ebb0b23a460f676bc6eeae749473f62c18f2a4cb09d01750d13d",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Ensemble_Scene_Application_COMPLETE.txt": {
+      "module": "complete_sources/topics/Ensemble_Scene_Application_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2987127,
+      "byte_length": 828,
+      "sha256": "027f16ac4e4c80f0b10ec68762212b2063d572faddaeab86969de71bb0dadcc8",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Expanded_Cast_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Expanded_Cast_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2988177,
+      "byte_length": 729,
+      "sha256": "024fe5f0319ce1dca52c94d24bddccb1fc17322a59090c8ee8ae8d6a07403ad5",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Factions_and_Retaliation_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Factions_and_Retaliation_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2989133,
+      "byte_length": 940,
+      "sha256": "382ba9e603ec5dcaf2dea09e7d8d1adec1b82a86efb992b2d9e1688f5e7e6ca1",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Group_Relationships_COMPLETE.txt": {
+      "module": "complete_sources/topics/Group_Relationships_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2990290,
+      "byte_length": 1154,
+      "sha256": "957db057700f69b31ee7d3a034459c8a452e23c77510f0aaa1e419db8700990f",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Kaze_Street_Politics_and_Retaliation_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Kaze_Street_Politics_and_Retaliation_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2991673,
+      "byte_length": 757,
+      "sha256": "e2009416e2871143a745fb30c55b409a66688d35ed4b7813c2186cceab3a82d5",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Narration_and_Episode_Presentation_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Narration_and_Episode_Presentation_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2992681,
+      "byte_length": 977,
+      "sha256": "a2f3f169a62fc3ba5bd920d3699c97336cd8aea27c50b63a95dbfa8413d3836a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Reputation_Propagation_COMPLETE.txt": {
+      "module": "complete_sources/topics/Reputation_Propagation_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2993888,
+      "byte_length": 926,
+      "sha256": "1beb8699dce565b3a453669765cd4568de45cd7d818d2c51c5edb67b1eaf3775",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Runeterra_World_and_Travel_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Runeterra_World_and_Travel_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2995036,
+      "byte_length": 1430,
+      "sha256": "be1862ab0335b031f0c3bb6e691d261d4f6377221453c6abdc17ac59839522fe",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Condensed_Outline_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Condensed_Outline_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2996692,
+      "byte_length": 723,
+      "sha256": "87bd40e7e07a646f443d144cbc5b592166b5e7b8e19cf2343b632524783591d3",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Construction_Repertoire_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Construction_Repertoire_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2997640,
+      "byte_length": 735,
+      "sha256": "0e0477ced26463f49d8aa037e539115ec9a0d9ad0dd2799a1d2e1de9a285c2dc",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Continuity_and_Crossover_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Continuity_and_Crossover_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2998614,
+      "byte_length": 751,
+      "sha256": "06be4682372d3b9f339cd2dbdc9b11d49c01367f8ba6ea6ffcb821ae5f6e3499",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Core_Plots_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Core_Plots_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2999591,
+      "byte_length": 710,
+      "sha256": "eff0d0f4047a8293216771d95751b756120114dbe006231487aacd93207e788d",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Darkin_Plots_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Darkin_Plots_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3000508,
+      "byte_length": 714,
+      "sha256": "eda527495fcd388e8285ea69bd3e24b01656b677a3ef9cb0de4a450ea3605d24",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Duel_Ledger_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Duel_Ledger_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3001430,
+      "byte_length": 712,
+      "sha256": "d051dcae6efe0b87c41940c81475f55eed1bb368b7a0397e2c109ec9900d415a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Episode_Cards_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Episode_Cards_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3002351,
+      "byte_length": 716,
+      "sha256": "6e3a7cb39dba5d24f90cbe101c4b055d9f29f78d185fc86b6c9807fbf422e0a7",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Feature_Coverage_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Feature_Coverage_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3003281,
+      "byte_length": 722,
+      "sha256": "8b42fdb9dc83730520c7a761e07ad53c5c48cd91f15e2432fe12514462f6965b",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Full_46_Card_Master_Plan_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Full_46_Card_Master_Plan_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3004228,
+      "byte_length": 1087,
+      "sha256": "04dd85a9274db0cd1c981a0597fa667d30c0fa4e9615ed51232f9068281b3396",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Individual_Plot_Coverage_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Individual_Plot_Coverage_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3005548,
+      "byte_length": 738,
+      "sha256": "030134280ef559902a8772770c507c21684228bf71f569a79528ba81c55b18b8",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Reblocked_21_Card_Master_Plan_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Reblocked_21_Card_Master_Plan_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3006524,
+      "byte_length": 747,
+      "sha256": "aabe598acb196109437e12dc0baf127e75cf39760813f45953bfd0936e9038a1",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Season_3_Travel_and_Information_Ledger_COMPLETE.txt": {
+      "module": "complete_sources/topics/Season_3_Travel_and_Information_Ledger_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3007514,
+      "byte_length": 748,
+      "sha256": "a8989611d2523f9cbd8cd83cbbbf3d76e609ef577c0c1c20011b1e622e2f3304",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Shared_Combat_and_Power_Rules_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Shared_Combat_and_Power_Rules_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3008503,
+      "byte_length": 1197,
+      "sha256": "5435c8e5018f271899886ffb019a8b453e7d255fc2745bf5083b553354260b6f",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Validation_and_Release_Checks_COMPLETE.txt": {
+      "module": "complete_sources/topics/Validation_and_Release_Checks_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3009932,
+      "byte_length": 729,
+      "sha256": "133b285846bf6d5a98dbde591dd7cfc6113798b5104b5bf0bb979c44a557bbaa",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Van_der_Linde_Group_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/topics/Van_der_Linde_Group_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3010892,
+      "byte_length": 741,
+      "sha256": "2192114b2c3f6a64a662e9b3c8504daefc00cdc8fe909ed548617c3ac6a2a810",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/topics/Vi_Jinx_Conflict_Proposal_COMPLETE.txt": {
+      "module": "complete_sources/topics/Vi_Jinx_Conflict_Proposal_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3011860,
+      "byte_length": 721,
+      "sha256": "16be337363a65515dc987263eff73d25f63cebe0d073da94bb771ca3f36c08af",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "routing/QAPX_E34_Active_Source_Routes_20261019.json": {
+      "module": "routing/QAPX_E34_Active_Source_Routes_20261019.json",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 3012773,
+      "byte_length": 2423,
+      "sha256": "3931e442ed276dbbcd15d7cfd83981bf3d3643421951b23c15fcd19e11ff29d5",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/kaze_current.md": {
+      "module": "canon/characters/kaze_current.md",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 854,
+      "byte_length": 137508,
+      "sha256": "2cea37e9a9b1a38b145dbddaf91220db014d218b1bbbc251a7e437edd0740430",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/kaze_future_progression.md": {
+      "module": "canon/characters/kaze_future_progression.md",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 138527,
+      "byte_length": 38974,
+      "sha256": "2b4a05aa52ba7084319f3e13b64849086b8696a136dc38dc59e9d2a8d1ba0389",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/kaze_psychology.md": {
+      "module": "canon/characters/kaze_psychology.md",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 177669,
+      "byte_length": 156498,
+      "sha256": "b2d1d55282207224baac66d0cfe8de86676151489b04f6ed2e73da306ce9e48f",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Kaze_Character_Source.txt": {
+      "module": "character_sources/Kaze_Character_Source.txt",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 334323,
+      "byte_length": 26045,
+      "sha256": "d21caa61d8a18a7e360dd7046dd269eab1d8a7769f6d7a2f6d791684a8cb70f8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Sins_Group_and_Reputation_Source.txt": {
+      "module": "character_sources/Sins_Group_and_Reputation_Source.txt",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 360543,
+      "byte_length": 19485,
+      "sha256": "34685f44e3b2d4076c3924081c2eb6bc0ac183bc482622592b5bcd4af45b35c8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/relationships/Kaze_Adult_Romance_20261018.md": {
+      "module": "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "physical_source": "04_KAZE_SINS.md",
+      "byte_offset": 380212,
+      "byte_length": 10559,
+      "sha256": "08624737ee9c34332a25da07091d41a5fb9f5438c9c2191d630675221d7f3735",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/chris_catfish_billy_current.md": {
+      "module": "canon/characters/chris_catfish_billy_current.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 1149,
+      "byte_length": 217740,
+      "sha256": "e6db765c6af1af9e18cb40b89419298b38014b2e6469da76e0cf9efb76c7dfe6",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/chris_catfish_billy_future.md": {
+      "module": "canon/characters/chris_catfish_billy_future.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 219072,
+      "byte_length": 71193,
+      "sha256": "b4fa4d0992942088bebb7b663daec50390ba2470039c96cad77d0a3b0eb829fb",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Billy_Character_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1856417,
+      "byte_length": 51529,
+      "sha256": "1d696946784a9da11be51e406c238ebe51c49fd2396f1b22674de4977275aa1c",
+      "role": "current"
+    },
+    "character_sources/Chris_Billy_BELLY_Source.txt": {
+      "module": "character_sources/Chris_Billy_BELLY_Source.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 341667,
+      "byte_length": 35861,
+      "sha256": "f5b2234d799645c9c00b85721927ded0b3018dbb5029841d7bca6c41e18153cb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Chris_Character_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1804334,
+      "byte_length": 51962,
+      "sha256": "f255d8cc53375580335d1ec2c3a6a67a2108efbb962c09158e07f88ded27df98",
+      "role": "current"
+    },
+    "character_sources/crossover_extended/Christopher_Reeve_South_Park_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Christopher_Reeve_South_Park_Fidelity_Source.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 429353,
+      "byte_length": 4803,
+      "sha256": "2adf4dc2e1e900288b948ee71bda2090136e43d98390f0f64b594e1415f99642",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "Chris_Billy_Speech_Research_and_Checkpoint.txt": {
+      "module": "Chris_Billy_Speech_Research_and_Checkpoint.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 434377,
+      "byte_length": 75974,
+      "sha256": "7dc09e0bb04f2439472204d73b1a3f324a1b82ebc8fa08927d2cd54bfd3be31b",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": {
+      "module": "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 510534,
+      "byte_length": 19582,
+      "sha256": "2f6fec54ab69d4b3209cb6045f4d8834857445cecfad4c0c1ca776cf9327bad0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Chris_RDR2_Play_Behavior_Source.txt": {
+      "module": "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 530302,
+      "byte_length": 12843,
+      "sha256": "8599648771c8dd6f22177f711c1658b09c163d3285578a8d7dd14019cd42e616",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt": {
+      "module": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 543341,
+      "byte_length": 28547,
+      "sha256": "139a7f7dc6eb6b26703202ba72dd0da54014c68b17754a8b8e6987557b4a0921",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Chris_Speech_Research.txt": {
+      "module": "research_sources/Chris_Speech_Research.txt",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 572088,
+      "byte_length": 6700,
+      "sha256": "82af9e74959a90c522d7b00258829c4560a75ee9202646f606168e8efd28a0f1",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md": {
+      "module": "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 578987,
+      "byte_length": 19659,
+      "sha256": "3eb3f5ba886fa13e888a74b010f893c9d45aae51dfe57e22acaaf908527a9478",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md": {
+      "module": "approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 598866,
+      "byte_length": 2696,
+      "sha256": "7897c731d0c5239971ba5523514838c049d4a796d398186fe136f68cde4e1138",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/Chris_Food_Stash_20261019.md": {
+      "module": "canon/characters/Chris_Food_Stash_20261019.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 601749,
+      "byte_length": 948,
+      "sha256": "784350cc0ecad725a32a498a49222234e2b1055b7e23df36e6da66d3b78fcfa0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md": {
+      "module": "canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md",
+      "physical_source": "05_CHRIS_BILLY(1).md",
+      "byte_offset": 602879,
+      "byte_length": 3196,
+      "sha256": "c5984ff505db0662ab0d0055974a6101d3544cd16a513be6b1d55377a73eb758",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/daniel.md": {
+      "module": "canon/characters/daniel.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 1132,
+      "byte_length": 51443,
+      "sha256": "d84c6ead137691b87d03e7ba792a807624207a6131e68251c730b456a7d7c24e",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/daniel_humor.md": {
+      "module": "canon/characters/daniel_humor.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 52723,
+      "byte_length": 15829,
+      "sha256": "8007711379af436f46e211014a15bd3849e969dfee25ceca44075abace75f472",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/daniel_repertoire.yaml": {
+      "module": "canon/characters/daniel_repertoire.yaml",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 68713,
+      "byte_length": 51706,
+      "sha256": "7d5415552070e528b186293f424ae7f37a753656643e0f491523759783032641",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/global_originals.md": {
+      "module": "canon/characters/global_originals.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 120584,
+      "byte_length": 45894,
+      "sha256": "bfa165bb0247390e31be2d6ab80e21533154516b86715d37d0ec346cdc17278b",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/other_originals.md": {
+      "module": "canon/characters/other_originals.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 166639,
+      "byte_length": 39736,
+      "sha256": "df77b8c0e4fd6ebeb10b00abd7fb39248d7ea697aa4de3a33a89667e36717544",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/s37_kit_application.md": {
+      "module": "canon/characters/s37_kit_application.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 206539,
+      "byte_length": 26508,
+      "sha256": "5b53cd9359a01d6b6172df337753d28879dba469b1afbcf95294e61be33ad957",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Agent_47_Character_Source.txt": {
+      "module": "character_sources/Agent_47_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 233211,
+      "byte_length": 3028,
+      "sha256": "4fee5b19c525db8bf76fb5a6b0850cabf6227f9b47e3eb6bc82d4867cc2b0bf4",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Arthur_Character_Source.txt": {
+      "module": "character_sources/Arthur_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 236409,
+      "byte_length": 41966,
+      "sha256": "9b25bf176e7f9fde876a6a245dcf5421c30aefb82e56a45c234d33570c1aa87f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Black_Mimir_Narration_Source.txt": {
+      "module": "character_sources/Black_Mimir_Narration_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 278548,
+      "byte_length": 17248,
+      "sha256": "09582abff25061af1b9b3c1e3696c423455fe77cf0b9244aea038990d3f602e7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Daniel_Character_Source.txt": {
+      "module": "character_sources/Daniel_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 295969,
+      "byte_length": 18450,
+      "sha256": "2b14168022a20956f67e42f8f5cdb4796c4c16c8cb3244cc9f3d83b3e8f55339",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Frank_Character_Source.txt": {
+      "module": "character_sources/Frank_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 314586,
+      "byte_length": 4788,
+      "sha256": "02bb685c06af221294efff901e354d3eb1f1b07b80f8002fa75700af4c17bc4c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Heimdall_GOW_Character_Source.txt": {
+      "module": "character_sources/Heimdall_GOW_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 319547,
+      "byte_length": 5832,
+      "sha256": "f69483aeddc395117dce5326bb8f44ef06b509e50b73258bcedf4f114f9e14f5",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Heisenberg_Character_Source.txt": {
+      "module": "character_sources/Heisenberg_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 325557,
+      "byte_length": 9677,
+      "sha256": "55daa290a071462cd02fef9e2d7218cec21c82038d33f4ec9635ba9d3ce0d67d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Jesse_Pinkman_Character_Source.txt": {
+      "module": "character_sources/Jesse_Pinkman_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 335413,
+      "byte_length": 7073,
+      "sha256": "00159d927918954730d38a4ca992707f7c0142776567d52f514e9c157ad1dcb5",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Jormungandr_Character_Source.txt": {
+      "module": "character_sources/Jormungandr_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 342666,
+      "byte_length": 3607,
+      "sha256": "c2e78fe2db658269ee15900643d63642766b1c0d14c0a5dd9e3dcfd4cc0cf21f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Matt_Murdock_Character_Source.txt": {
+      "module": "character_sources/Matt_Murdock_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 346452,
+      "byte_length": 3699,
+      "sha256": "b1fb5270890b1fcd6ec4213d72001b2b68d632d1ddd072f9eb78140ec01175b0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Ryuk_Character_Source.txt": {
+      "module": "character_sources/Ryuk_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 350323,
+      "byte_length": 4991,
+      "sha256": "f63da2b70ebbd4010d7e3f3d70e03e94b5d33912e3bf11bee553776896bb9f4c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Teemo_Character_Source.txt": {
+      "module": "character_sources/Teemo_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 355479,
+      "byte_length": 468,
+      "sha256": "3f193e8ebc327936ce459be9925e58f11cabec462440e0a55f78055d857acccb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Thor_Character_Source.txt": {
+      "module": "character_sources/Thor_Character_Source.txt",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 356112,
+      "byte_length": 3644,
+      "sha256": "fabd41d9e6228aa0531510a34a1a944d342c3d1a59e97b79752c3fed62a57ddb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md": {
+      "module": "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 359951,
+      "byte_length": 6286,
+      "sha256": "7a0cea02fb81d02952ac07a059b6f343a025d2d47b630f00af3404f05f745183",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md": {
+      "module": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 366435,
+      "byte_length": 4826,
+      "sha256": "b3310908f36114bc898aa6330c4b270efb7ebe31a470e11c080503596c844801",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1652505,
+      "byte_length": 3396,
+      "sha256": "56f56540156e430d7d3c7413267d26a2159d755e69580ecb79059b1c72f508aa",
+      "role": "current"
+    },
+    "canon/characters/K_K_E34_Application_State_20261019.md": {
+      "module": "canon/characters/K_K_E34_Application_State_20261019.md",
+      "physical_source": "06_OTHER_MAIN_CAST(1).md",
+      "byte_offset": 374455,
+      "byte_length": 3444,
+      "sha256": "db8a584425785b145327081917d3d6b8037084cd81472a10a658eab45847ed8a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Episode_Cards.json": {
+      "module": "topic_sources/Season_3_Episode_Cards.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 931,
+      "byte_length": 185134,
+      "sha256": "434bea11b83d0a8763212c98516a68ef09dfbd776996c439243b000fe0a2b2d1",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Full_46_Card_Master_Plan.txt": {
+      "module": "topic_sources/Season_3_Full_46_Card_Master_Plan.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 186235,
+      "byte_length": 118652,
+      "sha256": "a8ec43392462cbb68db445b0c58f1d4bfb0c79b0f5599779908ebbd69b7de92a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Billy_Expanded_Causal_Reblock_20261010.md": {
+      "module": "topic_sources/Billy_Expanded_Causal_Reblock_20261010.md",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 305071,
+      "byte_length": 20459,
+      "sha256": "4dde6b6a43bde7fb7e9610c5b5edefb513adcbd6e9bd121261849977d5ecd518",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json": {
+      "module": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 325728,
+      "byte_length": 37762,
+      "sha256": "259dcca88e63ef960ac53c6ecad06012bcd3514f3bff042a2d93550f8325414d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_Act_XIV_Episode_2.txt": {
+      "module": "KAZE_Act_XIV_Episode_2.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 363671,
+      "byte_length": 28028,
+      "sha256": "76b7a1492eeb465e0dbc078e6c7082f08f89e8d0043a974eb22d56b9af04c7da",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Narration_and_Episode_Presentation_Source.txt": {
+      "module": "topic_sources/Narration_and_Episode_Presentation_Source.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 391862,
+      "byte_length": 41768,
+      "sha256": "d83f441e6ade19033bcbeb12fafa70afe98796d524cf58d0beb5ffc29f2f649c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.json": {
+      "module": "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 433843,
+      "byte_length": 130456,
+      "sha256": "2b7960217c88cc1b840cb252a8bf44abcba799915747c634e8673640c1ced36b",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json": {
+      "module": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 564490,
+      "byte_length": 83510,
+      "sha256": "3013fb7c3a480a000b5015e4ee1e8476eb0a1b7eed111979a1bd8e7f03000bad",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season3_Current_Roster_Register_20261018.json": {
+      "module": "topic_sources/Season3_Current_Roster_Register_20261018.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 648191,
+      "byte_length": 12749,
+      "sha256": "d573da7151d4833dda048d724cfa8e98a47b1d3c1d55d76a776581d3330b1777",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/S3_Reset_Episode_20_20261018.txt": {
+      "module": "state/evidence/S3_Reset_Episode_20_20261018.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 661126,
+      "byte_length": 24830,
+      "sha256": "12c91032405edf9c8aae912d55f52d66481d6e4ecdf151e02f8727ce27905d58",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 686149,
+      "byte_length": 23649,
+      "sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 710006,
+      "byte_length": 14582,
+      "sha256": "5042c562d5ab79ad82462db313bc1dfdafde6bf05a4bf4a8bc6ebe52bbdd72ad",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 724806,
+      "byte_length": 7173,
+      "sha256": "60d053e3164e28476c9b367850504e34c367fd128973fff08e0970a82f8539dc",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 732217,
+      "byte_length": 23489,
+      "sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+      "role": "superseded_episode_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 755957,
+      "byte_length": 13156,
+      "sha256": "ac4b628c41289ae1e431bcb33649de25ea501056c5f66e1f3e515457f07dddf4",
+      "role": "superseded_episode_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 769354,
+      "byte_length": 24571,
+      "sha256": "1bb3a0098e8d1467afcac0d132fe08a09092d1f4588b6b2335d7a0c97392d2c0",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 794165,
+      "byte_length": 5279,
+      "sha256": "9fd0983e7dd7c5948da3ad9ba0b5d610fca93a8e18e914c2cccf17f38eee933c",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 799687,
+      "byte_length": 958,
+      "sha256": "22e0ecdc7a40a902096f4370812501f915378758b73cbf346d57399de35c42ed",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 800888,
+      "byte_length": 23906,
+      "sha256": "5ae27d3461cb6ea15e5d0d4d74aab5d420930646ef7b02bd5aae1d85bd7a0971",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 825046,
+      "byte_length": 9065,
+      "sha256": "d4691ff0ec18acb2008d2aa8fd1e0e3cd2529a92db771e0fce6d50bc64570d99",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 834351,
+      "byte_length": 794,
+      "sha256": "328511fea0b3a607229c33932869a9187a780babd3ca4e8955d7740b749d4548",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt": {
+      "module": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 835381,
+      "byte_length": 47957,
+      "sha256": "b5fcfc4b99bd5218986b05394f21204c3a02a8bab669c2266cfab7b164bcc8a7",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json": {
+      "module": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 883594,
+      "byte_length": 12218,
+      "sha256": "17860a7d14bd024c756cc08ffc10415b583662deb0299e2197eaeee2a4db0e4f",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 896058,
+      "byte_length": 5048,
+      "sha256": "105f30c766f32287bc679c01907d1c6891b0b197868652f800e1011996defade",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt": {
+      "module": "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 901334,
+      "byte_length": 23662,
+      "sha256": "5d70134b9ad35c73fa1b8d4a023c621a77f79c71f0e819727f87f3af5c62d05a",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json": {
+      "module": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 925228,
+      "byte_length": 6973,
+      "sha256": "a766880bc35d217d346811d8218d72398b094ae6c0b3b4383613b04acf1db95a",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json": {
+      "module": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 932434,
+      "byte_length": 3500,
+      "sha256": "03d30003603167bbd8038a369c2710710cbc770b47df185b4f88b08bd0d157ad",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 936159,
+      "byte_length": 4409,
+      "sha256": "1f7fba6b86fa3dfc538377cd6b478441153a80b2c784808050b379b7139a606a",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt": {
+      "module": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 940791,
+      "byte_length": 23875,
+      "sha256": "0b68dcc3ab7d3b453961fac0852d3e7f24494a8b0a05f0d2ae4c4daab770a516",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json": {
+      "module": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 964896,
+      "byte_length": 9421,
+      "sha256": "51882d15fecf4de7f71d4b67ec532b6f9961208735020304a0aff19f80e39628",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 974549,
+      "byte_length": 5348,
+      "sha256": "20cc91274ee8b1a4d2e8c4a2238214c676a327cb6290a98c5f1cae6d1856f425",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 980130,
+      "byte_length": 23656,
+      "sha256": "ed6438f01b36a6ecfeaad8eb0f7c6e72fb442e96d51822727a5b10c9b1878760",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1004030,
+      "byte_length": 7876,
+      "sha256": "2153943723dae08fff4660bcec002a8c125fe4700fcb9cc399cee98233c41795",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1012142,
+      "byte_length": 3586,
+      "sha256": "e55f3a034a9b35204ca1c80b1ea586a84efa6f7307e8bf01f74c8bfb3a86ec86",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1015954,
+      "byte_length": 24031,
+      "sha256": "daeb6fed3d3054576e003e54974126431dda527632e3d2f0221830e677541a6b",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1040221,
+      "byte_length": 9171,
+      "sha256": "bfff3bd997d6c463005ac38a2505adae8be18ee7654b538fe9e86e25c20466e6",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt": {
+      "module": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1049621,
+      "byte_length": 24662,
+      "sha256": "b53561a3ee515efd9476a684db20d58246975e62060230888ec2e3b0495c9e8b",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json": {
+      "module": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1074505,
+      "byte_length": 10570,
+      "sha256": "8b2c8845661b8b6182bde2195b3ace6f7cd7b112bda435143f21d831839b2c7b",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "module": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "byte_offset": 1085300,
+      "byte_length": 4596,
+      "sha256": "b42832a6279d028d0427acc255337e0f1bb76233564eeef36043e90d581cfb49",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 2046051,
+      "byte_length": 23434,
+      "sha256": "8115c3e45e523a18cc7b8c6a5dbf8c1202ecaf229c63b0d81349335ffde1e4c1",
+      "role": "current"
+    },
+    "topic_sources/Season_3_Condensed_Outline.txt": {
+      "module": "topic_sources/Season_3_Condensed_Outline.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 22946,
+      "byte_length": 3309,
+      "sha256": "72f82a4d93902486b723bde7df9ef5c6ff53d6e3b6ec2c5866290e23ff886088",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Construction_Repertoire.txt": {
+      "module": "topic_sources/Season_3_Construction_Repertoire.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 26427,
+      "byte_length": 94478,
+      "sha256": "4186488b4f38b04e618531b897e568f7ee0e22143b0a434c4a2af0ca919087a0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Continuity_and_Crossover_Source.txt": {
+      "module": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 121091,
+      "byte_length": 21889,
+      "sha256": "bfef41eddc530c522d94684025061ccbfd9d9d0598534be4ab6ae89e3442d0f8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Core_Plots.json": {
+      "module": "topic_sources/Season_3_Core_Plots.json",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 143154,
+      "byte_length": 11487,
+      "sha256": "10d0ec2a5d739a5d1c4915ed4a5a27edb945edc9233bb36faf8400cbbc4e5b7b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Darkin_Plots.json": {
+      "module": "topic_sources/Season_3_Darkin_Plots.json",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 154797,
+      "byte_length": 35728,
+      "sha256": "c3b12582c81f2d31e1ac1866c7bcebb688036866c2237a240837b7a758386e2e",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Feature_Coverage.json": {
+      "module": "topic_sources/Season_3_Feature_Coverage.json",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 190687,
+      "byte_length": 2052,
+      "sha256": "b2131ae7baa94d4edfb4d537e33cd715022e0c5c458695e23193e0b3ef5df6f9",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Individual_Plot_Coverage.json": {
+      "module": "topic_sources/Season_3_Individual_Plot_Coverage.json",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 192913,
+      "byte_length": 390074,
+      "sha256": "15d933dc67bd9a7eaa1045686bb5fd1d36f99fe44fdc401de0bcbcc699ec4719",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt": {
+      "module": "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 583173,
+      "byte_length": 260,
+      "sha256": "166ca7e816e17b3e365494a3dbecbb142d8ee65b82f916f3a2c07d12444196f8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt": {
+      "module": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 583633,
+      "byte_length": 13309,
+      "sha256": "b32301595253e647755c6d08d3ea703bfbcdc1e41b04340bf1e6d9b40c7becbc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Full_Plot_Evidence_Limits_20261008.json": {
+      "module": "research_sources/Full_Plot_Evidence_Limits_20261008.json",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 597153,
+      "byte_length": 2193,
+      "sha256": "a84bce82b37c7c1b0c5cd1d459e7b7f2693eb13597630957a6792bc275932c4a",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Season3_140_Technique_Catalog_20261010.csv": {
+      "module": "reference/research/Season3_140_Technique_Catalog_20261010.csv",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 599551,
+      "byte_length": 37291,
+      "sha256": "41a17a8820308f40424652081f54dac1ed208c164c16c989d4a39ca51cec234e",
+      "role": "research_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Season3_Research_Open_Gates_20261010.md": {
+      "module": "reference/research/Season3_Research_Open_Gates_20261010.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 637049,
+      "byte_length": 2528,
+      "sha256": "bf452c15b8d9038d2ce71da23324d7766eef86be3ed0d01e89d2da02f9a757fa",
+      "role": "research_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/pre_full_plot_20261008/Season_3_Condensed_Outline.txt": {
+      "module": "archive/pre_full_plot_20261008/Season_3_Condensed_Outline.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 639786,
+      "byte_length": 94606,
+      "sha256": "58a768daeab70eed85e9d6614dfa02a09acca96d07dc4e15e8f3b0ed58b3e460",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/pre_full_plot_20261008/Season_3_Reblocked_21_Card_Master_Plan.txt": {
+      "module": "archive/pre_full_plot_20261008/Season_3_Reblocked_21_Card_Master_Plan.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 734616,
+      "byte_length": 24444,
+      "sha256": "cedf51816f011a1af0416a6158cd982932fdf8a14ae648290bd9c1d6e7fd9a2e",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md": {
+      "module": "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 759285,
+      "byte_length": 16692,
+      "sha256": "d282440334a029696d07660fa5fdb06d36058e762e46d4cc1b6c8706e3b90a4e",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt": {
+      "module": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 776165,
+      "byte_length": 3309,
+      "sha256": "72f82a4d93902486b723bde7df9ef5c6ff53d6e3b6ec2c5866290e23ff886088",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md": {

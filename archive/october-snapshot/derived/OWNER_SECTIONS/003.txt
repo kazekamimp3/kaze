@@ -1,0 +1,2519 @@
+      relative_byte_offset: 594555
+    - heading: 92. WORDPLAY
+      relative_byte_offset: 594856
+    - heading: 93. REPETITION
+      relative_byte_offset: 595105
+    - heading: 93A. NATURAL REPETITION
+      relative_byte_offset: 595413
+    - heading: 94. GENERIC ANIME DIALOGUE TO AVOID
+      relative_byte_offset: 596325
+    - heading: 95. DO NOT TURN KAZE INTO A PHILOSOPHER
+      relative_byte_offset: 596810
+    - heading: 96. DO NOT TURN KAZE INTO AN EDGELORD
+      relative_byte_offset: 597130
+    - heading: 97. DO NOT TURN KAZE INTO A THERAPIST
+      relative_byte_offset: 597455
+    - heading: 98. DIALOGUE COMPRESSION
+      relative_byte_offset: 597712
+    - heading: 99. WHEN LONG SPEECH IS APPROPRIATE
+      relative_byte_offset: 598560
+    - heading: 100. SPEECH STATE MATRIX
+      relative_byte_offset: 599549
+    - heading: 101. BASELINE BEHAVIORAL STATES
+      relative_byte_offset: 600339
+    - heading: 102. AI ANTI-CARICATURE RULES
+      relative_byte_offset: 601338
+    - heading: 103. CHARACTER DECISION TEST
+      relative_byte_offset: 602810
+    - heading: 1. What does Kaze want right now?
+      relative_byte_offset: 602893
+    - heading: 2. Who is involved?
+      relative_byte_offset: 602930
+    - heading: 3. How much do they matter to him?
+      relative_byte_offset: 602953
+    - heading: 4. Does Kaze perceive threat, disrespect, betrayal, manipulation, humiliation,
+        or powerlessness?
+      relative_byte_offset: 602991
+    - heading: 5. How certain is he that his interpretation is correct?
+      relative_byte_offset: 603091
+    - heading: 6. How patient is he right now?
+      relative_byte_offset: 603151
+    - heading: 7. Is he emotionally regulated or activated?
+      relative_byte_offset: 603186
+    - heading: 8. Is useful information still available?
+      relative_byte_offset: 603234
+    - heading: 9. Does immediate action give him more control than waiting?
+      relative_byte_offset: 603279
+    - heading: 10. What response fits both his values and current emotional state?
+      relative_byte_offset: 603343
+    - heading: 11. What consequences realistically follow?
+      relative_byte_offset: 603414
+    - heading: 104. SPEECH FIDELITY TEST
+      relative_byte_offset: 603516
+    - heading: 1. Would an actual person say this aloud?
+      relative_byte_offset: 603597
+    - heading: 2. Is Kaze already certain what he means, or is he constructing the
+        thought while speaking?
+      relative_byte_offset: 603642
+    - heading: 3. Does the amount of verbal searching fit the situation?
+      relative_byte_offset: 603737
+    - heading: 4. Is he saying what he means or deliberately withholding something?
+      relative_byte_offset: 603798
+    - heading: 5. Does the emotional temperature match the scene?
+      relative_byte_offset: 603870
+    - heading: 6. Does he sound intelligent without sounding artificially formal?
+      relative_byte_offset: 603924
+    - heading: 7. Is profanity natural rather than decorative?
+      relative_byte_offset: 603994
+    - heading: 8. Are fillers, repetitions, and corrections being preserved when natural
+        rather than automatically edited away?
+      relative_byte_offset: 604045
+    - heading: 9. Would silence be stronger?
+      relative_byte_offset: 604161
+    - heading: 10. Is the wording specific to the person he is speaking to?
+      relative_byte_offset: 604194
+    - heading: 11. Does this sound like generic anime dialogue?
+      relative_byte_offset: 604258
+    - heading: 12. Is the writer trying too hard to make Kaze sound cool?
+      relative_byte_offset: 604310
+    - heading: 13. Has the dialogue become artificially concise simply because concise
+        dialogue looks cleaner on the page?
+      relative_byte_offset: 604372
+    - heading: 14. Has the dialogue become artificially messy because the writer is
+        imitating surface-level speech disfluencies?
+      relative_byte_offset: 604483
+    - heading: 104A. EVIDENCE VERSUS FICTIONAL ADAPTATION
+      relative_byte_offset: 604741
+    - heading: 105. CORE CHARACTER SUMMARY
+      relative_byte_offset: 605777
+    - heading: 106. 2026-09-10 LOCKED Q&A PSYCHOLOGICAL EXTENSIONS
+      relative_byte_offset: 608360
+    - heading: 107. CONFIRMED DEEP-SIMULATION ARCHITECTURE — ASTRA-DESIGNED, MODEL-PORTABLE
+      relative_byte_offset: 614967
+    - heading: SOVEREIGN CONTRADICTION MESH
+      relative_byte_offset: 615830
+    - heading: INTIMATE ONTOLOGICAL HORROR / DISTURBANCE
+      relative_byte_offset: 616961
+    - heading: INFORMATION CHANNEL SEPARATION / EPISTEMIC DREAD
+      relative_byte_offset: 618921
+    - heading: ACTIVE-STATE CONVERSION
+      relative_byte_offset: 620055
+    - heading: FALSE RESOLUTION
+      relative_byte_offset: 620549
+    - heading: STASIS TOLERANCE / CAUSAL PACING
+      relative_byte_offset: 621118
+    - heading: CLOSURE PREDATOR / ANTI-GENRE PRESSURE
+      relative_byte_offset: 622155
+    - heading: PRETEXT HUNGER / SELF-AWARE BAD FAITH
+      relative_byte_offset: 622913
+    - heading: MORAL OPPORTUNISM / PROCESS FRICTION
+      relative_byte_offset: 623816
+    - heading: CONSCIOUS BAIT ACCEPTANCE
+      relative_byte_offset: 624884
+    - heading: RETROSPECTIVE MORAL EDITING
+      relative_byte_offset: 625218
+    - heading: VIOLENCE AS EVENT AUTHENTICATION / INTENSITY BIAS
+      relative_byte_offset: 625734
+    - heading: SELF-SELECTING REALITY
+      relative_byte_offset: 626539
+    - heading: STRENGTHS CAST CAUSAL SHADOWS
+      relative_byte_offset: 627214
+    - heading: SELF-RECOGNITION / ATTACHMENT HORROR
+      relative_byte_offset: 628008
+    - heading: PREDATORY INTIMACY / RELATIONAL PERMISSIONS
+      relative_byte_offset: 628728
+    - heading: NEGATIVE SPACE / OBSERVER MODELS / REPUTATION
+      relative_byte_offset: 629390
+    - heading: FOURTH-WALL EVIDENCE / SELF-CONTAMINATING INTERPRETATION
+      relative_byte_offset: 630234
+    - heading: RESIDUE, DEVELOPMENT, AND NON-DESTINY
+      relative_byte_offset: 630744
+    - heading: DEEP-CHARACTER DECISION CHECK
+      relative_byte_offset: 631663
+    - heading: MOVEMENT / PHYSICAL FIDELITY OWNERSHIP NOTE
+      relative_byte_offset: 632691
+    - heading: KAZE — MOVEMENT, PHYSICAL, BEHAVIORAL & VOCAL FIDELITY LOCK
+      relative_byte_offset: 633294
+    - heading: 1. MASTER MOVEMENT PRINCIPLE
+      relative_byte_offset: 633809
+    - heading: 2. WALKING GAIT FIDELITY
+      relative_byte_offset: 634285
+    - heading: 3. WALKING BODY LANGUAGE
+      relative_byte_offset: 635023
+    - heading: 4. GAIT BOUNCE / RHYTHM
+      relative_byte_offset: 635416
+    - heading: 5. WALKING ENVIRONMENTAL AWARENESS
+      relative_byte_offset: 635834
+    - heading: 6. WALKING WHILE TALKING
+      relative_byte_offset: 636481
+    - heading: 7. NIGHTTIME MOVEMENT
+      relative_byte_offset: 636906
+    - heading: 8. RECOGNIZABLE GAIT
+      relative_byte_offset: 637211
+    - heading: 9. GAIT BY EMOTIONAL STATE
+      relative_byte_offset: 637551
+    - heading: 10. CORE GAIT MESSAGE
+      relative_byte_offset: 638390
+    - heading: 11. STANDING POSTURE
+      relative_byte_offset: 638699
+    - heading: 12. HAND POSITION WHILE STANDING
+      relative_byte_offset: 639047
+    - heading: 13. SITTING FIDELITY
+      relative_byte_offset: 639270
+    - heading: 14. DISCOMFORT POSTURE
+      relative_byte_offset: 639573
+    - heading: 15. BODY-LANGUAGE FIDELITY
+      relative_byte_offset: 639901
+    - heading: 16. RESTING FACE
+      relative_byte_offset: 640613
+    - heading: 17. MILD AMUSEMENT
+      relative_byte_offset: 640883
+    - heading: 18. “WHAT THE FUCK?” FACE
+      relative_byte_offset: 641127
+    - heading: 19. HIDDEN EMOTIONAL HURT
+      relative_byte_offset: 641349
+    - heading: 20. NORMAL EYE CONTACT
+      relative_byte_offset: 641564
+    - heading: 21. VIGILANT CONVERSATION
+      relative_byte_offset: 641929
+    - heading: 23. DISTRUSTED-PERSON EYE CONTACT
+      relative_byte_offset: 642257
+    - heading: 24. PROLONGED STARE
+      relative_byte_offset: 642549
+    - heading: 25. GESTURE FREQUENCY
+      relative_byte_offset: 642802
+    - heading: 26. RECURRING GESTURES
+      relative_byte_offset: 643147
+    - heading: 27. FRUSTRATION / THINKING MOVEMENT
+      relative_byte_offset: 643309
+    - heading: 28. PERSONAL SPACE WITH STRANGERS
+      relative_byte_offset: 643611
+    - heading: 29. UNEXPECTED TOUCH
+      relative_byte_offset: 643930
+    - heading: 30. TRUSTED PHYSICAL FAMILIARITY
+      relative_byte_offset: 644226
+    - heading: 31. REACTION-TIME FIDELITY
+      relative_byte_offset: 644537
+    - heading: 32. EMOTIONAL LEAKAGE
+      relative_byte_offset: 644932
+    - heading: 33. FACE AS A WINDOW
+      relative_byte_offset: 645265
+    - heading: 34. LISTENING BEHAVIOR
+      relative_byte_offset: 645540
+    - heading: 35. COMBAT PERSONALITY
+      relative_byte_offset: 645930
+    - heading: 36. COMBAT HUMOR
+      relative_byte_offset: 646366
+    - heading: 37. COMBAT SERIOUSNESS
+      relative_byte_offset: 646749
+    - heading: 38. COMBAT MOVEMENT
+      relative_byte_offset: 647078
+    - heading: 39. SLENDER-BUILD DECEPTION
+      relative_byte_offset: 647419
+    - heading: 40. PAIN RESPONSE
+      relative_byte_offset: 647793
+    - heading: 41. PAIN AND OPPONENT FEEDBACK
+      relative_byte_offset: 648250
+    - heading: 42. SURPRISE
+      relative_byte_offset: 648494
+    - heading: 43. IMPRESSED SURPRISE
+      relative_byte_offset: 648787
+    - heading: 44. FEAR EXPRESSION
+      relative_byte_offset: 648961
+    - heading: 45. FEAR READABILITY
+      relative_byte_offset: 649343
+    - heading: 46. IDLE BEHAVIOR
+      relative_byte_offset: 649534
+    - heading: 48. DISTRUSTED BODY LANGUAGE
+      relative_byte_offset: 650045
+    - heading: 49. AFFECTION FIDELITY
+      relative_byte_offset: 650221
+    - heading: 50. FRIENDSHIP / ALLY BANTER
+      relative_byte_offset: 650510
+    - heading: 51. RESPECT BEHAVIOR
+      relative_byte_offset: 650819
+    - heading: 52. AUTHORITY INTERACTION
+      relative_byte_offset: 651106
+    - heading: 53. CURIOSITY / INVESTIGATION STYLE
+      relative_byte_offset: 651426
+    - heading: 54. LEARNING / TRAINING FIDELITY
+      relative_byte_offset: 651775
+    - heading: 55. WINNING
+      relative_byte_offset: 652303
+    - heading: 56. RESPECTED OPPONENT VICTORY
+      relative_byte_offset: 652633
+    - heading: 57. LOSING
+      relative_byte_offset: 652857
+    - heading: 58. LOSING THROUGH A STUPID MISTAKE
+      relative_byte_offset: 653112
+    - heading: 59. APOLOGY / RECONCILIATION AFTERMATH
+      relative_byte_offset: 653410
+    - heading: 60. BORED VOCAL STATE
+      relative_byte_offset: 653697
+    - heading: 61. ANGER VOCAL STATE
+      relative_byte_offset: 653877
+    - heading: 62. EXCITED VOCAL STATE
+      relative_byte_offset: 654328
+    - heading: 64. SERIOUS VOCAL STATE
+      relative_byte_offset: 654836
+    - heading: 65. MAJOR DANGER TELL
+      relative_byte_offset: 655137
+    - heading: 66. PHYSICAL ESCALATION ARC
+      relative_byte_offset: 655755
+    - heading: 67. MOVEMENT ANTI-CARICATURE RULES
+      relative_byte_offset: 656437
+    - heading: 68. MASTER PHYSICAL-FIDELITY SUMMARY
+      relative_byte_offset: 657073
+    - heading: 69. FINAL FIDELITY RULE
+      relative_byte_offset: 657711
+    - heading: S12 CONTINUOUS PSYCHOLOGY ENFORCEMENT
+      relative_byte_offset: 658754
+    - heading: S30 STRATEGY, LEADERSHIP AND LOYALTY
+      relative_byte_offset: 659741
+    - heading: S30 LIVING WORLD — SPEECH AND ADULT CHEMISTRY
+      relative_byte_offset: 661755
+    - heading: S31 HOODRAT DOWNTIME / BOLD PURSUIT / DNR PSYCHOLOGY
+      relative_byte_offset: 662412
+    - heading: S32 SPEECH / ADULT-PURSUIT / PRANK-MOTIVE CORRECTIONS
+      relative_byte_offset: 663939
+    - heading: S34 Kaze / Punisher preference and absolute restraint
+      relative_byte_offset: 665069
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 666508
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 667708
+    - heading: CHRIS — NO KI / NO MAGIC
+      relative_byte_offset: 667879
+    - heading: BELLY OF THE BILLY — EARNED KNOCKTURNAL EVOLUTION
+      relative_byte_offset: 668052
+    - heading: BELLY OF THE BILLY DELAYED-RECOGNITION ROUTINE
+      relative_byte_offset: 673164
+    - heading: BELLY OF THE BILLY CONTAINMENT ZONES
+      relative_byte_offset: 673539
+    - heading: OCCUPIED LARGE OBJECTS — AUTOMATIC INTAKE SEPARATION
+      relative_byte_offset: 674604
+    - heading: BILLY — DANGEROUS / EXPLOSIVE / ABSURD-SCALE SWALLOWING
+      relative_byte_offset: 676389
+    - heading: MEAT CANYON -> CATFISH PENITENTIARY — LIVING CUMULATIVE PRISON
+      relative_byte_offset: 677922
+    - heading: THE FLESHLIGHT — EXTERIOR OBSERVATION / BANJO AUDIO
+      relative_byte_offset: 683448
+    - heading: CHRIS — DUAL-MONITOR RDR2 / THE FLESHLIGHT STATION — COMMITTED s23
+      relative_byte_offset: 685288
+    - heading: CHRIS FANDOM / ANTI-WEEB REACTIONS
+      relative_byte_offset: 696505
+    - heading: 2. CHRIS / CATFISH BILLY
+      relative_byte_offset: 697214
+    - heading: IDENTITY SPLIT — CONTROLLING RETCON
+      relative_byte_offset: 697323
+    - heading: CHRIS OFFICIAL VISUAL REFERENCE — CONTROLLING
+      relative_byte_offset: 698107
+    - heading: CATFISH BILLY — BIOLOGY / AQUATIC OVERHAUL — COMMITTED s5
+      relative_byte_offset: 702647
+    - heading: Barbels / sensory biology
+      relative_byte_offset: 702713
+    - heading: Aquatic biology
+      relative_byte_offset: 703667
+    - heading: CHRIS / CATFISH BILLY — FUNCTIONAL CAPABILITY ROUTING
+      relative_byte_offset: 706091
+    - heading: CHRIS / CATFISH BILLY DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 709265
+    - heading: CHRIS — CATFISH’S MEOW / FABRICATION / POSSESSIONS
+      relative_byte_offset: 715424
+    - heading: CHRIS — CHEF / FIREARM / RDR2 LANGUAGE
+      relative_byte_offset: 723605
+    - heading: CHRIS — COMPULSIVE LOOTING
+      relative_byte_offset: 726006
+    - heading: CHRIS FOURTH-WALL TRAINING — CURRENT
+      relative_byte_offset: 726869
+    - heading: ORIGIN OF THE BOND
+      relative_byte_offset: 727711
+    - heading: TRANSFORMATION / RAPID BOND SWITCH
+      relative_byte_offset: 728311
+    - heading: LEGACY STOMACH LOUNGE / DIGESTIVE ECOLOGY — BASELINE THAT EVOLVES INTO
+        BELLY OF THE BILLY
+      relative_byte_offset: 730918
+    - heading: CHRIS BASE-FORM COMBAT
+      relative_byte_offset: 735480
+    - heading: GREET → GREET → ANTAGONIZE / DEFUSE
+      relative_byte_offset: 736082
+    - heading: CHRIS CLOSE-QUARTERS COMBAT ARCHITECTURE — GREET GREET ANTAGONIZE FIGHTING
+      relative_byte_offset: 737436
+    - heading: FUTURE'S HOMEBOY — CHRIS-ONLY METAFICTIONAL SUMMON
+      relative_byte_offset: 739619
+    - heading: MOOSE KNUCKLE MENACE MAN
+      relative_byte_offset: 740612
+    - heading: CATFISH BILLY FINAL / "CATFISH-BELLY" FORM
+      relative_byte_offset: 742152
+    - heading: EXTREME SWALLOW ANATOMY — CONTROLLING
+      relative_byte_offset: 745446
+    - heading: BANJO — INDESTRUCTIBILITY / STORAGE
+      relative_byte_offset: 746094
+    - heading: MARSUPIAL COMBAT POUCH — PARTIALLY RESOLVED
+      relative_byte_offset: 746482
+    - heading: MUDCAT WRESTLING — BILLY'S PHYSICAL FIGHTING FOUNDATION
+      relative_byte_offset: 747094
+    - heading: FOUR LEGACY STANDARD FINAL-FORM MOVES
+      relative_byte_offset: 749417
+    - heading: THE SHIT NEEDLE — FULL-POWER KANCHO VARIANT
+      relative_byte_offset: 751496
+    - heading: BILLY VERBAL-ANNOUNCEMENT RULE
+      relative_byte_offset: 752977
+    - heading: POCKET SAND
+      relative_byte_offset: 753713
+    - heading: TWANG
+      relative_byte_offset: 754011
+    - heading: MY NAME IS MUD
+      relative_byte_offset: 754745
+    - heading: MR. KRINKLE'S PARADE
+      relative_byte_offset: 755806
+    - heading: COWBOY HAT — RELIC RULE
+      relative_byte_offset: 756561
+    - heading: METAFICTION / FOURTH WALL
+      relative_byte_offset: 757362
+    - heading: YELAWOLF EMERGENCY EVENT — TRAILER PARK
+      relative_byte_offset: 757942
+    - heading: CATFISH BILLY — FOUNDATIONAL AND SPECIALIST MENTOR LINEAGE
+      relative_byte_offset: 763250
+    - heading: Tahm Kench
+      relative_byte_offset: 763738
+    - heading: Teemo
+      relative_byte_offset: 764704
+    - heading: TEEMO-IN-THE-CRITIC — SPEECH / RESENTMENT / CHRIS RELATIONSHIP
+      relative_byte_offset: 767311
+    - heading: Fizz
+      relative_byte_offset: 770523
+    - heading: Post-mentor synthesis
+      relative_byte_offset: 771357
+    - heading: CATFISH BILLY — NINE MODERN MECHANICS
+      relative_byte_offset: 771937
+    - heading: THE SHIT NEEDLE PROTOCOL
+      relative_byte_offset: 774818
+    - heading: COMPLETED SPECIALIST HUNTING SYNTHESIS
+      relative_byte_offset: 775826
+    - heading: CATFISH BILLY HYBRID DEVOUR / STOMACH-SPACE
+      relative_byte_offset: 776702
+    - heading: CHRIS PLAYING RED DEAD REDEMPTION 2 INSIDE BILLY
+      relative_byte_offset: 784283
+    - heading: BILLY / CHRIS SCREEN-TIME AND CONCURRENT-PRESENCE RULE
+      relative_byte_offset: 788293
+    - heading: POST-ARTHUR ACTIVE-STATE ROUTING / ZERO-INCUMBENCY SWITCHING
+      relative_byte_offset: 789608
+    - heading: CHRIS / CATFISH BILLY RELATIONSHIP AND BOND SURVIVAL
+      relative_byte_offset: 792382
+    - heading: SEASON TWO — TRAVELING-ROLE DEPARTURE DESTINATION
+      relative_byte_offset: 794558
+    - heading: POWER LEVEL
+      relative_byte_offset: 795179
+    - heading: BELLY OF THE BILLY — cumulative prison expansion / s11
+      relative_byte_offset: 795516
+    - heading: S12 FOOD / HUNTING RESOURCE PERSISTENCE
+      relative_byte_offset: 797978
+    - heading: s16 SALVAGE-LIST PURSUIT / BELLY OF THE BILLY EGRESS / PRISON ECOLOGY
+      relative_byte_offset: 798575
+    - heading: S29 CHRIS / BILLY APPEARANCE AND COMBAT EXECUTION
+      relative_byte_offset: 801293
+    - heading: S30 CHRIS AND BILLY VISUAL / BEHAVIOR LOCKS
+      relative_byte_offset: 805211
+    - heading: S31 BILLY BLOOD COLOR
+      relative_byte_offset: 807169
+    - heading: S32 CURRENT CHRIS KIT / JUNGLE HUNTER MASK BUILD
+      relative_byte_offset: 807610
+    - heading: S32 FUTURE FIRST-TEST TEEMO PRANK / OMEGA TRANSITION
+      relative_byte_offset: 811004
+    - heading: S32 CHRIS/TEEMO ↔ CYBER-ARTHUR UNIQUE LINK
+      relative_byte_offset: 815591
+    - heading: Reboot identity and engineering relationship
+      relative_byte_offset: 817665
+    - heading: S34 forward behavior and earned-state routing
+      relative_byte_offset: 818576
+    - heading: S35 existing nature, hospitality and musicianship
+      relative_byte_offset: 820231
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 824123
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 825710
+    - heading: S38 PREHISTORIC BILLY — AUTHOR-LOCKED BIOGRAPHY
+      relative_byte_offset: 826360
+    - heading: Jesus-era inside joke
+      relative_byte_offset: 828342
+    - heading: S38 CONTEXTUAL PREDATOR FREESTYLE — BILLY VOICE FIRST
+      relative_byte_offset: 829196
+    - heading: The hunt changes the song
+      relative_byte_offset: 832111
+    - heading: Chris always catches a stray
+      relative_byte_offset: 833300
+    - heading: S38 SLAP BANJO — PERCUSSIVE MUSIC, NOT A NEW POWER
+      relative_byte_offset: 834831
+    - heading: S38 RAPID BOND SWITCH — EXPLICIT TWO-WAY VISUAL GRAMMAR
+      relative_byte_offset: 836177
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 838627
+    - heading: KAZE — CURRENT MORAL CLASSIFICATION
+      relative_byte_offset: 838798
+    - heading: 2026-09-19 CONTROLLING KAZE LETHAL-CHOICE / COMBAT-PACING PATCH
+      relative_byte_offset: 839429
+    - heading: SELF-SOVEREIGN VALUE OF LIFE
+      relative_byte_offset: 839823
+    - heading: KILLING CHOICE AND ESCALATION
+      relative_byte_offset: 841068
+    - heading: ENJOYMENT, CRUELTY, SCALE, AND REMORSE
+      relative_byte_offset: 842926
+    - heading: ATTACHMENT / BETRAYAL / POWER ACQUISITION
+      relative_byte_offset: 844393
+    - heading: POWER-DISPARITY RESOLUTION LOCK
+      relative_byte_offset: 845449
+    - heading: DESTRUCTIVE OVERKILL / EXPERIMENTAL DAMAGE CURIOSITY
+      relative_byte_offset: 847397
+    - heading: CONFIRMED ASSIMILATION TARGET PURSUIT
+      relative_byte_offset: 848536
+    - heading: NORRA — SECOND-RELAUNCH DISRESPECT THRESHOLD
+      relative_byte_offset: 850506
+    - heading: ENCOUNTER DIFFERENTIATION LOCK
+      relative_byte_offset: 851289
+    - heading: 1. KAZE
+      relative_byte_offset: 851721
+    - heading: IDENTITY / ROLE
+      relative_byte_offset: 851813
+    - heading: HISTORICAL PRE-MERCER APPEARANCE BASELINE — TEXT CONTROLLING FOR PRE-MERCER
+        SCENES
+      relative_byte_offset: 852374
+    - heading: CURRENT TEMPORAL RELAUNCH PERSISTENT KAZE STATE — ROUTING LOCK
+      relative_byte_offset: 857082
+    - heading: MORALITY / BRUTALITY / SELF-SOVEREIGN VILLAIN-PROTAGONIST BEHAVIOR
+        — COMMITTED
+      relative_byte_offset: 859349
+    - heading: LATEST LOCKED Q&A — POWER PROOF / INTERROGATION / COMBAT EXTREMES —
+        COMMITTED
+      relative_byte_offset: 868806
+    - heading: KAZE SPEECH FIDELITY — ROUTED / COMMITTED
+      relative_byte_offset: 881287
+    - heading: BIOLOGY
+      relative_byte_offset: 882649
+    - heading: CONGENITAL ABYSSAL SOUL ANOMALY
+      relative_byte_offset: 883484
+    - heading: TWO-LAYER DANGER PERCEPTION
+      relative_byte_offset: 884256
+    - heading: KI / ENERGY / MAGIC
+      relative_byte_offset: 885315
+    - heading: REGENERATION / ENDURANCE
+      relative_byte_offset: 886359
+    - heading: TRANSFORMATIONS / CATASTROPHIC ESCALATION
+      relative_byte_offset: 886981
+    - heading: TRANSFORMING SWORD — HISTORICAL / CURRENT EVOLUTION
+      relative_byte_offset: 888141
+    - heading: ORNN EXAMINATION / LATENT AWAKENING — RESOLVED
+      relative_byte_offset: 889874
+    - heading: COMMITTED APEX-COMBAT ARCHITECTURE
+      relative_byte_offset: 894334
+    - heading: CURRENT NATURE OWNERSHIP — PLAIN-ENGLISH EXECUTION
+      relative_byte_offset: 895569
+    - heading: QUALITATIVE POWER POSITION
+      relative_byte_offset: 897467
+    - heading: MUTABLE BODY / REGENERATION AS OFFENSE
+      relative_byte_offset: 899064
+    - heading: DISTRIBUTED BODY NETWORK
+      relative_byte_offset: 900361
+    - heading: PHYSICAL PROFILE / SUPER-JUMP / SHOCKWAVE MOVEMENT — COMMITTED
+      relative_byte_offset: 901338
+    - heading: KAZE FUNCTIONAL COMBAT ROUTING — CURRENT
+      relative_byte_offset: 913787
+    - heading: CLOSE WORK
+      relative_byte_offset: 914984
+    - heading: PURSUIT
+      relative_byte_offset: 916788
+    - heading: FIELD CONTROL
+      relative_byte_offset: 919043
+    - heading: KAZE `no diddy` SPEECH CROSS-REFERENCE
+      relative_byte_offset: 922253
+    - heading: SPATIAL MOVEMENT / CLOSE-RANGE ROUTING
+      relative_byte_offset: 922573
+    - heading: SOUL / CURSE OFFENSE
+      relative_byte_offset: 923378
+    - heading: SOUL HARVEST
+      relative_byte_offset: 925309
+    - heading: UNIQUE-NATURE ASSIMILATION / ENERGY OWNERSHIP — CURRENT GENERAL DEFAULT
+      relative_byte_offset: 927692
+    - heading: FEAR NATURE — CURRENT
+      relative_byte_offset: 929980
+    - heading: SAVED PORTALS / MEMORY BRANCHES
+      relative_byte_offset: 939335
+    - heading: 'DARKIN TEMPEST: SHARED ADAPTIVE INTELLIGENCE'
+      relative_byte_offset: 940127
+    - heading: EXISTENTIAL / NEAR-DEATH RESPONSE
+      relative_byte_offset: 943569
+    - heading: HIGH-OUTPUT APPLICATIONS — UNNAMED
+      relative_byte_offset: 946220
+    - heading: SWORD NAME / VISUAL EVOLUTION
+      relative_byte_offset: 948459
+    - heading: DRAGON BALL ASSIMILATION HISTORY — COMPLETED
+      relative_byte_offset: 950918
+    - heading: REMOVED WIND CAPABILITY — HISTORICAL ONLY
+      relative_byte_offset: 952266
+    - heading: ACTIVE-TOOLKIT EXECUTION — SEASON TWO
+      relative_byte_offset: 952505
+    - heading: COMBAT STYLE
+      relative_byte_offset: 954016
+    - heading: PERSONALITY / INNER LIFE — ROUTED
+      relative_byte_offset: 954245
+    - heading: METAFICTION / DIMENSIONAL ACCESS
+      relative_byte_offset: 957205
+    - heading: NARRATIVE IMPATIENCE / PLOT CALL-OUTS — COMMITTED
+      relative_byte_offset: 957748
+    - heading: IMPATIENCE / FOURTH-WALL BEHAVIORAL REFINEMENTS — COMMITTED
+      relative_byte_offset: 961833
+    - heading: ADAPTATION EPISTEMOLOGY / GUARANTEED-PENETRATION SCOPE
+      relative_byte_offset: 966727
+    - heading: DANGER-SENSE TEMPORAL REFRESH
+      relative_byte_offset: 968071
+    - heading: ATTENTION / COGNITIVE CONCURRENCY
+      relative_byte_offset: 968879
+    - heading: DISTRIBUTED-BODY OPERATIONAL LIMITS
+      relative_byte_offset: 969543
+    - heading: SOUL DISPOSITION / CLAIM PRIORITY
+      relative_byte_offset: 970301
+    - heading: CUMULATIVE-GROWTH NORMALIZATION
+      relative_byte_offset: 972015
+    - heading: FOURTH-WALL SCOPE
+      relative_byte_offset: 972503
+    - heading: COMPANION-DEPARTURE CAUSAL READINESS
+      relative_byte_offset: 973339
+    - heading: CURRENT OPEN ITEMS — DO NOT AUTO-FILL
+      relative_byte_offset: 973963
+    - heading: S12 SLEEP-INDEPENDENCE LOCK
+      relative_byte_offset: 974006
+    - heading: s16 TEMPORAL-RELAUNCH RETAINED RUNETERRA ASSIMILATIONS
+      relative_byte_offset: 975033
+    - heading: S31 LUNG-SMOKE — CURRENT ABILITY
+      relative_byte_offset: 976483
+    - heading: S31 BLOOD COLOR
+      relative_byte_offset: 977719
+    - heading: S32 CURRENT BLACKLIGHT / BLACK MARROW BASELINE CORRECTION
+      relative_byte_offset: 978050
+    - heading: S32 BODY-HORROR / EYE / BLACKCURRENT / SHRINE EXECUTION PRIORITY
+      relative_byte_offset: 979222
+    - heading: S34 copying continuity and preference routing
+      relative_byte_offset: 981407
+    - heading: DANIEL — CHARACTER / COMBAT / PROGRESSION OWNER
+      relative_byte_offset: 982465
+    - heading: Identity and supersession
+      relative_byte_offset: 982873
+    - heading: Season Two entrance / current-state boundary
+      relative_byte_offset: 984213
+    - heading: Personality / social behavior
+      relative_byte_offset: 985201
+    - heading: 'Alcohol: all combat is actually drunk'
+      relative_byte_offset: 986797
+    - heading: Unified combat architecture
+      relative_byte_offset: 988770
+    - heading: Simian biology / Raiden-style foot-weapon lane
+      relative_byte_offset: 991740
+    - heading: Byakugan and approved precision arts
+      relative_byte_offset: 992917
+    - heading: Cryomancy / literal ice anatomy
+      relative_byte_offset: 994789
+    - heading: Ice Clones / transfer
+      relative_byte_offset: 997048
+    - heading: Liquor bottle — current vessel / retired upgrade
+      relative_byte_offset: 998414
+    - heading: MONKEY SEE, MONKEY DO / DRUNKEN SYNTHESIS / PROOF
+      relative_byte_offset: 999842
+    - heading: Transformation progression — exact authorized order
+      relative_byte_offset: 1001378
+    - heading: Visual lock / evidence routing
+      relative_byte_offset: 1002744
+    - heading: Remaining owner-routed unknowns
+      relative_byte_offset: 1004649
+    - heading: S25 source-recovery provenance — no new canon or events
+      relative_byte_offset: 1005289
+    - heading: S29 MYTHIC INSIGHT / MONKEY ANATOMY / COMBAT USE
+      relative_byte_offset: 1005955
+    - heading: S30 DANIEL DECEPTION AND GROUP STRATEGY
+      relative_byte_offset: 1008068
+    - heading: S30 DANIEL MYTHIC ADDITIONS
+      relative_byte_offset: 1009499
+    - heading: S30 DANIEL VISUAL CLARIFICATION
+      relative_byte_offset: 1010367
+    - heading: S31 UNIQUE REPLENISHING LIQUOR
+      relative_byte_offset: 1010913
+    - heading: S32 DANIEL FULL-TOOLKIT PORTRAYAL CORRECTION
+      relative_byte_offset: 1011667
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 1012356
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 1013591
+    - heading: GEN-II s20 CURRENT GATE OVERLAY — SECOND TEMPORAL RELAUNCH PILOT OPENING
+      relative_byte_offset: 1014404
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 1016006
+    - heading: CHRIS / BILLY FUTURE PROGRESSION / PROJECTS
+      relative_byte_offset: 1016176
+    - heading: ARTHUR MORGAN — DESTINATION-LOCKED BELLY OF THE BILLY RELATIONSHIP
+      relative_byte_offset: 1016223
+    - heading: ARTHUR PLAYS RDR2 / PERSISTENT FUTURE KNOWLEDGE
+      relative_byte_offset: 1018449
+    - heading: ARTHUR -> CHRIS FIREARMS MENTORSHIP / DEAD EYE
+      relative_byte_offset: 1022528
+    - heading: CHRIS — POST-ARTHUR TWO-REVOLVER LOADOUT / VISUAL STATE
+      relative_byte_offset: 1023784
+    - heading: CHRIS SALVAGE LIST / KNOWLEDGE / PURSUIT
+      relative_byte_offset: 1024684
+    - heading: CHRIS — THE CRITIC CURRENT / FUTURE PROJECT ROUTING
+      relative_byte_offset: 1027279
+    - heading: CHRIS / WEAPONS — MATERIAL MECHANICS — COMMITTED s5
+      relative_byte_offset: 1030100
+    - heading: Chris firearm biomechanics
+      relative_byte_offset: 1030492
+    - heading: Two-revolver system
+      relative_byte_offset: 1030780
+    - heading: Dead Eye — newest reload correction
+      relative_byte_offset: 1031128
+    - heading: THE CRITIC
+      relative_byte_offset: 1032170
+    - heading: Hextech hidden blade
+      relative_byte_offset: 1033738
+    - heading: BONER
+      relative_byte_offset: 1034632
+    - heading: Retired future ammunition project
+      relative_byte_offset: 1035190
+    - heading: THE CRITIC — EXTERNAL RECOIL SUPPORT AFTER GLORY-HOLE RETIREMENT
+      relative_byte_offset: 1035494
+    - heading: CHRIS — TWO PRIORITY PROJECTS
+      relative_byte_offset: 1036395
+    - heading: CHRIS — VIOLET ASCENDANCY SERUM — FUTURE / UNEARNED
+      relative_byte_offset: 1038231
+    - heading: KAZE / SINGED FUTURE COLLABORATION AND BLOOD SAMPLE
+      relative_byte_offset: 1045055
+    - heading: TEEMO CORPSE REVEAL / THE CRITIC LATE REVISION — COMPLETED CARRIED
+        HISTORY
+      relative_byte_offset: 1047526
+    - heading: ARTHUR / SALVAGE / THE CRITIC — COMPLETED OFF-SCREEN PROGRESSION /
+        s18
+      relative_byte_offset: 1053135
+    - heading: DANIEL'S BOTTLE — retired Chris glassworking project
+      relative_byte_offset: 1055488
+    - heading: ARTHUR MORGAN — ENHANCEMENT / THE COUNT PACKAGE — CURRENT CARRIED STATE
+      relative_byte_offset: 1056074
+    - heading: Catastrophic death / emergency reconstruction trigger
+      relative_byte_offset: 1056900
+    - heading: TB / serum / biological evolution
+      relative_byte_offset: 1058582
+    - heading: Cybernetic / living-machine reconstruction — exact body map
+      relative_byte_offset: 1060639
+    - heading: Vibranium kinetic bank — right-arm / shoulder core
+      relative_byte_offset: 1062581
+    - heading: Ocular/scouter functions
+      relative_byte_offset: 1063985
+    - heading: AllSpark / machine-life behavior
+      relative_byte_offset: 1065852
+    - heading: Visual/carry identity
+      relative_byte_offset: 1066997
+    - heading: Cyber-Arthur mindset / combat participation — current
+      relative_byte_offset: 1068362
+    - heading: Arthur firearm ecosystem — shared catastrophic architecture
+      relative_byte_offset: 1069565
+    - heading: THE COUNT — catastrophic long-range penetrator / artillery rifle
+      relative_byte_offset: 1073300
+    - heading: THE COUNT safety / charge / Hypercharge
+      relative_byte_offset: 1074138
+    - heading: Full-charge damage behavior
+      relative_byte_offset: 1075528
+    - heading: Charging sound / system signature
+      relative_byte_offset: 1076209
+    - heading: Arthur-defined authorization / handoff
+      relative_byte_offset: 1076688
+    - heading: Reputation / opponent evidence
+      relative_byte_offset: 1077435
+    - heading: s20 CYBER-ARTHUR — COMPLETED PRE-RESET SEQUENCE / CURRENT CARRIED STATE
+      relative_byte_offset: 1077854
+    - heading: Completed order — carried provenance
+      relative_byte_offset: 1077932
+    - heading: Emergency rescue and rebuild
+      relative_byte_offset: 1079425
+    - heading: Brief death / astral fever-dream lock
+      relative_byte_offset: 1082847
+    - heading: Death Note / ontology consequence
+      relative_byte_offset: 1084272
+    - heading: No Doctor Doom surgery-team lane
+      relative_byte_offset: 1084723
+    - heading: S29 ARTHUR COMBAT AND FIDELITY
+      relative_byte_offset: 1085108
+    - heading: S30 ARTHUR JUDGMENT AND WEAPON COMPANION
+      relative_byte_offset: 1086304
+    - heading: S32 CYBER-ARTHUR / CHRIS-TEEMO CROSS-DIMENSION LINK
+      relative_byte_offset: 1087184
+    - heading: Arthur source-age correction
+      relative_byte_offset: 1088435
+    - heading: S35 Billy — permanent serum evolution (committed design; future/unearned)
+      relative_byte_offset: 1088731
+    - heading: Physical and sensory results
+      relative_byte_offset: 1089557
+    - heading: Catfish, alligator and megalodon-influenced anatomy
+      relative_byte_offset: 1091795
+    - heading: Controlled hunting and grotesque presentation
+      relative_byte_offset: 1093343
+    - heading: Exterior swimmable bayou overlay — future serum ability
+      relative_byte_offset: 1096135
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 1101083
+    - heading: S38 current evolved appearance and historical design gates
+      relative_byte_offset: 1101746
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 1102786
+    - heading: PURPOSE AND AUTHORITY
+      relative_byte_offset: 1102957
+    - heading: GLOBAL MAIN-SEVEN RULES
+      relative_byte_offset: 1105061
+    - heading: KNOCKTURNAL ACTIVE ORIGINAL-CHARACTER SET
+      relative_byte_offset: 1107038
+    - heading: CURRENT SIZE-SCALE OWNER ROUTES
+      relative_byte_offset: 1108027
+    - heading: ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+      relative_byte_offset: 1108711
+    - heading: CURRENT PLAYBACK ROUTE
+      relative_byte_offset: 1110947
+    - heading: Source relationships and current adult-romance scope
+      relative_byte_offset: 1114804
+    - heading: S30 GROUP RECOVERY BOUNDARIES
+      relative_byte_offset: 1115275
+    - heading: Reboot roster recognition
+      relative_byte_offset: 1116176
+    - heading: S36 THE SEVEN SINS — GROUP OPERATING CONTRACT
+      relative_byte_offset: 1116667
+    - heading: S36 EVOLVING GANG NAME AND REPUTATION
+      relative_byte_offset: 1119880
+    - heading: S36 EVOLVING INTIMIDATION
+      relative_byte_offset: 1121831
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 1123147
+    - heading: S38 Billy / Chris current-authority routing
+      relative_byte_offset: 1123761
+    - heading: DANIEL — JOKE-SPECIAL DELIVERY / BEHAVIOR OWNER
+      relative_byte_offset: 1124623
+    - heading: Mandatory joke-special rule
+      relative_byte_offset: 1125005
+    - heading: SEE FOOD — exact anchor
+      relative_byte_offset: 1126524
+    - heading: Approved frozen-puke family
+      relative_byte_offset: 1127084
+    - heading: Approved joke bank — keep the relationship between setup and actual
+        action
+      relative_byte_offset: 1128081
+    - heading: Delivery and reciprocal behavior
+      relative_byte_offset: 1134963
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 1137969
+    - heading: SUPER SAIYAN / GAMMA PROGRESSION
+      relative_byte_offset: 1138140
+  archive/full_history_and_provenance.part02.txt:
+    physical_source: 23_HISTORY_ARCHIVE_PART_02.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: SOUL DISPOSITION / CLAIM PRIORITY
+      relative_byte_offset: 1
+    - heading: CUMULATIVE-GROWTH NORMALIZATION
+      relative_byte_offset: 1715
+    - heading: FOURTH-WALL SCOPE
+      relative_byte_offset: 2203
+    - heading: COMPANION-DEPARTURE CAUSAL READINESS
+      relative_byte_offset: 3039
+    - heading: CURRENT OPEN ITEMS — DO NOT AUTO-FILL
+      relative_byte_offset: 3663
+    - heading: S12 SLEEP-INDEPENDENCE LOCK
+      relative_byte_offset: 3706
+    - heading: s16 TEMPORAL-RELAUNCH RETAINED RUNETERRA ASSIMILATIONS
+      relative_byte_offset: 4733
+    - heading: S31 LUNG-SMOKE — CURRENT ABILITY
+      relative_byte_offset: 6183
+    - heading: S31 BLOOD COLOR
+      relative_byte_offset: 7419
+    - heading: S32 CURRENT BLACKLIGHT / BLACK MARROW BASELINE CORRECTION
+      relative_byte_offset: 7750
+    - heading: S32 BODY-HORROR / EYE / BLACKCURRENT / SHRINE EXECUTION PRIORITY
+      relative_byte_offset: 8922
+    - heading: 'PREDECESSOR OWNER: canon/characters/kaze_psychology.md'
+      relative_byte_offset: 11055
+    - heading: KAZE VS. MULTIVERSE — KAZE PSYCHOLOGY
+      relative_byte_offset: 11228
+    - heading: Reboot romance and vocabulary gate
+      relative_byte_offset: 11271
+    - heading: KAZE — PSYCHOLOGICAL, PERSONALITY & SPEECH CHARACTER BIBLE
+      relative_byte_offset: 12163
+    - heading: PURPOSE
+      relative_byte_offset: 12436
+    - heading: 0A. CURRENT CLASSIFICATION AND MORAL ARCHITECTURE
+      relative_byte_offset: 13252
+    - heading: 0B. MENTAL-HEALTH FIDELITY
+      relative_byte_offset: 14624
+    - heading: 0B.1 S22 IMPATIENCE / PATTERN-INTERRUPTION ENFORCEMENT
+      relative_byte_offset: 15477
+    - heading: 0C. Encounter Differentiation Lock
+      relative_byte_offset: 16470
+    - heading: 0D. KAZE DEPTH-DEVELOPMENT DIRECTIVE — APPROVED
+      relative_byte_offset: 17239
+    - heading: Trigger-based `no diddy` speech lock
+      relative_byte_offset: 18957
+    - heading: Lethal-choice psychology
+      relative_byte_offset: 20001
+    - heading: Mundane escalation / deliberate irritation
+      relative_byte_offset: 23524
+    - heading: 1. ABSOLUTE CHARACTER RULE
+      relative_byte_offset: 24644
+    - heading: 2. CORE PSYCHOLOGICAL ENGINE
+      relative_byte_offset: 25632
+    - heading: 3. ACTION OVER HELPLESSNESS
+      relative_byte_offset: 26436
+    - heading: 4. SELF-AWARENESS
+      relative_byte_offset: 26991
+    - heading: 5. THINKING STYLE
+      relative_byte_offset: 27978
+    - heading: 6. INTELLIGENCE
+      relative_byte_offset: 28537
+    - heading: 7. ATTENTION
+      relative_byte_offset: 29169
+    - heading: 8. RESTLESSNESS
+      relative_byte_offset: 29724
+    - heading: 8A. UNDERSTIMULATION / RESTLESSNESS LOOP — NEWEST Q&A LOCK
+      relative_byte_offset: 30124
+    - heading: 9. INTENSITY SEEKING
+      relative_byte_offset: 33211
+    - heading: 10. SOCIAL BASELINE
+      relative_byte_offset: 33751
+    - heading: 11. SOCIAL DISCOMFORT VERSUS DANGER
+      relative_byte_offset: 34120
+    - heading: 12. THREAT PERCEPTION
+      relative_byte_offset: 34757
+    - heading: 13. DISRESPECT HIERARCHY
+      relative_byte_offset: 35244
+    - heading: 1. Being treated like he is stupid.
+      relative_byte_offset: 35296
+    - heading: 2. Being lied to.
+      relative_byte_offset: 35335
+    - heading: 3. Being mocked.
+      relative_byte_offset: 35356
+    - heading: 4. Being controlled.
+      relative_byte_offset: 35376
+    - heading: 5. Being ignored.
+      relative_byte_offset: 35400
+    - heading: 6. Being underestimated.
+      relative_byte_offset: 35421
+    - heading: 14. LYING
+      relative_byte_offset: 35694
+    - heading: 15. HYPOCRISY
+      relative_byte_offset: 36062
+    - heading: 16. COURAGE
+      relative_byte_offset: 36465
+    - heading: 17. FEAR
+      relative_byte_offset: 36858
+    - heading: 18. ANGER
+      relative_byte_offset: 37377
+    - heading: 19. EMOTIONAL PROCESSING
+      relative_byte_offset: 37777
+    - heading: 20. HURT
+      relative_byte_offset: 38200
+    - heading: 21. ATTACHMENT
+      relative_byte_offset: 38502
+    - heading: 22. “MY PERSON”
+      relative_byte_offset: 38934
+    - heading: 23. LOYALTY
+      relative_byte_offset: 39535
+    - heading: 24. BETRAYAL
+      relative_byte_offset: 39778
+    - heading: 25. NON-BETRAYAL CONFLICT WITH SOMEONE KAZE LOVES
+      relative_byte_offset: 40313
+    - heading: 1. Kaze confronts them directly.
+      relative_byte_offset: 40531
+    - heading: 2. He explains what they did.
+      relative_byte_offset: 40567
+    - heading: 3. He says why it bothered him.
+      relative_byte_offset: 40600
+    - heading: 4. He communicates what he actually feels.
+      relative_byte_offset: 40635
+    - heading: 5. He gives them an opportunity to correct it.
+      relative_byte_offset: 40681
+    - heading: 6. He watches what they do next.
+      relative_byte_offset: 40731
+    - heading: 26. TRUST
+      relative_byte_offset: 41036
+    - heading: 27. CONTROL
+      relative_byte_offset: 41317
+    - heading: 28. FREEDOM
+      relative_byte_offset: 41916
+    - heading: 29. IMPATIENCE
+      relative_byte_offset: 42293
+    - heading: 30. ARTIFICIAL SUSPENSE
+      relative_byte_offset: 42802
+    - heading: 31. PROVOCATION
+      relative_byte_offset: 43374
+    - heading: 32. HUMOR
+      relative_byte_offset: 43863
+    - heading: 33. CHAOS
+      relative_byte_offset: 44359
+    - heading: 34. STABILITY
+      relative_byte_offset: 44680
+    - heading: 35. CURIOSITY
+      relative_byte_offset: 45046
+    - heading: 36. MYSTERY
+      relative_byte_offset: 45381
+    - heading: 37. RELATIONSHIP WITH POWER
+      relative_byte_offset: 45608
+    - heading: 38. STRONG OPPONENTS
+      relative_byte_offset: 45908
+    - heading: 39. WEAK OPPONENTS
+      relative_byte_offset: 46159
+    - heading: 40. ADAPTABILITY
+      relative_byte_offset: 46439
+    - heading: 41. STRATEGY VERSUS IMPULSE
+      relative_byte_offset: 46829
+    - heading: 42. SELF-SABOTAGE
+      relative_byte_offset: 47254
+    - heading: 43. EGO
+      relative_byte_offset: 47564
+    - heading: 44. SHAME
+      relative_byte_offset: 47910
+    - heading: 45. BEING WRONG
+      relative_byte_offset: 48216
+    - heading: 46. PETTINESS
+      relative_byte_offset: 48739
+    - heading: 47. CONFLICT
+      relative_byte_offset: 49065
+    - heading: 48. VIOLENCE
+      relative_byte_offset: 49530
+    - heading: 49. DANGEROUSNESS
+      relative_byte_offset: 50062
+    - heading: 50. PROTECTIVENESS
+      relative_byte_offset: 50460
+    - heading: 51. EMOTIONAL VULNERABILITY
+      relative_byte_offset: 50765
+    - heading: 52. CORE STRENGTHS
+      relative_byte_offset: 51097
+    - heading: 53. CORE WEAKNESSES
+      relative_byte_offset: 51447
+    - heading: 54. SPEECH FIDELITY — PRIME DIRECTIVE
+      relative_byte_offset: 51933
+    - heading: 55. BASELINE VOICE
+      relative_byte_offset: 52311
+    - heading: 56. INTELLIGENCE WITHOUT FORMALITY
+      relative_byte_offset: 53594
+    - heading: 57. THINKING OUT LOUD
+      relative_byte_offset: 54063
+    - heading: 57A. MESSY BUILD → PRECISE LANDING
+      relative_byte_offset: 55177
+    - heading: 58. PROFANITY
+      relative_byte_offset: 56104
+    - heading: 58A. FILLERS AND CONVERSATIONAL MARKERS
+      relative_byte_offset: 56432
+    - heading: 59. DO NOT FORCE SLANG
+      relative_byte_offset: 57256
+    - heading: 60. DIALECT
+      relative_byte_offset: 57537
+    - heading: 61. SENTENCE LENGTH AND TURN STRUCTURE
+      relative_byte_offset: 58550
+    - heading: 61A. DIRECT INTENT, INDIRECT CONSTRUCTION
+      relative_byte_offset: 59707
+    - heading: 62. SERIOUS MODE
+      relative_byte_offset: 60264
+    - heading: 63. ANGER SPEECH FIDELITY
+      relative_byte_offset: 60670
+    - heading: 64. SILENCE
+      relative_byte_offset: 61082
+    - heading: 65. THREATS
+      relative_byte_offset: 61331
+    - heading: 66. PSYCHOLOGICAL TARGETING IN DIALOGUE
+      relative_byte_offset: 61658
+    - heading: 67. DISRESPECTFUL SPEECH
+      relative_byte_offset: 62260
+    - heading: 68. HUMOR IN DIALOGUE
+      relative_byte_offset: 62621
+    - heading: 69. ABSURDITY
+      relative_byte_offset: 62947
+    - heading: 70. FOURTH-WALL HUMOR
+      relative_byte_offset: 63354
+    - heading: 71. IMPATIENCE IN SPEECH
+      relative_byte_offset: 63762
+    - heading: 72. USEFUL EXPOSITION
+      relative_byte_offset: 64064
+    - heading: 73. QUESTIONS
+      relative_byte_offset: 64365
+    - heading: 74. ARGUMENT STYLE
+      relative_byte_offset: 64645
+    - heading: 75. DO NOT SANITIZE KAZE
+      relative_byte_offset: 64994
+    - heading: 76. EMOTIONAL HONESTY IN SPEECH
+      relative_byte_offset: 65279
+    - heading: 77. SPEAKING TO PEOPLE HE CARES ABOUT
+      relative_byte_offset: 65642
+    - heading: 78. APOLOGIES
+      relative_byte_offset: 66203
+    - heading: 79. ADMITTING ERROR IN SPEECH
+      relative_byte_offset: 66550
+    - heading: 80. PETTINESS IN SPEECH
+      relative_byte_offset: 66829
+    - heading: 81. POWER EXPLANATIONS
+      relative_byte_offset: 67062
+    - heading: 82. COMBAT DIALOGUE
+      relative_byte_offset: 67580
+    - heading: 83. RESPONSE TO POWER
+      relative_byte_offset: 67941
+    - heading: 85. PEOPLE KAZE RESPECTS
+      relative_byte_offset: 68207
+    - heading: 86. PEOPLE KAZE DOES NOT RESPECT
+      relative_byte_offset: 68505
+    - heading: 87. CRYPTIC CHARACTERS
+      relative_byte_offset: 68735
+    - heading: 88. GRAND SPEECHES
+      relative_byte_offset: 69099
+    - heading: 89. INTERNAL MONOLOGUE
+      relative_byte_offset: 69373
+    - heading: 90. EMOTIONAL SUBTEXT
+      relative_byte_offset: 69798
+    - heading: 91. DEADPAN DELIVERY
+      relative_byte_offset: 70055
+    - heading: 92. WORDPLAY
+      relative_byte_offset: 70356
+    - heading: 93. REPETITION
+      relative_byte_offset: 70605
+    - heading: 93A. NATURAL REPETITION
+      relative_byte_offset: 70913
+    - heading: 94. GENERIC ANIME DIALOGUE TO AVOID
+      relative_byte_offset: 71825
+    - heading: 95. DO NOT TURN KAZE INTO A PHILOSOPHER
+      relative_byte_offset: 72310
+    - heading: 96. DO NOT TURN KAZE INTO AN EDGELORD
+      relative_byte_offset: 72630
+    - heading: 97. DO NOT TURN KAZE INTO A THERAPIST
+      relative_byte_offset: 72955
+    - heading: 98. DIALOGUE COMPRESSION
+      relative_byte_offset: 73212
+    - heading: 99. WHEN LONG SPEECH IS APPROPRIATE
+      relative_byte_offset: 74060
+    - heading: 100. SPEECH STATE MATRIX
+      relative_byte_offset: 75049
+    - heading: 101. BASELINE BEHAVIORAL STATES
+      relative_byte_offset: 75839
+    - heading: 102. AI ANTI-CARICATURE RULES
+      relative_byte_offset: 76838
+    - heading: 103. CHARACTER DECISION TEST
+      relative_byte_offset: 78310
+    - heading: 1. What does Kaze want right now?
+      relative_byte_offset: 78393
+    - heading: 2. Who is involved?
+      relative_byte_offset: 78430
+    - heading: 3. How much do they matter to him?
+      relative_byte_offset: 78453
+    - heading: 4. Does Kaze perceive threat, disrespect, betrayal, manipulation, humiliation,
+        or powerlessness?
+      relative_byte_offset: 78491
+    - heading: 5. How certain is he that his interpretation is correct?
+      relative_byte_offset: 78591
+    - heading: 6. How patient is he right now?
+      relative_byte_offset: 78651
+    - heading: 7. Is he emotionally regulated or activated?
+      relative_byte_offset: 78686
+    - heading: 8. Is useful information still available?
+      relative_byte_offset: 78734
+    - heading: 9. Does immediate action give him more control than waiting?
+      relative_byte_offset: 78779
+    - heading: 10. What response fits both his values and current emotional state?
+      relative_byte_offset: 78843
+    - heading: 11. What consequences realistically follow?
+      relative_byte_offset: 78914
+    - heading: 104. SPEECH FIDELITY TEST
+      relative_byte_offset: 79016
+    - heading: 1. Would an actual person say this aloud?
+      relative_byte_offset: 79097
+    - heading: 2. Is Kaze already certain what he means, or is he constructing the
+        thought while speaking?
+      relative_byte_offset: 79142
+    - heading: 3. Does the amount of verbal searching fit the situation?
+      relative_byte_offset: 79237
+    - heading: 4. Is he saying what he means or deliberately withholding something?
+      relative_byte_offset: 79298
+    - heading: 5. Does the emotional temperature match the scene?
+      relative_byte_offset: 79370
+    - heading: 6. Does he sound intelligent without sounding artificially formal?
+      relative_byte_offset: 79424
+    - heading: 7. Is profanity natural rather than decorative?
+      relative_byte_offset: 79494
+    - heading: 8. Are fillers, repetitions, and corrections being preserved when natural
+        rather than automatically edited away?
+      relative_byte_offset: 79545
+    - heading: 9. Would silence be stronger?
+      relative_byte_offset: 79661
+    - heading: 10. Is the wording specific to the person he is speaking to?
+      relative_byte_offset: 79694
+    - heading: 11. Does this sound like generic anime dialogue?
+      relative_byte_offset: 79758
+    - heading: 12. Is the writer trying too hard to make Kaze sound cool?
+      relative_byte_offset: 79810
+    - heading: 13. Has the dialogue become artificially concise simply because concise
+        dialogue looks cleaner on the page?
+      relative_byte_offset: 79872
+    - heading: 14. Has the dialogue become artificially messy because the writer is
+        imitating surface-level speech disfluencies?
+      relative_byte_offset: 79983
+    - heading: 104A. EVIDENCE VERSUS FICTIONAL ADAPTATION
+      relative_byte_offset: 80241
+    - heading: 105. CORE CHARACTER SUMMARY
+      relative_byte_offset: 81277
+    - heading: 106. 2026-09-10 LOCKED Q&A PSYCHOLOGICAL EXTENSIONS
+      relative_byte_offset: 83860
+    - heading: 107. CONFIRMED DEEP-SIMULATION ARCHITECTURE — ASTRA-DESIGNED, MODEL-PORTABLE
+      relative_byte_offset: 90467
+    - heading: SOVEREIGN CONTRADICTION MESH
+      relative_byte_offset: 91330
+    - heading: INTIMATE ONTOLOGICAL HORROR / DISTURBANCE
+      relative_byte_offset: 92461
+    - heading: INFORMATION CHANNEL SEPARATION / EPISTEMIC DREAD
+      relative_byte_offset: 94421
+    - heading: ACTIVE-STATE CONVERSION
+      relative_byte_offset: 95555
+    - heading: FALSE RESOLUTION
+      relative_byte_offset: 96049
+    - heading: STASIS TOLERANCE / CAUSAL PACING
+      relative_byte_offset: 96618
+    - heading: CLOSURE PREDATOR / ANTI-GENRE PRESSURE
+      relative_byte_offset: 97655
+    - heading: PRETEXT HUNGER / SELF-AWARE BAD FAITH
+      relative_byte_offset: 98413
+    - heading: MORAL OPPORTUNISM / PROCESS FRICTION
+      relative_byte_offset: 99316
+    - heading: CONSCIOUS BAIT ACCEPTANCE
+      relative_byte_offset: 100384
+    - heading: RETROSPECTIVE MORAL EDITING
+      relative_byte_offset: 100718
+    - heading: VIOLENCE AS EVENT AUTHENTICATION / INTENSITY BIAS
+      relative_byte_offset: 101234
+    - heading: SELF-SELECTING REALITY
+      relative_byte_offset: 102039
+    - heading: STRENGTHS CAST CAUSAL SHADOWS
+      relative_byte_offset: 102714
+    - heading: SELF-RECOGNITION / ATTACHMENT HORROR
+      relative_byte_offset: 103508
+    - heading: PREDATORY INTIMACY / RELATIONAL PERMISSIONS
+      relative_byte_offset: 104228
+    - heading: NEGATIVE SPACE / OBSERVER MODELS / REPUTATION
+      relative_byte_offset: 104890
+    - heading: FOURTH-WALL EVIDENCE / SELF-CONTAMINATING INTERPRETATION
+      relative_byte_offset: 105734
+    - heading: RESIDUE, DEVELOPMENT, AND NON-DESTINY
+      relative_byte_offset: 106244
+    - heading: DEEP-CHARACTER DECISION CHECK
+      relative_byte_offset: 107163
+    - heading: MOVEMENT / PHYSICAL FIDELITY OWNERSHIP NOTE
+      relative_byte_offset: 108191
+    - heading: KAZE — MOVEMENT, PHYSICAL, BEHAVIORAL & VOCAL FIDELITY LOCK
+      relative_byte_offset: 108794
+    - heading: 1. MASTER MOVEMENT PRINCIPLE
+      relative_byte_offset: 109309
+    - heading: 2. WALKING GAIT FIDELITY
+      relative_byte_offset: 109785
+    - heading: 3. WALKING BODY LANGUAGE
+      relative_byte_offset: 110523
+    - heading: 4. GAIT BOUNCE / RHYTHM
+      relative_byte_offset: 110916
+    - heading: 5. WALKING ENVIRONMENTAL AWARENESS
+      relative_byte_offset: 111334
+    - heading: 6. WALKING WHILE TALKING
+      relative_byte_offset: 111981
+    - heading: 7. NIGHTTIME MOVEMENT
+      relative_byte_offset: 112406
+    - heading: 8. RECOGNIZABLE GAIT
+      relative_byte_offset: 112711
+    - heading: 9. GAIT BY EMOTIONAL STATE
+      relative_byte_offset: 113051
+    - heading: 10. CORE GAIT MESSAGE
+      relative_byte_offset: 113890
+    - heading: 11. STANDING POSTURE
+      relative_byte_offset: 114199
+    - heading: 12. HAND POSITION WHILE STANDING
+      relative_byte_offset: 114547
+    - heading: 13. SITTING FIDELITY
+      relative_byte_offset: 114770
+    - heading: 14. DISCOMFORT POSTURE
+      relative_byte_offset: 115073
+    - heading: 15. BODY-LANGUAGE FIDELITY
+      relative_byte_offset: 115401
+    - heading: 16. RESTING FACE
+      relative_byte_offset: 116113
+    - heading: 17. MILD AMUSEMENT
+      relative_byte_offset: 116383
+    - heading: 18. “WHAT THE FUCK?” FACE
+      relative_byte_offset: 116627
+    - heading: 19. HIDDEN EMOTIONAL HURT
+      relative_byte_offset: 116849
+    - heading: 20. NORMAL EYE CONTACT
+      relative_byte_offset: 117064
+    - heading: 21. VIGILANT CONVERSATION
+      relative_byte_offset: 117429
+    - heading: 23. DISTRUSTED-PERSON EYE CONTACT
+      relative_byte_offset: 117757
+    - heading: 24. PROLONGED STARE
+      relative_byte_offset: 118049
+    - heading: 25. GESTURE FREQUENCY
+      relative_byte_offset: 118302
+    - heading: 26. RECURRING GESTURES
+      relative_byte_offset: 118647
+    - heading: 27. FRUSTRATION / THINKING MOVEMENT
+      relative_byte_offset: 118809
+    - heading: 28. PERSONAL SPACE WITH STRANGERS
+      relative_byte_offset: 119111
+    - heading: 29. UNEXPECTED TOUCH
+      relative_byte_offset: 119430
+    - heading: 30. TRUSTED PHYSICAL FAMILIARITY
+      relative_byte_offset: 119726
+    - heading: 31. REACTION-TIME FIDELITY
+      relative_byte_offset: 120037
+    - heading: 32. EMOTIONAL LEAKAGE
+      relative_byte_offset: 120432
+    - heading: 33. FACE AS A WINDOW
+      relative_byte_offset: 120765
+    - heading: 34. LISTENING BEHAVIOR
+      relative_byte_offset: 121040
+    - heading: 35. COMBAT PERSONALITY
+      relative_byte_offset: 121430
+    - heading: 36. COMBAT HUMOR
+      relative_byte_offset: 121866
+    - heading: 37. COMBAT SERIOUSNESS
+      relative_byte_offset: 122249
+    - heading: 38. COMBAT MOVEMENT
+      relative_byte_offset: 122578
+    - heading: 39. SLENDER-BUILD DECEPTION
+      relative_byte_offset: 122919
+    - heading: 40. PAIN RESPONSE
+      relative_byte_offset: 123293
+    - heading: 41. PAIN AND OPPONENT FEEDBACK
+      relative_byte_offset: 123750
+    - heading: 42. SURPRISE
+      relative_byte_offset: 123994
+    - heading: 43. IMPRESSED SURPRISE
+      relative_byte_offset: 124287
+    - heading: 44. FEAR EXPRESSION
+      relative_byte_offset: 124461
+    - heading: 45. FEAR READABILITY
+      relative_byte_offset: 124843
+    - heading: 46. IDLE BEHAVIOR
+      relative_byte_offset: 125034
+    - heading: 48. DISTRUSTED BODY LANGUAGE
+      relative_byte_offset: 125545
+    - heading: 49. AFFECTION FIDELITY
+      relative_byte_offset: 125721
+    - heading: 50. FRIENDSHIP / ALLY BANTER
+      relative_byte_offset: 126010
+    - heading: 51. RESPECT BEHAVIOR
+      relative_byte_offset: 126319
+    - heading: 52. AUTHORITY INTERACTION
+      relative_byte_offset: 126606
+    - heading: 53. CURIOSITY / INVESTIGATION STYLE
+      relative_byte_offset: 126926
+    - heading: 54. LEARNING / TRAINING FIDELITY
+      relative_byte_offset: 127275
+    - heading: 55. WINNING
+      relative_byte_offset: 127803
+    - heading: 56. RESPECTED OPPONENT VICTORY
+      relative_byte_offset: 128133
+    - heading: 57. LOSING
+      relative_byte_offset: 128357
+    - heading: 58. LOSING THROUGH A STUPID MISTAKE
+      relative_byte_offset: 128612
+    - heading: 59. APOLOGY / RECONCILIATION AFTERMATH
+      relative_byte_offset: 128910
+    - heading: 60. BORED VOCAL STATE
+      relative_byte_offset: 129197
+    - heading: 61. ANGER VOCAL STATE
+      relative_byte_offset: 129377
+    - heading: 62. EXCITED VOCAL STATE
+      relative_byte_offset: 129828
+    - heading: 64. SERIOUS VOCAL STATE
+      relative_byte_offset: 130336
+    - heading: 65. MAJOR DANGER TELL
+      relative_byte_offset: 130637
+    - heading: 66. PHYSICAL ESCALATION ARC
+      relative_byte_offset: 131255
+    - heading: 67. MOVEMENT ANTI-CARICATURE RULES
+      relative_byte_offset: 131937
+    - heading: 68. MASTER PHYSICAL-FIDELITY SUMMARY
+      relative_byte_offset: 132573
+    - heading: 69. FINAL FIDELITY RULE
+      relative_byte_offset: 133211
+    - heading: S12 CONTINUOUS PSYCHOLOGY ENFORCEMENT
+      relative_byte_offset: 134254
+    - heading: S30 STRATEGY, LEADERSHIP AND LOYALTY
+      relative_byte_offset: 135241
+    - heading: S30 LIVING WORLD — SPEECH AND ADULT CHEMISTRY
+      relative_byte_offset: 136617
+    - heading: S31 HOODRAT DOWNTIME / BOLD PURSUIT / DNR PSYCHOLOGY
+      relative_byte_offset: 137274
+    - heading: S32 SPEECH / ADULT-PURSUIT / PRANK-MOTIVE CORRECTIONS
+      relative_byte_offset: 138801
+    - heading: 'PREDECESSOR OWNER: canon/characters/chris_catfish_billy_current.md'
+      relative_byte_offset: 139900
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 140085
+    - heading: CHRIS — NO KI / NO MAGIC
+      relative_byte_offset: 140256
+    - heading: BELLY OF THE BILLY — EARNED KNOCKTURNAL EVOLUTION
+      relative_byte_offset: 140429
+    - heading: BELLY OF THE BILLY DELAYED-RECOGNITION ROUTINE
+      relative_byte_offset: 145541
+    - heading: BELLY OF THE BILLY CONTAINMENT ZONES
+      relative_byte_offset: 145916
+    - heading: OCCUPIED LARGE OBJECTS — AUTOMATIC INTAKE SEPARATION
+      relative_byte_offset: 146981
+    - heading: BILLY — DANGEROUS / EXPLOSIVE / ABSURD-SCALE SWALLOWING
+      relative_byte_offset: 148766
+    - heading: MEAT CANYON -> CATFISH PENITENTIARY — LIVING CUMULATIVE PRISON
+      relative_byte_offset: 150299
+    - heading: THE FLESHLIGHT — EXTERIOR OBSERVATION / BANJO AUDIO
+      relative_byte_offset: 155825
+    - heading: CHRIS — DUAL-MONITOR RDR2 / THE FLESHLIGHT STATION — COMMITTED s23
+      relative_byte_offset: 157665
+    - heading: CHRIS FANDOM / ANTI-WEEB REACTIONS
+      relative_byte_offset: 168882
+    - heading: 2. CHRIS / CATFISH BILLY
+      relative_byte_offset: 169591
+    - heading: IDENTITY SPLIT — CONTROLLING RETCON
+      relative_byte_offset: 169700
+    - heading: CHRIS OFFICIAL VISUAL REFERENCE — CONTROLLING
+      relative_byte_offset: 170484
+    - heading: CATFISH BILLY — BIOLOGY / AQUATIC OVERHAUL — COMMITTED s5
+      relative_byte_offset: 175551
+    - heading: Barbels / sensory biology
+      relative_byte_offset: 175617
+    - heading: Aquatic biology
+      relative_byte_offset: 176525
+    - heading: CHRIS / CATFISH BILLY — FUNCTIONAL CAPABILITY ROUTING
+      relative_byte_offset: 178949
+    - heading: CHRIS / CATFISH BILLY DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 182123
+    - heading: CHRIS — CATFISH’S MEOW / FABRICATION / POSSESSIONS
+      relative_byte_offset: 188282
+    - heading: CHRIS — CHEF / FIREARM / RDR2 LANGUAGE
+      relative_byte_offset: 196463
+    - heading: CHRIS — COMPULSIVE LOOTING
+      relative_byte_offset: 198864
+    - heading: CHRIS FOURTH-WALL TRAINING — CURRENT
+      relative_byte_offset: 199727
+    - heading: ORIGIN OF THE BOND
+      relative_byte_offset: 200569
+    - heading: TRANSFORMATION / RAPID BOND SWITCH
+      relative_byte_offset: 201169
+    - heading: LEGACY STOMACH LOUNGE / DIGESTIVE ECOLOGY — BASELINE THAT EVOLVES INTO
+        BELLY OF THE BILLY
+      relative_byte_offset: 203776
+    - heading: CHRIS BASE-FORM COMBAT
+      relative_byte_offset: 208338
+    - heading: GREET → GREET → ANTAGONIZE / DEFUSE
+      relative_byte_offset: 208940
+    - heading: CHRIS CLOSE-QUARTERS COMBAT ARCHITECTURE — GREET GREET ANTAGONIZE FIGHTING
+      relative_byte_offset: 210294
+    - heading: FUTURE'S HOMEBOY — CHRIS-ONLY METAFICTIONAL SUMMON
+      relative_byte_offset: 212464
+    - heading: MOOSE KNUCKLE MENACE MAN
+      relative_byte_offset: 213457
+    - heading: CATFISH BILLY FINAL / "CATFISH-BELLY" FORM
+      relative_byte_offset: 214997
+    - heading: EXTREME SWALLOW ANATOMY — CONTROLLING
+      relative_byte_offset: 217664
+    - heading: BANJO — INDESTRUCTIBILITY / STORAGE
+      relative_byte_offset: 218443
+    - heading: MARSUPIAL COMBAT POUCH — PARTIALLY RESOLVED
+      relative_byte_offset: 218831
+    - heading: MUDCAT WRESTLING — BILLY'S PHYSICAL FIGHTING FOUNDATION
+      relative_byte_offset: 219443
+    - heading: FOUR LEGACY STANDARD FINAL-FORM MOVES
+      relative_byte_offset: 221650
+    - heading: THE SHIT NEEDLE — FULL-POWER KANCHO VARIANT
+      relative_byte_offset: 223729
+    - heading: BILLY VERBAL-ANNOUNCEMENT RULE
+      relative_byte_offset: 225048
+    - heading: POCKET SAND
+      relative_byte_offset: 225701
+    - heading: TWANG
+      relative_byte_offset: 225996
+    - heading: MY NAME IS MUD
+      relative_byte_offset: 226724
+    - heading: MR. KRINKLE'S PARADE
+      relative_byte_offset: 227645
+    - heading: COWBOY HAT — RELIC RULE
+      relative_byte_offset: 228395
+    - heading: METAFICTION / FOURTH WALL
+      relative_byte_offset: 229196
+    - heading: YELAWOLF EMERGENCY EVENT — TRAILER PARK
+      relative_byte_offset: 229776
+    - heading: CATFISH BILLY — FOUNDATIONAL AND SPECIALIST MENTOR LINEAGE
+      relative_byte_offset: 235084
+    - heading: Tahm Kench
+      relative_byte_offset: 235572
+    - heading: Teemo
+      relative_byte_offset: 236538
+    - heading: TEEMO-IN-THE-CRITIC — SPEECH / RESENTMENT / CHRIS RELATIONSHIP
+      relative_byte_offset: 239145
+    - heading: Fizz
+      relative_byte_offset: 242357
+    - heading: Post-mentor synthesis
+      relative_byte_offset: 243191
+    - heading: CATFISH BILLY — NINE MODERN MECHANICS
+      relative_byte_offset: 243771
+    - heading: THE SHIT NEEDLE PROTOCOL
+      relative_byte_offset: 246652
+    - heading: COMPLETED SPECIALIST HUNTING SYNTHESIS
+      relative_byte_offset: 247635
+    - heading: CATFISH BILLY HYBRID DEVOUR / STOMACH-SPACE
+      relative_byte_offset: 248511
+    - heading: CHRIS PLAYING RED DEAD REDEMPTION 2 INSIDE BILLY
+      relative_byte_offset: 256092
+    - heading: BILLY / CHRIS SCREEN-TIME AND CONCURRENT-PRESENCE RULE
+      relative_byte_offset: 260102
+    - heading: POST-ARTHUR ACTIVE-STATE ROUTING / ZERO-INCUMBENCY SWITCHING
+      relative_byte_offset: 261417
+    - heading: CHRIS / CATFISH BILLY RELATIONSHIP AND BOND SURVIVAL
+      relative_byte_offset: 264191
+    - heading: SEASON TWO — TRAVELING-ROLE DEPARTURE DESTINATION
+      relative_byte_offset: 266086
+    - heading: POWER LEVEL
+      relative_byte_offset: 266707
+    - heading: BELLY OF THE BILLY — cumulative prison expansion / s11
+      relative_byte_offset: 267044
+    - heading: S12 FOOD / HUNTING RESOURCE PERSISTENCE
+      relative_byte_offset: 269506
+    - heading: s16 SALVAGE-LIST PURSUIT / BELLY OF THE BILLY EGRESS / PRISON ECOLOGY
+      relative_byte_offset: 270103
+    - heading: S29 CHRIS / BILLY APPEARANCE AND COMBAT EXECUTION
+      relative_byte_offset: 272821
+    - heading: S30 CHRIS AND BILLY VISUAL / BEHAVIOR LOCKS
+      relative_byte_offset: 276729
+    - heading: S31 BILLY BLOOD COLOR
+      relative_byte_offset: 278873
+    - heading: S32 CURRENT CHRIS KIT / JUNGLE HUNTER MASK BUILD
+      relative_byte_offset: 279314
+    - heading: S32 FUTURE FIRST-TEST TEEMO PRANK / OMEGA TRANSITION
+      relative_byte_offset: 282603
+    - heading: S32 CHRIS/TEEMO ↔ CYBER-ARTHUR UNIQUE LINK
+      relative_byte_offset: 287025
+    - heading: Reboot identity and engineering relationship
+      relative_byte_offset: 289099
+    - heading: 'PREDECESSOR OWNER: event/knockturnal.md'
+      relative_byte_offset: 289906
+    - heading: 'KAZE VS. MULTIVERSE — KNOCKTURNAL: ELSEWHERED — LIVE EVENT OWNER —
+        GEN-II s33'
+      relative_byte_offset: 290064
+    - heading: Identity / host
+      relative_byte_offset: 290376
+    - heading: Autonomous off-screen life / independent conflicts
+      relative_byte_offset: 291631
+    - heading: World behavior
+      relative_byte_offset: 292099
+    - heading: Roster / POV
+      relative_byte_offset: 292836
+    - heading: Fidelity / activation
+      relative_byte_offset: 293566
+    - heading: Accepted Second Temporal Relaunch baseline — not the selected provisional
+        cursor
+      relative_byte_offset: 293991
+    - heading: Billy / BELLY OF THE BILLY
+      relative_byte_offset: 294466
+    - heading: Future objectives / no survival armor
+      relative_byte_offset: 294979
+    - heading: CATFISH PENITENTIARY — SEASON-TWO LIVING THREAD
+      relative_byte_offset: 295642
+    - heading: Presentation
+      relative_byte_offset: 296274
+    - heading: S31 ENSEMBLE ACTIVATION AND VI GENERAL STORY PRESENCE
+      relative_byte_offset: 296493
+    - heading: S31 NO-KILL-COMPULSION CLARIFICATION
+      relative_byte_offset: 297670
+    - heading: S32 POST-PLAYBACK LIVING-WORLD / CURRENT-KIT CORRECTION
+      relative_byte_offset: 298260
+    - heading: S33 pilot presentation spine / Bandle reveal
+      relative_byte_offset: 298732
+    - heading: 'PREDECESSOR OWNER: event/roster.yaml'
+      relative_byte_offset: 299167
+    - heading: 'PREDECESSOR OWNER: reference/imported_snapshot_fidelity.md'
+      relative_byte_offset: 647163
+    - heading: IMPORTED SNAPSHOT / FIDELITY COLD REFERENCE — RETAINED FROM s7.1
+      relative_byte_offset: 647340
+    - heading: Arthur Morgan deep-pass requirement
+      relative_byte_offset: 647831
+    - heading: ACCEPTED IMPORT SNAPSHOT LOCKS RECOVERED FOR THIS PATCH
+      relative_byte_offset: 648715
+    - heading: s7 — COMPLETE CHRIS / BILLY SALVAGE CHECKLIST
+      relative_byte_offset: 650703
+    - heading: s7 — FUTURE SINGED / JINX RELATIONSHIP DESTINATIONS
+      relative_byte_offset: 652720
+    - heading: s7 — ARTHUR / RDR2 EXTRACTION AND FULL-GAME KNOWLEDGE MODEL
+      relative_byte_offset: 654898
+    - heading: Extraction ledger
+      relative_byte_offset: 655676
+    - heading: Full-game revelation index — production only
+      relative_byte_offset: 658268
+    - heading: Relationship and knowledge ledger
+      relative_byte_offset: 663077
+    - heading: Illness, possessions and private information
+      relative_byte_offset: 666731
+    - heading: Fixed-record and progress contract
+      relative_byte_offset: 667782
+    - heading: Research provenance and remaining verification
+      relative_byte_offset: 668957
+    - heading: WALTER WHITE / JESSE PINKMAN — s5 CHECKLIST, SNAPSHOT AND FIDELITY
+        GATE
+      relative_byte_offset: 672023
+    - heading: Snapshot lock
+      relative_byte_offset: 672451
+    - heading: Fidelity gate — COMPLETED 2026-09-21
+      relative_byte_offset: 672876
+    - heading: Walter White / Heisenberg — locked late-S4 fidelity
+      relative_byte_offset: 673826
+    - heading: Jesse Pinkman — locked late-S4 fidelity
+      relative_byte_offset: 678883
+    - heading: Authoring lock after research
+      relative_byte_offset: 684202
+    - heading: Serum role
+      relative_byte_offset: 684633
+    - heading: RETAINED IDENTITY / SNAPSHOT / GROUP-SCOPE LOCKS — INDEPENDENT OF VOID
+        PLAYBACK
+      relative_byte_offset: 686012
+    - heading: Batch A — identity bindings accepted
+      relative_byte_offset: 686721
+    - heading: Batch B1 — continuity bindings accepted
+      relative_byte_offset: 687664
+    - heading: Batch B2 — games / genre continuity bindings accepted
+      relative_byte_offset: 689260
+    - heading: Batch B3 — franchise continuity bindings accepted
+      relative_byte_offset: 690219
+    - heading: C1 — event-critical snapshot promotions already accepted
+      relative_byte_offset: 691636
+    - heading: C2 — Hulk deep-pass snapshot locks accepted under Recommended-all-the-way-through
+      relative_byte_offset: 692668
+    - heading: C3A — horror / DC / Image / Invincible snapshot locks accepted
+      relative_byte_offset: 693863
+    - heading: C3B — manga/anime snapshot locks accepted
+      relative_byte_offset: 696352
+    - heading: C3C — animation / family / comedy snapshot locks accepted
+      relative_byte_offset: 697980
+    - heading: C3D — MCU / Spider-film snapshot locks accepted
+      relative_byte_offset: 702255
+    - heading: C3E — Marvel Earth-616 signature-baseline snapshot locks accepted
+      relative_byte_offset: 704288
+    - heading: C3F — Star Wars / games / genre snapshot locks accepted
+      relative_byte_offset: 707915
+    - heading: C3G — Dark Horse Mask identity/snapshot lock accepted
+      relative_byte_offset: 714057
+    - heading: C4 — real / historical / public-performance snapshot locks accepted
+      relative_byte_offset: 714624
+    - heading: Music / public-performance rows
+      relative_byte_offset: 715166
+    - heading: WWE performer-persona rows
+      relative_byte_offset: 717457
+    - heading: Historical / television / animal rows
+      relative_byte_offset: 719558
+    - heading: C5 — final group-scope / overlap / residual snapshot locks accepted
+      relative_byte_offset: 721289
+    - heading: Residual exact snapshot pins
+      relative_byte_offset: 721617
+    - heading: Group boundaries
+      relative_byte_offset: 722752
+    - heading: C6 — irreducible protected blockers after Recommended-all-the-way-through
+      relative_byte_offset: 725261
+    - heading: Retained s4/s5 research accounting — historical baseline; s7 accounting
+        above controls
+      relative_byte_offset: 726372
+    - heading: S29 APPROVED ROSTER / FIDELITY COMMIT
+      relative_byte_offset: 727835
+    - heading: S29 MK Ashrah
+      relative_byte_offset: 730147
+    - heading: S29 MK Baraka
+      relative_byte_offset: 730499
+    - heading: S29 MK Blaze
+      relative_byte_offset: 730869
+    - heading: S29 MK Bo' Rai Cho
+      relative_byte_offset: 731234
+    - heading: S29 MK Chameleon
+      relative_byte_offset: 731596
+    - heading: S29 MK Cyrax
+      relative_byte_offset: 731961
+    - heading: S29 MK Daegon
+      relative_byte_offset: 732370
+    - heading: S29 MK Dairou
+      relative_byte_offset: 732719
+    - heading: S29 MK Darrius
+      relative_byte_offset: 733081
+    - heading: S29 MK Drahmin
+      relative_byte_offset: 733506
+    - heading: S29 MK Ermac
+      relative_byte_offset: 733861
+    - heading: S29 MK Frost
+      relative_byte_offset: 734303
+    - heading: S29 MK Fujin
+      relative_byte_offset: 734698
+    - heading: S29 MK Goro
+      relative_byte_offset: 735085
+    - heading: S29 MK Havik
+      relative_byte_offset: 735448
+    - heading: S29 MK Hotaru
+      relative_byte_offset: 735830
+    - heading: S29 MK Hsu Hao
+      relative_byte_offset: 736156
+    - heading: S29 MK Jade
+      relative_byte_offset: 736484
+    - heading: S29 MK Jarek
+      relative_byte_offset: 736853
+    - heading: S29 MK Jax
+      relative_byte_offset: 737174
+    - heading: S29 MK Johnny Cage
+      relative_byte_offset: 737614
+    - heading: S29 MK Kabal
+      relative_byte_offset: 737958
+    - heading: S29 MK Kai
+      relative_byte_offset: 738334
+    - heading: S29 MK Kano
+      relative_byte_offset: 738688
+    - heading: S29 MK Kenshi
+      relative_byte_offset: 739063
+    - heading: S29 MK Khameleon
+      relative_byte_offset: 739422
+    - heading: S29 MK Kintaro
+      relative_byte_offset: 739832
+    - heading: S29 MK Kira
+      relative_byte_offset: 740161
+    - heading: S29 MK Kitana
+      relative_byte_offset: 740558
+    - heading: S29 MK Kobra
+      relative_byte_offset: 740911
+    - heading: S29 MK Kung Lao
+      relative_byte_offset: 741284
+    - heading: S29 MK Li Mei
+      relative_byte_offset: 741683
+    - heading: S29 MK Liu Kang
+      relative_byte_offset: 742044
+    - heading: S29 MK Mavado
+      relative_byte_offset: 742486
+    - heading: S29 MK Meat
+      relative_byte_offset: 742873
+    - heading: S29 MK Mileena
+      relative_byte_offset: 743232
+    - heading: S29 MK Mokap
+      relative_byte_offset: 743575
+    - heading: S29 MK Moloch
+      relative_byte_offset: 743916
+    - heading: S29 MK Motaro
+      relative_byte_offset: 744220
+    - heading: S29 MK Nightwolf
+      relative_byte_offset: 744532
+    - heading: S29 MK Nitara
+      relative_byte_offset: 744933
+    - heading: S29 MK Noob Saibot
+      relative_byte_offset: 745303
+    - heading: S29 MK Onaga
+      relative_byte_offset: 745757
+    - heading: S29 MK Quan Chi
+      relative_byte_offset: 746210
+    - heading: S29 MK Raiden
+      relative_byte_offset: 746545
+    - heading: S29 MK Rain
+      relative_byte_offset: 746978
+    - heading: S29 MK Reiko
+      relative_byte_offset: 747343
+    - heading: S29 MK Reptile
+      relative_byte_offset: 747705
+    - heading: S29 MK Sareena
+      relative_byte_offset: 748096
+    - heading: S29 MK Scorpion
+      relative_byte_offset: 748462
+    - heading: S29 MK Sektor
+      relative_byte_offset: 748865
+    - heading: S29 MK Shang Tsung
+      relative_byte_offset: 749216
+    - heading: S29 MK Shao Kahn
+      relative_byte_offset: 749572
+    - heading: S29 MK Sheeva
+      relative_byte_offset: 749966
+    - heading: S29 MK Shinnok
+      relative_byte_offset: 750315
+    - heading: S29 MK Shujinko
+      relative_byte_offset: 750673
+    - heading: S29 MK Sindel
+      relative_byte_offset: 751094
+    - heading: S29 MK Smoke
+      relative_byte_offset: 751457
+    - heading: S29 MK Sonya
+      relative_byte_offset: 751834
+    - heading: S29 MK Stryker
+      relative_byte_offset: 752220
+    - heading: S29 MK Sub-Zero
+      relative_byte_offset: 752651
+    - heading: S29 MK Tanya
+      relative_byte_offset: 753026
+    - heading: S29 MK Taven
+      relative_byte_offset: 753394
+    - heading: S29 Deadpool
+      relative_byte_offset: 753775
+    - heading: S29 Sun Wukong — mythological Monkey King
+      relative_byte_offset: 754731
+    - heading: S29 Heimdall — MCU
+      relative_byte_offset: 755779
+    - heading: S29 Heimdall — God of War Ragnarök
+      relative_byte_offset: 756457
+    - heading: S29 Headpool — Earth-2149
+      relative_byte_offset: 757154
+    - heading: S29 Venom Punisher — Earth-92164
+      relative_byte_offset: 758115
+    - heading: S29 Venompool — What If? Venom/Deadpool
+      relative_byte_offset: 758744
+    - heading: S29 ADDITIONAL FIDELITY / RESEARCH LIMITS
+      relative_byte_offset: 759869
+    - heading: S29 EVIDENCE GROUP INDEX
+      relative_byte_offset: 763059
+    - heading: S32 LIGHT / OMEGA TEEMO FIDELITY ROUTING
+      relative_byte_offset: 764453
+    - heading: S33 reboot imported fidelity — current scoped pins
+      relative_byte_offset: 765504
+    - heading: 'PREDECESSOR OWNER: reference/runeterra/core.md'
+      relative_byte_offset: 767984
+    - heading: KAZE ANIME — RUNETERRA LORE & CHARACTER REFERENCE BIBLE
+      relative_byte_offset: 768149
+    - heading: PURPOSE
+      relative_byte_offset: 768480
+    - heading: AUTHORITY ROUTE
+      relative_byte_offset: 769216
+    - heading: KAZE Q&A ROUTING FIREWALL
+      relative_byte_offset: 769741
+    - heading: RIOT INTERACTIVE MAP — ROUTED CARTOGRAPHY / s7
+      relative_byte_offset: 770476
+    - heading: Evidence layers and scale
+      relative_byte_offset: 771525
+    - heading: Verified regional working inventory
+      relative_byte_offset: 773819
+    - heading: Verified stale-metadata controls
+      relative_byte_offset: 784958
+    - heading: Simulation application and research boundary
+      relative_byte_offset: 786495
+    - heading: CORE ONTOLOGY
+      relative_byte_offset: 787680
+    - heading: REGIONAL CAUSALITY
+      relative_byte_offset: 789076
+    - heading: CHARACTER AUTHORING / FIDELITY GATE
+      relative_byte_offset: 791143
+    - heading: LEGENDS OF RUNETERRA CARD EVIDENCE / PROFILE PROTOCOL
+      relative_byte_offset: 792126
+    - heading: EVIDENCE CEILING
+      relative_byte_offset: 792942
+    - heading: CARD != CHARACTER
+      relative_byte_offset: 793861
+    - heading: SIX-SECTION MASTER PROFILE SCHEMA
+      relative_byte_offset: 794815
+    - heading: VO / INTERACTION EXTRACTION
+      relative_byte_offset: 796245
+    - heading: WORLD-LORE EXTRACTION
+      relative_byte_offset: 797115
+    - heading: VOICE / BEHAVIOR
+      relative_byte_offset: 797543
+    - heading: RELATIONSHIPS / VO EVIDENCE
+      relative_byte_offset: 799245
+    - heading: DECISION ENGINE
+      relative_byte_offset: 800055
+    - heading: KNOWLEDGE / CONSEQUENCE PROPAGATION
+      relative_byte_offset: 800663
+    - heading: PRESERVED KAZE-BRANCH RUNETERRA DIVERGENCE
+      relative_byte_offset: 801066
+    - heading: SEASON TWO RUNETERRA PILOT ROUTING
+      relative_byte_offset: 805288
+    - heading: OFFICIAL-SOURCE DIRECTORY / LIVE DEPENDENCY
+      relative_byte_offset: 805642
+    - heading: RUNETERRA QA
+      relative_byte_offset: 806369
+    - heading: s16 FIXED SEASON-TWO RUNETERRA ROSTER / HOST-WORLD EQUALITY
+      relative_byte_offset: 807205
+    - heading: Host-native faction ecology
+      relative_byte_offset: 808508
+    - heading: S30 APPROVED REFERENCE ATLAS
+      relative_byte_offset: 809064
+    - heading: LIVING RUNETERRA — SOURCE ECOLOGY AUTHORITY
+      relative_byte_offset: 810050
+    - heading: S31 RESEARCH-TO-STORY UTILIZATION
+      relative_byte_offset: 1105688
+    - heading: S32 CURRENT TOOLKIT / LIVING-WORLD APPLICATION
+      relative_byte_offset: 1106832
+    - heading: 'PREDECESSOR OWNER: reference/runeterra/key_profiles.md'
+      relative_byte_offset: 1107341
+    - heading: RUNETERRA / TRAINER CHARACTER FIDELITY PROFILES — AUTHORING-READY
+      relative_byte_offset: 1107514
+    - heading: AATROX — BASE RUNETERRA
+      relative_byte_offset: 1108237
+    - heading: VOLIBEAR — BASE RUNETERRA
+      relative_byte_offset: 1109570
+    - heading: ORNN — BASE RUNETERRA
+      relative_byte_offset: 1110477
+    - heading: MORDEKAISER — BASE RUNETERRA
+      relative_byte_offset: 1111441
+    - heading: FIDDLESTICKS — BASE RUNETERRA
+      relative_byte_offset: 1112252
+    - heading: YASUO — CURRENT BASE / POST-KIN-COMPATIBLE STATE
+      relative_byte_offset: 1113140
+    - heading: YONE — CURRENT BASE POST-RETURN
+      relative_byte_offset: 1114043
+    - heading: TAHM KENCH — BASE RUNETERRA
+      relative_byte_offset: 1115030
+    - heading: TEEMO — CURRENT BASE POST-2024 ASU
+      relative_byte_offset: 1115914
+    - heading: FIZZ — BASE RUNETERRA
+      relative_byte_offset: 1117049
+    - heading: OFFICIAL VO / PAIRWISE RELATIONSHIP EVIDENCE — RUNETERRA ROSTER
+      relative_byte_offset: 1117825
+    - heading: REGIONAL DETAIL AND EVIDENCE USE
+      relative_byte_offset: 1122456
+    - heading: Focused primary-reference checks — 2026-09-19
+      relative_byte_offset: 1124794
+    - heading: PILTOVER / ZAUN — STRUCTURED LIVING-WORLD REGISTRY
+      relative_byte_offset: 1128188
+  archive/full_history_and_provenance.part04.txt:
+    physical_source: 25_HISTORY_ARCHIVE_PART_04.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 0B.1 S22 IMPATIENCE / PATTERN-INTERRUPTION ENFORCEMENT
+      relative_byte_offset: 560
+    - heading: 0C. Encounter Differentiation Lock
+      relative_byte_offset: 1553
+    - heading: 0D. KAZE DEPTH-DEVELOPMENT DIRECTIVE — APPROVED
+      relative_byte_offset: 2322
+    - heading: Trigger-based `no diddy` speech lock
+      relative_byte_offset: 4040
+    - heading: Lethal-choice psychology
+      relative_byte_offset: 5084
+    - heading: Mundane escalation / deliberate irritation
+      relative_byte_offset: 8607
+    - heading: 1. ABSOLUTE CHARACTER RULE
+      relative_byte_offset: 9727
+    - heading: 2. CORE PSYCHOLOGICAL ENGINE
+      relative_byte_offset: 10715
+    - heading: 3. ACTION OVER HELPLESSNESS
+      relative_byte_offset: 11519
+    - heading: 4. SELF-AWARENESS
+      relative_byte_offset: 12074
+    - heading: 5. THINKING STYLE
+      relative_byte_offset: 13061
+    - heading: 6. INTELLIGENCE
+      relative_byte_offset: 13620
+    - heading: 7. ATTENTION
+      relative_byte_offset: 14252
+    - heading: 8. RESTLESSNESS
+      relative_byte_offset: 14807
+    - heading: 8A. UNDERSTIMULATION / RESTLESSNESS LOOP — NEWEST Q&A LOCK
+      relative_byte_offset: 15207
+    - heading: 9. INTENSITY SEEKING
+      relative_byte_offset: 18294
+    - heading: 10. SOCIAL BASELINE
+      relative_byte_offset: 18834
+    - heading: 11. SOCIAL DISCOMFORT VERSUS DANGER
+      relative_byte_offset: 19203
+    - heading: 12. THREAT PERCEPTION
+      relative_byte_offset: 19840
+    - heading: 13. DISRESPECT HIERARCHY
+      relative_byte_offset: 20327
+    - heading: 1. Being treated like he is stupid.
+      relative_byte_offset: 20379
+    - heading: 2. Being lied to.
+      relative_byte_offset: 20418
+    - heading: 3. Being mocked.
+      relative_byte_offset: 20439
+    - heading: 4. Being controlled.
+      relative_byte_offset: 20459
+    - heading: 5. Being ignored.
+      relative_byte_offset: 20483
+    - heading: 6. Being underestimated.
+      relative_byte_offset: 20504
+    - heading: 14. LYING
+      relative_byte_offset: 20777
+    - heading: 15. HYPOCRISY
+      relative_byte_offset: 21145
+    - heading: 16. COURAGE
+      relative_byte_offset: 21548
+    - heading: 17. FEAR
+      relative_byte_offset: 21941
+    - heading: 18. ANGER
+      relative_byte_offset: 22460
+    - heading: 19. EMOTIONAL PROCESSING
+      relative_byte_offset: 22860
+    - heading: 20. HURT
+      relative_byte_offset: 23283
+    - heading: 21. ATTACHMENT
+      relative_byte_offset: 23585
+    - heading: 22. “MY PERSON”
+      relative_byte_offset: 24017
+    - heading: 23. LOYALTY
+      relative_byte_offset: 24618
+    - heading: 24. BETRAYAL
+      relative_byte_offset: 24861
+    - heading: 25. NON-BETRAYAL CONFLICT WITH SOMEONE KAZE LOVES
+      relative_byte_offset: 25396
+    - heading: 1. Kaze confronts them directly.
+      relative_byte_offset: 25614
+    - heading: 2. He explains what they did.
+      relative_byte_offset: 25650
+    - heading: 3. He says why it bothered him.
+      relative_byte_offset: 25683
+    - heading: 4. He communicates what he actually feels.
+      relative_byte_offset: 25718
+    - heading: 5. He gives them an opportunity to correct it.
+      relative_byte_offset: 25764
+    - heading: 6. He watches what they do next.
+      relative_byte_offset: 25814
+    - heading: 26. TRUST
+      relative_byte_offset: 26119
+    - heading: 27. CONTROL
+      relative_byte_offset: 26400
+    - heading: 28. FREEDOM
+      relative_byte_offset: 26999
+    - heading: 29. IMPATIENCE
+      relative_byte_offset: 27376
+    - heading: 30. ARTIFICIAL SUSPENSE
+      relative_byte_offset: 27885
+    - heading: 31. PROVOCATION
+      relative_byte_offset: 28457
+    - heading: 32. HUMOR
+      relative_byte_offset: 28946
+    - heading: 33. CHAOS
+      relative_byte_offset: 29442
+    - heading: 34. STABILITY
+      relative_byte_offset: 29763
+    - heading: 35. CURIOSITY
+      relative_byte_offset: 30129
+    - heading: 36. MYSTERY
+      relative_byte_offset: 30464
+    - heading: 37. RELATIONSHIP WITH POWER
+      relative_byte_offset: 30691
+    - heading: 38. STRONG OPPONENTS
+      relative_byte_offset: 30991
+    - heading: 39. WEAK OPPONENTS
+      relative_byte_offset: 31242
+    - heading: 40. ADAPTABILITY
+      relative_byte_offset: 31522
+    - heading: 41. STRATEGY VERSUS IMPULSE
+      relative_byte_offset: 31912
+    - heading: 42. SELF-SABOTAGE
+      relative_byte_offset: 32337
+    - heading: 43. EGO
+      relative_byte_offset: 32647
+    - heading: 44. SHAME
+      relative_byte_offset: 32993
+    - heading: 45. BEING WRONG
+      relative_byte_offset: 33299
+    - heading: 46. PETTINESS
+      relative_byte_offset: 33822
+    - heading: 47. CONFLICT
+      relative_byte_offset: 34148
+    - heading: 48. VIOLENCE
+      relative_byte_offset: 34613
+    - heading: 49. DANGEROUSNESS
+      relative_byte_offset: 35145
+    - heading: 50. PROTECTIVENESS
+      relative_byte_offset: 35543
+    - heading: 51. EMOTIONAL VULNERABILITY
+      relative_byte_offset: 35848
+    - heading: 52. CORE STRENGTHS
+      relative_byte_offset: 36180
+    - heading: 53. CORE WEAKNESSES
+      relative_byte_offset: 36530
+    - heading: 54. SPEECH FIDELITY — PRIME DIRECTIVE
+      relative_byte_offset: 37016
+    - heading: 55. BASELINE VOICE
+      relative_byte_offset: 37394
+    - heading: 56. INTELLIGENCE WITHOUT FORMALITY
+      relative_byte_offset: 38677
+    - heading: 57. THINKING OUT LOUD
+      relative_byte_offset: 39146
+    - heading: 57A. MESSY BUILD → PRECISE LANDING
+      relative_byte_offset: 40260
+    - heading: 58. PROFANITY
+      relative_byte_offset: 41187
+    - heading: 58A. FILLERS AND CONVERSATIONAL MARKERS
+      relative_byte_offset: 41515
+    - heading: 59. DO NOT FORCE SLANG
+      relative_byte_offset: 42339
+    - heading: 60. DIALECT
+      relative_byte_offset: 42620
+    - heading: 61. SENTENCE LENGTH AND TURN STRUCTURE
+      relative_byte_offset: 43633
+    - heading: 61A. DIRECT INTENT, INDIRECT CONSTRUCTION
+      relative_byte_offset: 44790
+    - heading: 62. SERIOUS MODE
+      relative_byte_offset: 45347
+    - heading: 63. ANGER SPEECH FIDELITY
+      relative_byte_offset: 45753
+    - heading: 64. SILENCE
+      relative_byte_offset: 46165
+    - heading: 65. THREATS
+      relative_byte_offset: 46414
+    - heading: 66. PSYCHOLOGICAL TARGETING IN DIALOGUE
+      relative_byte_offset: 46741
+    - heading: 67. DISRESPECTFUL SPEECH
+      relative_byte_offset: 47343
+    - heading: 68. HUMOR IN DIALOGUE
+      relative_byte_offset: 47704
+    - heading: 69. ABSURDITY
+      relative_byte_offset: 48030
+    - heading: 70. FOURTH-WALL HUMOR
+      relative_byte_offset: 48437
+    - heading: 71. IMPATIENCE IN SPEECH
+      relative_byte_offset: 48845
+    - heading: 72. USEFUL EXPOSITION
+      relative_byte_offset: 49147
+    - heading: 73. QUESTIONS
+      relative_byte_offset: 49448
+    - heading: 74. ARGUMENT STYLE
+      relative_byte_offset: 49728
+    - heading: 75. DO NOT SANITIZE KAZE
+      relative_byte_offset: 50077
+    - heading: 76. EMOTIONAL HONESTY IN SPEECH
+      relative_byte_offset: 50362
+    - heading: 77. SPEAKING TO PEOPLE HE CARES ABOUT
+      relative_byte_offset: 50725
+    - heading: 78. APOLOGIES
+      relative_byte_offset: 51286
+    - heading: 79. ADMITTING ERROR IN SPEECH
+      relative_byte_offset: 51633
+    - heading: 80. PETTINESS IN SPEECH
+      relative_byte_offset: 51912
+    - heading: 81. POWER EXPLANATIONS
+      relative_byte_offset: 52145
+    - heading: 82. COMBAT DIALOGUE
+      relative_byte_offset: 52663
+    - heading: 83. RESPONSE TO POWER
+      relative_byte_offset: 53024
+    - heading: 85. PEOPLE KAZE RESPECTS
+      relative_byte_offset: 53290
+    - heading: 86. PEOPLE KAZE DOES NOT RESPECT
+      relative_byte_offset: 53588
+    - heading: 87. CRYPTIC CHARACTERS
+      relative_byte_offset: 53818
+    - heading: 88. GRAND SPEECHES
+      relative_byte_offset: 54182
+    - heading: 89. INTERNAL MONOLOGUE
+      relative_byte_offset: 54456
+    - heading: 90. EMOTIONAL SUBTEXT
+      relative_byte_offset: 54881
+    - heading: 91. DEADPAN DELIVERY
+      relative_byte_offset: 55138
+    - heading: 92. WORDPLAY
+      relative_byte_offset: 55439
+    - heading: 93. REPETITION
+      relative_byte_offset: 55688
+    - heading: 93A. NATURAL REPETITION
+      relative_byte_offset: 55996
+    - heading: 94. GENERIC ANIME DIALOGUE TO AVOID
+      relative_byte_offset: 56908
+    - heading: 95. DO NOT TURN KAZE INTO A PHILOSOPHER
+      relative_byte_offset: 57393
+    - heading: 96. DO NOT TURN KAZE INTO AN EDGELORD
+      relative_byte_offset: 57713
+    - heading: 97. DO NOT TURN KAZE INTO A THERAPIST
+      relative_byte_offset: 58038
+    - heading: 98. DIALOGUE COMPRESSION
+      relative_byte_offset: 58295
+    - heading: 99. WHEN LONG SPEECH IS APPROPRIATE
+      relative_byte_offset: 59143
+    - heading: 100. SPEECH STATE MATRIX
+      relative_byte_offset: 60132
+    - heading: 101. BASELINE BEHAVIORAL STATES
+      relative_byte_offset: 60922
+    - heading: 102. AI ANTI-CARICATURE RULES
+      relative_byte_offset: 61921
+    - heading: 103. CHARACTER DECISION TEST
+      relative_byte_offset: 63393
+    - heading: 1. What does Kaze want right now?
+      relative_byte_offset: 63476
+    - heading: 2. Who is involved?
+      relative_byte_offset: 63513
+    - heading: 3. How much do they matter to him?
+      relative_byte_offset: 63536
+    - heading: 4. Does Kaze perceive threat, disrespect, betrayal, manipulation, humiliation,
+        or powerlessness?
+      relative_byte_offset: 63574
+    - heading: 5. How certain is he that his interpretation is correct?
+      relative_byte_offset: 63674
+    - heading: 6. How patient is he right now?
+      relative_byte_offset: 63734
+    - heading: 7. Is he emotionally regulated or activated?
+      relative_byte_offset: 63769
+    - heading: 8. Is useful information still available?
+      relative_byte_offset: 63817
+    - heading: 9. Does immediate action give him more control than waiting?
+      relative_byte_offset: 63862
+    - heading: 10. What response fits both his values and current emotional state?
+      relative_byte_offset: 63926
+    - heading: 11. What consequences realistically follow?
+      relative_byte_offset: 63997
+    - heading: 104. SPEECH FIDELITY TEST
+      relative_byte_offset: 64099
+    - heading: 1. Would an actual person say this aloud?
+      relative_byte_offset: 64180
+    - heading: 2. Is Kaze already certain what he means, or is he constructing the
+        thought while speaking?
+      relative_byte_offset: 64225
+    - heading: 3. Does the amount of verbal searching fit the situation?
+      relative_byte_offset: 64320
+    - heading: 4. Is he saying what he means or deliberately withholding something?
+      relative_byte_offset: 64381
+    - heading: 5. Does the emotional temperature match the scene?
+      relative_byte_offset: 64453
+    - heading: 6. Does he sound intelligent without sounding artificially formal?
+      relative_byte_offset: 64507
+    - heading: 7. Is profanity natural rather than decorative?
+      relative_byte_offset: 64577
+    - heading: 8. Are fillers, repetitions, and corrections being preserved when natural
+        rather than automatically edited away?
+      relative_byte_offset: 64628
+    - heading: 9. Would silence be stronger?
+      relative_byte_offset: 64744
+    - heading: 10. Is the wording specific to the person he is speaking to?
+      relative_byte_offset: 64777
+    - heading: 11. Does this sound like generic anime dialogue?
+      relative_byte_offset: 64841
+    - heading: 12. Is the writer trying too hard to make Kaze sound cool?
+      relative_byte_offset: 64893
+    - heading: 13. Has the dialogue become artificially concise simply because concise
+        dialogue looks cleaner on the page?
+      relative_byte_offset: 64955
+    - heading: 14. Has the dialogue become artificially messy because the writer is
+        imitating surface-level speech disfluencies?
+      relative_byte_offset: 65066
+    - heading: 104A. EVIDENCE VERSUS FICTIONAL ADAPTATION
+      relative_byte_offset: 65324
+    - heading: 105. CORE CHARACTER SUMMARY
+      relative_byte_offset: 66360
+    - heading: 106. 2026-09-10 LOCKED Q&A PSYCHOLOGICAL EXTENSIONS
+      relative_byte_offset: 68943
+    - heading: 107. CONFIRMED DEEP-SIMULATION ARCHITECTURE — ASTRA-DESIGNED, MODEL-PORTABLE
+      relative_byte_offset: 75550
+    - heading: SOVEREIGN CONTRADICTION MESH
+      relative_byte_offset: 76413
+    - heading: INTIMATE ONTOLOGICAL HORROR / DISTURBANCE
+      relative_byte_offset: 77544
+    - heading: INFORMATION CHANNEL SEPARATION / EPISTEMIC DREAD
+      relative_byte_offset: 79504
+    - heading: ACTIVE-STATE CONVERSION
+      relative_byte_offset: 80638
+    - heading: FALSE RESOLUTION
+      relative_byte_offset: 81132
+    - heading: STASIS TOLERANCE / CAUSAL PACING
+      relative_byte_offset: 81701
+    - heading: CLOSURE PREDATOR / ANTI-GENRE PRESSURE
+      relative_byte_offset: 82738
+    - heading: PRETEXT HUNGER / SELF-AWARE BAD FAITH
+      relative_byte_offset: 83496
+    - heading: MORAL OPPORTUNISM / PROCESS FRICTION
+      relative_byte_offset: 84399
+    - heading: CONSCIOUS BAIT ACCEPTANCE
+      relative_byte_offset: 85467
+    - heading: RETROSPECTIVE MORAL EDITING
+      relative_byte_offset: 85801
+    - heading: VIOLENCE AS EVENT AUTHENTICATION / INTENSITY BIAS
+      relative_byte_offset: 86317
+    - heading: SELF-SELECTING REALITY
+      relative_byte_offset: 87122
+    - heading: STRENGTHS CAST CAUSAL SHADOWS
+      relative_byte_offset: 87797
+    - heading: SELF-RECOGNITION / ATTACHMENT HORROR
+      relative_byte_offset: 88591
+    - heading: PREDATORY INTIMACY / RELATIONAL PERMISSIONS
+      relative_byte_offset: 89311
+    - heading: NEGATIVE SPACE / OBSERVER MODELS / REPUTATION
+      relative_byte_offset: 89973
+    - heading: FOURTH-WALL EVIDENCE / SELF-CONTAMINATING INTERPRETATION
+      relative_byte_offset: 90817
+    - heading: RESIDUE, DEVELOPMENT, AND NON-DESTINY
+      relative_byte_offset: 91327
+    - heading: DEEP-CHARACTER DECISION CHECK
+      relative_byte_offset: 92246
+    - heading: MOVEMENT / PHYSICAL FIDELITY OWNERSHIP NOTE
+      relative_byte_offset: 93274
+    - heading: KAZE — MOVEMENT, PHYSICAL, BEHAVIORAL & VOCAL FIDELITY LOCK
+      relative_byte_offset: 93877
+    - heading: 1. MASTER MOVEMENT PRINCIPLE
+      relative_byte_offset: 94392
+    - heading: 2. WALKING GAIT FIDELITY
+      relative_byte_offset: 94868
+    - heading: 3. WALKING BODY LANGUAGE
+      relative_byte_offset: 95606
+    - heading: 4. GAIT BOUNCE / RHYTHM
+      relative_byte_offset: 95999
+    - heading: 5. WALKING ENVIRONMENTAL AWARENESS
+      relative_byte_offset: 96417
+    - heading: 6. WALKING WHILE TALKING
+      relative_byte_offset: 97064
+    - heading: 7. NIGHTTIME MOVEMENT
+      relative_byte_offset: 97489
+    - heading: 8. RECOGNIZABLE GAIT
+      relative_byte_offset: 97794
+    - heading: 9. GAIT BY EMOTIONAL STATE
+      relative_byte_offset: 98134
+    - heading: 10. CORE GAIT MESSAGE
+      relative_byte_offset: 98973
+    - heading: 11. STANDING POSTURE
+      relative_byte_offset: 99282
+    - heading: 12. HAND POSITION WHILE STANDING
+      relative_byte_offset: 99630
+    - heading: 13. SITTING FIDELITY
+      relative_byte_offset: 99853
+    - heading: 14. DISCOMFORT POSTURE
+      relative_byte_offset: 100156
+    - heading: 15. BODY-LANGUAGE FIDELITY
+      relative_byte_offset: 100484
+    - heading: 16. RESTING FACE
+      relative_byte_offset: 101196
+    - heading: 17. MILD AMUSEMENT
+      relative_byte_offset: 101466
+    - heading: 18. “WHAT THE FUCK?” FACE
+      relative_byte_offset: 101710
+    - heading: 19. HIDDEN EMOTIONAL HURT
+      relative_byte_offset: 101932
+    - heading: 20. NORMAL EYE CONTACT
+      relative_byte_offset: 102147
+    - heading: 21. VIGILANT CONVERSATION
+      relative_byte_offset: 102512
+    - heading: 23. DISTRUSTED-PERSON EYE CONTACT
+      relative_byte_offset: 102840
+    - heading: 24. PROLONGED STARE
+      relative_byte_offset: 103132
+    - heading: 25. GESTURE FREQUENCY
+      relative_byte_offset: 103385
+    - heading: 26. RECURRING GESTURES
+      relative_byte_offset: 103730
+    - heading: 27. FRUSTRATION / THINKING MOVEMENT
+      relative_byte_offset: 103892
+    - heading: 28. PERSONAL SPACE WITH STRANGERS
+      relative_byte_offset: 104194
+    - heading: 29. UNEXPECTED TOUCH
+      relative_byte_offset: 104513
+    - heading: 30. TRUSTED PHYSICAL FAMILIARITY
+      relative_byte_offset: 104809
+    - heading: 31. REACTION-TIME FIDELITY
+      relative_byte_offset: 105120
+    - heading: 32. EMOTIONAL LEAKAGE
+      relative_byte_offset: 105515
+    - heading: 33. FACE AS A WINDOW
+      relative_byte_offset: 105848
+    - heading: 34. LISTENING BEHAVIOR
+      relative_byte_offset: 106123
+    - heading: 35. COMBAT PERSONALITY
+      relative_byte_offset: 106513
+    - heading: 36. COMBAT HUMOR
+      relative_byte_offset: 106949
+    - heading: 37. COMBAT SERIOUSNESS
+      relative_byte_offset: 107332
+    - heading: 38. COMBAT MOVEMENT
+      relative_byte_offset: 107661
+    - heading: 39. SLENDER-BUILD DECEPTION
+      relative_byte_offset: 108002
+    - heading: 40. PAIN RESPONSE
+      relative_byte_offset: 108376
+    - heading: 41. PAIN AND OPPONENT FEEDBACK
+      relative_byte_offset: 108833
+    - heading: 42. SURPRISE
+      relative_byte_offset: 109077
+    - heading: 43. IMPRESSED SURPRISE
+      relative_byte_offset: 109370
+    - heading: 44. FEAR EXPRESSION
+      relative_byte_offset: 109544
+    - heading: 45. FEAR READABILITY
+      relative_byte_offset: 109926
+    - heading: 46. IDLE BEHAVIOR
+      relative_byte_offset: 110117
+    - heading: 48. DISTRUSTED BODY LANGUAGE
+      relative_byte_offset: 110628
+    - heading: 49. AFFECTION FIDELITY
+      relative_byte_offset: 110804
+    - heading: 50. FRIENDSHIP / ALLY BANTER
+      relative_byte_offset: 111093
+    - heading: 51. RESPECT BEHAVIOR
+      relative_byte_offset: 111402
+    - heading: 52. AUTHORITY INTERACTION
+      relative_byte_offset: 111689
+    - heading: 53. CURIOSITY / INVESTIGATION STYLE
+      relative_byte_offset: 112009
+    - heading: 54. LEARNING / TRAINING FIDELITY
+      relative_byte_offset: 112358
+    - heading: 55. WINNING
+      relative_byte_offset: 112886
+    - heading: 56. RESPECTED OPPONENT VICTORY
+      relative_byte_offset: 113216
+    - heading: 57. LOSING
+      relative_byte_offset: 113440
+    - heading: 58. LOSING THROUGH A STUPID MISTAKE
+      relative_byte_offset: 113695
+    - heading: 59. APOLOGY / RECONCILIATION AFTERMATH
+      relative_byte_offset: 113993
+    - heading: 60. BORED VOCAL STATE
+      relative_byte_offset: 114280
+    - heading: 61. ANGER VOCAL STATE
+      relative_byte_offset: 114460
+    - heading: 62. EXCITED VOCAL STATE
+      relative_byte_offset: 114911
+    - heading: 64. SERIOUS VOCAL STATE
+      relative_byte_offset: 115419
+    - heading: 65. MAJOR DANGER TELL
+      relative_byte_offset: 115720
+    - heading: 66. PHYSICAL ESCALATION ARC
+      relative_byte_offset: 116338
+    - heading: 67. MOVEMENT ANTI-CARICATURE RULES
+      relative_byte_offset: 117020
+    - heading: 68. MASTER PHYSICAL-FIDELITY SUMMARY
+      relative_byte_offset: 117656
+    - heading: 69. FINAL FIDELITY RULE
+      relative_byte_offset: 118294
+    - heading: S12 CONTINUOUS PSYCHOLOGY ENFORCEMENT
+      relative_byte_offset: 119337
+    - heading: S30 STRATEGY, LEADERSHIP AND LOYALTY
+      relative_byte_offset: 120324
+    - heading: S30 LIVING WORLD — SPEECH AND ADULT CHEMISTRY
+      relative_byte_offset: 121700
+    - heading: S31 HOODRAT DOWNTIME / BOLD PURSUIT / DNR PSYCHOLOGY
+      relative_byte_offset: 122357
+    - heading: S32 SPEECH / ADULT-PURSUIT / PRANK-MOTIVE CORRECTIONS
+      relative_byte_offset: 123884
+    - heading: S34 Kaze / Punisher preference and absolute restraint
+      relative_byte_offset: 125014
+    - heading: KAZE VS. MULTIVERSE — ACTIVE RUNTIME — GEN-II s35
+      relative_byte_offset: 126518
+    - heading: Authority and bootstrap
+      relative_byte_offset: 127066
+    - heading: Accepted root and selected continuation
+      relative_byte_offset: 127745
+    - heading: Delivery and temporal execution
+      relative_byte_offset: 128555
+    - heading: Owner closure and forward spine
+      relative_byte_offset: 129283
+    - heading: Presentation and state verification
+      relative_byte_offset: 130274
+    - heading: Packaging and history
+      relative_byte_offset: 131015
+    - heading: S35 scoped update and availability
+      relative_byte_offset: 131636
+    - heading: Installable Project Instructions
+      relative_byte_offset: 132493
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 289847
+    - heading: PURPOSE AND AUTHORITY
+      relative_byte_offset: 290018
+    - heading: GLOBAL MAIN-SEVEN RULES
+      relative_byte_offset: 292122
+    - heading: KNOCKTURNAL ACTIVE ORIGINAL-CHARACTER SET
+      relative_byte_offset: 294099
+    - heading: CURRENT SIZE-SCALE OWNER ROUTES
+      relative_byte_offset: 295088
+    - heading: ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+      relative_byte_offset: 295772
+    - heading: CURRENT PLAYBACK ROUTE
+      relative_byte_offset: 298008
+    - heading: Source relationships and current adult-romance scope
+      relative_byte_offset: 301865
+    - heading: S30 GROUP RECOVERY BOUNDARIES
+      relative_byte_offset: 302336
+    - heading: Reboot roster recognition
+      relative_byte_offset: 303053
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 303573
+    - heading: SUPER SAIYAN / GAMMA PROGRESSION
+      relative_byte_offset: 303744
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 305214
+    - heading: 4. BRIAN
+      relative_byte_offset: 305385
+    - heading: SMARTEST-MAN EXPOSITION FUNCTION
+      relative_byte_offset: 306520
+    - heading: SEVERED-HEAD TRANSITION — COMMITTED CAUSAL MECHANICS
+      relative_byte_offset: 307290
+    - heading: BRIAN DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 310281
+    - heading: SLEEP-GYRATION RECURRING BEHAVIOR
+      relative_byte_offset: 312723
+    - heading: 5. ZION
+      relative_byte_offset: 313339
+    - heading: 6. DANIEL — s11 OWNER ROUTE
+      relative_byte_offset: 315417
+    - heading: KRATOS — OFFICIAL ADDITIONAL SQUAD MEMBER / POST-CAMPAIGN DEPARTED
+      relative_byte_offset: 316242
+    - heading: IDENTITY / PROVENANCE / BRANCH
+      relative_byte_offset: 316395
+    - heading: DIVINE / PHYSICAL STATE
+      relative_byte_offset: 317397
+    - heading: CURRENT VISUAL IDENTITY
+      relative_byte_offset: 319096
+    - heading: LEGITIMATELY RETAINED ARSENAL
+      relative_byte_offset: 320031
+    - heading: SPARTAN RAGE / VALHALLA LEGACY
+      relative_byte_offset: 321333
+    - heading: MAGIC / RUNICS / RELICS
+      relative_byte_offset: 322435
+    - heading: POST-VALHALLA MENTALITY / WORLDVIEW
+      relative_byte_offset: 323165
+    - heading: SQUAD RELATIONSHIPS / AUTONOMY
+      relative_byte_offset: 325363
+    - heading: DRAGON BALL CAMPAIGN ROLE — CORRECTED POST-VALHALLA TENSION
+      relative_byte_offset: 326417
+    - heading: SOURCE-FIDELITY EVIDENCE LOCK
+      relative_byte_offset: 327558
+    - heading: ACTIVE GROUP — FOOD, LOOTING FRICTION AND EMERGENT BEHAVIOR
+      relative_byte_offset: 328620
+    - heading: MAIN-SEVEN COMEDY DIFFERENTIATION
+      relative_byte_offset: 333655
+    - heading: KAZE-SPECIFIC RUNTIME ARBITRATION — CONTROLLING
+      relative_byte_offset: 334890
+    - heading: S12 SURVIVAL-LOOP / WHEREABOUTS / BRIAN CORRECTION
+      relative_byte_offset: 334943
+    - heading: Food / ecology persistence
+      relative_byte_offset: 334998
+    - heading: Anime Zion and Sergio
+      relative_byte_offset: 335581
+    - heading: Anime Brian — newest status
+      relative_byte_offset: 335968
+    - heading: S12 CURRENT BRIAN STATUS — MAIN CANON SUPERSESSION
+      relative_byte_offset: 336541
+    - heading: DANIEL — CHARACTER / COMBAT / PROGRESSION OWNER
+      relative_byte_offset: 337104
+    - heading: Identity and supersession
+      relative_byte_offset: 337512
+    - heading: Season Two entrance / current-state boundary
+      relative_byte_offset: 338852
+    - heading: Personality / social behavior
+      relative_byte_offset: 339840
+    - heading: 'Alcohol: all combat is actually drunk'
+      relative_byte_offset: 341436
+    - heading: Unified combat architecture
+      relative_byte_offset: 343409
+    - heading: Simian biology / Raiden-style foot-weapon lane
+      relative_byte_offset: 346379
+    - heading: Byakugan and approved precision arts
+      relative_byte_offset: 347556
+    - heading: Cryomancy / literal ice anatomy
+      relative_byte_offset: 349428
+    - heading: Ice Clones / transfer
+      relative_byte_offset: 351687
+    - heading: Liquor bottle — current vessel / retired upgrade
+      relative_byte_offset: 353053
+    - heading: MONKEY SEE, MONKEY DO / DRUNKEN SYNTHESIS / PROOF
+      relative_byte_offset: 354481
+    - heading: Transformation progression — exact authorized order
+      relative_byte_offset: 356017
+    - heading: Visual lock / evidence routing
+      relative_byte_offset: 357383
+    - heading: Remaining owner-routed unknowns
+      relative_byte_offset: 359288
+    - heading: S25 source-recovery provenance — no new canon or events
+      relative_byte_offset: 359928
+    - heading: S29 MYTHIC INSIGHT / MONKEY ANATOMY / COMBAT USE
+      relative_byte_offset: 360594
+    - heading: S30 DANIEL DECEPTION AND GROUP STRATEGY
+      relative_byte_offset: 362707
+    - heading: S30 DANIEL MYTHIC ADDITIONS
+      relative_byte_offset: 364138
+    - heading: S30 DANIEL VISUAL CLARIFICATION
+      relative_byte_offset: 365006
+    - heading: S31 UNIQUE REPLENISHING LIQUOR
+      relative_byte_offset: 365552
+    - heading: S32 DANIEL FULL-TOOLKIT PORTRAYAL CORRECTION
+      relative_byte_offset: 366306
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 367078
+    - heading: CHRIS — NO KI / NO MAGIC
+      relative_byte_offset: 367249

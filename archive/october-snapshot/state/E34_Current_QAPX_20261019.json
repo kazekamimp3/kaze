@@ -1,0 +1,45 @@
+{
+  "schema": "S7NS_E34_CURRENT_QAPX_SOURCE_SNAPSHOT_V1",
+  "mode": "WORK_NO_PLAY",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "connected_github_repo": "kazekamimp3/kaze808",
+  "live_authority": "continuity/CURRENT.json",
+  "live_delivery_ledger": "continuity/DELIVERY_LEDGER.json",
+  "delivered_episode": 34,
+  "delivered_title": "A Bad Influence",
+  "delivery_status": "DELIVERED_PROVISIONAL",
+  "author_acceptance": "NOT_ASSERTED",
+  "next_episode": 35,
+  "next_status": "UNWRITTEN_NOT_AUTHORIZED",
+  "exact_manuscript": "continuity/episodes/E34/S3_Episode_34_A_Bad_Influence.txt",
+  "exact_checkpoint": "continuity/episodes/E34/S3_Episode_34_Checkpoint.json",
+  "story_elapsed_time_from_patch": 0,
+  "current_positions": {
+    "sins_exterior": "Billy sole exterior with Kaze, Arthur, Daniel, Dana, Mana; independent guest K.K.; inland road beyond damaged Noxian harbor market",
+    "belly_interior": "Chris full-sized; Charles Manson, Meatwad, Master Shake, Frylock; protected BOYS CLUB; K.K. has actually exited",
+    "tpp": "Dutch, adult Jack/Clifford supported walker/wheelchair, actual large Tracy Morgan with tiny conjoined adult human Brian, Cartman/The Coon, Jimmy, Timmy; at rented HQ after E34",
+    "other": "Kratos/Mimir last physically heading on quarry road, Mimir secured to hip; no more remote report or Thor meeting enacted",
+    "kaze_romance_enabled": false,
+    "zid_status": "NOT_SIN_NO_MANDATORY_BETRAYAL_OR_TPP_ADMISSION",
+    "keke_status": "EXTERIOR_INDEPENDENT_GUEST_NOT_YET_SIN",
+    "dana_mana": "BOTH_LOYAL_ACTUAL_BILLY_EGRESS_E34"
+  },
+  "real_E34_effects": {
+    "keke": "one adult attacker killed by deliberate wood grip, hatchet wound still bandaged, held ordinary stick and small pear tree in tub, spent own 1 silver; no vote",
+    "tpp": "Pell paid 60 silver, TPP gave one to K.K., net +59 fresh; kept original stolen harbor ledger, other rent/medical debts unpaid, Pell and reporting risk persists",
+    "clifford": "one revolver shot wounded one wrist, real supports persist; no new Force or Sith abilities",
+    "christ_billy": "one active exterior Billy; full-sized Chris stays inside, no free teleport or additional exterior narrator"
+  },
+  "predecessor": {
+    "E33": "Under New Management DELIVERED_PROVISIONAL_RENDER_DEFECT; saved clean manuscript/chkpt; duplicate chat text not story",
+    "E32": "No Horizon delivered provisional; serpent encircled world, Thor chose not to throw"
+  },
+  "research_and_editorial": {
+    "deadpool": "research/Deadpool_Three_Film_Transcripts_Fourth_Wall_DeepPass_20261019.md",
+    "rick_athf_trover_tpp": "research/Rick_ATHF_Trover_TPP_Comedy_Dialogue_DeepPass_20261019.md",
+    "audit": "continuity/editorial/S7NS_Projectwide_Story_Comedy_Routing_Audit_After_E34_20261019.md"
+  },
+  "latest_author": "continuity/author/Deadpool_Deep_Fidelity_E34_Quality_Direction_20261019.json",
+  "not_an_episode_script": true,
+  "no_project_ui_install_claim": true
+}

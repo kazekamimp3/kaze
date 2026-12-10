@@ -1,0 +1,750 @@
+## S30 PREDECESSOR MANIFEST RECEIPTS — HISTORICAL ONLY
+
+The following s29 metadata is a historical receipt, not a second controlling manifest or required upload list. Current MANIFEST.yaml alone owns membership and bindings.
+
+```yaml
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-01-GENII-s29
+generated_at: '2026-10-01'
+architecture: Capability-Routed Functional Abstraction + Logical/Physical Source Separation
+  + Presentation CRFA
+authority_order:
+- newest explicit user correction
+- Project Instructions
+- authority/RUNTIME.md + state/current_state.yaml by responsibility
+- routed canonical owners
+- cold evidence/official continuity only where routed
+physical_source_count_including_manifest: 12
+physical_sources:
+- path: CONTROL_BUNDLE.md
+  byte_length: 541954
+  sha256: e43a7c1b6ada13b25b430492866df239a6017a58b4ec5905fb8d6100cc41df1a
+  role: controlling_bundle
+- path: KAZE_BUNDLE.md
+  byte_length: 305982
+  sha256: a030a81da387d3a8281214249fc94a1fc2642ee8056a1e65b76b8fe9de9e7b63
+  role: controlling_bundle
+- path: CHRIS_BILLY_BUNDLE.md
+  byte_length: 213274
+  sha256: fd55b109b0a9c05cd766aa5b2f4fac790af4fd27068cf9b422fee72e4707e295
+  role: controlling_bundle
+- path: ORIGINALS_BUNDLE.md
+  byte_length: 183801
+  sha256: d34e52172cf98d285f9a6efe721513a0a26df21e943758c304a9450c863fe9ad
+  role: controlling_bundle
+- path: RUNETERRA_BUNDLE.md
+  byte_length: 297463
+  sha256: 7e33ee8bd634cc6254c0e855c610121a0d1ac21e2c56c1c9badf093d550242b4
+  role: controlling_bundle
+- path: EVENT_ROSTER_BUNDLE.md
+  byte_length: 639498
+  sha256: 764638e5ac1680a5ead7e679eaeacf9839538e2ee8f41333687ce131b59d8001
+  role: controlling_bundle
+- path: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 1587776
+  sha256: 8bfd50806703a30db40ec5745c124735d8fd1b3003a6cae8fa553d2dd48c2536
+  role: controlling_bundle
+- path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+  byte_length: 680879
+  sha256: ccf9eb13e82fa59f3c375b0507f5d21228fe8eee70782a36251ab85f7a9f358b
+  role: appearance_only_visual
+- path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  byte_length: 887328
+  sha256: 71be1a1f744dc39b01cdcacbf7127d9c191079781533e8d84f423e4d628c10d8
+  role: appearance_only_visual
+- path: 10_KAZE_NECK_TATTOO_REFERENCE.jpeg
+  byte_length: 379893
+  sha256: 11b3dc24a168db49b9064f7cac1f374b16a26045b7609714e6f78e1329fb10aa
+  role: appearance_only_tattoo_reference
+- path: 11_KAZE_LEFT_ARM_TATTOO_REFERENCE.jpeg
+  byte_length: 707751
+  sha256: f4bd88dfd15b2db6e2dfda77268a30e50fb095ba8333fe474f4a916e9f2f270a
+  role: appearance_only_tattoo_reference
+logical_module_count: 36
+logical_modules:
+- module: authority/RUNTIME.md
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 15771
+  sha256: c258b75f6bdc62ae0fb524f5300be57ef777a4e159e01c8c4d438617e8fea71f
+  tier: hot
+- module: EXECUTION_INDEX.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 55472
+  sha256: 3b9bc857a32541e82ba31de1bee15421bb0e16c6d0149b3cadf50081f6da45f9
+  tier: hot
+- module: authority/ENGINE.md
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 204581
+  sha256: 00ff8f334944dd415c1aebaf6721fe2aa32925e4851ead4bd8ff89ca99fe6d4b
+  tier: warm
+- module: canon/presentation/PRESENTATION.md
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 30080
+  sha256: 0d5b6e2947389b4e49a294212313a31375ddc90f970e3a82f009b4f81ec88951
+  tier: hot
+- module: state/current_state.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 72942
+  sha256: 88afc84cef1c50af2dd93a2856b5fcdfe1d0a85f94f52c2a43db22fbabbbfd07
+  tier: hot
+- module: state/HOT_RUNTIME.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 37763
+  sha256: 03bbc4304ac9ba3bce8cb29d6b0aa2559583e3a3e86b67e73ffb00c159ae9dc1
+  tier: derived_hot
+- module: event/objectives.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 5940
+  sha256: 9a9622771900fc0735a09c3a54a593bafee3d7921032a2333230587fd4d52d90
+  tier: hot
+- module: state/unresolved.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 9488
+  sha256: dd2d5cfc741f22b4f5bfe8386e947ae4e8db90ec2a8566347ddfa637e434798f
+  tier: warm
+- module: state/accepted_events.jsonl
+  physical_source: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 980585
+  sha256: 1de31f1f39a845a55dab11a484febc68916c6595e578d4bc84113f27b8609fa4
+  tier: warm_demand
+- module: visuals/visual_manifest.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 3574
+  sha256: f955d58794bd57352c63ae668bd7ec3687072545c8a7cee48ab89e988945e947
+  tier: hot
+- module: derived/STATE_VIEWS.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 77233
+  sha256: 5a007166e516d4480d22aca995872d34a20b95826ad9aef7803230d6372ed86b
+  tier: warm
+- module: derived/JOURNAL_INDEX.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 10950
+  sha256: b175da02841353681559b5aa7457cafc7852e8314b4154545faf860a50314122
+  tier: warm
+- module: derived/PRESENTATION_MEMORY.yaml
+  physical_source: CONTROL_BUNDLE.md
+  byte_length: 14245
+  sha256: fc06d93fc8a9d1bf0765dac0893bf19e7f8a4eff7f2048fcbf6fd1aa4aab4dd3
+  tier: derived_hot
+- module: derived/OWNER_SECTIONS.yaml
+  physical_source: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 227420
+  sha256: 36e846708507e428af032c07b28b89aacdac805789da523732dd764e5d72bc38
+  tier: warm
+- module: canon/characters/kaze_current.md
+  physical_source: KAZE_BUNDLE.md
+  byte_length: 138361
+  sha256: 0b850b58f61f16b76c3179478b2f94a5d074a301b9eaad63b7ff6aed65b493d1
+  tier: warm
+- module: canon/characters/kaze_future_progression.md
+  physical_source: KAZE_BUNDLE.md
+  byte_length: 43098
+  sha256: 62b1db93293d21222c70deccae00c265be77fecbda63a270dee7b117e1820a02
+  tier: warm
+- module: canon/characters/kaze_psychology.md
+  physical_source: KAZE_BUNDLE.md
+  byte_length: 123309
+  sha256: e4978fc35707861d5a75b6afdc3fe5f9782b55b93804f216b12ade89fafb8cac
+  tier: warm
+- module: canon/characters/chris_catfish_billy_current.md
+  physical_source: CHRIS_BILLY_BUNDLE.md
+  byte_length: 137403
+  sha256: 32f165bb36d2951e2b917ffbb9272ca6c40422b59a71ec73d865af0f5ad2c1a7
+  tier: warm
+- module: canon/characters/chris_catfish_billy_future.md
+  physical_source: CHRIS_BILLY_BUNDLE.md
+  byte_length: 74945
+  sha256: 144fd4e025558ccc62564052f1b341b428bf66ff38790f9f8469135fed1fd3d6
+  tier: warm
+- module: canon/characters/global_originals.md
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 13240
+  sha256: 7170d1fd59dec51c21aa4b76535701b7bd6e8a163de4caaec86cab457c5f9112
+  tier: warm
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 63881
+  sha256: c59eb3d2d021891411aba34d6ac7d587092597c6babd863b1770b72e4dc79491
+  tier: warm
+- module: canon/characters/other_originals.md
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 33224
+  sha256: 8bb21e96dee72356684d7f2e6720b0f349eb63feaab98bee91e53e536d572d98
+  tier: warm
+- module: canon/characters/daniel.md
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 25821
+  sha256: a0bf0f1164b09da4cf9bf139c70d512ed009e40a0b49b1f0a76af67399f3f4ca
+  tier: warm
+- module: canon/characters/daniel_repertoire.yaml
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 32216
+  sha256: 7ffd2b01b52f009a9242a77abbf9180885ea7780f45cec3c55d6bd04a550cebe
+  tier: warm
+- module: canon/characters/daniel_humor.md
+  physical_source: ORIGINALS_BUNDLE.md
+  byte_length: 13248
+  sha256: 4f1698ad02104d8eb1bdeda205e0899ecc3d360e7d6fb3aab17fbed6820ca6bf
+  tier: warm
+- module: reference/runeterra/core.md
+  physical_source: RUNETERRA_BUNDLE.md
+  byte_length: 42671
+  sha256: c6926496e64f99a76c1f61fa9cc89ec7c70542e75a1251295c322186546db317
+  tier: warm
+- module: reference/runeterra/key_profiles.md
+  physical_source: RUNETERRA_BUNDLE.md
+  byte_length: 20392
+  sha256: 28372de15e89421af4e77e69a1cae172c23ea218c902062775e507afd24fdaf3
+  tier: warm
+- module: reference/runeterra/champion_appendix.md
+  physical_source: RUNETERRA_BUNDLE.md
+  byte_length: 233198
+  sha256: d3ff52ea29814165a6a3d31cf5d833306a1891582c074154c0bf85ed7ad1094a
+  tier: cold
+- module: event/knockturnal.md
+  physical_source: EVENT_ROSTER_BUNDLE.md
+  byte_length: 10068
+  sha256: 92f02fa91e1ab053dd527a2653f40df594416c056ee2847610c56bedd4071fe2
+  tier: hot
+- module: event/roster.yaml
+  physical_source: EVENT_ROSTER_BUNDLE.md
+  byte_length: 348564
+  sha256: 8bf916305ea4a9294c12d0823854978f648a0b3419ca28f8c4370f226302b890
+  tier: warm_demand
+- module: reference/imported_snapshot_fidelity.md
+  physical_source: EVENT_ROSTER_BUNDLE.md
+  byte_length: 116981
+  sha256: bb9efee93135c128f2df2dec70f230dfa7d32da6e4e6c469c2622483ca05f720
+  tier: cold
+- module: derived/WORLD_INDEX.yaml
+  physical_source: EVENT_ROSTER_BUNDLE.md
+  byte_length: 156832
+  sha256: 35d2c62f80aceb448c95796d7004a02335150494da94f5cb339800761998f489
+  tier: derived_hot
+- module: reference/near_term_readiness.yaml
+  physical_source: EVENT_ROSTER_BUNDLE.md
+  byte_length: 5263
+  sha256: 7f292bbd1ce5f910dae79f13bc85548ad50b2379472ce6c6801de94008ac70f1
+  tier: warm
+- module: state/evidence/accepted_parts_1_3.md
+  physical_source: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 51962
+  sha256: 6c898c43c6a003c5d33e29ec6395cf0aee7b3a4628550e112fd688089171c0f4
+  tier: recovery_evidence
+- module: state/evidence/accepted_checkpoint_evidence.md
+  physical_source: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 65483
+  sha256: b2cddcf2ab3e2f3f0225f2e98c26626e044667068ead2c26699d8909e00c6107
+  tier: recovery_evidence
+- module: archive/full_history_and_provenance.md
+  physical_source: HISTORY_EVIDENCE_BUNDLE.md
+  byte_length: 260451
+  sha256: 61f800e3f4240f1f045dc1aa955bd4de67a9808b0924a4267930246ef9d3aca2
+  tier: cold
+bootstrap:
+- MANIFEST.yaml
+- CONTROL_BUNDLE.md::authority/RUNTIME.md
+- CONTROL_BUNDLE.md::state/current_state.yaml
+- CONTROL_BUNDLE.md::state/HOT_RUNTIME.yaml (hash-gated)
+- CONTROL_BUNDLE.md::EXECUTION_INDEX.yaml
+current_checkpoint:
+  season: Season 2 — Runeterra
+  accepted_endpoint: Second Temporal Relaunch — Pilot Opening
+  current_relaunch_accepted_parts: 0
+  next_part: 1
+  part1_authority: ZERO until explicit acceptance
+  working_continuation:
+    owner: state/current_state.yaml::pending_event
+    checkpoint_id: S27-WORKING-KAZE-DOOM-LOCAL-REPAIR
+    status: RESUMABLE_BOUNDED_FACTS_MATERIAL_DETAILS_GATED_NOT_ACCEPTED
+    last_completed_event_id: W-KAZE-DOOM-INITIAL-EXCHANGE
+    revision: 5
+    projection_sha256: b7c820c58f115a2183f393bbdb8abe3b46dfc589270fd4c7fca48d54438fb15b
+    last_completed_anchor: null
+recovery_anchor:
+  accepted_checkpoint_evidence_module: state/evidence/accepted_checkpoint_evidence.md
+  sha256: b2cddcf2ab3e2f3f0225f2e98c26626e044667068ead2c26699d8909e00c6107
+  journal_module: state/accepted_events.jsonl
+  latest_configuration_transaction: S29-STAGED-REWORK-COMMIT-2026-10-01
+  latest_configuration_predecessor_sha256: faa28e38ded59c8d61c9d5041782b9b8b38c3af92d32fb71f17ca1259e93e913
+  latest_configuration_replay: Exact predecessor state text and single full configuration
+    replacement in final journal record
+  provisional_suffix_evidence_module: archive/full_history_and_provenance.md
+  provisional_suffix_evidence_anchor: '#s26-provisional-continuation-evidence'
+  latest_candidate_transaction: S27-NOVELTY-LATENCY-LOCAL-REPAIR-CANDIDATE-2026-09-30
+  candidate_replay: Exact s26 state with bounded pending_event replacement; accepted
+    prefix byte-identical.
+  latest_package_transaction: S29-STAGED-REWORK-COMMIT-2026-10-01
+  latest_package_transaction_receipt: MANIFEST.yaml#s29_rework
+module_aliases:
+  engine: authority/ENGINE.md
+  narrator_shared: canon/presentation/PRESENTATION.md
+  kaze_current: canon/characters/kaze_current.md
+  kaze_future_progression: canon/characters/kaze_future_progression.md
+  kaze_psychology: canon/characters/kaze_psychology.md
+  chris_catfish_billy_current: canon/characters/chris_catfish_billy_current.md
+  chris_catfish_billy_future: canon/characters/chris_catfish_billy_future.md
+  daniel: canon/characters/daniel.md
+  global_originals: canon/characters/global_originals.md
+  other_originals: canon/characters/other_originals.md
+  runeterra_core: reference/runeterra/core.md
+  imported_snapshots: reference/imported_snapshot_fidelity.md
+  current_state: state/current_state.yaml
+  unresolved: state/unresolved.yaml
+  roster: event/roster.yaml
+  objectives: event/objectives.yaml
+  SRC-09: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  canon/presentation/group_roast_relay.md: canon/presentation/PRESENTATION.md
+  runtime: authority/RUNTIME.md
+  daniel_repertoire: canon/characters/daniel_repertoire.yaml
+  daniel_humor: canon/characters/daniel_humor.md
+legacy_source_aliases:
+  SRC-00:
+  - authority/RUNTIME.md
+  - EXECUTION_INDEX.yaml
+  SRC-01:
+  - canon/characters/kaze_current.md
+  - canon/characters/kaze_future_progression.md
+  - canon/characters/chris_catfish_billy_current.md
+  - canon/characters/chris_catfish_billy_future.md
+  - canon/characters/global_originals.md
+  - canon/characters/other_originals.md
+  SRC-02:
+  - canon/characters/kaze_psychology.md
+  SRC-03:
+  - authority/ENGINE.md
+  - canon/presentation/PRESENTATION.md
+  SRC-04:
+  - reference/runeterra/core.md
+  - reference/runeterra/key_profiles.md
+  - reference/runeterra/champion_appendix.md
+  SRC-05:
+  - state/current_state.yaml
+  SRC-06:
+  - state/evidence/accepted_checkpoint_evidence.md
+  - archive/full_history_and_provenance.md
+  SRC-07:
+  - state/unresolved.yaml
+  SRC-09:
+  - 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  - canon/characters/kaze_current.md
+  SRC-10:
+  - canon/characters/chris_catfish_billy_current.md
+  SRC-15:
+  - event/knockturnal.md
+  - event/roster.yaml
+  - event/objectives.yaml
+  - reference/imported_snapshot_fidelity.md
+  SRC-16:
+  - canon/characters/kaze_current.md
+  - canon/characters/kaze_future_progression.md
+  SRC-17:
+  - canon/characters/chris_catfish_billy_current.md
+  - canon/characters/chris_catfish_billy_future.md
+source_routes:
+  shared_engine: authority/ENGINE.md
+  presentation: canon/presentation/PRESENTATION.md
+  mutable_state: state/current_state.yaml
+  compact_routing: EXECUTION_INDEX.yaml
+  objectives: event/objectives.yaml
+  unknowns: state/unresolved.yaml
+  event_and_roster:
+  - event/knockturnal.md
+  - event/roster.yaml
+  Kaze:
+  - canon/characters/kaze_current.md
+  - canon/characters/kaze_future_progression.md
+  - canon/characters/kaze_psychology.md
+  Chris_Catfish_Billy:
+  - canon/characters/chris_catfish_billy_current.md
+  - canon/characters/chris_catfish_billy_future.md
+  originals:
+  - canon/characters/global_originals.md
+  - canon/characters/other_originals.md
+  - canon/characters/daniel.md
+  - canon/characters/daniel_repertoire.yaml
+  - canon/characters/daniel_humor.md
+  Runeterra:
+  - reference/runeterra/core.md
+  - reference/runeterra/key_profiles.md
+  - reference/runeterra/champion_appendix.md
+  visuals: visuals/visual_manifest.yaml
+  history_recovery:
+  - state/evidence/accepted_checkpoint_evidence.md
+  - archive/full_history_and_provenance.md
+  derived_runtime:
+  - state/HOT_RUNTIME.yaml
+  - derived/WORLD_INDEX.yaml
+  - derived/STATE_VIEWS.yaml
+  - derived/PRESENTATION_MEMORY.yaml
+  - derived/JOURNAL_INDEX.yaml
+policy:
+  one_canonical_definition_per_mechanic: true
+  logical_owners_remain_granular: true
+  physical_consolidation_does_not_merge_authority: true
+  current_state_sole_mutable_authority: true
+  unknown_stays_unknown: true
+  hot_runtime_derived_only: true
+  performance_optimization_never_reduces_simulation_depth: true
+  clean_package_excludes_reports_tests_temp_rollback: true
+  universal_causal_combat_no_name_protection: true
+  future_objectives_never_supply_survival_armor: true
+  working_prefix_separate_from_accepted: true
+s20_commit:
+  story_advance: false
+  provisional_pilot_playback_accepted: false
+  next_episode_number: PROTECTED_UNKNOWN_RECOVER_BEFORE_PLAY_HEADER
+  presentation_crfa: true
+  autonomous_offscreen_life: true
+  pre_playback_qa_gate: true
+  cyber_arthur_field_active: true
+  arthur_weapons:
+  - UNSHAKEN
+  - HIGH NOON
+  - THE COUNT
+s22_commit:
+  story_advance: false
+  provisional_pilot_playback_accepted: false
+  next_episode_number: PROTECTED_UNKNOWN_RECOVER_BEFORE_PLAY_HEADER
+  pilot_opening: accepted Paragon Teemo corpse flashback -> current Runeterra/Bandle;
+    DBZ recap and Naruto detour presentation skipped
+  black_mimir_contextual_derailment: true
+  story_aware_narration: false
+  new_viewer_accessibility: standalone-readable + continuity-rewarding
+  strong_genre_affinities: true
+  offscreen_full_scene_eligibility: true
+  combat_prestige_duration_floor: false
+  kaze_pattern_interrupt_enforced: true
+  norra_disrespect_threshold: near-zero when Kaze genuinely perceives disrespect
+  bandle_direct_teemo_reveal_required: true
+  teemo_nine_month_emotional_baseline: true
+  teemo_post_asu_speech_fidelity: true
+  billy_hazard_swallow_isolation: true
+  catfish_penitentiary_living_continuity: true
+  capture_quota: false
+  future_season_narration_foreshadow: false
+s23_commit:
+  scope: approved Chris dual-monitor / THE FLESHLIGHT workstation and behavior package;
+    strictly necessary consistency and cutover edits only
+  configuration_delta: true
+  story_advance: false
+  provisional_pilot_playback_accepted: false
+  next_episode_number: PROTECTED_UNKNOWN_RECOVER_BEFORE_PLAY_HEADER
+  canonical_owner: canon/characters/chris_catfish_billy_current.md
+  rule_id: CHRIS_DUAL_MONITOR_STATION
+  workstation_current: true
+  foot_pedal_current: true
+  short_silent_replay_and_freeze: true
+  manually_retained_silent_clips: true
+  prior_clip_inventory: UNKNOWN_NOT_INSTANTIATED
+  new_exterior_audio_channel: false
+  new_body_control: false
+  roster_changes: false
+  arthur_completed_game_knowledge_preserved: true
+  predecessor_checkpoint_replay_in_journal: true
+s24_commit:
+  scope: Approved continuation/crossover/readability/intake repair + strictly necessary
+    routing/state/cache/journal/packaging consistency
+  configuration_delta: true
+  story_advance: false
+  provisional_playback_accepted: false
+  working_continuation_recovered: true
+  accepted_parts_unchanged: 0
+  episode_number: PROTECTED_UNKNOWN
+  base_prison_count: 10003
+  base_prison_breakdown: 10000 Chitauri + 3 retained Bandle yordles
+  later_captive_additions:
+  - Jayce Talis
+  - Caitlyn Kiramman
+  current_provisional_prison_count: 10005
+  roster_changed: false
+  new_CRE_modules: false
+  project_instructions:
+    installation: Separate Project UI action; text file is not an extra controlling
+      source
+    characters: 4972
+    sha256: 4fb1a9f16b9e751c04dac4e838a2cd5a26c636675fe2a493855912957849960c
+status: COMMITTED_CONFIGURATION
+predecessor_cutover: KAZE-CUTOVER-2026-09-30-GENII-s28.2
+esketit_granted: true
+story_advance: false
+state_and_journal_unchanged: false
+recovered_source:
+  library_file_id: libfile_f2fa0bc66adc81918292ad8bd80bb338
+  source_bundle_sha256: 289ab265e6916b47d6e03b45405af34c71b24609671da413eb0d187c2bb7fa6d
+  modules:
+  - module: canon/characters/daniel.md
+    bytes: 23366
+    sha256: 1d212ffff60e16fa67eb61838834d2f271189cb5abdfb3065fd428bca610d9b0
+    verified: true
+  - module: canon/characters/daniel_repertoire.yaml
+    bytes: 30956
+    sha256: f5e3b3da6c86e159a00df0255437d47a10d1b548d4abad3cebf1e249ea3d2627
+    verified: true
+  - module: canon/characters/daniel_humor.md
+    bytes: 13248
+    sha256: 4f1698ad02104d8eb1bdeda205e0899ecc3d360e7d6fb3aab17fbed6820ca6bf
+    verified: true
+revision_policy:
+  candidate_labels: s29 identifies this committed character/roster configuration;
+    unchanged owners retain last-edit provenance.
+  unchanged_modules: Older module and unchanged physical labels retain last-edit provenance
+    under this manifest.
+  historical_labels: Old receipts, evidence and acquisition eras are never bulk rewritten.
+  mutable_state: Configuration metadata and already-delivered provisional recovery
+    only; accepted story unchanged.
+s25_cutover:
+  activation: COMMITTED by explicit user esketit
+  story_acceptance: false
+  accepted_root_unchanged: true
+  working_prefix_unchanged: true
+  new_CRE_modules: false
+  new_snapshots_selected: false
+  original_provisional_prose: NOT_SUPPLIED; retained recovery descriptions indexed
+    honestly
+  legacy_parent_projection_scope: UNDOCUMENTED; new derived accepted-domain fingerprint
+    explicitly defined
+  configuration_transaction: S25-PEAK-PERFORMANCE-ARCHITECTURE-CUTOVER-2026-09-30
+validated_candidate_sha256: e3af4645a83bbfe048d6cb076e1918d3249b39a66d7336bed568e4383ab3a4be
+deployment_scope: Complete controlling-source replacement ZIP; live Project attachment
+  installation not performed.
+accepted_story_unchanged: true
+s26_cutover:
+  activation: COMMITTED by explicit user esketit
+  configuration_transaction: S26-PLAYBACK-LOOP-PRISON-HIGHLIGHTS-CUTOVER-2026-09-30
+  source_repair_id: S25-PLAYBACK-LOOP-AND-PRISON-HIGHLIGHTS-2026-09-30
+  source_repair_zip_sha256: b4da7b2f6c5738f766340fd7ed39bebea4f582251daaffc171008dcedad786d0
+  story_acceptance: false
+  new_story_events: 0
+  elapsed_story_time_delta: 0
+  accepted_root_story_unchanged: true
+  delivered_working_prefix_preserved: true
+  provisional_checkpoint: S25-WORKING-PILTOVER-KAZE-STREET
+  provisional_revision: 3
+  original_s24_prose: NOT_SUPPLIED; prior recovery descriptions preserved
+  delivered_suffix_evidence: C1–C5 selected exact excerpts and labeled summaries embedded;
+    no complete-transcript claim
+  new_CRE_modules: false
+  roster_changed: false
+  new_snapshots_selected: false
+  new_official_research_claimed: false
+  project_instructions:
+    file: KAZE_s26_PROJECT_INSTRUCTIONS.txt
+    characters: 4982
+    sha256: 0b742823188845ae123a908db6d5bc3b343e24c7cc0108053dc335bb9b805767
+    installation: Paste separately; not an eleventh source
+  validation_scope: Physical/logical integrity, routes/dependencies/offsets, exact
+    new state replay, preservation and static behavioral contracts. Future PLAY quality
+    and latency not measured.
+s27_candidate:
+  status: CANDIDATE_NOT_COMMITTED
+  configuration_transaction: S27-NOVELTY-LATENCY-LOCAL-REPAIR-CANDIDATE-2026-09-30
+  new_story_events: 0
+  recovered_preexisting_event_records: 6
+  elapsed_story_time_delta: 0
+  accepted_parts: 0
+  accepted_root_byte_unchanged: true
+  new_CRE_modules: false
+  logical_module_count_unchanged: 36
+  new_roster_entries: 0
+  character_owner_changes: 0
+  original_later_prose_available: false
+  preservation_authority: Current explicit user directive; exact later details remain
+    protected unknown
+  unsupported_structure_and_sole_dependents: REJECTED; no replacement site
+  test_scope: Package integrity, exact replay, preservation invariants, TEST-only
+    structural/temporal/dependency regression; no PLAY performance measurement
+  project_instructions:
+    file: KAZE_s27_CANDIDATE_PROJECT_INSTRUCTIONS.txt
+    characters: 4997
+    sha256: 9570f5530bf7f32d1dc77faa0b98505597668ade9bec770f5b10c701ae7a3d4b
+    installation: Candidate only; paste separately after configuration cutover, never
+      an eleventh controlling source.
+  role: HISTORICAL_VALIDATED_PRECOMMIT_RECEIPT; no current activation authority
+s27_cutover:
+  activation: COMMITTED by explicit user esketit
+  configuration_transaction: S27-NOVELTY-LATENCY-LOCAL-REPAIR-CUTOVER-2026-09-30
+  validated_candidate_zip_sha256: e3af4645a83bbfe048d6cb076e1918d3249b39a66d7336bed568e4383ab3a4be
+  story_acceptance: false
+  new_story_events: 0
+  new_recovered_events: 0
+  elapsed_story_time_delta: 0
+  accepted_root_byte_unchanged: true
+  candidate_provisional_story_facts_unchanged: true
+  accepted_parts: 0
+  provisional_checkpoint: S27-WORKING-KAZE-DOOM-LOCAL-REPAIR
+  provisional_revision: 5
+  new_CRE_modules: false
+  roster_changed: false
+  character_mechanics_changed: false
+  protected_unknowns_preserved: true
+  prior_scoped_checks: 270
+  prior_checks_repeated: false
+  validation_scope: Commit-delta preservation, exact new replay, routes/dependencies/offsets
+    and final physical/logical package integrity; prior candidate regression results
+    retained, no PLAY generated.
+  project_instructions:
+    file: KAZE_s27_PROJECT_INSTRUCTIONS.txt
+    characters: 4967
+    sha256: 261cf21c857fcd46fd5e96f799377266c447448203efc5aaca0750884e635166
+    installation: Paste separately; not an eleventh source
+maintenance_authorization: Explicit esketit; approved staged reworks plus necessary
+  consistency and validation corrections only.
+state_binding:
+  policy: s29 author configuration changes availability/specification, not story events.
+    Same accepted checkpoint, zero accepted parts and S27 rev5 provisional cursor;
+    exact new domain hashes bind the new configuration.
+  current_state_sha256: 88afc84cef1c50af2dd93a2856b5fcdfe1d0a85f94f52c2a43db22fbabbbfd07
+  accepted_domain_sha256: 42737cf3d66fd92857d09653133ed319fefe144ad755c2c0c9d40d455fa54e6d
+  working_projection_sha256: b7c820c58f115a2183f393bbdb8abe3b46dfc589270fd4c7fca48d54438fb15b
+  working_checkpoint_id: S27-WORKING-KAZE-DOOM-LOCAL-REPAIR
+  working_revision: 5
+  story_advance: false
+s27_1_maintenance:
+  status: COMMITTED_CORRECTIVE_MAINTENANCE
+  transaction_id: S27.1-FULL-VALIDATION-CORRECTIVE-CUTOVER-2026-09-30
+  predecessor_package_sha256: af68472386325ef3e735248ca8929fe7ba34716f06d4bab2d64f8a8ed2b4f3c7
+  state_byte_unchanged: true
+  new_story_events: 0
+  new_CRE_modules: false
+  new_roster_admissions: 0
+  character_owner_changes: 0
+  project_instructions:
+    file: KAZE_s27.1_PROJECT_INSTRUCTIONS.txt
+    characters: 4969
+    sha256: 401d69fbef49103fc173f2434ae759529cea533dd87e35c8da8789bdb063cae3
+    embedded_owner: authority/RUNTIME.md#installable-project-instructions
+    installation: Paste separately; exact text recoverable from controlling set
+  source_profile_gaps:
+  - obito_uchiha
+  - sun_wukong_mythological
+  - thor_gow_ragnarok
+  - jormungandr_gow_ragnarok
+  - heimdall_mcu
+  - heimdall_gow_ragnarok
+  - venompool_what_if
+  - headpool_earth_2149
+  - venom_punisher_earth_92164
+  - drahmin_mortal_kombat
+  - meat_mortal_kombat
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  external_research_performed: false
+  live_project_installation_performed: false
+active_release_metadata: s29_rework
+s28_cutover:
+  status: COMMITTED_BY_EXPLICIT_ESKETIT
+  transaction_id: S28-EXECUTION-RELIABILITY-ESKETIT-2026-09-30
+  predecessor_package_sha256: 18f85e4660b43b82ed6a95ab0b2819bc83dc6d518de67468e354e6a42c02afb4
+  state_byte_unchanged: true
+  new_story_events: 0
+  new_CRE_modules: false
+  new_roster_admissions: 0
+  character_owner_changes: 0
+  new_verified_recovered_playback_passages: 0
+  semantic_projection_count: 29
+  project_instructions:
+    file: KAZE_s28_PROJECT_INSTRUCTIONS.txt
+    characters: 4997
+    sha256: fa3b22a5ac9977fb423ff32a1e007acd9c498e33b183115d25dba2c9f7658ffe
+    embedded_owner: authority/RUNTIME.md#installable-project-instructions
+  fresh_context_generation: NOT_RUN_NO_SUITABLE_EXPOSED_GENERATOR
+  same_session_generation: RECORDED_SEPARATELY_IF_EXECUTED
+  live_project_installation_performed: false
+metadata_domains:
+  active_release: Use active_release_metadata for the current configuration receipt
+  historical_receipts: s20 through s28.2 receipts describe their own historical transactions/counts;
+    s29_rework is current.
+  mutable_truth: state/current_state.yaml selected domain only
+  test_evidence: Never mutable canon or user acceptance
+  legacy_top_level_candidate_fields: validated_candidate_sha256, recovered_source
+    and s27_candidate describe the older s27 recovery/validation receipt, not the
+    current package digest.
+s28_1_maintenance:
+  status: COMMITTED_CORRECTIVE_MAINTENANCE
+  transaction_id: S28.1-FULL-QA-CORRECTIVE-CUTOVER-2026-09-30
+  predecessor_package_sha256: 2be0e252ddbceeb08a688a3efadfe32173863bf7a7a711af2ff00a34a312740a
+  state_byte_unchanged: true
+  story_advance: false
+  new_CRE_modules: false
+  character_owner_changes: 0
+  new_roster_admissions: 0
+  semantic_projection_count: 43
+  project_instructions:
+    file: KAZE_s28.1_PROJECT_INSTRUCTIONS.txt
+    characters: 4999
+    sha256: f60b0e2b651b65bc98c2e9864f903e8c3c71e1870af2c091317f8f04d5493a82
+    embedded_owner: authority/RUNTIME.md#installable-project-instructions
+  fresh_context_generation: NOT_RUN
+  guided_samples: Historical s28 evidence only, original package binding retained
+  live_project_installation_performed: false
+s28_2_repack:
+  status: COMMITTED_SOURCE_LAYOUT_MAINTENANCE
+  transaction_id: S28.2-SOURCE-LAYOUT-MAINTENANCE-2026-09-30
+  predecessor_package_sha256: caf49256d3ed32b78d3244dbe91e2de6c194e5f122c07dc3bd4d2e3d4defd4b5
+  moved_modules:
+    state/accepted_events.jsonl:
+      from: CONTROL_BUNDLE.md
+      to: HISTORY_EVIDENCE_BUNDLE.md
+    derived/OWNER_SECTIONS.yaml:
+      from: CONTROL_BUNDLE.md
+      to: HISTORY_EVIDENCE_BUNDLE.md
+  journal_unchanged: true
+  state_byte_unchanged: true
+  story_advance: false
+  new_CRE_modules: false
+  logical_module_count_unchanged: 36
+  physical_file_count_unchanged: 10
+  performance_scope: Smaller control-file payload and preserved bounded lookup; actual
+    ChatGPT retrieval/PLAY latency is not measured or guaranteed
+  project_instructions:
+    file: KAZE_s28.2_PROJECT_INSTRUCTIONS.txt
+    characters: 4999
+    sha256: 8c20ac59c693f2775883fb4a45ac90c7e47e58e07f1f6af313003c18cb7aac7c
+    embedded_owner: authority/RUNTIME.md#installable-project-instructions
+  previous_validation: 's28.1: 477 source/package/reference-helper checks passed;
+    historical evidence retained, not recounted as fresh execution'
+  live_project_installation_performed: false
+  external_backup_scope: Release backups only; remote copies do not override current_state
+    or prove live Project installation
+s29_rework:
+  status: COMMITTED_CONFIGURATION
+  transaction_id: S29-STAGED-REWORK-COMMIT-2026-10-01
+  predecessor_package_sha256: e8fd9a433f1a401b1de09d8c5ab6642afcabb209c82dbe00e6f84492725300fc
+  story_advance: false
+  accepted_parts: 0
+  new_CRE_modules: false
+  logical_module_count: 36
+  physical_file_count: 12
+  roster_registry_rows: 296
+  expanded_entities: 388
+  MK_named_slots: 63
+  MK_new_rows: 59
+  project_instructions:
+    file: KAZE_s29_PROJECT_INSTRUCTIONS.txt
+    characters: 4988
+    sha256: ee1b24e728b9ee72286a6f8586c94c1d401c11c238e47c4b83a87f45822bb8ae
+    embedded_owner: authority/RUNTIME.md#installable-project-instructions
+  no_live_installation_claim: true
+  rendered_art_status: NOT_GENERATED; complete current text specifications included;
+    legacy compatible references retained
+  research_status: Bounded text profiles; explicit comic/frame/audio gaps protected
+  decision_boundaries:
+  - Chris retains existing two primary hip revolvers; chest pair retired without invented
+    disposal scene
+separately earned forms retained as canine phenotypes; later
+    parallel gamma progression remains gated
+  - Kaze spatial simplification removes free space-bending grapples; replacement eyes
+    are explicit user-owned rules
+  - No roster admission materializes geography, prisoners, encounters or memories
+  required_new_assets: Two tattoo-reference originals prevent loss of approved compositions
+    during deletion-safe cutover; no new rendered character art.
+```
+
+## S30 LIVING WORLD — RETIRED COMPACT ROSTER EVIDENCE
+
+Cold provenance only. The former 172-entry truncated profile index is replaced by structured ecology records in the same logical owner. Its unverified affiliation/measurement/ability-name fields cannot override current source reconciliation. Full bytes retained below; no historical claim is deleted.
+
+<details>
+<summary>Pre-ecology champion appendix</summary>
+

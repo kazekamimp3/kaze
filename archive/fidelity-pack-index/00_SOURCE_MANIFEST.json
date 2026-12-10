@@ -1,0 +1,890 @@
+{
+  "canon/characters/kaze_current.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/kaze_current.txt",
+    "sha256": "2cea37e9a9b1a38b145dbddaf91220db014d218b1bbbc251a7e437edd0740430",
+    "bytes": 137508,
+    "bundle": "04_KAZE_SINS.md"
+  },
+  "canon/characters/kaze_future_progression.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/kaze_future_progression.txt",
+    "sha256": "2b4a05aa52ba7084319f3e13b64849086b8696a136dc38dc59e9d2a8d1ba0389",
+    "bytes": 38974,
+    "bundle": "04_KAZE_SINS.md"
+  },
+  "canon/characters/kaze_psychology.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/kaze_psychology.txt",
+    "sha256": "b2d1d55282207224baac66d0cfe8de86676151489b04f6ed2e73da306ce9e48f",
+    "bytes": 156498,
+    "bundle": "04_KAZE_SINS.md"
+  },
+  "character_sources/Kaze_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Kaze_Character_Source.txt",
+    "sha256": "d21caa61d8a18a7e360dd7046dd269eab1d8a7769f6d7a2f6d791684a8cb70f8",
+    "bytes": 26045,
+    "bundle": "04_KAZE_SINS.md"
+  },
+  "character_sources/Chris_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_Character_Source.txt",
+    "sha256": "f255d8cc53375580335d1ec2c3a6a67a2108efbb962c09158e07f88ded27df98",
+    "bytes": 51962,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "topic_sources/Chris_RDR2_Play_Behavior_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_RDR2_Play_Behavior_Source.txt",
+    "sha256": "8599648771c8dd6f22177f711c1658b09c163d3285578a8d7dd14019cd42e616",
+    "bytes": 12843,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+    "sha256": "139a7f7dc6eb6b26703202ba72dd0da54014c68b17754a8b8e6987557b4a0921",
+    "bytes": 28547,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "research_sources/Chris_Speech_Research.txt": {
+    "status": "verified verbatim extract",
+    "role": "reference_evidence",
+    "path": "06_SOURCE_OWNERS/Chris_Speech_Research.txt",
+    "sha256": "82af9e74959a90c522d7b00258829c4560a75ee9202646f606168e8efd28a0f1",
+    "bytes": 6700,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "canon/characters/Chris_Food_Stash_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_Food_Stash_20261019.txt",
+    "sha256": "784350cc0ecad725a32a498a49222234e2b1055b7e23df36e6da66d3b78fcfa0",
+    "bytes": 948,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "canon/characters/chris_catfish_billy_current.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/chris_catfish_billy_current.txt",
+    "sha256": "e6db765c6af1af9e18cb40b89419298b38014b2e6469da76e0cf9efb76c7dfe6",
+    "bytes": 217740,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "character_sources/Chris_Billy_BELLY_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_Billy_BELLY_Source.txt",
+    "sha256": "f5b2234d799645c9c00b85721927ded0b3018dbb5029841d7bca6c41e18153cb",
+    "bytes": 35861,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "character_sources/Billy_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Billy_Character_Source.txt",
+    "sha256": "1d696946784a9da11be51e406c238ebe51c49fd2396f1b22674de4977275aa1c",
+    "bytes": 51529,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "canon/characters/chris_catfish_billy_future.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/chris_catfish_billy_future.txt",
+    "sha256": "b4fa4d0992942088bebb7b663daec50390ba2470039c96cad77d0a3b0eb829fb",
+    "bytes": 71193,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "BELLY_Map_Remaster_Specification.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/BELLY_Map_Remaster_Specification.txt",
+    "sha256": "1678b545230ee97634c1d9f61446b5dfbe8a1f12900fab9db91b682909234638",
+    "bytes": 5164,
+    "bundle": "17_BELLY_COMBAT.md"
+  },
+  "character_sources/Dana_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Dana_Character_Source.txt",
+    "sha256": "e3d7b5e377192c276c2e1ecce01440451392147360b72b84965d4c338968cc96",
+    "bytes": 8078,
+    "bundle": "Dana_Character_Source_2.md"
+  },
+  "canon/characters/dana_mana.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/dana_mana.txt",
+    "sha256": "dea9374d91efe4a85d4e11482bb28e072fdf96ec6531b6c461db5d951835cfab",
+    "bytes": 79337,
+    "bundle": "dana_mana.md"
+  },
+  "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Dana_Mana_Restored_Current_Access_20261019.txt",
+    "sha256": "b3310908f36114bc898aa6330c4b270efb7ebe31a470e11c080503596c844801",
+    "bytes": 4826,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Arthur_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Arthur_Character_Source.txt",
+    "sha256": "9b25bf176e7f9fde876a6a245dcf5421c30aefb82e56a45c234d33570c1aa87f",
+    "bytes": 41966,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "canon/characters/daniel.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/daniel.txt",
+    "sha256": "d84c6ead137691b87d03e7ba792a807624207a6131e68251c730b456a7d7c24e",
+    "bytes": 51443,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "canon/characters/daniel_humor.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/daniel_humor.txt",
+    "sha256": "8007711379af436f46e211014a15bd3849e969dfee25ceca44075abace75f472",
+    "bytes": 15829,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "canon/characters/daniel_repertoire.yaml": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/daniel_repertoire.txt",
+    "sha256": "7d5415552070e528b186293f424ae7f37a753656643e0f491523759783032641",
+    "bytes": 51706,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Daniel_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Daniel_Character_Source.txt",
+    "sha256": "2b14168022a20956f67e42f8f5cdb4796c4c16c8cb3244cc9f3d83b3e8f55339",
+    "bytes": 18450,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/season3/Deadpool_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Deadpool_Character_Source.txt",
+    "sha256": "170633b739bdd3d0ae324843c69add26d0102dd604cd8c1b6c1e92cb35f5f818",
+    "bytes": 6782,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Deadpool_Primary_Narration_After_E32_20261019.txt",
+    "sha256": "550a2618d798a4f8e677c66469d8a1116ca5d4a11df038c49759d9112dd28f49",
+    "bytes": 1387,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  },
+  "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.txt",
+    "sha256": "b274911f7fa684932bb4c05e66f8ed9091a3fdbee65f9a9f850a473750c33b38",
+    "bytes": 2634,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Deadpool_Rick_E34_Speech_Fidelity_20261019.txt",
+    "sha256": "b48efb0ea66c60ad74b5b7b1666f95d0e477715c7534d6c70e68f4d0d160b634",
+    "bytes": 3280,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  },
+  "character_sources/Mana_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Mana_Character_Source.txt",
+    "sha256": "0ba41abaf0c3d571a63a694b353184eb02584df03a8327f3044785d3cf5ddfbc",
+    "bytes": 8092,
+    "bundle": "Mana_Character_Source_2.md"
+  },
+  "canon/characters/K_K_E34_Application_State_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/K_K_E34_Application_State_20261019.txt",
+    "sha256": "db8a584425785b145327081917d3d6b8037084cd81472a10a658eab45847ed8a",
+    "bytes": 3444,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Kratos_Mimir_Post_Valhalla_Companions_20261019.txt",
+    "sha256": "56f56540156e430d7d3c7413267d26a2159d755e69580ecb79059b1c72f508aa",
+    "bytes": 3396,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/editorial/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.txt",
+    "sha256": "8423f261fbf56b4d4eb7933db9c0c04ae1a0635563bd890dfba091a99080e04c",
+    "bytes": 15011,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/Black_Mimir_Narration_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Black_Mimir_Narration_Source.txt",
+    "sha256": "09582abff25061af1b9b3c1e3696c423455fe77cf0b9244aea038990d3f602e7",
+    "bytes": 17248,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Brian_Fictional_Conjoined_Character_Source.txt",
+    "sha256": "59d18910f42668740d978aa8695bf9bacb3bf273e29bf04df35e0d9bfb7328cf",
+    "bytes": 20816,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Brian_Drive_Chronicles_IDC_Review_20261008.txt",
+    "sha256": "876d7cb9a1922c0b701792c5d894d50b7060ae9b97becbb2e2223857f32e62fe",
+    "bytes": 1788,
+    "bundle": "19_RESEARCH(1)_R20_20261024.md"
+  },
+  "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.txt",
+    "sha256": "19cf712ee5e575e800548301434e3235e4906b7075b9328ab2313f64bd02d5b6",
+    "bytes": 3338,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.txt",
+    "sha256": "d17108a9d4fe7bc7e4e19e136e2583012e34851a184d35ab0b6d6db221d4cc95",
+    "bytes": 1699,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.txt",
+    "sha256": "1df13d31ef4221035dbb25eae9cf8f749db99ce40d89981beff171cdd40eed9f",
+    "bytes": 3176,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.txt",
+    "sha256": "1ca0d619d1105c0e96e92da2e574c22b7e3ab94a04671ae0fb614283845c733e",
+    "bytes": 5833,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.txt",
+    "sha256": "09232198aee5309267220fb97250101bc3ad2dc0b1e19e9a9d4ec7aaa2e91548",
+    "bytes": 5586,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Brian_Rap_Raw_TTS_Notes_R6_20261023.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/S7NS_Brian_Rap_Raw_TTS_Notes_R6_20261023.txt",
+    "sha256": "0558ce2de7e38b1d2383d48e7bded7423111e7cd094c936769c2019ff9b2d109",
+    "bytes": 11111,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt",
+    "sha256": "4d749962325593595677cb3cd04a839cd215f123a28df9365f43216e75a28825",
+    "bytes": 3307,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt",
+    "sha256": "08a072db04f2d8e050f36f50f22684bbc464c99ae390f8f53ca4079a28b130cf",
+    "bytes": 2761,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.txt",
+    "sha256": "0091b2310947495913376e73763de48a3bc2fa7779ba8b4fd27129007bfe13c7",
+    "bytes": 46055,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.txt",
+    "sha256": "d88efb3f96aca629e1f1aeb202b17c876e0effeb4319a9fe9b980a8b4d799e99",
+    "bytes": 8287,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/season3/Van_der_Linde_Dutch_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Van_der_Linde_Dutch_Source.txt",
+    "sha256": "2e91c33cfe23bf457ad26580dc189033a574b056983a332e57b0e0d5b6ad57f5",
+    "bytes": 17179,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.txt",
+    "sha256": "a129fa90b130aa1f145bc3241d89b7d9238f58bc1429a73f64dbe36bbd08da31",
+    "bytes": 9153,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Clifford_Marston_Visual_20261019.txt",
+    "sha256": "def849f6daf57e3355367a105d82ca2a736eff1b7927d6adb84d8f879a6614a3",
+    "bytes": 3719,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+    "sha256": "3fca2e7f92c93145b5965270930b00b52b662fd02225cce5525d152056578c54",
+    "bytes": 10328,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+    "sha256": "9d91b8d385da7b33b59791f29d525eca8d87c66002e4441ce5ba34f8fefff4bd",
+    "bytes": 35592,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.txt",
+    "sha256": "3eb3f5ba886fa13e888a74b010f893c9d45aae51dfe57e22acaaf908527a9478",
+    "bytes": 19659,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+    "sha256": "2f6fec54ab69d4b3209cb6045f4d8834857445cecfad4c0c1ca776cf9327bad0",
+    "bytes": 19582,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.txt",
+    "sha256": "7897c731d0c5239971ba5523514838c049d4a796d398186fe136f68cde4e1138",
+    "bytes": 2696,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Meatwad_ATHF_Fidelity_Source.txt",
+    "sha256": "5ef9d3c1841cb5552f8c461081263157ec796b479a16e01441ad6f69b5b671ec",
+    "bytes": 19636,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/BELLY_ATHF_Dysfunction_After_E34_20261019.txt",
+    "sha256": "c5984ff505db0662ab0d0055974a6101d3544cd16a513be6b1d55377a73eb758",
+    "bytes": 3196,
+    "bundle": "05_CHRIS_BILLY(1).md"
+  },
+  "approved_rolloff/staged/BRUSTA_ZID_JEALOUSY_INSERT.txt": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/BRUSTA_ZID_JEALOUSY_INSERT.txt",
+    "sha256": "d09d327a5a783a952c3eeeecafcccee0e1896634eaff3ee13b491b71424e2e6b",
+    "bytes": 992,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "approved_rolloff/staged/BRUSTA_ZID_INSERT_PLACEMENT.md": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/BRUSTA_ZID_INSERT_PLACEMENT.txt",
+    "sha256": "4663d09e096497e610005f3fa05a85770482097ff662597069b5499a67a34f69",
+    "bytes": 2951,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Busta_Brian_Conjoined_Arc_20261008.txt",
+    "sha256": "2a09ff442b2c5f04e9f5b01b23602d4e8f9b1147676e25270b475ff3cedb925a",
+    "bytes": 37834,
+    "bundle": "14_BILLY_SPECIALS(3).md"
+  },
+  "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+    "sha256": "c41d7b58ea53d2694e18ec2775713a4e5fe866ff4db5069e3924472623cbfe56",
+    "bytes": 37497,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Brian_Busta_Conjoined_Fidelity_20261007.txt",
+    "sha256": "412b6ea955f15a5204c97937214b5c0b061260ad14d3f3478724ff20cb439bfb",
+    "bytes": 4553,
+    "bundle": "20_RESEARCH_SUPPORT.md"
+  },
+  "character_sources/season3/Lord_Starkiller_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Lord_Starkiller_Character_Source.txt",
+    "sha256": "cd08b2cf748a305270d111edaf2f6d5de907ec1a59fd1ad6226d237b9517633a",
+    "bytes": 8049,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.txt",
+    "sha256": "3dbe4c9bf3bff206e28e480ae12bc00b6e6dedd1a849189bf60e15b4b0f2617f",
+    "bytes": 16365,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+    "sha256": "b10e26d54ced68ab7e7e77086e393ec55bead94d639f133af785a6639fd62f4f",
+    "bytes": 9023,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Micah_Bell_Individual_Duel_Source.txt",
+    "sha256": "9c2941faa601701379d196d792e3e9a8094f9ea6d0f89243f5972a88af8bcdbc",
+    "bytes": 8659,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/Frank_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Frank_Character_Source.txt",
+    "sha256": "02bb685c06af221294efff901e354d3eb1f1b07b80f8002fa75700af4c17bc4c",
+    "bytes": 4788,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Heisenberg_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Heisenberg_Character_Source.txt",
+    "sha256": "55daa290a071462cd02fef9e2d7218cec21c82038d33f4ec9635ba9d3ce0d67d",
+    "bytes": 9677,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Sins_Group_and_Reputation_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Sins_Group_and_Reputation_Source.txt",
+    "sha256": "34685f44e3b2d4076c3924081c2eb6bc0ac183bc482622592b5bcd4af45b35c8",
+    "bytes": 19485,
+    "bundle": "04_KAZE_SINS.md"
+  },
+  "topic_sources/Group_Relationships.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Group_Relationships.txt",
+    "sha256": "0da2fe997b01781ec206f54464cd4b7be8124f8962104b79214f8238e2a88926",
+    "bytes": 20071,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  },
+  "topic_sources/Factions_and_Retaliation_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Factions_and_Retaliation_Source.txt",
+    "sha256": "da451ffade1509d1aa0d401a487b6b54d477659fb75e35530e90dc8a215a1e2b",
+    "bytes": 15213,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  },
+  "canon/characters/global_originals.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/global_originals.txt",
+    "sha256": "bfa165bb0247390e31be2d6ab80e21533154516b86715d37d0ec346cdc17278b",
+    "bytes": 45894,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "canon/characters/s37_kit_application.md": {
+    "status": "verified verbatim extract",
+    "role": "inherited_mechanics",
+    "path": "06_SOURCE_OWNERS/s37_kit_application.txt",
+    "sha256": "5b53cd9359a01d6b6172df337753d28879dba469b1afbcf95294e61be33ad957",
+    "bytes": 26508,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Combat_Geography_and_Fatal_Outcomes_Source.txt",
+    "sha256": "061f8db90611cd7b179ece8b1dab3092e87001b105821076edcf984a729c1f68",
+    "bytes": 5786,
+    "bundle": "17_BELLY_COMBAT.md"
+  },
+  "topic_sources/Shared_Combat_and_Power_Rules_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Shared_Combat_and_Power_Rules_Source.txt",
+    "sha256": "98985f9e2d3a6ed8073110cbc33b68c470b85b7e6f3cae75081662bdf104a211",
+    "bytes": 7456,
+    "bundle": "17_BELLY_COMBAT.md"
+  },
+  "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/TPP_After_E34_Absurd_Crime_20261019.txt",
+    "sha256": "87ffb5485934c7868a8f65b64f78ae61aadf18f0f98c676130baf0bde37e2a1b",
+    "bytes": 3677,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "topic_sources/Van_der_Linde_Group_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Van_der_Linde_Group_Fidelity_Source.txt",
+    "sha256": "55b9cd91df5f084516cf9bf9164f0702122390469d576bcd8bebe9817302e16f",
+    "bytes": 2670,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  },
+  "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md": {
+    "status": "verified verbatim extract",
+    "role": "author_evidence",
+    "path": "06_SOURCE_OWNERS/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.txt",
+    "sha256": "964a89a4e8c4650534a5e3b26ffb9b0646a9716b11235a376ae08b5967f35b35",
+    "bytes": 11071,
+    "bundle": "15_SEASON3_PLOTS_SPACE_20261024.md"
+  },
+  "character_sources/Agent_47_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Agent_47_Character_Source.txt",
+    "sha256": "4fee5b19c525db8bf76fb5a6b0850cabf6227f9b47e3eb6bc82d4867cc2b0bf4",
+    "bytes": 3028,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Heimdall_GOW_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Heimdall_GOW_Character_Source.txt",
+    "sha256": "f69483aeddc395117dce5326bb8f44ef06b509e50b73258bcedf4f114f9e14f5",
+    "bytes": 5832,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Jesse_Pinkman_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Jesse_Pinkman_Character_Source.txt",
+    "sha256": "00159d927918954730d38a4ca992707f7c0142776567d52f514e9c157ad1dcb5",
+    "bytes": 7073,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Jormungandr_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Jormungandr_Character_Source.txt",
+    "sha256": "c2e78fe2db658269ee15900643d63642766b1c0d14c0a5dd9e3dcfd4cc0cf21f",
+    "bytes": 3607,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Matt_Murdock_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Matt_Murdock_Character_Source.txt",
+    "sha256": "b1fb5270890b1fcd6ec4213d72001b2b68d632d1ddd072f9eb78140ec01175b0",
+    "bytes": 3699,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Ryuk_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Ryuk_Character_Source.txt",
+    "sha256": "f63da2b70ebbd4010d7e3f3d70e03e94b5d33912e3bf11bee553776896bb9f4c",
+    "bytes": 4991,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Teemo_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Teemo_Character_Source.txt",
+    "sha256": "3f193e8ebc327936ce459be9925e58f11cabec462440e0a55f78055d857acccb",
+    "bytes": 468,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/Thor_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Thor_Character_Source.txt",
+    "sha256": "fabd41d9e6228aa0531510a34a1a944d342c3d1a59e97b79752c3fed62a57ddb",
+    "bytes": 3644,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "character_sources/season3/Briar_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Briar_Character_Source.txt",
+    "sha256": "888b526a1ab8646f96965431d753cefd348a56100867ada2a8c2593031732613",
+    "bytes": 6086,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Darius_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Darius_Character_Source.txt",
+    "sha256": "56c9e98699106442ffa0b1629231835e016e87562afd6386c75ac7103c4f661d",
+    "bytes": 3087,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Draven_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Draven_Character_Source.txt",
+    "sha256": "392f30b5672c4ac136c953dda151418e24d8d4465b36cd6b77324e547a648d80",
+    "bytes": 2559,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Elise_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Elise_Character_Source.txt",
+    "sha256": "123db809f5d29df0dfe7b7dd028c3ce6cb562e5d68e9179a1f8f50bd3d60f275",
+    "bytes": 3009,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Katarina_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Katarina_Character_Source.txt",
+    "sha256": "b457f07b4942b3c40497c65ddcc876a8b60643ef7b073b8006d16caa435275d5",
+    "bytes": 3135,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/LeBlanc_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/LeBlanc_Character_Source.txt",
+    "sha256": "1795c97597d734fe24e2cc8f2f8c198e1347647be9bb9a5ce5e4414d2eeecd7c",
+    "bytes": 3722,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Magneto_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Magneto_Character_Source.txt",
+    "sha256": "e0ce640610020e478e632f54df317eb3ce71da8edd98868df4966493227eb440",
+    "bytes": 3260,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Maul_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Maul_Character_Source.txt",
+    "sha256": "15ff4e9444215f0043e89126e5c44d0ab2e41c32ef9161e15b4ad4a9ccb75e99",
+    "bytes": 3492,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Riddick_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Riddick_Character_Source.txt",
+    "sha256": "872deb1a5d50b3e88a7879eb77a9d1cb832461be96f9c03573d62067253bb54b",
+    "bytes": 3159,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Riven_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Riven_Character_Source.txt",
+    "sha256": "6f0f4cd2d97b1a2359c1da2b2b8d2e0397faa5c04cad540233f8637f8abd0582",
+    "bytes": 3604,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Samira_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Samira_Character_Source.txt",
+    "sha256": "475700e0ddb141170639d482098d89e96bbba8d1ec3150fa5fcbaa0e0fb48bad",
+    "bytes": 3544,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Shang_Tsung_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Shang_Tsung_Character_Source.txt",
+    "sha256": "51aee52b53840575328344dcc8bc0873b1e10d64082a32aa92c186e3dd4e4778",
+    "bytes": 3635,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Sion_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Sion_Character_Source.txt",
+    "sha256": "ecfad9d40e4b0e98d559c95002490cc7f035ee944758adae73cefebac1c7f57c",
+    "bytes": 2976,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Swain_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Swain_Character_Source.txt",
+    "sha256": "edc1e09387c3abfef94f3ff9ee29f2aab2df809a917087d56850137ef66066f6",
+    "bytes": 3091,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Tai_Lung_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Tai_Lung_Character_Source.txt",
+    "sha256": "394afa2b7cf41a70f5e3a3f8d705f24cc51b38dd7c97ef2855e1ae56fd471bdb",
+    "bytes": 3068,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Talon_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Talon_Character_Source.txt",
+    "sha256": "4e9eab9ce24061c3f4744fee056038d95b077e4080d8061e77e6c3b22dd274aa",
+    "bytes": 2705,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/season3/Vladimir_Character_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Vladimir_Character_Source.txt",
+    "sha256": "62255fac4f07b82ebefd94cc89677e3bc66a44059a2e9632ca63cfa512272cfc",
+    "bytes": 3342,
+    "bundle": "07_CROSSOVER_CAST(3).md"
+  },
+  "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Colm_ODriscoll_Individual_Duel_Source.txt",
+    "sha256": "eb6e21361e21d7e9053c4a82e4a6152d50ce9777c88c6267e6cd09b9cd03e0ab",
+    "bytes": 11703,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Eyehole_Man_Fidelity_Source.txt",
+    "sha256": "ccfe54f4e4c11c6878966e637ae7185c0043e6e31eb547e319c53104f3d24031",
+    "bytes": 3142,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Falkor_Luckdragon_Fidelity_Source.txt",
+    "sha256": "5991134fdcd5b2e2e1fc46db427ce4e2f8252a0d56c0da244e1b7a57612c5cbc",
+    "bytes": 1110,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Mr_Nimbus_Fidelity_Source.txt",
+    "sha256": "86a374d77255c9bbf2cbafd3193ddb286c1e6a85ae8e8e5a9aa9c8e7268d470c",
+    "bytes": 3685,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Porkchop_Doug_Fidelity_Source.txt",
+    "sha256": "152df3dabfdef0e9ff05f9e3e105e747079c70c42525c9b7581b7ad94d3f90fc",
+    "bytes": 863,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/R2_D2_Movie_Fidelity_20261009.txt",
+    "sha256": "cf791bec2b96af163defc9d15dcebe52ea267c8417698488dcbad71a88f8de07",
+    "bytes": 7093,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt",
+    "sha256": "0fe0347611bce3782ea884ad98a38686423cbc9fe99e943300731d86f70a75ec",
+    "bytes": 1214,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Stephen_Hawking_Fictional_Disguise_Source.txt",
+    "sha256": "f77e0fb13bb94997a9835422d619a35975a4056b772cadb65dad8fd2f0dda37f",
+    "bytes": 12074,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Wishbone_PBS_Fidelity_Source.txt",
+    "sha256": "c44f5d5937b39a67628bb9b9a2bc33537d4e78807db49f5b665503d9ed2f2866",
+    "bytes": 806,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/VECNA_VERIFIED_LORE_AND_APPLICATION.txt",
+    "sha256": "a794802d301a1550a427eedc07002d95ffd223e88358c3f1331a902eec057bf6",
+    "bytes": 7582,
+    "bundle": "08_CROSSOVER_EXTENDED(4)(1).md"
+  },
+  "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md": {
+    "status": "verified verbatim extract",
+    "role": "approved_staged_override",
+    "path": "06_SOURCE_OWNERS/ZID_CHARACTER_AND_REVEAL_PATCH.txt",
+    "sha256": "7a0cea02fb81d02952ac07a059b6f343a025d2d47b630f00af3404f05f745183",
+    "bytes": 6286,
+    "bundle": "06_OTHER_MAIN_CAST(1).md"
+  },
+  "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md": {
+    "status": "verified verbatim extract",
+    "role": "current",
+    "path": "06_SOURCE_OWNERS/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.txt",
+    "sha256": "4047daa22b1055a556b7c66f9417d47e6efb3b1e8899ac7722748291b5558eeb",
+    "bytes": 14710,
+    "bundle": "18_WORLD_PRESENTATION(1)_R21_20261024.md"
+  }
+}

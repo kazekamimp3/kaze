@@ -1,0 +1,811 @@
+      autonomous_offscreen_life: active; materially active actors/factions continue from own motives off-camera;
+        tiered simulation for efficiency; no protagonist gravity
+      independent_conflict_origin: enabled; conflicts may begin/end without main group and need not start as encounter->fight
+      cooperative_combat: enabled from actual familiarity/communication/compatible mechanics; no fake power equalization
+      catfish_penitentiary_progression: cumulative living inmate ecosystem may develop on-camera from legitimate
+        Billy captures; no capture quota or future-season narration
+      regional_plan_owner: event/objectives.yaml#/regional_plan
+      pilot_present_order: Historical Teemo corpse/soul-prank flashback -> Chris and Teemo present -> exact Kaze
+        line -> Zaun hoodrat night; required spine in objectives
+    KAZE_ROMANCE_ENABLED: false
+    relationships:
+      caitlyn_vi:
+        status: relationship_retained
+        authority: explicit user preservation of independent relationship
+      kaze_romance_history: []
+      discarded_route_romance_imported: false
+    history_policy:
+      predecessor_current_state: archive/full_history_and_provenance.md#s33-predecessor-state
+      discarded_playback: historical/reference evidence only; no cursor, event, dialogue, romance, injury, custody
+        or knowledge automatically applied
+      retained: earned returning traveler progression, signature equipment and legitimate pre-reset memories, plus
+        explicitly selected earlier-history facts
+      selected_earlier_history:
+      - Teemo corpse preserved roughly nine months; historical corpse-check; Kaze soul prank; permanent THE CRITIC
+        binding
+      - Authentic 1987 Jungle Hunter encounter/kill and Kaze mask retention; compact historical dramatization required
+        in Act I Episode 2
+      - Separate project-pinned classic Savage Hulk encounter; eventual separation; compact historical dramatization
+        required
+      - Marek Venn already proved Death Note works to experienced Light
+      excluded_romance: Discarded-route Jinx hookups and Vi/Caitlyn/Camille Kaze pursuit supply no active reboot
+        relationship, memory or backfill requirement.
+    native_actors:
+      vander:
+        life: ALIVE
+        body_phase: HUMAN
+        body_identity: VANDER_BODY
+        role: operating The Last Drop; undercity stabilizer
+        location: The Last Drop
+      warwick:
+        active: false
+        life_phase: FUTURE_NOT_YET_EXISTS
+        body_identity: VANDER_BODY
+        gate: Vander loss -> Singed preservation/experimentation -> Warwick; later Viktor alteration separately
+          gated
+      benzo:
+        life: ALIVE
+        role: shopkeeper; Ekko mentor/community anchor
+      grayson:
+        life: ALIVE
+        role: senior Enforcer; pragmatic equilibrium with Vander
+      marcus:
+        life: ALIVE
+        rank: subordinate to Grayson
+        sheriff: false
+      silco:
+        life: ALIVE
+        role: rising Zaun separatist/criminal patriarch; Jinx adoptive father
+        bounties_on_group: NOT_YET_PLACED
+        bullseye_contract: NOT_YET_ESTABLISHED
+      deckard:
+        life: ALIVE
+        role: Silco street operative
+        shimmer_brute_deployment: FUTURE_CAUSAL_GATE
+      jinx:
+        life: ALIVE
+        adult: true
+        shimmer_treatment: POST_SINGED
+        father_relationship: Silco alive; genuine adoptive bond
+        later_s2_history_preloaded: false
+      ekko:
+        life: ALIVE
+        adult: true
+        role: Firelight leader
+        firelights_autonomous: true
+        z_drive_current: true
+      jayce:
+        life: ALIVE
+        political_status: LOW; not yet councillor
+        role: Hextech co-inventor
+        mercury_hammer_available: true
+      viktor:
+        life: ALIVE
+        body_phase: HUMAN_SERIOUSLY_ILL
+        role: Hextech co-inventor
+        hexcore_shimmer_body_transformation: false
+        sky_death_occurred: false
+        commune_active: false
+      heimerdinger:
+        life: ALIVE
+        role: ancient founder/scientist; Council authority
+        political_removal_occurred: false
+      singed:
+        life: ALIVE
+        role: independent scientist; Silco patron/partner; daughter motive
+        vander_experimentation_occurred: false
+        orianna_reunion_from_discarded_route: false
+      mel:
+        life: ALIVE
+        role: political councillor/patron
+        awakened_magic: false
+      ambessa:
+        life: ALIVE
+        role: Noxian general/Medarda matriarch
+        piltover_arrival: FUTURE_CAUSAL_GATE
+        commands_all_noxus: false
+      sky:
+        life: ALIVE
+        role: scientist/colleague with personal attachment to Viktor
+      cassandra:
+        life: ALIVE
+        future_death_guaranteed: false
+      caitlyn:
+        life: ALIVE
+        role: high-level investigator
+        authoritarian_phase_preloaded: false
+        death_note_fragment_contact: false
+        ryuk_direct_perception: false
+      vi:
+        life: ALIVE
+        atlas_gauntlets_available: true
+        death_note_fragment_contact: false
+        ryuk_direct_perception: false
+      orianna:
+        body_profile: ball-equipped clockwork person retained as equipment/profile pin
+        ball_available: true
+        custody: UNKNOWN; discarded-route imprisonment/release not imported
+        current_location: UNKNOWN
+        singed_daughter_connection: retained; exact current condition known to Singed is protected
+      isha:
+        activation: FUTURE_GATED
+        history_with_jinx: NOT_PRELOADED
+      jinxers:
+        activation: FUTURE_GATED
+        movement_exists_in_reboot: false
+    light_ryuk:
+      snapshot: experienced post-Higuchi/Yotsuba-memory-return Kira
+      venn_proof_established: true
+      current_detention: false
+      current_newest_written_name: null
+      bathhouse_death_in_reboot: false
+      bathhouse_sequence: preserved future sequence during detention; prescheduled death does not exonerate Light
+      ryuk_knowledge: witnessed/heard/told facts only; Venn communication not assumed unless supported in enacted/retained
+        evidence
+      fragment_contacts_in_reboot: []
+      precontact_sight:
+      - Kaze
+      - Arthur
+      - Daniel
+      precontact_hearing_granted: false
+    independent_centers:
+      MURDER_INVESTIGATION:
+        activation: eligible through own motives/access; no invented scene/time/knowledge
+        owner: event/objectives.yaml#/subplot_highways/MURDER_INVESTIGATION
+      SHIMMER_CRIME:
+        activation: eligible through own motives/access; no invented scene/time/knowledge
+        owner: event/objectives.yaml#/subplot_highways/SHIMMER_CRIME
+      TECHNOLOGY:
+        activation: eligible through own motives/access; no invented scene/time/knowledge
+        owner: event/objectives.yaml#/subplot_highways/TECHNOLOGY
+      FAMILY_MONSTER:
+        activation: eligible through own motives/access; no invented scene/time/knowledge
+        owner: event/objectives.yaml#/subplot_highways/FAMILY_MONSTER
+      CROSS_REGION:
+        activation: eligible through own motives/access; no invented scene/time/knowledge
+        owner: event/objectives.yaml#/subplot_highways/CROSS_REGION
+    configuration:
+      transaction_id: S33-SEASON2-REBOOT-ESKETIT-QAPX-20261003
+      status: COMMITTED_CONFIGURATION
+      source_master: historical staged Drive master snapshotted in archive; committed owners now control
+      story_events_generated: 0
+      story_events_accepted: 0
+      elapsed_story_seconds_added: 0
+      live_project_ui_installation: NOT_CLAIMED; verified replacement package and matching instructions are deliverables
+    mcu_endgame:
+      activation: SOURCE_HISTORY_OR_LATER_CAUSAL_USE_ONLY; no recap or opening scene obligation
+      owner: event/roster.yaml
+      current_branch_snap_completed: false
+      no_duplicate_reward: true
+  promotion_rule: Only explicit story acceptance; ESKETIT for this batch commits configuration only
+delivered_history:
+  record_domain: DELIVERED_PROVISIONAL
+  records:
+  - id: DRIVE_VI_3_REVISED_V2
+    filename: KAZE_Act_VI_Episode_3_Revised.txt
+    url: https://drive.google.com/file/d/1Hq92H5PpotkVTRJLvLrycidSdJmFBU0V/view?usp=drivesdk
+    drive_id: 1Hq92H5PpotkVTRJLvLrycidSdJmFBU0V
+    bytes: 21817
+    sha256: 9e29eff304a00c9258f5743c821f0aee6e945ad8e9d7b4c37bf16b8dfbf0f3cd
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: Revised v2 per explicit handoff
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_VI_2
+    filename: KAZE_Act_VI_Episode_2.txt
+    url: https://drive.google.com/file/d/1P5SbQVW9yylZZVDlHolxhL2OeSBkGCe2/view?usp=drivesdk
+    drive_id: 1P5SbQVW9yylZZVDlHolxhL2OeSBkGCe2
+    bytes: 17316
+    sha256: 053fca2a10f45bc121a09127171bc2f8d5f5fe940cdecd3ca81836b39697cbb2
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_VI_1
+    filename: KAZE_Act_VI_Episode_1.txt
+    url: https://drive.google.com/file/d/186_klZko5-LdM9L-zq_Ehs6O4UOl5JH9/view?usp=drivesdk
+    drive_id: 186_klZko5-LdM9L-zq_Ehs6O4UOl5JH9
+    bytes: 17860
+    sha256: d0062380f03d6d824bf066eec3911f2bba897f08db332503130ce76ee1d295b2
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_IV_3_REVISED
+    filename: KAZE_Act_IV_Episode_3_Revised.txt
+    url: https://drive.google.com/file/d/1VkDEnDAHW4NQkX1R0ddg4qDqP1q5tc73/view?usp=drivesdk
+    drive_id: 1VkDEnDAHW4NQkX1R0ddg4qDqP1q5tc73
+    bytes: 20796
+    sha256: e519b0033ef3762127b9b5b4896727875bf618ece51acd0df3411b680e4c20f1
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: revised
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_IV_2_REVISED
+    filename: KAZE_Act_IV_Episode_2_Revised.txt
+    url: https://drive.google.com/file/d/1r63e_mVwX8XCxGe4KQdwsppil4Cqy4BM/view?usp=drivesdk
+    drive_id: 1r63e_mVwX8XCxGe4KQdwsppil4Cqy4BM
+    bytes: 20713
+    sha256: 6cb4d037bf50a896846202caedf52623a49a41f6fc342d93a2d2a60812cb1bbf
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: revised
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_IV_1
+    filename: KAZE_Act_IV_Episode_1.txt
+    url: https://drive.google.com/file/d/1OgoSh-0kI1QAhqmGL_kdcrSLQYAsVxVR/view?usp=drivesdk
+    drive_id: 1OgoSh-0kI1QAhqmGL_kdcrSLQYAsVxVR
+    bytes: 18703
+    sha256: 5e436c3a4c8fa09c2b0ae19fce47e5ce61fc9c8ef00a7967e81bb1f8046b012b
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_III_3
+    filename: KAZE_Act_III_Episode_3.txt
+    url: https://drive.google.com/file/d/1wVX1NFRg8FO130AvZI6yQgJSZuI9d9fP/view?usp=drivesdk
+    drive_id: 1wVX1NFRg8FO130AvZI6yQgJSZuI9d9fP
+    bytes: 20836
+    sha256: c07e2d33ce5950f94713b9f71fa52a129e2f256acef261cf893f9edd58b9a1ec
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_III_2
+    filename: KAZE_Act_III_Episode_2.txt
+    url: https://drive.google.com/file/d/1l3i4xV3KFOjuZf8G3BWgf9z4z0cTbU9G/view?usp=drivesdk
+    drive_id: 1l3i4xV3KFOjuZf8G3BWgf9z4z0cTbU9G
+    bytes: 20333
+    sha256: 3650af9223e9b3af342e6fad73ceb3668d1791e3e7e68c259d134548d870b8ec
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_III_1
+    filename: KAZE_Act_III_Episode_1.txt
+    url: https://drive.google.com/file/d/1Gsk5WM29xrrP2LbjXN1QTCfLG0fS4BpI/view?usp=drivesdk
+    drive_id: 1Gsk5WM29xrrP2LbjXN1QTCfLG0fS4BpI
+    bytes: 21903
+    sha256: c02134d3c10895619e67dd26d295914238404779bc9010955afb21858cd99b87
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_II_3_REVISED
+    filename: KAZE_Act_II_Episode_3_Revised.txt
+    url: https://drive.google.com/file/d/1zNMN_ewMTPo1g_3lUKFe3uUMpWQBFMzA/view?usp=drivesdk
+    drive_id: 1zNMN_ewMTPo1g_3lUKFe3uUMpWQBFMzA
+    bytes: 23742
+    sha256: 861e7883c61d2154d214f8b83f47c1c80ee3e8230a6546324efd8bf9b247c251
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: revised
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_II_2
+    filename: KAZE_Act_II_Episode_2.txt
+    url: https://drive.google.com/file/d/1r7RxRK_Hv1snR6JaE-gN-FGN33Etf3W0/view?usp=drivesdk
+    drive_id: 1r7RxRK_Hv1snR6JaE-gN-FGN33Etf3W0
+    bytes: 23546
+    sha256: b23ab0dd808b1391edb2b66ef1507b2d9b3df4cff547032bfdf6e2adf2a456e9
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: DRIVE_II_1
+    filename: KAZE_Act_II_Episode_1.txt
+    url: https://drive.google.com/file/d/1sGOXu0IPNnWVn5jd7IRvcGxx6yTsZ_av/view?usp=drivesdk
+    drive_id: 1sGOXu0IPNnWVn5jd7IRvcGxx6yTsZ_av
+    bytes: 22077
+    sha256: f9550456be1ff9e0ed725ba811d85b53c5fa41e66188466d2eb2ffeb003902e3
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    edition: delivered
+    archived_in: archive/full_history_and_provenance.md#s34-delivered-evidence
+  - id: S37_REPAIR_VII_VIII
+    filename: repair/KAZE_Acts_VII_VIII_Repair.md
+    sha256: b673f825d3b008dbfe096f12f05ae122b34d7be2ab6f330e555cc3b91924c200
+    bytes: 54896
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    evidence_granularity: 'Replacement delivery edition: exact VIII.2–3, explicit VII scene patch, retained-history
+      summary, and a separately prospective IX plan. The IX plan is NOT evidence that its choreography happened.'
+    archived_in: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  - id: S37_X_1
+    filename: KAZE_Act_X_Episode_1.md
+    sha256: 4f0e1ca6eaa71b19caa71b5d74203a6087966ecdf75dd274591008f1cd7e46b5
+    bytes: 30625
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    evidence_granularity: Complete selected delivered-provisional X.1 text; not accepted story.
+    archived_in: state/evidence/s37_delivered_continuation.md#x1
+  - id: S37_X_2
+    filename: KAZE_Act_X_Episode_2.md
+    sha256: 84e584331b1595971a7e3b02ef6a160b0a3b32a1547c02c1109222acf44f4c16
+    bytes: 29512
+    status: DELIVERED_PROVISIONAL
+    selected: true
+    evidence_granularity: Complete selected delivered-provisional X.2 text; not accepted story.
+    archived_in: state/evidence/s37_delivered_continuation.md#x2
+  author_confirmed_coverage: Selected delivered continuation through X.2, with exact-text coverage distinguished
+    per record
+  act_I_text_status: Not present in located Drive archive; known carryover substantiated by handoff and earliest
+    retrieved Act II prose
+  original_edition_status: No separate original IV.2/IV.3/VI.3 found in located archive. Existing source history
+    and Drive files retained unchanged; originals are not fabricated.
+  latest_edition_selected: S37_X_2
+  acceptance_inferred: false
+  newer_exact_text_coverage: Full X.1/X.2 and full selected VIII.2–3 inside repair; VII scene patches and retained-result
+    summary; IX transcript unavailable
+  recovered_summary_evidence: state/evidence/s37_delivered_continuation.md#recovered-current-anchor-summary
+imported_actors:
+  punisher:
+    life: ALIVE_LAST_OBSERVED
+    last_observation: VIII.1 Frank encounter retained by repair; independent, hostile/suspicious; exact X.2 position
+      unknown
+    exact_current_location: UNKNOWN
+    proper_kaze_fan_encounter_occurred: true
+    snapshot_owner: reference/imported_snapshot_fidelity.md#s34-selected-frank-castle
+    kills_delivered:
+    - Bullseye IV.3 Revised
+    membership: Not yet Seven Sins member
+    enhancements: Future selected project, not yet enacted
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  bullseye:
+    life: DEAD
+    killer: Frank Castle
+    evidence: IV.3 Revised
+  agent_47:
+    life: ALIVE_LAST_OBSERVED
+    last_operation: Retained on-page Smeech contract/assassination VII.3; no invented extra intervening operation
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+    exact_current_location: UNKNOWN
+    new_contract_started: true
+    intervening_secret_job: NONE ESTABLISHED
+    recurring_heisenberg_payroll: Future selected relationship, not current X.2 employment
+    enhancements: Future selected package, not yet enacted
+  walter_white_heisenberg:
+    life: ALIVE_LAST_OBSERVED
+    identity_count: 1
+    snapshot: immediately post-Face Off; one person
+    current_role: Scientist and independent aspiring business controller; prior Chris-serum collaborator
+    research: Prior serum contribution completed; X.1/X.2 moving chemical equipment and recovered sealed bottles;
+      no present empire or universal biomedical expertise
+    control_layers_owned:
+    - layer: 1
+      extent: partial
+    iconic_outfit_acquired: Black hat directly seen X.1; do not infer an unobserved complete ensemble acquisition
+      scene
+    last_observation: At freight turn X.2; Billy rejects his attempt to organize/control route
+    narration_identity: Walter White at X.2; later Heisenberg transition is a prospective local threshold
+    death_note_access: No current possession or new knowledge established
+    cancer_cure: Future destination; not achieved at X.2
+  jesse_pinkman:
+    life: ALIVE_LAST_OBSERVED
+    knows_walter_poisoned_brock: false
+    independent_person: true
+    current_role: Independent science collaborator; helps actual people while moving supplies
+    last_observation: Freed bound porter, helped recover chemicals; at freight turn X.2, no Noxus travel yet
+    independent_reproduction_component: Retained VII bounded research results acknowledged by repair; exact unavailable
+      formulation details not reconstructed
+  savage_hulk:
+    life: ALIVE_LAST_OBSERVED
+    last_evidence: VI.1 confrontation; exact current endpoint location unrecorded
+location_state_board:
+  renata_workshop:
+    name: Renata-provided workshop
+    vertical_district: Zaun; precise vertical subdistrict unknown
+    current_control: Renata retains premises; Chris project ownership, negotiated use; billed damage
+    legitimate_access: VI.2 three promised repairs in exchange for temporary floor; claim on future inventions struck
+      out
+    known_routes: loading yard and workshop doorway; Kaze established workshop/loading-platform portal endpoint
+      in VI.2
+    damage: VI.3 raid/burst vessel damaged apparatus, bench and yard; 17-day rebuilding occurred; do not restore
+      every damaged item by inference
+    important_equipment: Historical damaged/rebuilt equipment; serum successfully administered VII.2; exact remaining
+      inventory unknown
+    environmental_conditions: post-raid blood/damage then documented sweeping/rebuilding; final full condition unknown
+    nearby_landmarks: loading yard; specific other landmarks unknown
+    personal_observations:
+    - observers:
+      - Chris
+      - Walter
+      - Jesse
+      - Kaze
+      - Arthur
+      evidence: VI.2/VI.3; exact joint endpoint presence not assumed
+  singed_lab:
+    name: Singed laboratory
+    vertical_district: Zaun; exact layer unknown
+    current_control: Singed
+    legitimate_access: Vi visits; Caitlyn inspected; Chris/Kaze negotiated collaboration; Viktor later visits
+    known_routes: rear body transport from dead-house; lab address known to Caitlyn; no new convenient route
+    damage: Vi damaged doorway frame in V.2; no repair established
+    important_equipment: Prior apparatus and restricted sealed Kaze sample; Warwick body no longer here, tracked
+      inside Billy
+    environmental_conditions: laboratory conditions shown; exact current air/light unknown
+    nearby_landmarks: unknown
+    personal_observations:
+    - observers:
+      - Vi
+      - Caitlyn
+      evidence: V.2
+    - observers:
+      - Chris
+      - Kaze
+      - Viktor
+      evidence: VI.2/VI.3
+  viktor_lab:
+    name: Viktor laboratory / inventor workshop
+    vertical_district: Piltover; exact building/level unknown
+    current_control: scientific workspace; legal title unrecorded
+    legitimate_access: Viktor/Sky working access; Chris/Jayce workshop history
+    known_routes: future descent must use a supported route; none invented here
+    damage: no new structural damage established
+    important_equipment: Hexcore isolated, not destroyed after repaired fatal experiment; no future commune apparatus
+      already built
+    environmental_conditions: VI.3 lighting is historical; exact X.2 current conditions unknown
+    nearby_landmarks: unknown
+    personal_observations:
+    - observers:
+      - Viktor
+      - Sky
+      evidence: VI.3 final scene; Sky left before last observation
+  theatre_freight:
+    name: Jhin theatre / adjoining freight platform
+    vertical_district: Zaun; exact layer unknown
+    current_control: no current controller established
+    legitimate_access: closed freight platform
+    known_routes: adjacent loading cut; formerly connecting service/freight route
+    damage: THE COUNT destroyed theatre position; fractured roof; service pipe ruptured; freight platform closed
+      pending repairs
+    important_equipment: destroyed staging; no usable salvage invented
+    environmental_conditions: dirty water into loading cut at IV.2; later condition unknown
+    nearby_landmarks: freight platform above theatre
+    personal_observations:
+    - observers:
+      - Arthur
+      - Daniel
+      evidence: IV.2 Revised
+  river_loading:
+    name: River loading stores / outlet channel
+    vertical_district: Zaun river/dock route; exact subdistrict unknown
+    current_control: post-Urgot control unresolved
+    legitimate_access: no universal restored cart access
+    known_routes: damaged service route no longer takes a cart without serious rebuilding
+    damage: loading face/outlet wall lost; water damage persists; no repair evidence
+    important_equipment: Urgot weapon arm left; no acquisition
+    environmental_conditions: lower yard drained after shot but not restored
+    nearby_landmarks: river/channel
+    personal_observations:
+    - observers:
+      - Arthur
+      - Daniel
+      - Vi
+      - Caitlyn
+      - Kaze
+      - Chris
+      evidence: V.3; timing differs
+  evidence_storage:
+    name: Caitlyn restricted evidence storage
+    vertical_district: precise location/vertical district unknown
+    current_control: Caitlyn custody
+    legitimate_access: restricted; Kaze expressly denied evidence access
+    known_routes: retrieval through Mera -> Marlo -> Channer Yard storeroom completed
+    damage: none established
+    important_equipment: Death Note, watch and fragment
+    environmental_conditions: unknown
+    nearby_landmarks: unknown
+    personal_observations:
+    - observers:
+      - Caitlyn
+      - Daniel
+      evidence: VI.3 retrieval; Vi earlier fragment contact
+  belly:
+    name: BELLY OF THE BILLY / boys’ club / MEAT CANYON
+    vertical_district: independent internal domain
+    current_control: Billy controls egress; existing owner rules
+    legitimate_access: actual Chris/Billy and known occupants
+    known_routes: existing internal owner routes only
+    damage: no newly resolved damage state
+    important_equipment: bell above doorway; Charles near Piltover sign; RDR2 and hat-feed monitor; X.1 tool cases,
+      clothing and bottle crate; one living Warwick in MEAT CANYON
+    environmental_conditions: Persists with either exterior; currently Billy exterior; sisters not yet admitted
+    nearby_landmarks: boys’ club doorway
+    personal_observations:
+    - observers:
+      - Chris
+      - Billy
+      - Teemo
+      evidence: VI.3; external actors gain no private inmate knowledge
+  freight_turn:
+    name: Freight turn and side stair above service bridge
+    current_control: Billy discretionary bayou passage; Enforcer observer above, ordered not to engage
+    damage: Broken checkpoint/table, casualties removed in X.1; no automatic repair
+    important_equipment: Empty cart; stolen warehouse cashbox beside it; gang goods moved into Belly
+    environmental_conditions: Same evening X.1/X.2; active water/fog/firm strip under Billy control
+    nearby_landmarks: Closed shop with new Jinxer chalk image, upper landing, shared courtyard and side/service
+      stairs
+    evidence: state/evidence/s37_delivered_continuation.md#x2
+  service_bridge:
+    name: Service bridge below freight turn
+    current_control: Caitlyn officers attending aftermath at X.2 endpoint
+    damage: Toll wagon displaced, two dead and several injured; disassembled crude explosive components
+    important_equipment: Toll pouch returned, forged notice taken by Caitlyn; recovered medicine/chemical deliveries
+      left with owners
+    evidence: state/evidence/s37_delivered_continuation.md#x2
+  southern_repair_yard:
+    name: Southern repair yard
+    important_equipment: Most recovered machinery remains here per X.1; selected tool cases removed
+    exact_inventory: Unknown
+    evidence: state/evidence/s37_delivered_continuation.md#x1
+dramatic_information_map:
+  light_case:
+    audience_knows: Light dead; prescheduled Pell death; notebook recovered
+    actor_knows:
+      Caitlyn: fragment contact, interview evidence, prisoner killing, retrieved notebook and recorded names
+      Vi: contact and interview/killing witnessed; no automatic later private reading
+      Daniel: contact, killing and recovery; chooses own cooperation
+      Kaze: contact, Light-derived interrogation, killing; later investigation details were withheld
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides: {}
+    evidence: VI.3 Revised v2
+  marcus_hit:
+    audience_knows: Renata client -> intermediary -> 47 -> Marcus kill; contribution to Urgot escape
+    actor_knows:
+      '47': own accepted contract/observations/kill
+      Renata: client terms and completion confirmation
+      Caitlyn: Marcus murdered and command crisis; exact assassin/client proof not established
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides:
+      Renata: commission not publicly disclosed by supplied evidence
+    evidence: V.2
+  vander_research:
+    audience_knows: One living Warwick inside Billy; sisters have limited recognition history and wait to visit;
+      not cured
+    actor_knows:
+      Billy: Current custodian; observes his actual inmate
+      Chris: Existing shared interior and prior events, not automatic full remote knowledge
+      Vi: Warwick inside Billy; has prior repaired visit evidence, awaits new visit with Jinx
+      Jinx: Warwick alive/restless inside; Billy just agreed to visit
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides: {}
+    evidence:
+    - state/evidence/s37_delivered_continuation.md#repair-vii-viii
+    - state/evidence/s37_delivered_continuation.md#x2
+  brock:
+    audience_knows: Walter poisoned Brock within selected source history
+    actor_knows:
+      Walter: his own concealed poisoning
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides:
+      Walter: poisoning hidden from Jesse
+    evidence: selected post-Face Off snapshot; handoff Jesse still unaware
+consequence_debt:
+- id: CAITLYN_REFUSAL
+  status: OPEN
+  cause: VI.3 Kaze killed secured Light against instruction
+  effect: cooperation/evidence/prisoner access refused
+  closure: null
+- id: RENATA_REPAIR_BILL
+  status: OPEN
+  cause: VI.3 attack destroyed negotiated apparatus/workshop
+  effect: Renata kept floor available and billed damage; no settled payment established
+  closure: null
+- id: MARCUS_COMMAND_VACUUM
+  status: RESOLVED_IN_PART
+  cause: V.2 47 killed Marcus
+  effect: Caitlyn now commands the named investigation; does not imply total restoration of institutions
+  closure: Only successor investigative mandate established; wider disruption persists
+- id: DAMAGED_ROUTES
+  status: OPEN
+  cause: IV.2 theatre and V.3 channel destructive victories
+  effect: freight/service access lost, Renata commercial costs; no unexplained repairs
+  closure: null
+- id: SILCO_LOST_CHEMISTS
+  status: SUPERSEDED
+  cause: VI.2 Walter/Jesse/workers broke away; VI.3 recovery failed
+  effect: Silco production slowed; Chris collaborators on Renata premises
+  closure: Silco dead VII.3, not recovery of his control; successor dispute remains separate
+- id: VANDER_BODY_FAMILY
+  status: OPEN
+  cause: V.1 death and Singed recovery
+  effect: One living Warwick in Billy; sisters visit pending, fragmented recognition and treatment unanswered
+  closure: null
+- id: FITTER_INJURY
+  status: OPEN
+  cause: VI.3 workshop attack bracket opened thigh
+  effect: clinic saved leg; walking impaired for a while; no complete recovery established
+  closure: null
+- id: S37_CHECKPOINT_CASUALTIES
+  status: OPEN
+  cause: X.1 personal-weapon confrontation
+  effect: Three Enforcer deaths, injured officers/civilian, altered orders, reports and divided reputation
+  closure: null
+- id: S37_STOLEN_WORKER_PAYROLL
+  status: OPEN
+  cause: X.2 Kaze takes warehouse cashbox knowing some is wages
+  effect: Unpaid workers, logged theft, Vi/Sevika objections; cashbox still retained
+  closure: null
+- id: S37_FALSE_TOLL_BRIDGE
+  status: OPEN
+  cause: Toll gang abuses Jinx/Billy reputations; X.2 confrontation
+  effect: Two dead, injuries, disarmed bomb, recovered goods and local Jinxer support; neither support nor condemnation
+    universal
+  closure: null
+- id: S37_WARWICK_VISIT
+  status: OPEN
+  cause: X.2 Jinx asks and Billy agrees; Vi accepts invitation
+  effect: Visit due next; sisters still outside, body remains inside
+  closure: null
+pressure_clocks:
+- id: VIKTOR_ILLNESS
+  status: ACTIVE_OBSERVED
+  process: Altered after fatal Hexcore experiment; no complete cure or commune power established
+  evidence: S37_REPAIR_VII_VIII
+  numeric_deadline: UNKNOWN
+- id: SILCO_PRODUCTION_DISRUPTION
+  status: SUPERSEDED_BY_PATRON_DEATH
+  process: Silco dead VII.3; surviving operations and succession not automatically reassigned
+  evidence: S37_REPAIR_VII_VIII
+  numeric_deadline: UNKNOWN
+episode_delta_ledger:
+  record_domain: DELIVERED_PROVISIONAL
+  schema_owner: canon/presentation/PRESENTATION.md#s34-dramatic-tts-contract
+  records:
+  - episode: II.1/II.2
+    deaths:
+    - Grayson
+    - Benzo
+    - Deckard
+    possessions:
+    - earned mask/Omega already shown
+    - bell/sign/Charles in Billy
+    evidence:
+    - DRIVE_II_1
+    - DRIVE_II_2
+  - episode: IV.2 Revised
+    deaths:
+    - Jhin
+    damage:
+    - theatre/freight platform/service pipe
+    resources:
+    - recovered pump/gauges
+    - Walter/Jesse Silco trial
+    evidence:
+    - DRIVE_IV_2_REVISED
+  - episode: IV.3 Revised
+    deaths:
+    - Bullseye killed by Frank
+    knowledge:
+    - Kaze told Punisher finished Bullseye; no fan interaction
+    evidence:
+    - DRIVE_IV_3_REVISED
+  - episode: V.1
+    deaths:
+    - Vander
+    custody:
+    - Singed recovered/preserved one Vander body
+    evidence:
+    - DRIVE_V_1
+  - episode: V.2
+    deaths:
+    - Marcus killed by 47
+    custody:
+    - Urgot escaped after command disruption
+    knowledge:
+    - Renata completion confirmation
+    - Caitlyn lab address
+    evidence:
+    - DRIVE_V_2
+  - episode: V.3
+    deaths:
+    - Urgot
+    damage:
+    - loading face/outlet wall/service route
+    evidence:
+    - DRIVE_V_3
+  - episode: VI.1
+    knowledge:
+    - Kaze learned compatible Daniel evasion
+    evidence:
+    - DRIVE_VI_1
+  - episode: VI.2
+    possessions:
+    - Caitlyn Hextech rifle used
+    resources:
+    - Walter/Jesse break from Silco
+    - Renata workshop agreement
+    custody:
+    - restricted separate Kaze sample with Singed
+    evidence:
+    - DRIVE_VI_2
+  - episode: VI.3 Revised v2
+    deaths:
+    - Light
+    - Osric Pell
+    - raid casualties as archived, no invented names
+    injuries:
+    - Chris strapped wrist persists
+    - fitter leg saved but impaired
+    forms:
+    knowledge:
+    - Arthur restraint turn copied
+    - four fragment contacts
+    - notebook recovery
+    relationships:
+    - Caitlyn cooperation withdrawn
+    - Daniel independent refusal
+    damage:
+    - workshop apparatus destroyed then documented rebuilding
+    elapsed_interval_days: 17
+    evidence:
+    - DRIVE_VI_3_REVISED_V2
+  - episode: VII retained/repaired
+    status: DELIVERED_PROVISIONAL_RESULT_RECONCILIATION
+    deaths:
+    - Sky once in repaired VII.2
+    - Silco VII.3
+    - Smeech VII.3
+    gains:
+    - Chris serum administered VII.2
+    - Billy evolved VII.3
+    custody:
+    - Warwick one living body inside Billy
+    evidence:
+    - S37_REPAIR_VII_VIII
+    exact_originals: Unavailable; no reconstruction
+  - episode: VIII selected repair
+    status: DELIVERED_PROVISIONAL
+    changes:
+    - Retained VIII.1 Frank/barge/recovery
+    - VIII.2 Jayce appointment and Heimer removal
+    - VIII.3 Ambessa/Rictus arrival
+    superseded:
+    - Original VIII rocket launch/interception/arrest consequences
+    evidence:
+    - S37_REPAIR_VII_VIII
+  - episode: IX result coverage only
+    status: RECOVERED_CURRENT_RESULT_SUMMARY_NOT_EXACT_TRANSCRIPT
+    changes:
+    - Council attack occurred
+    - Cassandra dead
+    - Caitlyn named investigation command
+    evidence:
+    - state/evidence/s37_delivered_continuation.md#recovered-current-anchor-summary
+    - S37_X_2
+    unknown:
+    - Exact IX dialogue, micropositions, attack/protection choreography and elapsed durations
+  - episode: X.1
+    status: DELIVERED_PROVISIONAL
+    deaths:
+    - Three Enforcers
+    changes:
+    - Seven Sins public naming
+    - Billy exterior and local bayou
+    - Revised Caitlyn inspection orders
+    - Cargo inside Billy
+    evidence:
+    - S37_X_1
+  - episode: X.2
+    status: DELIVERED_PROVISIONAL
+    deaths:
+    - Two toll gang opponents
+    changes:
+    - Worker payroll stolen and retained
+    - Toll money returned
+    - False toll dismantled
+    - Local Jinxers emerge
+    - Billy rejects Walter control
+    - Vi/Jinx await Warwick visit
+    evidence:
+    - S37_X_2
+  coverage: Scoped existing-delivery reconciliation with exact X.1/X.2 and selected repair; IX summary coverage
+    distinguished from missing full transcript. No future event applied.
+
+HISTORICAL_CONTENT_END
+
+

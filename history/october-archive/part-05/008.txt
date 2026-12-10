@@ -1,0 +1,1281 @@
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Breaking Bad; same post-*Face Off*, pre-Brock-poisoning-discovery snapshot; s5 accepted future
+    Billy checklist; fidelity research COMPLETE / authoring-ready when causally activated. No automatic arrival,
+    swallow, capture or cooperation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jesse_pinkman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Jesse Pinkman
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+  current_branch_state_ref: state/current_state.yaml#/imported_actors/jesse_pinkman
+- entity_id: obito_uchiha
+  display_name: Obito Uchiha
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: accepted s7 roster addition. Naruto manga continuity; adult white-mask chapter 563/564 pre-contact
+    snapshot remains the inherited portrayal reference. The former Kaze ocular-donor purpose is retired/deleted
+    and grants no acquisition objective.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: obito_uchiha
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/163/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Obito Uchiha
+      verification: inherited_bounded_profile_material_use_requires_exact_check
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: isshiki_otsutsuki
+  display_name: Isshiki Ōtsutsuki
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: accepted s7 roster addition. Boruto manga continuity; actual resurrected Isshiki after chapter
+    48 Koji confrontation/before chapter 49 Konoha arrival, with finite failing-vessel life retained. The former
+    Kaze ocular-donor purpose is retired/deleted and grants no acquisition objective.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: isshiki_otsutsuki
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: parallax
+  display_name: Parallax
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics fear entity; exact host/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: parallax
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: lobo
+  display_name: Lobo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact mainline snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: lobo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cosmic_ghost_rider
+  display_name: Cosmic Ghost Rider
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Frank Castle; exact chronology/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: cosmic_ghost_rider
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: maestro
+  display_name: Maestro
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics future Hulk; exact snapshot unresolved.
+  variant_family: hulk
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: maestro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king_thor_old_king_thor
+  display_name: King Thor / Old King Thor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics future Thor; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king_thor_old_king_thor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: herald_thor
+  display_name: Herald Thor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Thor as a Herald of Galactus / Black-Winter-era branch; exact instant unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: herald_thor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: silver_surfer
+  display_name: Silver Surfer
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Norrin Radd; exact Earth-616 snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: silver_surfer
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: nimrod
+  display_name: Nimrod
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Sentinel; exact iteration/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: nimrod
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sinister_strange
+  display_name: Sinister Strange
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: MCU *Doctor Strange in the Multiverse of Madness* variant; exact scene-state/power condition requires
+    bounded fidelity before portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sinister_strange
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: strange_supreme
+  display_name: Strange Supreme
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Studios *What If…?* Doctor Strange variant; exact episode/state unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: strange_supreme
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: molecule_man
+  display_name: Molecule Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Owen Reece; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: molecule_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sentry_void
+  display_name: Sentry / Void
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Bob Reynolds / linked Void problem; exact manifestation/state/body accounting unresolved
+    and may not be guessed.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sentry_void
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: trigon
+  display_name: Trigon
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: trigon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: darkseid
+  display_name: Darkseid
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact snapshot/Anti-Life state unresolved; roster approval alone does not silently grant
+    a selected Anti-Life-equipped state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: darkseid
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: dark_phoenix
+  display_name: Dark Phoenix
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Jean Grey / Phoenix-linked Dark Phoenix state; exact snapshot and Phoenix/Jean relationship
+    at extraction unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: dark_phoenix
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: dormammu
+  display_name: Dormammu
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel; exact comics/adaptation snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: dormammu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: god_emperor_doom
+  display_name: God Emperor Doom
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel *Secret Wars* (2015) Battleworld divine Doom state; exact issue-instant/dependency condition
+    remains to be fixed before consequential portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: god_emperor_doom
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sung_jinwoo
+  display_name: Sung Jinwoo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: '*Solo Leveling*; exact novel/webcomic/anime/endgame snapshot unresolved. Shadow-resurrection mechanics
+    require the selected continuity before use.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sung_jinwoo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: weasel
+  display_name: Weasel
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: '*The Suicide Squad* film incarnation.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: weasel
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king_shark
+  display_name: King Shark
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics Nanaue; exact comics snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king_shark
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: loki_mcu_tva_variant
+  display_name: Loki — MCU TVA Variant
+  entity_class: external_anchored_participant
+  status: accepted
+  onset_presence: external_anchored
+  snapshot_status: placement_resolved_fidelity_activation_gated
+  snapshot: post-Loki Season 2 finale
+  legacy_detail: 'MCU Loki; 2012 variant through post-Loki Season 2 finale. Distinct from Earth-616 God-of-Stories
+    Loki. Placement is resolved: remains externally anchored at the temporal nexus; later physical Runeterra entry
+    requires a legitimate intervention route.'
+  slot_type: individual
+  variant_family: loki
+  first_orientation_required: true
+  identity_key: loki_mcu_tva_variant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_2012_loki_tva
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+  placement_rule: EXTERNAL_ANCHORED; not part of ordinary post-P3 physical roster blink.
+- entity_id: mario
+  display_name: Mario
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; mainline continuity; exact current snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: mario
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: luigi
+  display_name: Luigi
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; mainline continuity; exact current snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: luigi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bowser
+  display_name: Bowser
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario. Corrects staged typo Browser -> Bowser; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: bowser
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: paper_mario
+  display_name: Paper Mario
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Paper Mario; explicitly separate incarnation/entity from mainline Mario; exact game/snapshot
+    activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: paper_mario
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: link_the_legend_of_zelda
+  display_name: Link — The Legend of Zelda
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact Link incarnation/game/timeline protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: link_the_legend_of_zelda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: earth_838_illuminati
+  display_name: Earth-838 Illuminati
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: Functioning Illuminati immediately before Wanda attacks headquarters; all six listed members alive;
+    executed Earth-838 Strange excluded.
+  legacy_detail: MCU Doctor Strange in the Multiverse of Madness group; functioning Earth-838 Illuminati immediately
+    before Wanda attack; Earth-838 Doctor Strange already dead and excluded.
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: earth_838_illuminati
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_earth_838
+  aliases: []
+  snapshot_ref: null
+  member_refs:
+  - earth_838_illuminati__professor_charles_xavier_earth_838
+  - earth_838_illuminati__captain_carter_peggy_carter_earth_838
+  - earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838
+  - earth_838_illuminati__captain_marvel_maria_rambeau_earth_838
+  - earth_838_illuminati__reed_richards_mister_fantastic_earth_838
+  - earth_838_illuminati__karl_mordo_baron_mordo_earth_838
+  group_scope_status: specified_members
+- entity_id: america_chavez_mcu
+  display_name: America Chavez — MCU
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: MCU Multiverse of Madness America Chavez; multiversal traveler; exact scene snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: america_chavez_mcu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: kang_the_conqueror_earth_616
+  display_name: Kang the Conqueror — Earth-616
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Comics Earth-616 Kang; also Chris salvage objective. Exact comics snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: kang_the_conqueror_earth_616
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: infinity_ultron
+  display_name: Infinity Ultron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Studios What If...? six-Infinity-Stone Ultron from late Season 1; distinct from ordinary
+    MCU Ultron.
+  slot_type: individual
+  variant_family: ultron
+  first_orientation_required: true
+  identity_key: infinity_ultron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_what_if_season_1
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: princess_peach
+  display_name: Princess Peach
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; Mushroom Kingdom political/heroic center; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: princess_peach
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bowser_jr
+  display_name: Bowser Jr.
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; Bowser family/Koopa lane; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: bowser_jr
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: princess_zelda
+  display_name: Princess Zelda
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact incarnation/timeline paired to selected Hyrule continuity;
+    protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: princess_zelda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ganondorf
+  display_name: Ganondorf
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact incarnation/timeline paired to selected Hyrule continuity;
+    protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: ganondorf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: samus_aran
+  display_name: Samus Aran
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Metroid; post-Metroid Dread direction accepted; exact extraction instant activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: samus_aran
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: kirby
+  display_name: Kirby
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Kirby; exact game/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: kirby
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_punk_hobie_brown
+  display_name: Spider-Punk / Hobie Brown
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Animated Spider-Verse incarnation accepted; exact Across the Spider-Verse scene-state activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_punk_hobie_brown
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: sony_animated_across_spider_verse
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_parker_spider_man_earth_616
+  display_name: Peter Parker / Spider-Man — Earth-616
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Mainline Marvel Comics Earth-616 Peter Parker; distinct from film Peters and other variants; exact
+    snapshot activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: peter_parker_spider_man_earth_616
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: teenage_mutant_ninja_turtles
+  display_name: Teenage Mutant Ninja Turtles
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: 'TMNT group slot: Leonardo, Raphael, Donatello, Michelangelo. Exact adaptation continuity protected
+    until selected.'
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: teenage_mutant_ninja_turtles
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs:
+  - teenage_mutant_ninja_turtles__leonardo
+  - teenage_mutant_ninja_turtles__raphael
+  - teenage_mutant_ninja_turtles__donatello
+  - teenage_mutant_ninja_turtles__michelangelo
+  group_scope_status: specified_members
+- entity_id: master_splinter
+  display_name: Master Splinter
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: TMNT; exact continuity must match selected Turtles/Shredder continuity unless explicitly separated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: master_splinter
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: shredder
+  display_name: Shredder
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: TMNT; exact identity/adaptation must match selected Turtles/Splinter continuity unless explicitly
+    separated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: shredder
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: invincible_mark_grayson
+  display_name: Invincible / Mark Grayson
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Invincible; Mark Grayson. Exact adaptation/snapshot activation-gated; distinct from existing animated
+    Omni-Man row.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: invincible_mark_grayson
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_man_noir
+  display_name: Spider-Man Noir
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Spider-Man Noir variant; exact comics/animated incarnation protected until selected.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_man_noir
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cosmic_captain_universe_spider_man
+  display_name: Cosmic / Captain Universe Spider-Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: High-end Captain Universe/Cosmic Spider-Man state; distinct Spider variant; exact comics snapshot
+    protected until selected.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: cosmic_captain_universe_spider_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: huey_freeman
+  display_name: Huey Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: huey_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: riley_freeman
+  display_name: Riley Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: riley_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: robert_granddad_freeman
+  display_name: Robert “Granddad” Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: robert_granddad_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: green_goblin_norman_osborn
+  display_name: Green Goblin / Norman Osborn
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Green Goblin; Norman Osborn identity accepted; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: green_goblin_norman_osborn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: hobgoblin
+  display_name: Hobgoblin
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Hobgoblin mantle accepted; exact identity/continuity protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: hobgoblin
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cable_nathan_summers
+  display_name: Cable / Nathan Summers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Cable; exact comics continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: cable_nathan_summers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: iceman_bobby_drake
+  display_name: Iceman / Bobby Drake
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Iceman; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: iceman_bobby_drake
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: quicksilver_pietro_maximoff
+  display_name: Quicksilver / Pietro Maximoff
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Quicksilver; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: quicksilver_pietro_maximoff
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_flash
+  display_name: The Flash
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: DC Flash; Barry Allen vs Wally West identity/continuity remains protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: the_flash
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: watchmen
+  display_name: Watchmen
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Watchmen group slot; exact adaptation/timeline/member scope protected until selected.
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: watchmen
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: protected_unresolved
+- entity_id: the_spider_earth_15_peter_parker
+  display_name: The Spider — Earth-15 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Earth-15 Peter Parker; murderous symbiote-bonded Spider variant. Exact extraction instant
+    activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: the_spider_earth_15_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_15
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_carnage_earth_98311_peter_parker
+  display_name: Spider-Carnage — Earth-98311 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: 1994 animated Spider-Man multiverse Spider-Carnage; Earth-98311 Peter Parker.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_carnage_earth_98311_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_animated_1994_earth_98311
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: zombie_spider_man_earth_2149_peter_parker
+  display_name: Zombie Spider-Man — Earth-2149 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Zombies Earth-2149 Peter Parker.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: zombie_spider_man_earth_2149_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_2149
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mac_gargan_dark_avengers_spider_man
+  display_name: Mac Gargan — Dark Avengers Spider-Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Earth-616 Mac Gargan/Venom operating publicly as Spider-Man during Dark Reign/Dark Avengers.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: mac_gargan_dark_avengers_spider_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616_dark_reign
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_ancient_one
+  display_name: The Ancient One
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Ancient One accepted; exact MCU vs comics incarnation remains protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: the_ancient_one
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: daniel
+  display_name: Daniel
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: First-relaunch asleep-in-Runeterra rediscovery is erased-history only. In the Second Temporal Relaunch
+    Daniel travels back with the developed main group; current mutable placement/form comes from current_state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: daniel
+  soul_ontology: project_owned_Daniel_identity
+  continuity_id: kaze_original_daniel
+  aliases: []
+  snapshot_ref:
+    module_id: daniel
+    selectors:
+    - Daniel
+    verification: explicit_user_rework_with_protected_entry_details
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sun_wukong_mythological
+  display_name: Sun Wukong — mythological Monkey King
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Journey to the West novel, completed pilgrimage — Final investiture scene, immediately after Wukong
+    receives the Victorious Fighting Buddha title and finds the tightening band gone. Use the novel's demonstrated
+    capabilities and end-of-journey knowledge; the title alone grants no invented omnipotence, omniscience or adaptation
+    feats. Daniel does not inherit this entire state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sun_wukong_mythological
+  soul_ontology: source_specific_unresolved_until_selected_snapshot
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Sun Wukong — mythological Monkey King
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: thor_gow_ragnarok
+  display_name: Thor — God of War Ragnarök
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: future_causal_entry
+  snapshot_status: activation_gated
+  legacy_detail: God of War Ragnarök Thor at the Ragnarök/Asgard battle state; future self-causal entry while fighting
+    Jörmungandr, not Knockturnal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: thor_gow_ragnarok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: gow_ragnarok
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/226/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Thor — God of War Ragnarök
+      verification: s16 explicit roster admission; fidelity activation gate where marked
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: jormungandr_gow_ragnarok
+  display_name: Jörmungandr / World Serpent — God of War Ragnarök
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: future_causal_entry
+  snapshot_status: activation_gated
+  legacy_detail: Ragnarök-battle Jörmungandr fighting Thor; future self-causal Yggdrasil/time-space rupture entry
+    with Thor, not Knockturnal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jormungandr_gow_ragnarok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: gow_ragnarok
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/227/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Jörmungandr / World Serpent — God of War Ragnarök
+      verification: s16 explicit roster admission; fidelity activation gate where marked
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: heimdall_mcu
+  display_name: Heimdall — MCU
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'Idris Elba''s MCU Heimdall, living refugee-ship period — Thor: Ragnarok, final refugee-ship sequence
+    before Thanos''s attack. Last established intact active portrayal selected before Infinity War''s severe injuries
+    and death. No knowledge of that later attack''s outcome or Valhalla granted.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: heimdall_mcu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Heimdall — MCU
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: heimdall_gow_ragnarok

@@ -1,0 +1,1038 @@
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Cyrax
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_daegon
+  display_name: Daegon — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'Armageddon — Konquest: immediately before his final duel with Taven, after Blaze intervenes. New
+    Era ending cameo is recorded but does not replace a full standalone profile.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_daegon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Daegon
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_dairou
+  display_name: Dairou — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic independent Dairou — Published Armageddon fighter/bio baseline, before any
+    arcade victory ending. Independent mercenary; not MK1 Havik's underlying identity.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_dairou
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Dairou
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_darrius
+  display_name: Darrius — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — Shang Tsung's laboratory, during the scene where he and Havik seek assurance that
+    Quan Chi will fulfill their bargain. Latest directly established active role; thin dialogue remains thin, with
+    no imported old-timeline biography.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_darrius
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Darrius
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_ermac
+  display_name: Ermac — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'MK1 New Era — Chapter 12: the active Jerrod-controlled collective, before Sindel receives her
+    fatal wound and before her soul is absorbed. Paired source boundary with living Sindel avoids importing a second
+    Sindel soul; later collective takeover and ending events excluded.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_ermac
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Ermac
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_frost
+  display_name: Frost — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 cybernetic Frost — Immediately before her fight with Raiden during the Sea of Blood assault,
+    before defeat shuts down the linked cyber army. Her own body and demonstrated systems; no free imported army.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_frost
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Frost
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_fujin
+  display_name: Fujin — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath — Immediately before crown-bearing Shang Tsung fights him during the final betrayal.
+    Preserve accumulated condition and knowledge; no crown ownership or Shang Tsung ending servitude.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_fujin
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Fujin
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_havik
+  display_name: Havik — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic Chaosrealm Havik — Published Armageddon fighter/bio baseline, before any arcade
+    victory ending. Selected under the independent-Dairou rule; neither MK1 Dairou-Havik nor Titan Havik.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_havik
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Havik
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_hotaru
+  display_name: Hotaru — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. New Era
+    refugee mentions do not supply a complete replacement profile.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_hotaru
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Hotaru
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_hsu_hao
+  display_name: Hsu Hao — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Games-only
+    Red Dragon identity; no comic-only endpoint imposed.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_hsu_hao
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Hsu Hao
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jade
+  display_name: Jade — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 living time-displaced Jade — After Kitana's accession and before the Aftermath confrontation
+    with Sindel and Shao Kahn. Living body and its actual memories; not a fusion with revenant Jade.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jade
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jade
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jarek
+  display_name: Jarek — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Black
+    Dragon survivor; no optional Blaze reward.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jarek
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jarek
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jax
+  display_name: Jax — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 mature cybernetic Jackson Briggs — After rejoining the resistance, at the Aftermath assault
+    on Kronika's island, before the attackers overwhelm the defenders. Full older cybernetic portrayal; do not graft
+    MK1 FBI history or use a Kameo to prove New Era implants.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jax
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jax
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_johnny_cage
+  display_name: Johnny Cage — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after beginning the media projects intended to introduce the public
+    to other realms. No borrowed older-timeline ancestry powers.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_johnny_cage
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Johnny Cage
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kabal
+  display_name: Kabal — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 living time-displaced Kabal — At the Black Dragon fight club, immediately before his fight
+    with young Sonya. Use this living variant's speed, gear and knowledge; no merged revenant memories.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kabal
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kabal
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kai
+  display_name: Kai — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Master
+    Kai's newer mentions remain reference evidence, not a complete new kit.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kai
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kai
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kano
+  display_name: Kano — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 mature Kano — At the Black Dragon fight club before the final Sonya confrontation and before
+    the younger Kano's death erases him. Mature cyber-eye criminal; no extra younger self admitted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kano
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kano
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kenshi
+  display_name: Kenshi — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after joining Jackson Briggs in the Outworld Investigation Agency.
+    Knows his own New Era Jax; this does not make roster MK11 Jax the same acquaintance.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kenshi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kenshi
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_khameleon
+  display_name: Khameleon — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — Established active Umgadi/Kameo baseline associated with Tanya during the MK1 story.
+    Body, allegiance and demonstrated techniques selected; unshown personal history and exact off-screen instant
+    remain unasserted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_khameleon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Khameleon
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kintaro
+  display_name: Kintaro — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK2011 — Immediately before his street battle with Stryker. Tigrar Shokan body and demonstrated
+    kit; no optional traitor ending or comic death imported.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kintaro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kintaro
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kira
+  display_name: Kira — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, independent Kira — Published Armageddon fighter/bio baseline, before any arcade victory
+    ending. Ghostface accomplice evidence retained separately; it is too thin for a full standalone replacement
+    biography.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kira
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kira
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kitana
+  display_name: Kitana — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her ending, with her command under Mileena and the new specialist warrior
+    unit established. Her actual royal and military position; not automatically Empress.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kitana
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kitana
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kobra
+  display_name: Kobra — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, independent Kobra — Published Armageddon fighter/bio baseline, before any arcade victory
+    ending. Ghostface accomplice evidence retained separately; no Billy Loomis identity or memories.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kobra
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kobra
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kung_lao
+  display_name: Kung Lao — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after the Shujinko disaster and the decision to train the reset
+    student jointly with Raiden. Knows the young New Era student; roster classic Shujinko is a different source
+    incarnation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kung_lao
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kung Lao
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_li_mei
+  display_name: Li Mei — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her ending, after resigning the central police appointment and resuming work
+    as Sun Do's First Constable. No continued bureaucratic office after her stated resignation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_li_mei
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Li Mei
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_liu_kang
+  display_name: Liu Kang — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, after recognizing the cost of reclaiming his time powers and
+    choosing Geras as eventual successor. Finite but immense lifespan as stated; title does not grant unrestricted
+    intervention or a physically imported Hourglass.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_liu_kang
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Liu Kang
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_mavado
+  display_name: Mavado — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. New Era
+    Kameo/ending evidence retained without silently blending its thin biography into this full portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_mavado
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Mavado
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_mileena
+  display_name: Mileena — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her own ending, after revealing her Tarkat condition and surviving the resulting
+    public controversy. Empress and born twin; illness and its management remain real.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_mileena
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Mileena
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_mokap
+  display_name: Mokap — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Human
+    performer and martial artist; no constellation transformation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_mokap
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Mokap
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_moloch
+  display_name: Moloch — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Active
+    Oni body, not a later severed-head prop.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_moloch
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Moloch
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_motaro
+  display_name: Motaro — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — During the royal-palace fighting, while supporting General Shao's forces. Four-legged
+    centaur; no Armageddon curse blended in.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_motaro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Motaro
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_nightwolf
+  display_name: Nightwolf — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath, living Grey Cloud — Immediately before his confrontation with crown-bearing Shang
+    Tsung at the final betrayal. Specific living mantle-holder; preserve condition from preceding events, exclude
+    later absorption.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_nightwolf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Nightwolf
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_nitara
+  display_name: Nitara — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her own ending, when she adopts the captive-breeding plan for Vaeternus. A
+    source-world plan does not import captives, establish facilities or complete that plan in KAZE.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_nitara
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Nitara
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_noob_saibot
+  display_name: Noob Saibot — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 Khaos Reigns Bi-Han — End of his own ending, after awakening following Sektor's rescue and
+    choosing to retain the chaos transformation. Active Noob, not unconscious temple prisoner; female New Era Sektor
+    remains source history, not roster robot Sektor's history.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_noob_saibot
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Noob Saibot
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_onaga
+  display_name: Onaga — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic Dragon King — Published Armageddon bio state, with restored physical form and
+    the alliance preceding the final battle. Latest full classic profile; no invented New Era escape/taming state,
+    no simultaneous Reptile host, no restored destroyed relics.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_onaga
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Onaga
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_quan_chi
+  display_name: Quan Chi — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, free from Lei Chin and pursuing greater power. Ambition to
+    seize the Hourglass is not achievement; no automatic omnipotence.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_quan_chi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Quan Chi
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_raiden
+  display_name: Raiden — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, when he seeks training to master anger from the Shirai Ryu
+    Grandmaster. Mortal champion with lightning amulet; chosen mentor is his source-world Kuai Liang, not automatic
+    training history with roster Hanzo.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_raiden
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Raiden
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_rain
+  display_name: Rain — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — His ending's decision to accept judgment after the Seido flood, before any unshown
+    later sentence. Guilt and intended surrender retained; do not reset him into the earlier satisfied conspirator.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_rain
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Rain
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_reiko
+  display_name: Reiko — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, after accepting the mission to confront Onaga. Mission accepted,
+    success not granted; roster classic Onaga is not automatically the beast he was sent to tame.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_reiko
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Reiko
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_reptile
+  display_name: Reptile — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era Syzoth — End of his own ending, after discovering the records of persecution of shapeshifting
+    Zaterrans. Emissary with an unresolved investigation; no automatic knowledge of who ordered the killings.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_reptile
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Reptile
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sareena
+  display_name: Sareena — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of Ashrah's ending, after Liu Kang breaks Quan Chi's hold and Sareena joins the
+    Order of Light. Freed agency; later source-world liberation is not a new KAZE scene or extra actor admission.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sareena
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sareena
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sektor
+  display_name: Sektor — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 cyborg — During the Special Forces base attack, immediately before his fight with Johnny Cage.
+    Still acts and speaks independently; not the later captured explosive payload.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sektor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sektor
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shang_tsung
+  display_name: Shang Tsung — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, after discovering the island's Well of Souls. Discovery recorded;
+    complete mastery, invincibility and possession of the entire site are not granted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shang_tsung
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shang Tsung
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shao_kahn
+  display_name: General Shao — Armageddon Shao Kahn slot
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 General Shao, same roster slot — End of his own ending, after escaping prison and starting
+    to recruit a new army. General seeking the throne, not an emperor who already owns it; source army is not imported
+    manpower.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shao_kahn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases:
+  - Shao Kahn (roster slot only)
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shao Kahn
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sheeva
+  display_name: Sheeva — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath — At the dungeon confrontation with Sindel, immediately before their fight. Active
+    queen who objects to Sindel's betrayal; later defeat not yet incurred.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sheeva
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sheeva
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shinnok
+  display_name: Shinnok — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE

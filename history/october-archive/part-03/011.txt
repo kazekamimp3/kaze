@@ -1,0 +1,279 @@
+## ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+The following baseline governed the beginning of the pilot episode. At that opening, no later episode, training arc, recruitment, assimilation, death, sword evolution, relationship development, transformation unlock, or permanent consequence was already completed merely because its destination was documented in this file. The current playback override immediately below now controls the active clock.
+
+For interpreting the historical original-series pilot baseline, this file distinguishes:
+- **original-series-pilot opening canon:** identity, personality, birth biology, innate/base abilities, pre-original-series-pilot bonds, mission motive, and equipment explicitly established as present at the opening;
+- **then-future roadmap canon:** committed destinations and mechanics that activate only when their prerequisite event is depicted in continuous story; milestones since depicted are active under the current playback override;
+- **unresolved material:** facts still requiring a user decision.
+
+Earned-on-screen rule:
+1. Training-derived skills and relationships activate only after the relevant training is shown.
+2. Recruits are not current squad members until their recruitment occurs on-screen.
+3. Assimilations, Soul Harvest gains, sword renames/evolutions, and imported nature layers do not exist before their qualifying events.
+4. Named deaths—including Teemo's—had not occurred at original-series pilot start and must occur on-screen before becoming current story history.
+5. Brian begins intact. His severed-head state cannot be used until the complete transition is shown.
+6. Kratos begins outside the group. His post-Valhalla provenance controls his later portrayal, but recruitment had not occurred at original-series pilot start.
+7. Future mechanics may be foreshadowed only through already-valid pilot abilities; foreshadowing cannot grant the completed reward early.
+8. Once a milestone is shown, its documented permanent consequences become active from that point forward.
+
+This was an origin-state rollback, not deletion of the approved roadmap. It did not erase intended later canon or change Kaze's main Dragon Ball extermination goal.
+
+### CURRENT PLAYBACK ROUTE
+The historical original-series pilot baseline above is provenance context only. Current accepted playback, void-state boundaries, Season Two opening spine, global destination routing, and current checkpoint are owned by `SRC-00` + `SRC-05`; unresolved implementation details are owned by `SRC-07`. This file does not duplicate those volatile values.
+
+
+################################################################################
+
+- Kaze: detailed transformation visuals, exact unlock events, exact numerical multipliers, and any form-specific costs not otherwise established.
+- Kaze permanent-death condition: intentionally mysterious.
+- Kaze sword: **The Oblivion Tempest** is the historical first-Season-Two-start stage; **The Black Marrow is current carried state** at the Second Temporal Relaunch opening under the post-Mercer living-weapon redesign. Its singularity, indestructibility, living organic geometry, left-hip/right-hand formation-draw/dismissal behavior, and non-automatic-infection rule are resolved. Exact unrecovered transition choreography from The Oblivion Tempest, complete energy-conduction list beyond committed overlays, and any later post-Black-Marrow title/evolution remain unresolved until earned/locked.
+- Kaze Darkin inheritance: Aatrox-specific memories, personality, named techniques, World Ender, vessel-building, combat experience, and full moveset remain excluded; no additional Darkin inheritance beyond the committed general package may be invented without approval.
+- Kaze meta-breaking limitation: intentionally mysterious; even whether Kaze fully understands it is audience-unknown.
+- External-source conduits: whether every permanent conduit becomes a full remote body/space/curse combat route.
+- Fear Avatar: normal merged-state damage relationship outside the separately resolved fully scaled merged distributed-damage application.
+- Hex/Curse Stacking: exact mark-combination rules.
+- Kaze: any sword evolution/name **after The Black Marrow** remains unresolved until explicitly established. The Black Marrow itself is already a hard post-Mercer destination with Kaze's current owner controlling its earned post-Mercer visual presentation; historical scenes still obey their state gate.
+- Season Two pilot implementation: the opening spine is fixed, but Norra's exact motive/knowledge/access route, first retaliation actors, information chain, regional escalation, intermediate battles/consequences, and Kaze's exact reactions remain story-discovered rather than preassigned.
+The oath wording itself is resolved.
+- Catfish Billy intermediate forms: intentionally mysterious.
+- Catfish Billy post-mentor training: which mentor pairing was clearly hardest for him.
+- Catfish Billy marsupial pocket: complete inventory, capacity limits, and every possible retrieval maneuver remain unresolved; its combat-item-storage function and the confirmed Pocket Sand/aluminum-bat uses are resolved.
+- Catfish Billy hat: exact origin/history/full mechanics intentionally hidden.
+- Catfish Billy final-form numerical power level.
+- Brian: exact learned Ki/martial-arts techniques and any special transformations.
+- Brian: exact identity of the enemy-created mechanism and scene-specific location/antagonist circumstances that produce the committed beheading mechanics.
+- Zion: exact learned Ki/martial-arts techniques and any special transformations.
+- Daniel: `daniel.md` and its repertoire define the selected rework; exact origin/energy interoperability, form costs/limits and future new-form thresholds, clone-transfer limits, spear/footwear interface, retired Chris bottle-upgrade proposal and entry details remain under SRC-07. Vastayan magic is removed, not unresolved.
+
+
+## Source relationships and current adult-romance scope
+
+Other characters retain source-supported independent relationships. Kaze romantic behavior is OFF under current_state.KAZE_ROMANCE_ENABLED; later direct toggles create only prospective possibilities. `authority/ENGINE.md` owns the global relationship rule; `kaze_psychology.md` owns Kaze’s adult chemistry behavior. Preserve family, partners and existing loyalties without manufacturing encounters or outcomes.
+
+## S30 GROUP RECOVERY BOUNDARIES
+The recovered conversation reports shared banter and talking through serious disagreements across all members; exact popup wording/choices were redacted. Treat that as an attributed assistant summary, not verbatim user testimony or a mandatory reaction script. Explicit later owner-level behavior approvals control. THE UNBOUND remains an unaccepted proposed group name. do not silently lock the proposal table. Kaze's established villain-protagonist identity remains.
+
+Other members' further pairwise interactions and combat/everyday synergies remain open for brainstorming. No hidden Work-only proposal, missing popup or unseen “five additions” list is reconstructed as canon.
+
+## Reboot roster recognition
+Chris may obsessively fan out; Kaze filters recognition through mocking, curiosity, excitement, dismissal and dark humor; Daniel through jokes, impressions, questions and drunken enthusiasm Recognition grants no hidden weaknesses, exact current loadouts, private plans/events, unobserved transformations or precise snapshot knowledge. Other actors do not automatically share this media knowledge or understand opaque Chicago slang.
+
+</predecessor_payload>
+
+### Superseded s34 owner: canon/characters/daniel.md
+PREDECESSOR_SHA256: a66db311203e2301f49ab700ce87c69479d2ea0a72c528acdf857fa6eea74bd1
+PREDECESSOR_BYTE_LENGTH: 30014
+<predecessor_payload>
+# DANIEL — CHARACTER / COMBAT / PROGRESSION OWNER
+
+Source family: SRC-01. Authorized scoped rework: GEN-II s11, 2026-09-23. Availability and accepted occurrences come from `state/current_state.yaml`; the repertoire is `canon/characters/daniel_repertoire.yaml`, and individual joke delivery is `canon/characters/daniel_humor.md`. These storage modules use existing CRE-00 through CRE-14, not a new engine.
+
+## Identity and supersession
+
+Daniel is the same original character, now a **Saiyan + mythic Wukong-like simian Cryomancer with permanent Byakugan**. This is project-owned fictional hybrid design, not a claim about canonical Saiyan or mythological monkey biology. He is no longer Shimon Vastaya. The former thief/chaos-agent, hit-and-run scavenger, compulsive petty acquisition, shameless-bullshitter identity, unstable possession tracking, selfish-calculator framing and opportunism-to-Seven-investment arc are removed. Mischief does not restore them. Ghost/revenant/undead nature and dark-magic resurrection are rejected. Do not restore ghost powers through old brainstorming names.
+
+Daniel is mythological **Sun Wukong's uncle**, not the League champion's uncle. The family relationship, Wukong's reluctance to advertise him, and Daniel's genuine capability to defeat Wukong are approved. Defeat is not necessarily permanent death and does not make every exchange a guaranteed win. Exact biological/social genealogy, specific prior family incidents and unprovided shared history remain protected; the suggested sworn-uncle/Chapter-7 configuration was not accepted. No parents, historical cookouts, prior sparring victories or teacher biographies are invented to explain the relationship. Sun Wukong's own abilities remain source-owned.
+
+## Season Two entrance / current-state boundary
+
+Newest state owns presence and availability: Daniel is already a returning main traveler in the Second Temporal Relaunch and is in the lower-Zaun working group. The older deep-sleep rediscovery entrance and Daniel/Zion mandatory-death destination are superseded by s19/s24. Neither is a current obligation, past death or resurrection premise. No duplicate Daniel is instantiated.
+
+The approved non-form-specific character/repertoire remains available under its exact mechanics. Exact starting transformation access and transient condition remain controlled by current_state; the art strip does not unlock forms. Current insertion intoxication and current form remain UNKNOWN where not established. The sustained drunken combat design below cannot manufacture a current intoxication measurement, awake action or recovered blackout event. bottle_upgrade_completed remains false. No missing owner detail supplies a new event or progression.
+
+## Personality / social behavior
+
+Daniel is friendly, easily sidetracked, quick-witted, absurdly funny and heavily dad-joke prone. His verbal thinking is sharp: he follows a conversation and remembers his sentences. Apparent losing-the-thread or forgetting is deliberate deception when he chooses it, not a default slow-minded gag. He can laugh at his own line or deliver a terrible pun seriously. Actual unconsciousness/blackout keeps its separately established limits.
+
+His Wukong-like mischief is biological, behavioral and martial: hanging upside down while talking, climbing inconvenient structures, appearing at an unexpected angle, playful baiting, physical competitions and reciprocal one-upmanship. Friends can genuinely out-joke, outperform and embarrass him; he can enjoy it and try again. Affectionate competition is not universal hostility or an obligation to win. Relationships, loyalty thresholds, fears and moral decisions not fixed here remain grounded in actual history, current motives and later accepted choices—not imported from the discarded thief personality.
+
+Against opponents he chooses to harm, the same mischief becomes lethally weaponized: false falls, wrong-clone bait, misleading weapon range, unexpected foot grips, body-orbit reversals, freeze traps and humiliating setups. He may construct a real tactical trick partly because making a joke physically literal amuses him. Humor does not soften his force or compel him to prolong a solved fight. His opponent may notice, resist, ignore, counter or exploit a trick; neither a joke nor a label supplies success.
+
+## Alcohol: all combat is actually drunk
+
+**Daniel is drunk twenty-four seven because he constantly drinks hard liquor.** No sober combat mode; he is not merely imitating intoxication. His mastered disciplines, perception, Cryomancy, monkey mobility and every transformation operate around his actual drunk baseline. Serious focus means focused drunk Daniel, not sudden sobriety. God, Blue, Beast and Absolute Beast never cleanse intoxication or replace his personality.
+
+Distinguish: ordinary intoxicated Daniel; greater intoxication and poorer judgment/coordination where present; alcohol blackout (active but not forming retrievable episodic memories); deep drunken sleep/passing out (not active fighting). These are not a mandatory linear sequence, numerical BAC ladder or guaranteed escalating power states. His fictional competence is supported by his approved body/training/powers, not a general claim that alcohol improves real martial performance. Intoxication does not create unknown techniques or another evil personality.
+
+It is not uncommon for Daniel to regain awareness to brutal aftermath he caused—dead opponents, blood, damaged terrain—and respond **“damn.. again tho?”** No convenient recovery flashbacks. He learns from actual friends, witnesses, survivors, recordings or evidence; their reports may be limited or mistaken. He can remember being told without remembering the original episode. Missing-time portions without evidence stay unknown. The recurring premise does not demand a massacre after every drink or create prior victims during source installation.
+
+Previously mastered moves and associated jokes can execute in a blackout; afterward he does not remember them. A novel improvised combination observed by a witness is not automatically a consciously integrated permanent lesson. He must later reproduce/understand it, or other actual evidence must establish the learning. Neither Byakugan nor a clone is a hidden event recorder.
+
+## Unified combat architecture
+
+**External movement:** Drunken Master + breakdance + lucha-libre rotations.
+
+**Technical foundation:** Drunken Wing Chun, Hung Ga (Tiger/Crane), Praying Mantis, Bruce-Lee/Jeet-Kune-Do-inspired interception, economical direct attacks and explosive short power.
+
+**Weapon extension:** Wukong-like polearm athleticism expressed through a **spear**, Chinese spear principles, Ninja-Assassin-style blade-chain movement, the retained flexible-weapon skills expressed through his one chain blade.
+
+**Integrated capability:** Saiyan physical output, Byakugan targeting, Cryomancy, ice constructions and simian hand/foot manipulation. These are one adaptable fighting language, not a required rotation through styles. Individual moves and aliases are in the repertoire registry; no move-announcer default except Daniel's explicitly mandatory joke-special rule.
+
+**Functional capability routing:** for consequential Daniel action use **problem -> HAND-TO-HAND / WEAPONS / CRYOMANCY / MOVEMENT-MISCHIEF / ADAPTATION -> currently available mechanics -> valid combination -> resistance -> drunken Daniel's actual choice -> consequence**. This does not sober him, create a move quota or erase his mandatory joke-special callout exceptions.
+
+- **HAND-TO-HAND** retrieves his drunken Wing Chun/Hung Ga/Praying Mantis/JKD-inspired striking, lucha/breakdance transitions, throws and brutal body mechanics.
+- **WEAPONS** retrieves spear, flexible-weapon disciplines, foot manipulation, ice-made weapons and legitimate hand/foot transfers.
+- **CRYOMANCY** retrieves cold, ice anatomy, weapons, clones, terrain, snow/weather pressure and form-specific ice where currently earned.
+- **MOVEMENT / MISCHIEF** retrieves simian parkour, gripping feet, false falls, drunken-breakdance-lucha movement, bait, humiliating setups and joke-literalization when actually useful.
+- **ADAPTATION** retrieves MONKEY SEE, MONKEY DO -> DRUNKEN SYNTHESIS -> PROOF through real observation/practice and compatibility; it never steals an absent power source by watching.
+
+His fighting is **brutal and ridiculously hard-hitting**: compact palms/punches, severe body shots, side kicks, elbows, knees, shoulders, throws, face-first slams, weapon impacts and cold-assisted follow-ups. Loose appearance conceals enormous force and placement. He can abruptly root for a heavy Hung Ga strike then flow back to a collapse or spin. Terrain, guards, anatomy, durability, distance, footing and resistance actually govern damage. No safety-bump wrestling or guaranteed bone-breaking by move name.
+
+Continuous movement may follow **flip → contact → rotate → redirect → fall → roll → rebound → trap → strike → launch**, without an artificial neutral-stance reset. A miss or enemy catch can become a new pivot if physical control permits. Not every mistake is a secret feint. A solved mismatch can end in a short attack rather than a mandatory spectacular aerial combination.
+
+### Simian biology / Raiden-style foot-weapon lane
+
+Daniel has real gripping anatomy and dexterity in his feet, not ordinary human feet functioning impossibly. Feet are **full combat manipulators**, not backup hands. He can climb, hang, swing, scramble, vault, traverse beams/branches/ledges, fight inverted and use large opponents as moving terrain when contact and leverage permit. No imaginary foothold, adhesion field or unlimited flight is supplied by parkour.
+
+He can hold and manipulate his spear, a blade/chain handle or a generated ice weapon with a foot; transfer hand → foot → opposite foot → hand; control chain tension; retrieve a dropped item; hang by his hands while attacking with a foot; or plant both hands and weaponize windmills/flares/airflares with a foot-held weapon. One free limb may retain the bottle. MGS4 Raiden is the visual/choreographic influence; Daniel uses simian anatomy, not imported cybernetic heel clamps or high-frequency weapon physics.
+
+Daniel wears **no footwear** in any form; his gripping feet remain exposed and usable. Byakugan aids orientation but is not unlimited attention, automatic reaction or guaranteed safe landing.
+
+## Byakugan and approved precision arts
+
+Both eyes are **permanently Byakugan**: pale white/lavender-white irises, recognizable iris structure, and Daniel's own facial proportions. No brown-eyed Base or off-state normal-eye panel. Deliberate intensive use can increase temple veins, focus and strain; permanence does not require every kind of vision at maximum strength at every moment.
+
+Approved capabilities include near-all-around vision with the retained small blind spot; telescopic/penetrative sight at supported conditions; motion tracking; visible chakra pathways/tenketsu where those systems actually exist. Range, simultaneous attention and foreign concealment interactions are not limitless. Neither vision nor a visible muscle contraction is infallible prediction.
+
+Daniel's approved learned/adapted package includes Gentle Fist, 32/64/128 Palms, Palms Revolving Heaven/Rotation, Air/Vacuum/Twin Palm variants, directional internal-flow intervention, cryo variants, weapon-assisted targeting and form-specific combinations. These are expressly selected Daniel adaptations, not proof every named technique exists in every Naruto continuity or an automatic download supplied by the eye. Native acquisition/provenance, detailed energy compatibility and unestablished conduction still route to protected unknowns.
+
+Foreign bodies do not automatically contain Naruto's 361 nodes. When he can actually perceive a targetable system, he can investigate and test it; identification is not complete knowledge. A failed chakra shutdown does not erase legitimate external force or cold damage. Conversely, enormous Saiyan force does not make every internal technique ignore armor, contact, anatomy or barriers. Tenketsu spear/chain techniques require a valid physical and energy-delivery interface, not just accurate aim. Byakugan is not arbitrary remote organ freezing.
+
+## Cryomancy / literal ice anatomy
+
+Cold generation/control, frozen terrain, localized snow, vapor, breath effects, ice weapons, ice clones and body-transfer are approved. Daniel's arrival can be sensed through temperature drop and falling snow before he is visible. Actual range, control and stronger weather pressure follow his available state; no instant global weather rewrite.
+
+In active combat his forearms from approximately the elbows down can become **literal cryomantic ice anatomy**, with articulated hands/fingers, dense translucent blue-white structure, deeper-blue internal grain/fractures and reinforced striking surfaces. This is not merely frosted gloves. Reversible visual conversion is allowed. Exact damage, regrowth, sensation and energy-conduction consequences outside established function remain protected; no automatic whole-body regeneration, limb duplication or free healing inferred.
+
+His weapon set is reduced to **spear, Ninja-Assassin-style chain blade and shurikens**, including compatible ice-made versions. The old standalone swords/daggers/axes/claws/hooks and extra segmented weapons are retired from his weapon menu. Terrain spikes remain terrain shaping, not an extra carried arsenal. An emergency ice pole is not a replacement for his signature spear. Articulated/flexible weapon functionality requires a supporting construction; ice hardness alone does not make a rigid object flex like chain. Mass, strength, attention, energy and simultaneous constructs remain physical/owned constraints without invented numerical caps.
+
+Freezing selected segmented-weapon joints can temporarily stiffen their geometry; releasing the ice restores flexible behavior. Cryo footing, rails, walls, anchors and clone supports enable real pivots/rebounds when they can sustain the load. Cryomancy does not supply infinite kinetic energy, guaranteed two-times speed, an impenetrable spinning disc or automatically locked enemies. The earlier rough-draft hyperbole about those outcomes is not an extra mechanic.
+
+Cold is not universal soul/time/concept freezing. Unknown compatibility is indeterminate, not automatic success or immunity. Black-Ice Beast's dark dense ice is an approved material manifestation, not inherently indestructible.
+
+### Ice Clones / transfer
+
+Daniel can create frozen Daniel-shaped decoys/obstacles/contact traps and establish another clone as an exit. **Daniel's current position crystallizes into an ice shell; he transfers and physically breaks out of the other already-established clone**, scattering shards/frost/vapor and continuing a movement or attack. A visually frozen/trapped/dead source shell can deceive an observer; no guarantee the observer is fooled.
+
+Cold Snap Clone, Ice Coffin Fake-Out, Shatter Step and Clone Reversal are accepted applications. Clone Reversal at contact still resolves against the attack's actual timing. No preemptive successful escape is assumed merely because it would be stylish. Whiteout and drunken poses strengthen misdirection only against actual perception.
+
+A clone is a construct, not a new Daniel identity/soul, independent full-power character or infinite clone army. Bottle/weapon shapes on a decoy are ice representations, not duplicated real inventory. Transfer does not automatically heal injury, sober him, restore memory, refresh resources or escape Billy's containment. Max count/range, time/cost, realm/barrier access, maintenance, interruption/exit destruction and cargo/passenger rules remain protected where not already defined. Block the dependent unknown transition, not the existence of the approved local technique.
+
+## Liquor bottle — current vessel / retired upgrade
+
+Daniel carries a substantial **large-ish clear glass bottle of hard liquor**, without VODKA text or branding. **Wukong-like magic replenishes the liquid; Cryomancy controls temperature.** These are separate from container strength. Ongoing replenishment supports his perpetual drinking; pouring/spitting for approved combat remains physical. No unlimited instantaneous flood rate, hydraulic weapon or mass-production output is inferred from a personal refill trick.
+
+The initial vessel is **breakable**. If broken/lost, any replacement/enchantment requires actual acquisition/access rather than a bottle silently respawning. Refill does not duplicate a stolen bottle, guarantee return, grant invulnerability, or sober Daniel.
+
+The previously planned Chris-made indestructible-bottle upgrade is retired under Chris's later two-project-only priority correction. The current bottle keeps its established refill/chill properties and remains physically breakable. No completed upgrade or universal fabrication power is supplied.
+
+Alcohol flame breath uses the approved fictional supernatural ignition/projection; it is not a real fire-breathing instruction. Flame, cold, ice, vomit and physical follow-ups can combine through their actual routes. Vomit is not automatically acid/poison/infinite mass. Frozen-puke family and all exact joke constraints are in `daniel_humor.md`.
+
+## MONKEY SEE, MONKEY DO / DRUNKEN SYNTHESIS / PROOF
+
+Daniel progresses by **observation → attempted imitation → adaptation → practice → permanent integration of compatible principles**. Byakugan supplies information; mythic simian imitation/improvisation supplies an aptitude; Saiyan training supplies real physical development; none is an arbitrary stolen power source.
+
+First imitation can be fast yet incomplete, mistimed, overpowered, inefficient or unsuccessful. No compulsory mistake quota; a compatible simple principle may click promptly. Actual repeated use or meaningful application establishes mastery. **DRUNKEN SYNTHESIS** is the process of making a lesson work with Daniel's own drunken movement, limbs, weapons, energy and Cryomancy rather than cosmetically copying another fighter. **PROOF** denotes a genuine integrated mastery/breakthrough, not alcohol quantity, XP or a count of acquired moves.
+
+He learns from opponents, friends, mentors or legitimate observations. He cannot copy a soul, species, memories, artifact, divine office or absent energy source by watching. Knowledge can outpace the body's execution; a previously understood lesson can become usable after later genuine physical/control progression. Neither unseen scenes nor an alcohol blackout automatically banks new mastered skills. His friendly competitions provide opportunities, not scheduled mentors or automatic success.
+
+It does not delete genuine biological growth or grant a new transformation after an arbitrary number of lessons.
+
+## Transformation progression — exact authorized order
+
+1. Base
+2. Super Saiyan
+3. Super Saiyan 2
+4. Super Saiyan 3
+5. Super Saiyan 4
+6. Super Saiyan God
+7. Super Saiyan Blue
+8. Beast
+9. Cryo Beast
+10. Black-Ice Beast
+11. Absolute Beast
+
+This is Daniel's project-specific progression, not a universal Dragon Ball ladder. All eleven listed established forms are unlocked/current by the explicit post-s29 correction. No arbitrary simultaneous multiplication, Ultra Instinct/Ultra Ego or extra form is added. Exact costs, duration, output/multipliers and any narrower divine-energy interoperability remain protected; those limits cannot be used to relock the approved forms. The unselected 36-point recommendation did not settle them.
+
+His existing skills, permanent eyes, simian features and **actual intoxication** survive every form. Approved visual/behavioral direction: God uses quieter controlled cold; Blue emphasizes cryo precision; Beast increases snow/temperature pressure; Cryo Beast creates a blizzard mantle; Black-Ice Beast adds transient dense ice reinforcement rather than permanent bulky armor; Absolute Beast favors controlled stillness and compact, devastating impact over merely the largest aura. Delayed visual registration of an impact is not invented time-delayed causality. No form forces him into a generic sober energy-brawler personality.
+
+## Visual lock / evidence routing
+
+The approved `13_DANIEL_OFFICIAL_REFERENCE.jpeg` is included; older photos/concepts are historical evidence, not additional upload dependencies. Use the preserved textual appearance locks here; historical form panels never grant availability or mechanics. Unavailable original visual details stay unknown. Daniel's hair is naturally **black**, despite product making it appear gray in those photos. Do not photobash/photo-transplant his face; rebuild recognizable proportions, hairline, nose, mouth, eyelids, mustache/goatee and asymmetry in the shared painterly animated art family. Match the approved sheet's rendering and recognizable Daniel identity; no generic handsome replacement, Gohan face or Wukong face.
+
+Visible mythic simian features matter: ears/brow/cheek/sideburn-jaw fur, dark body-fur accents where compatible and agile gripping anatomy. Daniel first, not a generic monkey. **No mask; a functional prehensile monkey tail is required.** Permanent Byakugan remains even when sleepy, drunk or relaxed; literal ice forearms appear in active combat. A unified charcoal/black and aged-gold palette, two chest-down tabard elements, layered waist pieces and white-blue ice accents define the silhouette. Armor must allow parkour/floorwork/foot grips; no image grants a crippling equipment contradiction.
+
+Base hair color and permanent eyes override incidental generated labels/highlights. The approved sheet's “UNLOCKS STORY-GATED” caption is superseded: the eleven established forms are currently unlocked; panels still do not invent additional powers or historical feats. Unlabeled real glass bottle; spear, not staff, as primary signature. No wings, ghost effects or unnoticed universal indestructibility. Height and weight are explicitly 5'5" / 180 lb. Age is 38 years. Tattoo meanings and unprovided real biography are not inferred from photographs.
+
+## Remaining owner-routed unknowns
+
+Owner-local protected unknowns (not missing ledger rows to be treated as resolved): DANIEL_ORIGIN_ENERGY, DANIEL_WUKONG_GENEALOGY, DANIEL_FORM_PARAMETERS, DANIEL_BYAKUGAN_INTEROPERABILITY, DANIEL_ICE_ANATOMY, DANIEL_CLONE_TRANSFER_LIMITS, DANIEL_SPEAR_PARAMETERS, RETIRED_DANIEL_BOTTLE_PROJECT, DANIEL_REENTRY_DETAILS; Sun Wukong's selected final-investiture novel snapshot in the imported owner. The older DANIEL_ZION_KILLER_SPLIT mandatory destination is retired; it supplies no current death or killer. A protected unknown blocks only what depends on it; no invented total inability or forced wait.
+
+
+## S25 source-recovery provenance — no new canon or events
+
+Recovered from preserved DANIEL_BUNDLE(2).md, GEN-II s15, Library id libfile_f2fa0bc66adc81918292ad8bd80bb338. Its three logical module hashes verified. The current other_originals owner and EXECUTION_INDEX still refer to this existing rework, but its detailed definitions were absent after consolidation. This restores non-conflicting definitions only. Newest s19/s24 returner/state/objective corrections replace the two obsolete entrance/death paragraphs above. Exact recovery hashes and byte-level diff remain in the implementation record. State/current_state and the accepted journal are unchanged.
+
+## S29 MYTHIC INSIGHT / MONKEY ANATOMY / COMBAT USE
+Daniel looks more visibly Wukong-like while remaining Daniel: expressive simian brow/ears/cheek framing, stronger monkey anatomy, gripping bare feet and an active prehensile tail. Keep recognizable facial identity and permanent Byakugan. The charcoal/aged-gold/white-blue palette unifies clothing and base equipment; earned transformation aura distinctions remain separately defined.
+
+His eyes can see **Ryuk and other supernatural entities hidden from ordinary naked eyes**, recognize actual supernatural traces and discern supported disguises. This is the explicit crossover perception extension. Detection does not automatically identify someone, read thoughts, know a Death Note's rules, see the future or defeat every concealment. He can notice more than he says and intentionally withhold insight; the narrative never uses that attitude as proof of an unearned answer.
+
+Approved mythic applications: shape-changing for deception/mobility without copying the assumed being's powers, memories or identity; hair-made tools, small animal scouts and decoys; size-changing spear; irreverence toward gods/spirits. Hair constructs are tools/decoys, not independent full-power Daniels, soul copies or the existing ice-clone transfer exits. Scouts provide only information actually sensed and conveyed. Exact unchosen count/range/duration and unsupported extreme size remain gated. The mythological Wukong roster profile does not donate every feat or immortality layer to Daniel.
+
+The feet and tail can grip/support/redirect his body or actual weapons when anatomy, load and leverage permit. Four-limb fighting, spear reach changes, chain paths, shurikens, cold, ice clones, drunken misdirection and **SEE FOOD** are usable tactical options, not forgotten illustrations. When he chooses SEE FOOD, actual vomit and its exact owner-defined setup/payoff matter; it is not replaced by a generic ice blast. No quota, forced vomiting, extra injury power or dialogue pause in lethal timing. Preserve actual drunk combat, personal judgment and the established humor rule.
+
+## S30 DANIEL DECEPTION AND GROUP STRATEGY
+Daniel is an exceptional pickpocket/lockpicker, and willingly tricks, swindles, finesses or dupes people outside the group, its associates and his personal interests. He is the group's best reader of manipulation and uses that skill to protect them. He can play stupid and deliberately ride a con until he reverses it. “The last being you'd want to play chess with” establishes strategic menace; a separate literal chess rating or biography is not invented.
+
+Accepted behavioral applications: notice omitted costs/motives; detect loaded choices; deliberately play along; test small details; distinguish literal truth from honesty; recognize bait tailored to friends; warn discreetly; protect group information; turn a setup back on its author; appreciate a capable opponent without trusting them; be irritated when ignored; retain blind spots around trust and personal interests. These are evidence-based inferences, not automatic lie detection, mind-reading or proof.
+
+Daniel and Kaze share the Art of War strategic affinity, demonstrated through action before named explanation; explicit Sun Tzu references are rare. They can compare reads, choose whether to take bait and argue alternatives; Daniel can bluntly flag a costly choice without becoming an infallible adviser. Route Kaze's leadership/loyalty decisions to `kaze_psychology.md` → S30 STRATEGY, LEADERSHIP AND LOYALTY.
+
+## S30 DANIEL MYTHIC ADDITIONS
+The accepted additions are **magical lock opening, an immobilization spell, a spear-drawn protective circle, and cloud somersault**. These supplement the existing shape-changing, hair tools/scouts/decoys and size-changing spear. They are approved capabilities, not full inheritance of every Journey to the West feat. The suggested **three-heads/six-arms form was excluded**.
+
+Exact range, duration, cost, target compatibility/resistance, circle permeability and cloud distance/speed are not settled. Do not invent universal lock bypass, permanent helplessness, an impenetrable circle or unlimited interrealm travel. Use only the approved qualitative function where the outcome does not require an unresolved parameter; resolve material unknowns before using them. No newly invented acquisition scene or copied Wukong memories/identity.
+
+## S30 DANIEL VISUAL CLARIFICATION
+Use the approved 5'5" / 180 lb proportions, black hair, permanent pale eyes, simian features, prehensile tail, bare gripping feet, charcoal/aged-gold clothes and exactly spear/chain-blade/shuriken weapon families. In the active combat anatomy, hands and forearms are **literally ice**, with translucent depth and internal fractures including every finger, not flesh wearing a thin ice coating. Preserve the separate current transformation/activation state rather than forcing combat ice at every quiet moment.
+
+## S31 UNIQUE REPLENISHING LIQUOR
+
+Daniel's current breakable clear bottle continues to replenish through Wukong-like magic, but the replenished liquid is specifically **Daniel's own unique magical alcohol**. It is exceptionally potent/strong and very flammable; even extremely experienced human drinkers may be humbled by it, and ordinary moonshine is comparatively weak (“diet alcohol” in the user's shorthand). This is qualitative. Do not invent an exact ABV/equivalent chemistry, universal instant-blackout threshold, flash point or unlimited flood throughput. Cryomancy may still control temperature under its existing owner. Daniel may buy or taste local alcohol because he wants to sample it, never because his bottle needs ordinary supply.
+
+
+## S32 DANIEL FULL-TOOLKIT PORTRAYAL CORRECTION
+
+Do not reduce Daniel to quiet bottle-holder. He remains sharp-minded/Wukong-like and uses deliberate deception rather than genuine slow-minded sentence-forgetting. Retrieve his currently available barefoot/tail/spear/chain-blade/shuriken combat, supernatural sight including Ryuk when legitimately present, shape-changing, hair tools/scouts/decoys, spear size-change, magical lock opening, immobilization, spear-drawn protective circle, cloud somersault and other owner-defined repertoire when useful. The clear breakable replenishing-liquor bottle remains one part of him, not his whole scene identity.
+
+</predecessor_payload>
+
+### Superseded s34 owner: authority/RUNTIME.md
+PREDECESSOR_SHA256: e1f221a803cd771240b6740518e470117c30085670df75c373e708ee2dd35092
+PREDECESSOR_BYTE_LENGTH: 10153
+<predecessor_payload>
+# KAZE VS. MULTIVERSE — ACTIVE RUNTIME — GEN-II s34
+
+Cutover: `KAZE-CUTOVER-2026-10-04-GENII-s34-ARCANE-SPINE`. Transaction: `S34-ARCANE-SPINE-ESKETIT-QAPX-20261004`. COMMITTED SOURCE CONFIGURATION; live Project UI installation is not claimed. Explicit ESKETIT authorizes only the 2026-10-04 staged storytelling/Arcane-spine batch and necessary consistency repairs. No unrelated mechanics, history cleanup, kit expansion or broad redesign.
+
+## Authority and bootstrap
+Newest explicit correction > Project Instructions > RUNTIME/current_state by responsibility > routed owners > hash AND exact projection-valid derived views > history. MANIFEST owns membership, RUNTIME execution, current_state mutable truth, PRESENTATION narration/delivery, objectives prospective plans, character and regional owners their existing responsibilities. Sources outrank memory. Bootstrap MANIFEST -> RUNTIME -> current_state -> valid HOT_RUNTIME -> EXECUTION_INDEX -> material owner closure. Reject dependency hash OR projection mismatch; rebuild from owners, never refresh only hashes. No cycles or hidden external runtime dependencies.
+
+## Accepted root and selected continuation
+Accepted Season 2 / Second Temporal Relaunch baseline remains PRE-PART-1 / PRE-PLAY with zero accepted reboot episodes/parts. current_state.accepted_story preserves that exact baseline. current_state.playback and pending_event independently select the complete DELIVERED_PROVISIONAL revised VI.3 v2 endpoint. Top-level actor/world fields are explicitly in that selected provisional domain; accepted baseline fields never override them. Next unwritten material is ACT VII, EPISODE 1. No VII prose exists. Do not restart or replay Acts I–VI. Explicit user continuation instruction and retrieved Drive evidence select the cursor, not implicit acceptance. Superseded original/revised editions remain history; missing originals remain unavailable, never reconstructed.
+
+## Delivery and temporal execution
+PRESENTATION#act-delivery-contract exclusively owns PLAY/NEXT, complete-delivery counting and interruption behavior. Architect three connected episodes internally before Episode 1; later plans adapt to delivered facts. WORK/QA generates no PLAY, new events, acceptance, delivery or elapsed story time. Reconciliation of a previously delivered interval is not new elapsed time: VI.3 already contains 17 days in addition to earlier research time; total exact duration remains unknown. No async/background-completion claims. CRE-12 alone owns explicit story acceptance.
+Romance remains OFF under current_state.KAZE_ROMANCE_ENABLED; direct toggles change only that field, no retroactive romance.
+
+## Owner closure and forward spine
+Objectives owns the prospective VII–XII campaign and XIII only for necessary aftermath, never padding or another boss. Its planned deaths/contracts/attacks/transformations/alliance changes are not mutable facts. Required Viktor/Sky progression must be planned with earned causality, not indefinitely optional, and cannot be forced through forgotten intervention/abilities. One Vander body. JIT exact fidelity activates only when new phase or unsupported major role is materially used. Research grants no actor knowledge.
+Retrieve Kaze’s complete integrated kit before consequential action, psychology preference including Frank restraint, and current availability. Imported Frank selection lives in imported_snapshot_fidelity and roster; source screen/comic histories cannot be composited. Walter’s visual exception imports no later history. Chris/Billy source rules and independent agencies remain intact. Original earned forms/kits are untouched.
+
+## Presentation and state verification
+Every non-dialogue PLAY sentence belongs to Black Mimir; absolute production firewall. PRESENTATION#s34-dramatic-tts-contract owns the episode thread budget, scene survival, act-plan schema, pressure clocks, emotional trajectories, knowledge maps, meaningful moments, distinct set pieces, smooth TTS, mandatory geography orientation and four silent pre-release checks. Current-state boards and episode delta ledger contain actual evidence only. Delayed consequences and relationship changes persist; no generic cast rotations or machinery/repair loops. Static QAPX verifies contracts and data; it cannot certify the entertainment, future prose quality or actual Spruce duration of unwritten episodes.
+
+## Packaging and history
+Seven bundles + eight byte-identical reference images + one MANIFEST remain the complete 16-file controlling set. Logical owners remain separate; images are appearance-only unless an existing text rule extends them. History is append-only for this batch, with source predecessor records and retrieved delivered editions preserved as evidence, not alternate active cutovers. Audit/scripts/report/rollback stay outside the clean ZIP. Instructions below make the clean set self-contained. Do not require Drive access to reconstruct its selected endpoint. Existing Drive originals are not modified.
+
+<a id="installable-project-instructions"></a>

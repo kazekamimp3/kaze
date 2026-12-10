@@ -1,0 +1,2342 @@
+    "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt": {
+      "purpose": "Rhaast Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "rhaast",
+        "runeterra",
+        "RHAAST — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Sett_Fidelity_Source.txt": {
+      "purpose": "Sett Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "sett",
+        "SETT — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt": {
+      "purpose": "Shabaka Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "shabaka",
+        "SHABAKA — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt": {
+      "purpose": "Shabake Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "shabake",
+        "SHABAKE — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt": {
+      "purpose": "Skarner Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "skarner",
+        "LATEST AUTHOR FATAL OUTCOME — CURRENT CONSTRUCTION AUTHORITY",
+        "SKARNER — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt": {
+      "purpose": "Styraatu Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "styraatu",
+        "STYRAATU — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt": {
+      "purpose": "Syphax Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "syphax",
+        "SYPHAX — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt": {
+      "purpose": "Taanari Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "taanari",
+        "TA’ANARI — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt": {
+      "purpose": "Taarosh Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "taarosh",
+        "TAAROSH — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt": {
+      "purpose": "Tahm Kench Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "kench",
+        "runeterra",
+        "tahm",
+        "TAHM KENCH — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt": {
+      "purpose": "Twisted Fate Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fate",
+        "fidelity",
+        "runeterra",
+        "twisted",
+        "TWISTED FATE — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt": {
+      "purpose": "Twitch Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "twitch",
+        "TWITCH — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Twitch_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt": {
+      "purpose": "Urgot Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "urgot",
+        "URGOT — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Urgot_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt": {
+      "purpose": "Valeeva Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "valeeva",
+        "VALEEVA — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt": {
+      "purpose": "Vayne Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "vayne",
+        "VAYNE — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt": {
+      "purpose": "Wukong Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "wukong",
+        "WUKONG — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt": {
+      "purpose": "Xolaani Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "xolaani",
+        "XOLAANI — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt": {
+      "purpose": "Xuuyan Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "xuuyan",
+        "XUUYAN — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Yone_Fidelity_Source.txt": {
+      "purpose": "Yone Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Yone_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "yone",
+        "YONE — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Yone_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt": {
+      "purpose": "Zaahen Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "zaahen",
+        "ZAAHEN — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt": {
+      "purpose": "Zigantus Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "zigantus",
+        "ZIGANTUS — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt": {
+      "purpose": "Ziggs Fidelity Source",
+      "authority_role": "current",
+      "domain": "runeterra_source_world_fidelity",
+      "scope": "character_sources/runeterra_extended",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt",
+      "search_tags": [
+        "extended",
+        "fidelity",
+        "runeterra",
+        "ziggs",
+        "ZIGGS — EXTENDED RUNETERRA FIDELITY OWNER",
+        "SOURCE-BOUNDED IDENTITY",
+        "VOICE AND PSYCHOLOGY APPLICATION",
+        "COMBAT AND ABILITY INTERFACE",
+        "BRANCH AND RELATIONSHIP APPLICATION",
+        "APPEARANCE / EVIDENCE LIMIT",
+        "PUBLIC EVIDENCE"
+      ],
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Briar_Character_Source.txt": {
+      "purpose": "Briar Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 5,
+      "dependencies_key": "character_sources/season3/Briar_Character_Source.txt",
+      "search_tags": [
+        "briar",
+        "season3",
+        "BRIAR — SELECTED FUTURE MEMBERSHIP, NEW OPENING-ARC ORDER",
+        "BRIAR — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES",
+        "CARRYOVER CHARACTER RISKS AND RELATIONSHIP NOTES — FUTURE ADMISSION NOW SELECTED, NOT ENACTED",
+        "FIDELITY CORRECTION: CREATOR / RESTRAINT / CAPTURE ORDER"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Briar_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Darius_Character_Source.txt": {
+      "purpose": "Darius Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Darius_Character_Source.txt",
+      "search_tags": [
+        "darius",
+        "season3",
+        "DARIUS — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Darius_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Deadpool_Character_Source.txt": {
+      "purpose": "Deadpool Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "CURRENT_QAPX_20261019_SCOPED_UPDATE_PRESERVE_UNCHANGED_FULL_DETAIL",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Deadpool_Character_Source.txt",
+      "search_tags": [
+        "deadpool",
+        "season3",
+        "DEADPOOL — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES",
+        "S3 OPENING HIJACK — AUTHOR'S VOICE EMPHASIS",
+        "S3 NARRATION HIJACK — AUTHOR-APPROVED REACTION"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Deadpool_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Draven_Character_Source.txt": {
+      "purpose": "Draven Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Draven_Character_Source.txt",
+      "search_tags": [
+        "draven",
+        "season3",
+        "DRAVEN — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Draven_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Elise_Character_Source.txt": {
+      "purpose": "Elise Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Elise_Character_Source.txt",
+      "search_tags": [
+        "elise",
+        "season3",
+        "ELISE — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Elise_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Katarina_Character_Source.txt": {
+      "purpose": "Katarina Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Katarina_Character_Source.txt",
+      "search_tags": [
+        "katarina",
+        "season3",
+        "KATARINA — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Katarina_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/LeBlanc_Character_Source.txt": {
+      "purpose": "LeBlanc Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "search_tags": [
+        "leblanc",
+        "season3",
+        "LEBLANC — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/LeBlanc_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Lord_Starkiller_Character_Source.txt": {
+      "purpose": "Lord Starkiller Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "search_tags": [
+        "lord",
+        "season3",
+        "starkiller",
+        "LORD STARKILLER — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Magneto_Character_Source.txt": {
+      "purpose": "Magneto Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Magneto_Character_Source.txt",
+      "search_tags": [
+        "magneto",
+        "season3",
+        "MAGNETO — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Magneto_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Maul_Character_Source.txt": {
+      "purpose": "Maul Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Maul_Character_Source.txt",
+      "search_tags": [
+        "maul",
+        "season3",
+        "MAUL — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Maul_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Riddick_Character_Source.txt": {
+      "purpose": "Riddick Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Riddick_Character_Source.txt",
+      "search_tags": [
+        "riddick",
+        "season3",
+        "RIDDICK — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES",
+        "NEW PUBLISHER CHECK"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Riddick_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Riven_Character_Source.txt": {
+      "purpose": "Riven Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Riven_Character_Source.txt",
+      "search_tags": [
+        "riven",
+        "season3",
+        "RIVEN — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Riven_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Samira_Character_Source.txt": {
+      "purpose": "Samira Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Samira_Character_Source.txt",
+      "search_tags": [
+        "samira",
+        "season3",
+        "SAMIRA — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Samira_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Shang_Tsung_Character_Source.txt": {
+      "purpose": "Shang Tsung Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "search_tags": [
+        "season3",
+        "shang",
+        "tsung",
+        "SHANG TSUNG — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES",
+        "NEW COMBAT CORROBORATION"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Sion_Character_Source.txt": {
+      "purpose": "Sion Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Sion_Character_Source.txt",
+      "search_tags": [
+        "season3",
+        "sion",
+        "SION — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Sion_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Swain_Character_Source.txt": {
+      "purpose": "Swain Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Swain_Character_Source.txt",
+      "search_tags": [
+        "season3",
+        "swain",
+        "SWAIN — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Swain_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Tai_Lung_Character_Source.txt": {
+      "purpose": "Tai Lung Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 3,
+      "dependencies_key": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "search_tags": [
+        "lung",
+        "season3",
+        "tai",
+        "TAI LUNG — SEASON 3 DEDICATED CHARACTER SOURCE",
+        "SOURCE PIN",
+        "APPEARANCE / GEAR",
+        "COMBAT / ACTION",
+        "PERSONALITY / STORY USE",
+        "PRESERVED RESEARCH, VOICE AND EVIDENCE LIMITS",
+        "ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Tai_Lung_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Talon_Character_Source.txt": {
+      "purpose": "Talon Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Talon_Character_Source.txt",
+      "search_tags": [
+        "season3",
+        "talon",
+        "TALON — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Talon_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Van_der_Linde_Dutch_Source.txt": {
+      "purpose": "Van der Linde Dutch Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 5,
+      "dependencies_key": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "search_tags": [
+        "der",
+        "dutch",
+        "linde",
+        "season3",
+        "van",
+        "DUTCH VAN DER LINDE — SOLE VAN DER LINDE NEWCOMER",
+        "SELECTED SNAPSHOT",
+        "PERSONALITY / SPEECH",
+        "APPEARANCE / ACTION",
+        "ARTHUR / NOXUS APPLICATION",
+        "EVIDENCE AND REMAINING LIMITS",
+        "R9 RC: EMBEDDED APPROVED AUTHOR-SOURCE DETAILS / FUTURE ONLY",
+        "Embedded author approval: KAZE_CHRIS_DUTCH_BOB_CLIFFORD_JACK_HAWKING_MEATWAD_CONTINUITY_20261010.md",
+        "KAZE VS. MULTIVERSE — CHRIS'S ACCUMULATED SEASON 3 BURDEN: DUTCH/BOB, JACK/CLIFFORD, HAWKING, CHARLES, MEATWAD",
+        "Exact factual chain",
+        "Corrections to earlier staged review documentation",
+        "Future-story storytelling guard"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/season3/Vladimir_Character_Source.txt": {
+      "purpose": "Vladimir Character Source",
+      "authority_role": "current",
+      "domain": "crossover_cast",
+      "scope": "character_sources/season3",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 1,
+      "dependencies_key": "character_sources/season3/Vladimir_Character_Source.txt",
+      "search_tags": [
+        "season3",
+        "vladimir",
+        "VLADIMIR — SEASON 3 DEDICATED FIDELITY OWNER",
+        "APPEARANCE / RECOGNITION",
+        "COMBAT / ACTION APPLICATION",
+        "PRESERVED PERSONALITY / VOICE / SCENE EVIDENCE",
+        "CURRENT EVIDENCE ROUTES"
+      ],
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/season3/Vladimir_Character_Source.txt",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Aatrox_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Aatrox Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Aatrox_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "aatrox",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Aatrox_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Akali_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Akali Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Akali_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "akali",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Akali_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Akshan_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Akshan Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Akshan_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "akshan",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Akshan_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Anaakca_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Anaakca Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Anaakca_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "anaakca",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Anaakca_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Aphelios_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Aphelios Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Aphelios_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "aphelios",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Aphelios_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Baalkux_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Baalkux Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Baalkux_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "baalkux",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Baalkux_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Bob_Ross_Fictional_CoConsciousness_Source_COMPLETE.txt": {
+      "purpose": "Bob Ross Fictional CoConsciousness Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Bob_Ross_Fictional_CoConsciousness_Source_COMPLETE.txt",
+      "search_tags": [
+        "bob",
+        "characters",
+        "coconsciousness",
+        "fictional",
+        "ross"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Bob_Ross_Fictional_CoConsciousness_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Brian_Fictional_Conjoined_Character_Source_COMPLETE.txt": {
+      "purpose": "Brian Fictional Conjoined Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Brian_Fictional_Conjoined_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "brian",
+        "characters",
+        "conjoined",
+        "fictional"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Brian_Fictional_Conjoined_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Briar_Character_Source_COMPLETE.txt": {
+      "purpose": "Briar Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Briar_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "briar",
+        "characters"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Briar_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Busta_Rhymes_Conjoined_Brian_Fictional_Source_COMPLETE.txt": {
+      "purpose": "Busta Rhymes Conjoined Brian Fictional Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Busta_Rhymes_Conjoined_Brian_Fictional_Source_COMPLETE.txt",
+      "search_tags": [
+        "brian",
+        "busta",
+        "characters",
+        "conjoined",
+        "fictional",
+        "rhymes"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Busta_Rhymes_Conjoined_Brian_Fictional_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Cebotaru_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Cebotaru Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Cebotaru_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "cebotaru",
+        "characters",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Cebotaru_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Charles_Manson_Fish_Reveal_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Charles Manson Fish Reveal Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Charles_Manson_Fish_Reveal_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "charles",
+        "fidelity",
+        "fish",
+        "manson",
+        "reveal"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Charles_Manson_Fish_Reveal_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Christopher_Reeve_South_Park_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Christopher Reeve South Park Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Christopher_Reeve_South_Park_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "christopher",
+        "fidelity",
+        "park",
+        "reeve",
+        "south"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Christopher_Reeve_South_Park_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Colm_ODriscoll_Individual_Duel_Source_COMPLETE.txt": {
+      "purpose": "Colm ODriscoll Individual Duel Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Colm_ODriscoll_Individual_Duel_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "colm",
+        "duel",
+        "individual",
+        "odriscoll"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Colm_ODriscoll_Individual_Duel_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Corki_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Corki Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Corki_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "corki",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Corki_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Darius_Character_Source_COMPLETE.txt": {
+      "purpose": "Darius Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Darius_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "darius"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Darius_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt": {
+      "purpose": "Deadpool Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "deadpool"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Dr_Mundo_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Dr Mundo Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Dr_Mundo_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "mundo"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Dr_Mundo_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Draven_Character_Source_COMPLETE.txt": {
+      "purpose": "Draven Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Draven_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "draven"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Draven_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Elise_Character_Source_COMPLETE.txt": {
+      "purpose": "Elise Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Elise_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "elise"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Elise_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Enakai_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Enakai Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Enakai_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "enakai",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Enakai_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Eyehole_Man_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Eyehole Man Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Eyehole_Man_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "eyehole",
+        "fidelity",
+        "man"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Eyehole_Man_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Falkor_Luckdragon_Fidelity_Source_COMPLETE.txt": {
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Falkor_Luckdragon_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "additional",
+        "characters",
+        "duel",
+        "falkor",
+        "luckdragon"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Falkor_Luckdragon_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Fiddlesticks_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Fiddlesticks Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Fiddlesticks_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fiddlesticks",
+        "fidelity"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Fiddlesticks_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Galio_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Galio Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Galio_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "galio"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Galio_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Gangplank_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Gangplank Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Gangplank_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "gangplank"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Gangplank_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Gragas_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Gragas Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Gragas_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "gragas"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Gragas_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Graves_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Graves Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Graves_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "graves"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Graves_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Horazi_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Horazi Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Horazi_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "horazi"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Horazi_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Ibaaros_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Ibaaros Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Ibaaros_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "ibaaros"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Ibaaros_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Illaoi_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Illaoi Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Illaoi_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "illaoi"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Illaoi_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Jack_Marston_RDR1_Adult_1914_Duel_Source_COMPLETE.txt": {
+      "purpose": "Jack Marston RDR1 Adult 1914 Duel Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Jack_Marston_RDR1_Adult_1914_Duel_Source_COMPLETE.txt",
+      "search_tags": [
+        "1914",
+        "adult",
+        "characters",
+        "duel",
+        "jack",
+        "marston",
+        "rdr1"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Jack_Marston_RDR1_Adult_1914_Duel_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Jhin_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Jhin Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Jhin_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "jhin"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Jhin_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Joraal_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Joraal Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Joraal_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "joraal"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Joraal_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Kalista_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Kalista Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Kalista_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "kalista"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Kalista_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Katarina_Character_Source_COMPLETE.txt": {
+      "purpose": "Katarina Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Katarina_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "katarina"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Katarina_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Kayn_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Kayn Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Kayn_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "kayn"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Kayn_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/KhaZix_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "KhaZix Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/KhaZix_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "khazix"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/KhaZix_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/LeBlanc_Character_Source_COMPLETE.txt": {
+      "purpose": "LeBlanc Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/LeBlanc_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "leblanc"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/LeBlanc_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Lee_Sin_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Lee Sin Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Lee_Sin_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "lee",
+        "sin"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Lee_Sin_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Lord_Starkiller_Character_Source_COMPLETE.txt": {
+      "purpose": "Lord Starkiller Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Lord_Starkiller_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "lord",
+        "starkiller"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Lord_Starkiller_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Lucian_Fidelity_Source_COMPLETE.txt": {
+      "purpose": "Lucian Fidelity Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Lucian_Fidelity_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "fidelity",
+        "lucian"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Lucian_Fidelity_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "complete_sources/characters/Magneto_Character_Source_COMPLETE.txt": {
+      "purpose": "Magneto Character Source COMPLETE",
+      "authority_role": "derived_retrieval_view",
+      "domain": "derived_navigation_only",
+      "scope": "complete_sources/characters",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "load": "on_demand",
+      "dependency_count": 4,
+      "dependencies_key": "complete_sources/characters/Magneto_Character_Source_COMPLETE.txt",
+      "search_tags": [
+        "characters",
+        "magneto"
+      ],
+      "physical_source": "03_INDEX_ROUTING.md",
+      "retrieval_role": "navigation_or_derived_record",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/complete_sources/characters/Magneto_Character_Source_COMPLETE.txt",
+      "full_owner_required": false,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",

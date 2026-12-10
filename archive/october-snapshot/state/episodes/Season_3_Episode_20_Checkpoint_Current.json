@@ -1,0 +1,144 @@
+{
+  "schema_version": "S3_EPISODE_CHECKPOINT_V2",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "episode": 20,
+  "title": "The Express Service",
+  "status": "Reviewed exact manuscript prepared for this PLAY delivery; becomes next continuity endpoint only upon matching delivery. User acceptance is not presumed.",
+  "delivery_evidence": {
+    "filename": "S3_Episode_20_The_Express_Service.txt",
+    "sha256": "12c91032405edf9c8aae912d55f52d66481d6e4ecdf151e02f8727ce27905d58",
+    "body_words": 4029,
+    "encoding": "UTF-8",
+    "next_episode": 21
+  },
+  "predecessor": {
+    "episode": 19,
+    "manuscript_sha256": "bad564d22fd6064be29168de434d604d7aeeb48b1274277214a7fc3eb03fa126",
+    "checkpoint_logical_path": "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+    "checkpoint_sha256": "e672d8eca93cd6b4a22c2fb2956de8073f9dd2ec078d4efddf9928c1cfdc9fef",
+    "delivered_archive_library_id": "libfile_af1d873b73fc8191887db79e697544bd",
+    "scope": "Unaffected facts inherit only within current author configuration. Earlier episode historical blocks are not competing current positions or abilities."
+  },
+  "source_authority": {
+    "release": "THE_SINS_PROJECT_RETRIEVAL_AND_KIT_REWORK_20261018",
+    "manifest_sha256": "48e41a3c3547ecd25a9b81ff87a17bccbf2dce7ae2cfa1c174c5a01c2e00d46a",
+    "manifest": "29-MANIFEST.yaml",
+    "additional_author_overrides": [
+      {
+        "file": "ACTIVE_AUTHOR_UPDATE_20261017_HEISENBERG_AND_MOBILITY.txt",
+        "library_id": "libfile_959554347d948191b88d0a2196e96f04"
+      },
+      {
+        "file": "ACTIVE_AUTHOR_UPDATE_20261017_DANIEL_SCREEN_TIME.txt",
+        "library_id": "libfile_7b715920a668819194bb9505cfc83da8"
+      }
+    ],
+    "preservation": "Seasons 1–2, confirmed campfire/condensed Billy Specials and active reset E1–19 remain. Superseded S3 stays inactive. This PLAY does not replace source attachments or certify live Project installation."
+  },
+  "active_author_configuration": {
+    "Heisenberg_name": "Heisenberg at all times in newly authored story-facing material.",
+    "Kaze_romance_enabled": false,
+    "Kaze_current": "Current 18 October owner controls. Darkin/CASA/independent physical baseline, BLACKLIGHT, one Black Marrow, Warwick sensing/recovery, retained soul/curse/energy functions, right EMS/Black Fire, Nightmare and complete Shrine remain. Removed packages stay removed; no restored exchange, electrical powers, other demon packages, Buu abilities or racial entitlement. Left-eye replacement is unselected. Cleave and World-Cutting Slash sword-only. Everyday black Air Forces and samurai pants; shirtless.",
+    "Daniel_current": "Mythic simian; Sub-Zero and Bo Rai Cho training; Base/Beast only. Literal ice forearms/hands in combat, flesh/fur upper arms. Permanent Byakugan, cloud, existing weapons/mythic tricks, unbreakable replenishing amber-filled frosted bottle. Approved Cloud Step, local Rock Solid, Counterflow, refined Immobilize and limited fighting hair duplicates current; disguise held. No retired form powers.",
+    "Billy_current": "Matching reset serum 10 ft 6 in / approximately 1700 lb. One Chris/Billy exterior, persistent protected BELLY. Formidable swimming with zero underwater drag; actual propulsion and counterthrust. Future Rick evolution not earned.",
+    "Briar": "Independent companion and participant; not yet formally admitted. Romance OFF; practical carrying and ordinary bonds remain. Selected later voluntary unanimous admission and continued membership are prospective.",
+    "Rick_Morty": "Independent nonmembers if encountered.",
+    "camera": "Manson and Meatwad's Inside Job / Inside Job Productions; Chris-owned ordinary camera, physical handoffs, BELLY only, no outside footage or retroactive reconstruction.",
+    "removed_character_scope": "authority/Character_Removal_20261018.json remains controlling. No erased actor or reassigned deed reintroduced."
+  },
+  "scene_clock": {
+    "opening": "Same afternoon immediately after E19 Narrow Mercy leaves Noxian harbor.",
+    "elapsed": "Departure, coastal travel, one overnight rest, first-light resumption and next afternoon arrival/robbery. No three-week voyage elapsed.",
+    "endpoint": "Afternoon of following day; Billy walking a Zaun service road away from Rivermark while occupants distribute cash/interview inside.",
+    "TPP_deadline": "Previous tomorrow-evening rent is now due this evening; no TPP arrival/payment/eviction/new scene is asserted. Venn check was scheduled for this day; no result witnessed."
+  },
+  "roster": {
+    "Sins": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Arthur",
+      "Daniel"
+    ],
+    "companion": "Briar",
+    "resident_nonmembers": [
+      "Charles Manson",
+      "Meatwad"
+    ]
+  },
+  "final_positions": {
+    "Billy": "Sole exterior, walking service road away from Rivermark, Zaun. The rest of the main party voluntarily admitted under abandoned loading ramp.",
+    "Chris": "Inside BELLY at workbench, laughing during Daniel interview; one examined Purple Pain case closed; headlamp and banjo outlet returned with his exterior-to-interior transition.",
+    "Daniel": "Inside BELLY interview chair, bottle on knee then in use, spear retained, 110 silver. No new injury.",
+    "Kaze": "Inside BELLY at platform edge; no new injury, sword not drawn this episode. E19 wound remains closed; no new combat adaptation.",
+    "Arthur": "Inside BELLY after counting/dividing money; revolver drawn for cover but no shot. No new injury. First automobile/flight experience now actually performed.",
+    "Briar": "Inside BELLY checking protected wood-backed portrait; restraints retained; 34 silver; no injury or romantic escalation.",
+    "Charles_Manson": "Inside BELLY beside Daniel, reaching toward camera; no exterior appearance or warden authority.",
+    "Meatwad": "Inside BELLY, currently holding/operating camera; backed away from Charles while filming Daniel.",
+    "Harl_and_Pell": "Departed encounter aboard Narrow Mercy. Harl, original crew and all four fitters continue ordinary ship route with contracted machinery. Actual current nautical position not shown.",
+    "Dessa": "Rivermark yard beside injured sword guard at last sight; alive, uninjured, angry; has face/name Daniel and witnessed other raiders.",
+    "maul_guard": "Dead in broken warehouse doorway from Daniel physical palm strike crushing chest; no revival or identity assigned.",
+    "sword_guard": "Alive with serious chest injury at departure, Dessa assisting; eventual survival not established.",
+    "pistol_guard": "Alive, surrendered pistol on ground in yard, last covered by Arthur; neither weapon nor guard acquired.",
+    "R2_D2": "Location unresolved in retained evidence; not staged, stored in ball, killed, duplicated or relocated. Relationship remains established; ordinary controlled flight needs no invented presence.",
+    "Deadpool": "Independent E19 endpoint at Noxian loading stage with paid recovery job completed; no new scene/travel/membership.",
+    "TPP": "Last witnessed E17 walking toward HQ. No new intervening actions established."
+  },
+  "current_resources_E20": {
+    "cash_taken_silver": 270,
+    "reimbursement": {
+      "Daniel": 20,
+      "voyage_reimbursement_unpaid": 0
+    },
+    "remaining_cash_split": {
+      "Arthur": 150,
+      "Kaze": 20,
+      "Daniel": 20,
+      "Chris": 20,
+      "Billy": 20,
+      "Briar": 20
+    },
+    "known_balances": {
+      "Daniel_silver": 110,
+      "Briar_silver": 34
+    },
+    "other_balances": "Apply increments to retained balances; no invented whole treasury. E14 remaining cash/valuables unaffected.",
+    "Chris_E19_share": "Billy-to-Chris 12-silver transfer now explicitly completed before shore departure.",
+    "Billy_E20_share": "20 silver earmarked separately inside BELLY; actual physical handoff not performed.",
+    "stock": "Exactly SIX cases of genuine Purple Pain from Heisenberg's Rivermark works; Dessa named product/employer and said already sold. One of these six was inspected, not an extra seventh. All physically swallowed intact into BELLY protected storage; Chris reclosed inspected case. No vials removed/consumed/sold. Unit counts/value/buyer unknown.",
+    "cashbox": "Stolen ordinary metal cashbox, Daniel magically opened; 270 silver removed and allocated; empty box remains by workshop bench.",
+    "vehicle": "One blue/gold Subaru/X-wing deployed twice and recalled empty twice. Ground demonstration, ordinary controlled flight, one overnight rest; no weapon fire, overdrive or damage. Fuel used and not restored by recall; quantities/range/refuel method unspecified. Currently in Chris's ball.",
+    "Harl_directions": "Shipping-paper coastal sketch in Daniel custody; practical landmarks, not exact survey or omniscient navigation.",
+    "ship_cargo": "Heisenberg-contracted replacement pumps remain aboard Narrow Mercy with fitters, not Sins-owned or delivered.",
+    "portrait": "Briar wood-backed portrait intact in BELLY, inspected after travel; original painting and pillory/notice ownership retained.",
+    "shots_fired": 0,
+    "new_Sins_injuries": [],
+    "retained_equipment": "E18 repaired Critic sight, mask cheek/cowl/headlamp remain repaired. Hawking projector still separately cracked/unrepaired. Existing revolvers, rifle, artifacts and collectibles unchanged; no future tech gain.",
+    "TPP": "2 silver 10 copper last known; 4 silver rent due this evening, 3 silver loan. Unfinished Tahiti painting and four mangoes at HQ. Existing tattoos/artist consequences unchanged."
+  },
+  "actor_knowledge_and_consequences": [
+    "Pell supplies lower freight road/red water tower/Dessa reporting instructions from hiring office; no prior plant visit invented.",
+    "Harl draws broad coastal directions and retains control of ship; passenger fare was not refunded by him.",
+    "Arthur learned real controls, brakes, fuel dependence, belt use, transformation and ordinary flight firsthand. No repeat first-car introduction; he is not trained to drive or pilot by this experience.",
+    "Daniel chooses early departure and robbery, conducts approach and owns combat/consequences; peers independently support. No new leadership office or equal-screen-time quota.",
+    "Dessa confirms line still troublesome and six sold cases available; this proves neither total shutdown nor complete factory layout or total empire inventory.",
+    "Dessa knows Daniel first name, appearance, named ship, fitter Pell; observed robbery with visible other raiders. No automatic full legal names or notebook targeting knowledge transferred to Heisenberg.",
+    "Dessa pulls physical bell; workers flee, one young worker runs along road. Their destination, actual report arrival and Heisenberg response remain pending.",
+    "Warehouse door broken, maul guard dead, sword guard badly injured, stock and cash removed. This is one receiving-works robbery, not overthrow or capture of Heisenberg empire.",
+    "No footage of outside fight exists; Charles/Meatwad only filmed actual inside interactions.",
+    "Noxian harbor damage and threatened earlier report persist, but no earlier or new report is presumed received.",
+    "Practical carrying of Briar involves real acceleration/landing protection by Kaze; BELLY protection does not extend to exterior passengers."
+  ],
+  "outline_delta": {
+    "completed_now": [
+      "Choose to leave ship and go ahead of replacement machinery",
+      "Billy swim ferry",
+      "Arthur first actual Subaru/X-wing encounter",
+      "One overnight coastal travel to Zaun",
+      "Daniel-led Rivermark stock/cash robbery and resulting witnesses/casualties"
+    ],
+    "next_cursor": "Continue after inside interview while Billy travels away from Rivermark. Six unsold cases, local consequences and wider Heisenberg score remain active; no forced next opponent.",
+    "retained_future": "Current selected roster/matchups/developments remain prospective under latest owner gates. No old-branch outcome imported. No repeated Deadpool introduction; no automatic recruitment, upgrade or future knowledge.",
+    "TPP_parallel": "Due-now rent/check consequences must be considered when this strand next receives actual scene; no silent resolution."
+  }
+}

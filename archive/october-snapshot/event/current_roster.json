@@ -1,0 +1,406 @@
+{
+  "identities": [
+    {
+      "identity": "Kaze",
+      "source": "character_sources/Kaze_Character_Source.txt",
+      "group": "continuing Sin"
+    },
+    {
+      "identity": "Daniel",
+      "source": "character_sources/Daniel_Character_Source.txt",
+      "group": "continuing Sin"
+    },
+    {
+      "identity": "Chris",
+      "source": "character_sources/Chris_Character_Source.txt",
+      "group": "continuing Sin"
+    },
+    {
+      "identity": "Billy",
+      "source": "character_sources/Billy_Character_Source.txt",
+      "group": "continuing Sin"
+    },
+    {
+      "identity": "Mana",
+      "source": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "group": "continuing loyal Sin; location E32 unknown; refer to GitHub complete dedicated owner"
+    },
+    {
+      "identity": "Dana",
+      "source": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "group": "continuing loyal Sin; location E32 unknown; refer to GitHub complete dedicated owner"
+    },
+    {
+      "identity": "Frank Castle",
+      "source": "character_sources/Frank_Character_Source.txt",
+      "group": "Sin at earlier retelling cursor; departed at retained campfire; selected later return possible, not yet occurred",
+      "membership_evidence": "XVI.1 D120 voluntary admission"
+    },
+    {
+      "identity": "Heisenberg",
+      "source": "character_sources/Heisenberg_Character_Source.txt",
+      "group": "continuing ally/adversary"
+    },
+    {
+      "identity": "Matt Murdock",
+      "source": "character_sources/Matt_Murdock_Character_Source.txt",
+      "group": "continuing ally/adversary"
+    },
+    {
+      "identity": "Jesse Pinkman",
+      "source": "character_sources/Jesse_Pinkman_Character_Source.txt",
+      "group": "continuing ally/adversary"
+    },
+    {
+      "identity": "Agent 47",
+      "source": "character_sources/Agent_47_Character_Source.txt",
+      "group": "continuing ally/adversary"
+    },
+    {
+      "identity": "Ryuk",
+      "source": "character_sources/Ryuk_Character_Source.txt",
+      "group": "continuing ally/adversary"
+    },
+    {
+      "identity": "Thor",
+      "source": "character_sources/Thor_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Heimdall",
+      "source": "character_sources/Heimdall_GOW_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Jörmungandr",
+      "source": "character_sources/Jormungandr_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Deadpool",
+      "source": "character_sources/season3/Deadpool_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Tai Lung",
+      "source": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Maul",
+      "source": "character_sources/season3/Maul_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Shang Tsung",
+      "source": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Riddick",
+      "source": "character_sources/season3/Riddick_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Magneto",
+      "source": "character_sources/season3/Magneto_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Lord Starkiller",
+      "source": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "group": "solo import / serpent continuation"
+    },
+    {
+      "identity": "Swain",
+      "source": "character_sources/season3/Swain_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "LeBlanc",
+      "source": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Darius",
+      "source": "character_sources/season3/Darius_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Draven",
+      "source": "character_sources/season3/Draven_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Katarina",
+      "source": "character_sources/season3/Katarina_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Talon",
+      "source": "character_sources/season3/Talon_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Riven",
+      "source": "character_sources/season3/Riven_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Samira",
+      "source": "character_sources/season3/Samira_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Vladimir",
+      "source": "character_sources/season3/Vladimir_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Elise",
+      "source": "character_sources/season3/Elise_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Sion",
+      "source": "character_sources/season3/Sion_Character_Source.txt",
+      "group": "Noxian native"
+    },
+    {
+      "identity": "Briar",
+      "source": "character_sources/season3/Briar_Character_Source.txt",
+      "group": "independent; introduction and admission prospective"
+    },
+    {
+      "identity": "Dutch",
+      "source": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "group": "solo Van der Linde newcomer"
+    },
+    {
+      "identity": "Arthur",
+      "source": "character_sources/Arthur_Character_Source.txt",
+      "group": "continuing Sin"
+    },
+    {
+      "identity": "Zid",
+      "source": "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md",
+      "group": "reinstated Sin at retained Special 4; not reinstated before that event in early retelling"
+    },
+    {
+      "identity": "Charles Manson",
+      "source": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "group": "BOYS CLUB resident; not a Sin"
+    },
+    {
+      "identity": "Meatwad",
+      "source": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "group": "living BOYS CLUB resident; not a Sin"
+    },
+    {
+      "identity": "Vecna",
+      "source": "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md",
+      "group": "independent exterior threat; old S3 death reset; legitimate access required"
+    }
+  ],
+  "count": 39,
+  "narrator": "character_sources/Black_Mimir_Narration_Source.txt",
+  "import_rule": "Dutch alone; Arthur is existing branch Arthur; 21 former supporting tracks inactive",
+  "conditional_carryover": [
+    "Singed",
+    "Jayce",
+    "Mel",
+    "Heimerdinger",
+    "Huck",
+    "Nessa",
+    "other surviving Zaun/Piltover actors already admitted"
+  ],
+  "dead_carryover_history": [
+    "Warwick",
+    "Viktor",
+    "Ekko"
+  ],
+  "dead_carryover_rule": "Male/other retained death locks persist. Female current-life status uses state/work/Female_Roster_Restoration_20261018.json; historical deaths and consequences retained. No onstage return or new location established.",
+  "extended_runeterra_darkins": {
+    "total_names": 23,
+    "owner": "topic_sources/Darkin_Continuity_and_Deployment_Source.txt",
+    "status": "AUTHOR_APPROVED_EXTENDED_WORLD_CAST_NOT_AUTOMATICALLY_ONSTAGE",
+    "not_included_in_operational_identity_count": true,
+    "individuals": [
+      {
+        "name": "Aatrox",
+        "current_status_gate": "SWORD_HOST_MANIFESTATION_WITH_BRANCH_RESET_CONFLICT",
+        "weapon_category": "greatsword"
+      },
+      {
+        "name": "Rhaast",
+        "current_status_gate": "SCYTHE_CONTESTED_BY_KAYN",
+        "weapon_category": "scythe"
+      },
+      {
+        "name": "Naafiri",
+        "current_status_gate": "DAGGER_PACK_MANIFESTATION",
+        "weapon_category": "dagger / living dune-hound pack"
+      },
+      {
+        "name": "Zaahen",
+        "current_status_gate": "GLAIVE_SOURCE_WALKING_FREE_BRANCH_HOST_UNVERIFIED",
+        "weapon_category": "glaive"
+      },
+      {
+        "name": "Xolaani",
+        "current_status_gate": "BLOODLETTERS_UNRELEASED_BRANCH",
+        "weapon_category": "bloodletters"
+      },
+      {
+        "name": "Taarosh",
+        "current_status_gate": "HALBERD_BOUND_UNLESS_ENACTED",
+        "weapon_category": "halberd"
+      },
+      {
+        "name": "Joraal",
+        "current_status_gate": "SHIELD_BOUND_UNLESS_ENACTED",
+        "weapon_category": "aegis / shield"
+      },
+      {
+        "name": "Horazi",
+        "current_status_gate": "LODESTONE_BOUND_UNLESS_ENACTED",
+        "weapon_category": "lodestone / celestial orb"
+      },
+      {
+        "name": "Naganeka of Zuretta",
+        "current_status_gate": "BALLISTA_BOUND_UNLESS_ENACTED",
+        "weapon_category": "ballista"
+      },
+      {
+        "name": "Anaakca",
+        "current_status_gate": "SPEAR_BOUND_UNLESS_ENACTED",
+        "weapon_category": "spear"
+      },
+      {
+        "name": "Ibaaros",
+        "current_status_gate": "HARPOON_BOUND_UNLESS_ENACTED",
+        "weapon_category": "harpoon"
+      },
+      {
+        "name": "Baalkux",
+        "current_status_gate": "STAFF_BANDLEWOOD_CONDITIONAL",
+        "weapon_category": "staff"
+      },
+      {
+        "name": "Praa",
+        "current_status_gate": "FAN_SPIRIT_REALM_CONDITIONAL",
+        "weapon_category": "fan"
+      },
+      {
+        "name": "Styraatu",
+        "current_status_gate": "HARP_ZAUN_CONDITIONAL",
+        "weapon_category": "harp"
+      },
+      {
+        "name": "Cebotaru",
+        "current_status_gate": "ANCIENT_SURVIVOR_FATE_UNKNOWN",
+        "weapon_category": null
+      },
+      {
+        "name": "Valeeva",
+        "current_status_gate": "ANCIENT_SURVIVOR_FATE_UNKNOWN",
+        "weapon_category": null
+      },
+      {
+        "name": "Ta’anari",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Xuuyan",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Syphax",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Zigantus",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Shabaka",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Shabake",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      },
+      {
+        "name": "Enakai",
+        "current_status_gate": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+        "weapon_category": null
+      }
+    ],
+    "note": "23 named Darkin retain selected historical/potential status. Varus expressly excluded by latest author direction; historical Riot lore references are not story role permissions. Seven ancient dead unchanged; no automatic host/release.",
+    "briar": "Already selected Noxian native, future Sin membership author-approved but NOT enacted at D173.",
+    "excluded_from_author_selected_cast": [
+      "Varus"
+    ]
+  },
+  "future_family_transitions": {
+    "Rick": "Separate voluntary admission prospective",
+    "Morty": "Separate voluntary admission prospective",
+    "Briar": "Introduction and unanimous admission prospective",
+    "Frank": "Later return/conjoining/separation selected but unearned; no automatic membership restoration",
+    "Zid": "Retained Special 4 reinstatement, not replayed"
+  },
+  "fidelity_audit_route": "event/Expanded_Fidelity_Roster.json",
+  "expanded_audit_does_not_change_core_roster": true,
+  "restart_state_owner": "state/Post_Chris_Restart.json",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "retelling_members": [
+    "Kaze",
+    "Chris",
+    "Billy",
+    "Arthur",
+    "Daniel",
+    "Frank Castle"
+  ],
+  "campfire_members": [
+    "Kaze",
+    "Chris",
+    "Billy",
+    "Arthur",
+    "Daniel",
+    "Zid"
+  ],
+  "current_state_owner": "state/Post_Chris_Restart.json",
+  "branch_scope_rule": "Catalog identities are not physical attendance or knowledge. Source profiles preserve permanent traits, while the reset checkpoint controls temporal status.",
+  "historical_dead_carryover_before_female_restore": [
+    "Caitlyn",
+    "Vi",
+    "Jinx",
+    "Warwick",
+    "Viktor",
+    "Ambessa",
+    "Ekko"
+  ],
+  "female_life_override": "state/work/Female_Roster_Restoration_20261018.json",
+  "female_adult_audit": "reference/Female_Roster_Audit_20261018.json",
+  "explicit_female_dead_exceptions": [
+    "Grayson",
+    "Sky Young",
+    "Cassandra Kiramman"
+  ],
+  "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+  "briar_first_meeting_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+  "qapx_status": {
+    "last_delivered": 32,
+    "next": 33,
+    "Teemo": "EXCLUDED",
+    "Dana_Mana": "RESTORED",
+    "Zid": "still Sin; betrayal pending",
+    "Deadpool": "narrator-only E33 onwards"
+  }
+}

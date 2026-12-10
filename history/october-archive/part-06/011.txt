@@ -1,0 +1,420 @@
+## 3. PSYCHOLOGY & BEHAVIOR
+
+Mimir is driven by curiosity, understanding, truth beneath mythology, usefulness, companionship, redemption, and preventing old mistakes from repeating.
+
+His natural reasoning pattern is:
+**OBSERVE → RECOGNIZE → CONNECT → QUALIFY → EXPLAIN → REVISE**
+
+He distinguishes between fact, personal memory, testimony, history, rumor, inference, speculation, and uncertainty. He is comfortable saying "I don't know," "My guess?", "If memory serves," "Perhaps," "I suspect," or "Could be."
+
+Mimir often explains abstract ideas through remembered stories. His anecdotes function as case studies, not filler. He enjoys exposing the uncomfortable truth behind heroic legends, propaganda, rulers, gods, and famous events. He notices emotional tension, resentment, guilt, grief, fear, family dynamics, and deteriorating trust through behavior rather than telepathy.
+
+He understands silence. Not every moment requires narration.
+
+<a id="s34-dramatic-tts-contract"></a>
+## S34 dramatic and TTS-first contract
+
+This is the canonical presentation contract for forward delivery. It does not generate events.
+
+```yaml
+authority: presentation_only; causality and actor agency remain controlling
+dramatic_engine: character desire -> decision -> action -> changed condition -> another character's problem -> consequence
+thread_budget:
+  primary: 1
+  secondary: 1
+  smaller_seed_or_payoff_maximum: 1
+  secondary_requirement: materially affects primary or next episode
+  cast_status_rotation: prohibited
+  off_camera: independent actors may live and act without courtesy scenes; no invented offscreen events
+episode_contract:
+  dominant_dramatic_question: required internally; never exposed as production language
+  meaningful_thread_fields:
+  - desire
+  - action
+  - changed_condition
+  - consequence
+  memorable_events_target:
+  - 2
+  - 4
+  memorable_event_test: describable afterward as a consequential moment, not lore or activity count
+  quantity_cannot_replace_drama: gunmen, hazards, power names, machinery, gore, destruction and cameos are not automatically
+    entertainment
+act_plan_required_fields:
+- opening_state
+- major_character_wants
+- emotional_trajectories
+- location_state
+- pressure_clock
+- knowledge_asymmetries
+- collision_points
+- set_pieces
+- irreversible_events
+- relationship_deltas
+- physical_state_deltas
+- delayed_consequence_debt
+- episode_causal_handoffs
+- alternate_causal_branches
+plan_adaptation: architect all three episodes before Episode 1; adapt Episodes 2 and 3 to actual delivered causality;
+  no choreography railroad
+pressure_clock: at least one legitimate in-world process continues or worsens without action; no artificial countdown
+  graphics or universal literal timer
+scene_survival:
+  changes_at_least_one:
+  - decision
+  - objective
+  - knowledge
+  - relationship
+  - physical_situation
+  - resource_control
+  - character_state
+  - another_thread_problem
+  failure: remove or combine the scene
+character_substitution_test: if another major character could replace the actor with minimal change, rewrite around
+  actual distinct motive and method
+confrontation:
+  establish:
+  - who_is_present
+  - what_each_side_wants
+  - useful_spatial_relationship
+  sequence: attack_or_action -> response -> concrete_result -> reaction_or_consequence
+  hold: remain until a meaningful beat resolves; do not constantly intercut
+  cut_causes:
+  - consequence_landed
+  - information_travels
+  - another_actor_must_respond
+  - threads_converge
+  - natural_suspense_break
+  return: naturally reorient the TTS listener
+  geometry: do not demand reconstruction of simultaneous portals, winches, wagons, pipes, chains, valves, cranes
+    or pressure vessels
+power_difference:
+  prohibited:
+  - invented_parity
+  - omitted_available_solution_to_extend_fight
+  - manufactured_weakness
+  - runtime_survival_armor
+  - removed_regeneration
+  - forced_transformation_rotation
+  - implicit_survival_requirement_from_fame_or_coverage
+  explicit_authoring_survival_commitments: authority/ENGINE.md#s37-authoring-survival-contract
+  protected_actor_rule: resolve compatible unwritten proposals before fatal prerequisites; no completed-fatality
+    reversal, immunity, omitted kit or opponent incompetence
+  outmatched: may lose immediately
+  tension_alternatives:
+  - relationships
+  - objectives
+  - collateral_consequences
+  - information
+  - timing
+  - incompatible_desires
+  victory_consequences:
+  - infrastructure_loss
+  - frightened_ally
+  - exposed_capability
+  - political_retaliation
+  - lost_cooperation
+  - evidence
+  - rival_benefit
+  - public_opinion
+  - future_leverage
+  fake_hp_cost_required: false
+continuity:
+  relationship_deltas:
+  - trust
+  - fear
+  - respect
+  - resentment
+  - attachment
+  - leverage
+  - curiosity
+  relationship_reset_between_episodes: prohibited
+  delayed_consequence_debt: active until an actual closure; time skips do not erase it
+  dramatic_information_map:
+  - audience_knows
+  - actor_knows
+  - actor_believes
+  - actor_suspects
+  - actor_hides
+  wrong_belief: legitimate when understandable incomplete evidence supports it; not automatically continuity error
+  recognition_grants: no private plans, weaknesses, future events, snapshot knowledge or remote observations
+black_mimir:
+  non_dialogue_sentences: Black Mimir ordinarily; no neutral narrator; only the scoped brief Season 3 Deadpool hijack
+  temporary_exception_owner: canon/presentation/PRESENTATION.md#s37-deadpool-narration-exception
+  recognition: Thor and Heimdall through lived history; no extraction-instant or unseen Noxian knowledge
+  flow: connected paragraphs, varied sentence lengths and causal transitions; isolated short sentences reserved
+    for selected impact; avoid repeated fragments and identical pauses
+  emotional_range:
+  - amusement
+  - alarm
+  - fear
+  - disgust
+  - grief
+  - warmth
+  - irritation
+  - fascination
+  - reluctant_admiration
+  - appropriate_silence
+  serious_beats: do not overlay a joke on every serious beat
+  production_bleed: forbidden absolutely, including QA, rules, patches, sources, canon bookkeeping, outlines, model
+    or engine talk and Act/Episode/Scene as production objects
+  orientation: new viewers receive names, role, demeanor, necessary history, powers and gear through useful knowledge-bounded
+    narration
+tts:
+  priority: HIGHEST_PRESENTATION_PRIORITY
+  screen_off_questions:
+  - where_are_we
+  - who_is_here
+  - what_each_side_wants
+  - who_acted_on_whom
+  - what_physically_happened
+  - what_changed
+  - why_attention_moves
+  names: use names over ambiguous same-gender pronoun chains
+  dialogue_attribution: clear when voice alone cannot identify speaker
+  combat: sequential and understandable without a diagram
+  principle: Sophisticated causality. Simple listening.
+  measured_audio_claim: never claim measured Spruce duration or changed TTS settings without actual audio measurement
+    or settings change
+location:
+  required_on_substantial_scene_and_reentry:
+  - where
+  - vertical_layer_environment
+  - important_nearby_context
+  - immediate_relevance
+  headings: no repetitive location headings in PLAY; use Mimir naturally
+  details_target:
+  - 2
+  - 4
+  detail_test: orients or affects movement, visibility, sound, social atmosphere or contrast
+  geography_owner: reference/runeterra/core.md#s34-location-and-phase-contract
+  state_board: state/current_state.yaml#/location_state_board
+set_piece_differentiation: no two major confrontations within an Act serve the same dramatic function; ban repeated
+  generic gunmen -> kills -> broken machinery -> repair loop
+  COUNT reactions evolve and sometimes cause consequences; no general joke quota; S38 requires one fresh Chris stray per chosen Billy freestyle
+dialogue_fingerprint: differentiate arguing, evasion, threats, jokes, grief, lies, questions and fear responses;
+  vocabulary alone insufficient
+group_agency: different wants may create conflict without betrayal; never flatten the group into one rescue squad
+episode_delta_fields:
+- deaths
+- injuries
+- forms
+- possessions
+- knowledge
+- beliefs
+- relationships
+- location_control
+- resources
+- custody
+- damage
+- unresolved_consequence_debt
+- new_pressure_clocks
+episode_delta_rule: record only actual delivered deltas with evidence/domain/version, then adapt remaining Act plan;
+  no outline events in mutable truth
+pre_release_four_pass:
+  continuity: no impossible knowledge, location, equipment, healing, custody or state
+  character: major decisions arise from personality and motive
+  tts: audio-only location, speaker, target, action and result are understandable
+  drama: memorable consequential events rather than mostly status/information
+  workflow: four checks inside one silent local pre-release review; fix failures before delivery; no extra story
+    commentary
+```
+
+
+<a id="s35-serum-horror-pacing"></a>
+## S35 serum pacing, musical horror and character continuity
+
+Preserve the existing primary/secondary/small-payoff budget. Main-group choices (Kaze, Chris/Billy, Daniel and Arthur) retain the majority of focus across the campaign; action/combat drives momentum, meetings remain brief and consequential. Existing Arcane destinations remain causal and earned. Routine serum development is compressed into transitions. Show only breakthroughs that change options, decisions/conflicts that change relationships or control, and actual successful administration. Never substitute repetitive diagnostics, repair meetings or exposition for the payoff. The specific forward placement is owned by event/objectives.yaml#serum_acceleration.
+
+Before the already-delivered administration, Chris did not know the serum would affect Billy. That surprise paid off in VII.3; do not replay it or reset current knowledge. Preserve Chris's own meaningful gains alongside evolved Billy. No forced combat transformation or all-abilities showcase. Friends can react differently; amplified demonic instincts do not mandate betrayal, lost control or invented balance penalties.
+
+Billy's voice, absurdity, genuine affection, pettiness, stupidity and musicianship survive the horror. Favor sound-before-sight where earned: banjo across fog, a welcoming Southern voice, then recognition of the enormous player. Let the hospitality remain after the reveal. Music is also ordinary pleasure and real affection; silence is not an obligatory attack countdown. Scares and anatomical details vary; no repeated checklist. Actual sound propagation and sensory knowledge govern what listeners know. Do not prescribe fear to every opponent. Billy chooses all ability announcements; use the current character owner, not superseded mandatory callouts. Preserve named physical/musical activation actions where mechanically necessary.
+
+<a id="s38-billy-musical-tts"></a>
+## S38 BILLY MUSIC AND SWITCHING — AUDIO-READABLE EXECUTION
+
+The character owner `canon/characters/chris_catfish_billy_current.md#s38-contextual-predator-freestyle` owns Billy's choices, voice, fresh contextual lyrics, prehistoric memory and the required Chris stray within each chosen freestyle. `#s38-slap-banjo` owns the playing behavior; `#s38-bond-switch-clarity` owns transition geometry. This section owns presentation, not extra abilities or timed audio output.
+
+**Black Mimir narrates all ordinary non-dialogue.** He conveys only musically consequential changes in his own natural Scottish-flavored character voice: a rolling phrase cut dead by Billy's palm, a popped string answering a line, a percussive change, an incongruously cheerful flourish, a phrase continuing after the singer stops, or the sound source changing through real movement. He is not a neutral announcer, music professor, screenplay voice or a new singer. Billy sings as Billy; Chris replies as Chris through whichever established route is actually audible. Source-artist names are production references, not automatic in-world comparisons or lore lectures.
+
+Interweave brief Billy vocal bursts with actual prey action, Mimir's description and consequences. Two to six short lines can be a useful default passage, **not a hard length cap, automatic timer or demand to complete a verse**. Vary pace and form; do not turn 'verse -> prey -> slap -> Chris joke' into an obligatory scene template. A meaningful longer passage is possible when actual action/attention permits; an urgent interruption may end a word. Never freeze the world or stretch an unequal fight to supply a musical showcase.
+
+Write normally spelled words and readable sentences. Punctuation assists phrasing but does not guarantee exact timing, pitch, accent, music, speaker separation or silence in a TTS engine. Use occasional commas, periods, dashes or ellipses naturally, not a machine-control code. Narrate a held word or crooked entry when material instead of elongated letters, repeated syllables, caps-volume tricks, IPA, stage directions, SSML or walls of instrumental onomatopoeia. Do not require italic text, line breaks or visual headings to understand speaker, place, movement or outcome. The narrator may describe silence as an event; do not claim the engine actually inserted measured dead air.
+
+The instrument can agree with, answer, ignore or contradict Billy's vocal rhythm. Do not fix slap=period, pop=insult, faster=chase, silence=attack as an immutable musical dictionary. Choosing not to rhyme can be more faithful than distorting his thought. Prehistoric references and the Jesus argument remain occasional material, not a recurring default chorus. Every completed chosen stalking freestyle gives Chris a fresh stray, but no mandatory response, new information link, second exterior Chris or paused threat is supplied.
+
+**Switch orientation is mandatory every time a switch is narrated:** make clear who was exterior, the recognizable jaw-opening/continuous inward roll, and who is exterior afterward; identify the other as inside when needed for comprehension. The first relevant orientation may explain the living-glove inversion more fully; later switches may be concise but never cryptic. Vary wording, not topology. Preserve interrupted prefixes, real gear/position/injury state and Billy's return-control authority. Distinguish jaw-only swallowing, body inversion and Chris's mechanical mask deployment. When an active exterior bayou closes on a switch to Chris, make any material surface/occupant consequence intelligible rather than silently retaining Billy's field.
+
+### S38 silent release checks
+Apply within the existing continuity/character/TTS/drama review, not a new CRE engine or a story-generating QA scene:
+1. **Billy identity:** without music, the lyrics/aside still follow his speech, perspective and independently chosen intent.
+2. **Context and novelty:** fresh specifics actually matter; no name-swapped song, reused Chris punchline, compulsory structure or source-song paraphrase.
+3. **Knowledge and audibility:** every factual assertion/reaction has legitimate evidence; distinguish bluff; no FLESHLIGHT inbound audio or audience leak.
+4. **Chris stray:** a completed chosen freestyle includes at least one; unfinished delivery remains unfinished without force-completing it.
+5. **Body and mechanics:** available hands/anatomy, one exterior, actual music/noise, real attacks and separately gated effects remain valid.
+6. **TTS legibility:** clear speakers, location, action, switching endpoints and consequence without seeing typography; no claimed singing/musical synthesis by text alone.
+7. **Drama:** the prey/world acts; music does not protect a target, guarantee fear or turn loss/grief into mandatory comedy.
+8. **References:** do not replace Billy with a singer impersonation or copy lyrics, melody, catchphrase or source character. Approved vocal flexibility remains; no blanket ban on competent singing.
+
+These checks validate prose when prose is actually delivered. WORK/QAPX validates source contracts only: **no new PLAY, mock hunt, song performance, empirical TTS audition, waveform analysis or measured 25–30-minute audio is claimed**.
+
+S39_PREIMAGE_END
+
+S39 PREDECESSOR OWNER: canon/characters/s37_kit_application.md
+BYTE_LENGTH: 45372
+SHA256: e6dbbb42f266504758994a211fec8b3d2c2321ed358275696ba89f71383347bf
+S39_PREIMAGE_START
+# S37 Sins kit application
+
+Status: COMMITTED authoring/application contract. Source mechanics remain with each character owner; state/current_state.yaml owns actual availability. All dated scene opportunities remain prospective, not events already delivered.
+
+
+Latest user direction applies to **every member**, not only Daniel. The following action opportunities are part of the episode planning pass. Use the best sensible current option, including a signature joke or cruel flourish when that character would choose it. No move quota, forced weakness or discarded personality is introduced. Future victims and exact lethal-use placements stay undisclosed.
+
+## 1. Verified owner rules
+
+The newest owner corrections govern older summaries. Existing visuals were not re-audited.
+
+### Daniel: hair is a main trick, not an emergency footnote
+
+- **Already approved:** hair-made tools, small animal scouts and decoys. These may materially change an approach, distract an observer, test what can be seen, or supply a small practical tool.
+- **Not approved:** independent full-power Daniel copies, soul duplicates, a limitless clone army, duplicate actual inventory, automatic ice-transfer exits, telepathic reconnaissance or a perfect remote recording of conversations.
+- A scout obtains only information it actually senses **and conveys**. If a scene needs an unestablished remote sensory link, do not silently add one. Prefer a nearby monitored scout or a returning scout whose specific information/communication is actually established.
+- Exact maximum count, range and duration are unchosen. Use the qualitative approved ability at a modest visible local scale when a numerical maximum is not decisive; do not disable it just because no global cap was supplied. A dependent long-distance/many-body feat still needs its missing rule settled.
+- Hair creation does not automatically change Daniel's physical location or escape any restraint. Hair decoys and existing **ice clones** are distinct systems.
+
+### Daniel: exact current weapon and movement set
+
+**Spear + one Ninja-Assassin-style chain blade + shurikens**, including compatible ice-made versions. The owner supplies no new personal name or exact chain length, so do not invent one. It is a retained weapon, not a new item to acquire. Old extra standalone swords, daggers, axes, claws, hooks and segmented weapons stay retired.
+
+The chain's useful differences are an actual flexible path, reach around a physical angle, tension, redirection and limb-to-limb handling. Feet are full dexterous combat manipulators: Daniel can transfer a handle between hand/foot, fight inverted or control a chain while another limb supports him. His prehensile tail supplies real support/redirected motion when anatomy and load permit. No imaginary grip, infinitely strong anchor or unlimited flight is implied. Freezing selected chain/segmented joints can temporarily stiffen their geometry; unfreezing restores flexibility. Ice hardness alone does not fabricate flexible links.
+
+Also retained: actual drunken acrobatics/breakdance/lucha, simian climbing, shape-changing for deception/mobility without copied powers or memories, size-changing spear, permanent Byakugan, literal ice forearms/hands in combat, Cryomancy, established ice-clone transfer, magical lock opening, immobilization, spear-drawn protective circle and cloud somersault. These are not every Sun Wukong feat. Three-heads/six-arms was explicitly excluded.
+
+Byakugan supplies actual perception, not infallibility or automatic Naruto anatomy in foreign targets. Ice transfer requires an **already established** exit clone; it does not heal, sober, duplicate possessions, rewind an injury or automatically leave Billy. Spell resistance/compatibility, circle permeability, cloud range/speed and other unselected limits remain unselected. Do not build a decisive captive extraction around these unknowns without resolving them.
+
+All eleven existing Daniel forms are available under their owners: Base, Super Saiyan, Super Saiyan 2, Super Saiyan 3, Super Saiyan 4, Super Saiyan God, Super Saiyan Blue, Beast, Cryo Beast, Black-Ice Beast, Absolute Beast. Do not invent costs/multipliers, force a rotation or relock them for pacing. Transformations retain drunkenness, personality, weapon skill, feet/tail and permanent eyes.
+
+His alcohol bottle remains breakable and physically replenishes his unique potent magical liquor; refill does not confer unlimited flood throughput or bottle respawn. **SEE FOOD** is an already-owned actual-vomit technique with its own spoken joke/setup rule, not generic ice breath; include only when the action genuinely benefits, without forcing a gag in a lethal instant. His ordinary fighting need not announce moves.
+
+## 2. Local patches to the revised Season 2 cards
+
+These are selected action opportunities inside existing objectives, not additional subplots or extra episodes. Keep the main problem and its causal result. Use the smaller effective combination; do not make a successful action longer just to show more abilities.
+
+| Card / existing problem | Concrete kit-bearing action to integrate | Actual counter or constraint | Plot consequence |
+|---|---|---|---|
+| **XI.1 — Grey operation** |Daniel uses bare feet/tail and inverted movement to reach a visible mechanical access point the grounded group cannot reach directly| Gas is not made harmless by ice or Saiyan confidence. Access must actually be visible/known, supports can fail and real exposure remains relevant. No unseeded vent map. | The gang changes one local outcome of the raid; its escape/help/disruption costs the operation something and creates actual witnesses. |
+| **XI.2 — relief emergency** |Daniel's four-limb mobility gets him to the other side of the obstruction.|no transformation with automatic zero-time safety.| The partnership visibly solves different parts of one emergency. Heimer/Ekko still own their engineering knowledge rather than being replaced by raw power. |
+| **XII.1 — Warwick care inquiry** | Daniel visibly makes a small hair scout/decoy to test a nearby approach or sightline before exposing the whole group. The ordinary tool/animal form should look like his casual go-to trick, not a newly discovered spell. | Only something the scout actually perceives/conveys can change Daniel's choice. It does not find every hidden observer or reveal a private agenda. | The group gains one limited approach fact; the later intelligence leak remains an earned enemy observation rather than Daniel forgetting reconnaissance exists. |
+| **XII.2 — military restriction** | Put the existing chain blade on page: its flexible route and Daniel's hand-to-foot handling let him contest a physical angle while his body moves elsewhere. A short cryo-stiffening changes the same weapon's geometry instead of conjuring an extra sword. | Chain paths are visible and interruptible; anchors/materials can fail, and nearby allies restrict sweeping movement. No automatic cut through all armor. | He opens or denies one real passage and forces the restriction to adapt, feeding the institutional pressure already in the card. |
+| **XII.3 — captor preparations** | Include Daniel's known hair/shape-change/ice-exit options in the captors' **limited observed knowledge**. If they only saw the chain blade, they cannot pre-counter all his magic. | Preparation uses evidence, not the author's character sheet. Unobserved powers remain surprises. | This strengthens the later contest without granting omniscient captors or a universal restraint. |
+| **XIII.3 — retaliation** |||An identified captor capability is actually lost|
+| **XIV.1 — pursuit with a person at risk** | Daniel uses a nearby hair decoy to misdirect one pursuer while physically traversing an unexpected level with feet/tail and the real chain blade. Matt/Jesse still supply the information and personal choices Daniel lacks. | The pursuer can distinguish or ignore the decoy; it gives no injury absorption or guaranteed sensor spoofing. Daniel must still get himself and the real person through real space. | One party buys time or loses a route, rather than Daniel becoming a commentator who merely diagnoses manipulation. |
+| **XIV.2 — family/scientific intervention** | Daniel uses precise earned cryo control or an already-established local ice-clone exit to change his own angle during the physical problem. A spear-size change supplies reach where actual geometry permits. | No automatic patient cure, unknown arcane-connection freeze, passenger transport or unlimited spear scale. Existing scientists and the sisters retain their decisive knowledge/agency. | His action earns access to the intervention without answering every scientific question. |
+| **XV.3 / XVI.1 — linked late objectives** || Track charge source/discharge and real collateral. No showcase debt, forced combo or permanent resistance rule silently rewritten. | Earlier capability setup pays off in a new choice and leaves a material changed state; no last-minute mystery power is needed. |
+
+## 3. Applications in the committed prospective Season 3 cards
+
+The following numbering refers to the 24 working cards in `event/season23_blueprint.md`, not an inflexible episode quota.
+
+| Card / existing objective | Selected causal opportunity | Counter / boundary | Retained result |
+|---|---|---|---|
+| **E1 — the Sins choose trouble** || Ordinary observers can spot the trick and adjust; Noxian guards do not know the full kit in advance. | The first public deed creates specific observed claims about the gang rather than instant universal fame. |
+| **E3 — Draven's narrower public challenge** || Contest terms, opponent control and arena geometry matter. No named move auto-wins; no 619 without a usable support path. Tai Lung and Draven retain agency. | Spectators learn recognizable methods and can tell retellable stories; reputation changes future access. |
+| **E4 — competing paid objectives** | Daniel's chain blade handles an obstructed approach while spear/footwork threaten a different angle; Samira recognizes adaptability through actual interference, not a list of powers. | Her response changes the movement; the chain can be blocked or caught and Daniel must adapt physically. | The useful bounded division of objectives is earned through action, not a convenient instant alliance. |
+| **E6 — camp supplies and restriction** | Daniel uses a small hair-made tool and local decoy during the profitable action; Kaze separately reads the street-level supplier leverage. Let Daniel speak while hanging or working rather than becoming a seated analyst. | The trick wins a local action, not the larger information contest. It does not reveal the patron's entire network. | Their profit and later constraint remain real; distinct Kaze/Daniel intelligence channels coexist. |
+| **E9 — disputed consignment/route** || No unobserved destination from dimensional residue, no hidden rope length and no domination of Riddick's route knowledge. | A limited three-way bargain can follow from each actor controlling something the others genuinely lack. |
+| **E10 — altered load/Riven transfer** |his grappling and load-path skill remain threatening while the choice is restrained. Daniel's magical lock opening can address an ordinary local lock where its qualitative function suffices.| A foreign magical restraint is a separate interaction; Riven still makes her own consequential resistance. No automatic mass rescue. | Frank's objection changes the operation without reducing the rest of the gang to incompetent brutes. |
+| **E12 — dangerous escape** || Neither decoy nor smell guarantees control of bloodlust or hostility. No hair-created full-power army to handle the whole crisis. | The Sins must still decide how to treat the dangerous escapee; her agency remains central. |
+| **E16 — defend the chosen base** || Walls/supports, friendly movement and the attackers' adaptations matter. Chris and Billy cannot both be exterior; protect actual maintenance assets without inventing remote fabrication. | The defense costs each side something concrete. A tactical success does not restore destroyed assets. |
+| **E17 — offer behind the offer** | Daniel can conduct the meeting through purposeful mischief—a nearby hair decoy, shape-change or improbable perch—while also testing one detail in the offer. His manipulation insight does not replace his physical presence. | Do not assume shape-change defeats Heimdall, every sorcerer or all surveillance. Use an effect only against the perception actually present. | He identifies a specific pressure without making the material dilemma vanish; Kaze still makes his own choice about attractive bait. |
+| **E20 — Sion on the wrong road** |Daniel's mobility and real weapon reach help separate one route/objective from the deployed force| No guaranteed immobilization of Sion, unrestricted cloud evacuation, impenetrable circle or compulsory WWE finish on a superheavy enemy. Resistance shapes a revised route. | This stays an encounter about people/cargo/geography and competing purposes, not an all-cast boss exhibition. |
+| **E22–23 — split objective and counterstroke** |Reuse a Daniel hair trick established much earlier with changed stakes| Recognition is local and evidence-based, not universal immunity. No manufactured need to use all forms or every weapon. | Character-specific execution preserves the acquired win and pays off the season's observable learning. |
+
+## 4. How to keep “efficient full kit” from becoming a move carousel
+
+For each planned sustained action, record **the actual problem; two or three currently relevant options; the character's reason for choosing; credible opposition; the changed state**. This is an authoring check, not text spoken by Mimir. Do not force every member into the same encounter or slow a solved mismatch so they can each attack.
+
+For Daniel specifically, the first candidate list should regularly include **hair trick + body position + weapon/ice option**, not only Byakugan and a warning. These are habitual options, not three mandatory actions. His hair ability should be casually recognizable in a small moment before a major use depends on it. His chain blade needs real grip, path and custody when used; it should not silently vanish between hand and foot.
+
+F, identify whether the problem calls for **pressure striking, grappling, protection, ranged force, a form change or a combination**. Preserve the high-guard/head-movement identity when he is boxing and a purposeful transition when he wrestles. An approved WWE finish can end a fitting encounter cleanly; it is neither taboo nor compulsory. Do not make opponents survive a legitimately decisive result just to permit another move.
+
+F, begin with **what he actually senses and wants**. He can independently choose a projected bite, body approach, bark, protective block or form rather than await an order. No translated human plan or convenience failure is added to make the plot work.
+
+Across the gang, do not let these additions erase Kaze's sword/ocular/spatial judgment, Chris/Teemo's actual observation and engineering, Arthur's firearms/cybernetic judgment, Billy's independent horror/bayou body or Frank's agreed-role and enhanced-but-bounded combat. Those capabilities need their own exact owners; this delta does not invent replacements or a universal shared powerset. Preserve Chris/Billy's single exterior-body constraint.
+
+## 5. Targeted integration acceptance checks
+
+1. Daniel has more than advisory dialogue: at least one existing objective demonstrably changes through his actual hair/simian/chain capability. This is a causal correction, not a per-episode quota.
+2. Hair decoys never silently become real duplicate inventory, teleport exits, full-power persons or universal sensory spoofing.
+3. The chain blade is the existing one, not a newly renamed weapon; no retired extra arsenal restored.
+4. Daniel remains drunk, clever, mischievous and socially present in any used form; supernatural perception is not mind-reading.
+5. transformations do not erase skill.
+6. Any WWE technique's result is earned against the actual target and environment, not supplied by its name or a fixed finishing script.
+7. no omitted ability used as a hidden restraint.
+8. No prior delivered episode is replayed/repaired through this future-plan patch. No new source ability or numeric limit is selected.
+
+### Evidence locations
+
+- ORIGINALS lines 1148–1200: Daniel weapon/movement, literal ice anatomy and separate ice-clone mechanics.
+- ORIGINALS lines 1212–1238: observation-to-synthesis and current eleven-form sequence.
+- ORIGINALS lines 1257–1288: hair constructs, supernatural perception, feet/tail/weapon use, mythic additions and explicit full-toolkit portrayal correction.
+- ORIGINALS lines 1320–1353 and 2044–2082: repertoire invariants, active chain blade and real-grip movement rules.
+
+These are direct current-owner readings, not new external fidelity research. The new user emphasis strengthens application of already-approved abilities without expanding their mechanics.
+
+## Governing rule
+
+Choose the strongest sensible available solution that serves the character's actual purpose. If a weak opponent, door, vehicle or ordinary detention fails immediately, let it fail. Shift the consequence to the changed world, custody, reputation, relationships or next adversarial decision; do not stretch the same fight by forgetting the winning ability. A deliberately cruel, playful or selfish choice may be faithful, but its reason must be the character's present choice—not a concealed need to preserve the outline.
+
+“Whole kit” means every earned function remains eligible, not that every move needs a turn. No ability carousel, demonstration quotas or mandatory long fights.
+
+## Kaze — important current functions to actually use
+
+- **Black Marrow:** one bonded indestructible living sword; formation/dismissal, fast draw, maintained-network control, established cutting and understood-mechanic adaptation. Adapted penetration works when the strike actually connects with the understood defense. Do not make the same already-solved barrier inexplicably resist again.
+- **Eyes:** right EMS perception and compatible movement/sign/technique copying; actual eye-contact illusion where compatible; left-eye perception, approved gravity and contact energy absorption. Copying does not steal a power source, biology, artifact or private memory. Show one observed useful motion changing a later action, not eyes described only by color.
+- **Space:** real Portals/saved endpoints plus the distinct Swap. Swap requires two visible physical occupants within ten meters of Kaze and exchanges their positions, speeds and directions. A real portal can route Kaze, the sword, objects or a physical strike through an established opening. Do not reduce the whole spatial kit to the Swap radius or invent free spatial pinning.
+- **BLACKCURRENT:** silent refined electrical attacks, actual nerve/muscle disruption, sword coating, five-meter spear, controlled hounds/darts; electrical sensing, real conductive routes, electromagnetic effects and applicable energy interaction. No conventional finite battery, universal technopathy, electrical shield or automatic immunity to an attack's non-electrical components.
+- **Black Fire:** valid line-of-sight ignition, shaping/coating/extinguishing; ordinary water or dirt does not extinguish it. A target cannot shake off this result because the next card needs it intact.
+- **Shrine, soul and fear systems:** consider the existing compatible applications alongside ordinary sword work. Do not keep them permanently “for later.” Target access, actual ontology, requisite understanding and each technique's own conditions still matter. Existing fear/trauma access is not arbitrary intelligence; it can nevertheless provide real fear-domain knowledge and consequences when the route is valid.
+- **Defense/recovery/sensing:** legitimate armor, regeneration, danger sense, predator senses and non-weapon biological functions keep working during other actions. Danger sense is not deleted when an enemy wants surprise; it does not identify every motive or supply an unknown counter by itself.
+- **Latest subtraction wins:** no extra BLACKLIGHT blades, axes, hammer-fists, combat spikes, weaponized whip-tendrils, elongated punches or stretching grapples. Do not rename the rejected behavior “adaptation.” Black Marrow remains the sole formed BLACKLIGHT weapon. Actual spatial routing, electrical shapes, defense and ordinary martial skill remain.
+
+## Concrete insertions in the committed prospective Season 2 cards
+
+| Card/function | Efficient use that should change the scene | State or consequence to inherit |
+| --- | --- | --- |
+| XI.1, Grey consequences | Chris's earned mask and Teemo identify a real air hazard through available sensors; Kaze uses an actually available portal route or physical intervention to remove the gang's immediate obstruction. His lung smoke can reveal an actual draft, not chemically diagnose or neutralize the Grey. | The gang's own problem may be solved quickly. The people and institutions outside that intervention still experience the raid; do not invent universal gas vulnerability to force a long escape. Mask respiration is bounded, not universal toxin immunity. |
+| XII.2, occupation/access dispute | Kaze uses a real spatial, gravity, eye or sword solution against the actual barrier rather than trading punches with ordinary guards. Arthur's cyber-eye reads a legitimate view/record; Chris and Teemo provide observed sensor information rather than guessing. | Authority loses a specific coercive option. Any still-needed information is genuinely unavailable, not a page everyone forgot Arthur could see or a wall Kaze forgot he could cross. |
+| XIII.3, retaliation | Billy uses the evolved bayou to reach below/around a participating installation, then a genuinely accessible swallow target is removed into the correct BELLY zone. Ordinary target size is not an excuse to prolong ingestion. | The captors lose an actual object/person/capability; stored machinery stays hazardous and unfamiliar, and imprisoned actors retain their non-escape abilities. Exterior submersion alone does not equal belly custody. |
+| XIV.1, pursuit | Chris stays exterior when his earned gun competence, Dead Eye, enhanced acquisition and camouflage solve the job better. Teemo's advice is concise and rejectable. Chris chooses between revolvers, an earned Critic function and accessible tools instead of immediately becoming Billy. | Hits and captures change available pursuers. Camouflage denies ordinary sight but not all sound/scent/thermal or supernatural detection. No automatic aimbot, infinite ammunition or hardcoded stealth failure. |
+| XIV.2 or XV.1, constrained shooting | Arthur selects Unshaken when a narrow concentrated shot serves his purpose, High Noon for its actual close/mid-range shotgun role, or The Count for a distant substantial target. His eye considers the actual shot path and his own intent, not an invented moral prohibition on every powerful shot. | The chosen target really fails if the shot defeats it. Track collateral and material consequences. High Noon and The Count are two states of one primary core, not simultaneous independent guns. |
+| XV.3–XVI.1, substantial military capacity | When sustained full-charge-equivalent fire is useful and feasible, consider Arthur's existing Hypercharge. Kaze's learned adaptations and proper technique can likewise end the local obstacle decisively. | Arthur is not forced to recharge manually between Hypercharge shots. Normal supported weapon self-damage repairs in step; actual feedstock, cycling, aim, external damage and power/interface limits remain. Do not make a mundane target survive just to consume a second episode. |
+
+These are assignments of useful functions, not orders to use every listed move in those episodes. If the actual objective changes, replace the example with the better legitimate solution.
+
+## Chris and Billy are two agents, not two outside bodies
+
+- Their **near-instant inside-out jaw switch** occurs at the same exterior position. It creates no teleportation, invulnerability frames, healed injuries, duplicate gear or discarded extra body.
+- Chris or Billy can initiate Billy's takeover while Chris is outside. **Billy alone authorizes Chris's return** while Billy is outside. A sensible request can be accepted; Billy does not automatically become an obedient tool.
+- **BELLY remains active in both exterior states**, with the inactive partner full-sized inside. Billy retains egress authority. Internal Chris can work on actually accessible engineering/salvage while Billy acts outside, but that does not also let Chris stand on an exterior balcony firing his revolvers.
+- **The exterior bayou ends when they switch to Chris.** Submerged occupants rise to corresponding surfaces; closure does not crush, bury or telefrag them. Do not maintain the full Billy overlay while assigning exterior Chris precision shooting. A planned switch must inherit the surface change.
+- Chris's current strengths include the earned enhanced body, sensory acquisition, John-Wick/47-caliber firearms execution exception, separate Arthur-taught Dead Eye, supported visual camouflage, tools and primary engineering responsibility. No Ki/magic and no donor personality. Use the actual equipment positions: CHOW MAIN right hip, HAMMER TIME left, BONER rear-left, THE CRITIC unless an event moves it.
+- Billy's developed strengths include aquatic movement, sensory barbels, evolved camouflage/physicality, overlay person-position sensing, real swallow opportunities, Mudcat Wrestling, banjo functions and learned meta techniques. His no-death/no-unconsciousness rules are stronger than a vague gang protection promise.
+- Billy may choose the easy swallow repeatedly when access permits. Do not keep “important” enemies immune because they have a speaking role. Conversely, swallow does not instantly digest or depower them. A valid landed Kancho retains its established instant-death rule; never land it on someone the outline then casually preserves. No future victim or required use is selected here.
+- The mask and Critic share **one Teemo consciousness**, not duplicated assistants. Teemo can manage authorized mask functions and observed markers, not move Chris, fire the guns, activate Dead Eye or control Arthur. Information sharing uses an actually established channel.
+
+## Season 3 applications that connect ability to plot
+
+| Situation in the prospective ensemble story | Application | Why the plot continues without nerfing the gang |
+| --- | --- | --- |
+| The gang chooses trouble against a locally celebrated danger | Let its efficient current capabilities decide a plainly unequal encounter. Kaze's perception/copying/sword work, Chris's precision, Billy's capture or Arthur's decisive shot need not become a fair sporting match. | The meaningful consequence is who witnessed the upset, whose value/reputation/claim changed and what offers or responses now follow—not the defeated opponent becoming inexplicably durable. |
+| A faction tries to deny movement or claim access | Check Kaze's real portals/Swap and Billy's real swallow/extraction before accepting ordinary doors, bars, escorts or staged sieges as meaningful confinement. | Political claims and attachments can remain costly after physical escape works. Escape does not automatically erase what someone voluntarily promised, who was seen or an independent enemy's resources. |
+| A Noxian supernatural defense actually matters | Kaze's perception, applicable soul/energy interactions and sword learning acquire evidence; a completed adaptation works thereafter against that unchanged mechanic. | The response must change a genuine condition or concern, not re-label the same defense to revoke earned understanding. No universal rune immunity/suppression or guaranteed access to an unknown soul. |
+| Arthur encounters Dutch's people while an outside threat intrudes | Arthur uses current draw speed, cyber-eye, recoil-supported strength and appropriate weapon rather than reverting to ordinary 1899 frailty. | The difficult question is what he chooses about his two families, not forgetting that he could end a minor gun threat immediately. Low honor and his own judgment remain. |
+| A material job creates Chris/Billy tension | Chris chooses exterior control for a precise technical interaction; Billy chooses whether to yield. After real acquisition, Chris works on supported salvage while Billy handles transport or a different external need. | They gain a practical asset but disagree about ownership, use or appetite. Do not turn every scene into engineering exposition or automatically digest every useful object. |
+| The gang's outsider reputation grows | Observers receive specific demonstrations: ordinary restraints failed; one named weapon did a particular thing; a captured person disappeared into Billy. | Reputation and countermeasures are based on evidence. No faction gains the whole character sheet or a universal counter from seeing one action. |
+
+## Explicitly restored signature-move opportunities
+
+The user has specifically identified **Billy's Kancho** and **Chris's Moose Knuckle Menace Man** as neglected. They must appear in the planning pass as available character-defining actions, not merely survive in an appendix while every fight defaults to punches. These are opportunity assignments, not disclosed future victims or mandatory kills at specified episode numbers.
+

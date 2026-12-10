@@ -1,0 +1,30 @@
+{
+  "commit_id": "KAZE-S3-SBU-ESKETIT-20261008-REV2",
+  "author_instruction": "ESKETIT final QA + audit pass, then explicit user instruction to actually rebuild complete Project sources/ZIP",
+  "status": "AUTHOR_APPROVED_AND_LOCAL_SOURCE_PACKAGE_BUILT_NOT_LIVE_INSTALLED",
+  "played_by_work": false,
+  "accepted_reboot_episodes_changed": false,
+  "last_verified_delivery": "S3 IV.3 D215/R67",
+  "next_play_after_verified_install": "S3 B.2 THE FIRST DEVOUR (explicit PLAY only)",
+  "special_count": 4,
+  "original_main_cards": 46,
+  "main_played": 13,
+  "main_unwritten": 33,
+  "full_lullaby_version_only": true,
+  "scripts_not_story_delivery": true,
+  "superseded_origin": "astral",
+  "current_origin": "high-dose-psychedelic-rare-fusion-physical-Mardi-Gras",
+  "selected_outcome": "Tahm Kench genuinely dies and is swallowed in future fight",
+  "preserve_prior_engine_and_mechanics": true,
+  "source_owners": [
+    "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+    "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+    "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt"
+  ],
+  "visual": "16_BUSTA_BRIAN_CONJOINED_OSTRICH_RANCH_REFERENCE.png",
+  "report": "KAZE_S3_SBU_VALIDATION_REPORT_20261008.txt",
+  "live_install_verified": false,
+  "historical_next_play_as_of_20261008": "S3 B.1 (now superseded by delivered-provisional B.1 and author-held corrected replay)",
+  "special_count_interpretation": "4 original reveal anchor cards; final count based on earned length remains open",
+  "r9_20261010_status": "local candidate correction of active cursor only; earlier 20261008 historical commit preserved in prior source bundle"
+}

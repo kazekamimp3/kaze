@@ -1,0 +1,375 @@
+    first Billy exterior manifestation reveals permanent evolution.
+  owner: canon/characters/chris_catfish_billy_future.md#s35-permanent-evolution
+
+HISTORICAL_CONTENT_END
+
+EDITED HISTORICAL OWNER: state/unresolved.yaml
+BYTE_LENGTH: 13244
+SHA256: f584cc979b0c5bb369573f8f17d537e602da518ea8d4f6224c6a04d252408696
+HISTORICAL_CONTENT_START
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s36-SEVEN-SINS
+module_id: unresolved
+policy: Unknown stays unknown. Character/event owners may contain narrower protected unknowns; this ledger records
+  cross-cutting/current blockers and does not erase owner-local unknowns.
+current_blockers:
+- id: CATFISH_PENITENTIARY_EXACT_ROSTER_COUNT
+  known: Selected delivered evidence establishes two captured exchange guards and VI.3 attempted restraint loosening;
+    full roster remains unknown. No older discarded-route population imported.
+  unknown: Unprovided later changes, complete individual inmate identities/social map and later containment-failure
+    details; do not invent from roster membership or future plans.
+- id: SECOND_RELAUNCH_TRANSIENT_CARRYOVER
+  known: Legitimately earned permanent progression, memories and owned signature equipment carry for Kaze, Chris/Catfish
+    Billy, Arthur and Daniel.
+  unknown: Exact temporary injury/fatigue persistence, intoxication, temporary charge states and non-established
+    transient transformations. do not turn this blocker into a reason to erase known form state.
+- id: SECOND_RELAUNCH_ERASED_BRANCH_INCIDENTAL_CUSTODY
+  known: BELLY OF THE BILLY and specifically established persistent pre-second-reset possessions such as Teemo's
+    preserved remains and the current THE CRITIC/Teemo bind remain available under their owners.
+  unknown: Whether any incidental pre-second-relaunch Paragon prisoners, debris, generic salvage or other temporary
+    custody/resources cross the reset; fail closed unless explicit persistent ownership/evidence establishes an
+    exception.
+- id: COUNT_FEEDSTOCK_AND_AMMO_INVENTORY
+  known: Arthur currently owns UNSHAKEN, HIGH NOON and THE COUNT with shared feedstock-bounded generated-ammunition
+    architecture.
+  unknown: Exact compatible feedstock/material/energy reserves carried at the second-relaunch opening; derive from
+    established carried custody or later fabrication.
+- id: KAZE_BLACK_CURRENT_OFFSCREEN_ACQUISITION
+  known: BLACKCURRENT is current/earned/carried.
+  unknown: Exact unshown qualifying route/timing/access and whether Cole died; do not invent.
+- id: KAZE_SHINIGAMI_SHRINE_OFFSCREEN_ACQUISITION
+  known: Complete Sukuna assimilation/SHINIGAMI SHRINE is current/earned/carried using selected ch238 full-reincarnation
+    package.
+  unknown: Exact unshown encounter/access/assimilation choreography; do not invent.
+- id: CHRIS_CRITIC_PROVENANCE_AND_FUTURE_SERUM
+  known: Core THE CRITIC, Teemo optic/toxic revision and soul bind remain current. VIOLET ASCENDANCY is future/unearned
+    by s29 correction.
+  unknown: Unshown Critic chronology remains unknown. Serum sourcing, recipe, tests and administration must occur
+    on screen with legitimate collaborators, never retroactively filled.
+- id: TEEMO_REVEAL_WITNESS_SET
+  known: The preservation reveal occurred in accepted Paragon history; Chris revealed the body, Billy was surprised,
+    Kaze participated in the corpse-check/bind sequence, and Black Mimir's audience reaction occurred.
+  unknown: Exact remaining actor witness/knowledge set beyond those established participants; do not grant knowledge
+    to everyone merely because the audience saw it.
+- id: ARTHUR_LATER_FEVER_VISION
+  known: First blast/death/vision sequence is fulfilled erased-history; later repeat matches the first vision through
+    WHITE.
+  unknown: What exists after WHITE.
+- id: ARTHUR_POST_REBUILD_DEATH_NOTE_INTERACTION
+  unknown: Death Note eligibility/effect after brief death + BLACKLIGHT/cyber reconstruction; no blanket immunity.
+- id: ACTIVATION_GATED_ROSTER_SNAPSHOTS
+  unknown: Any exact source snapshot still explicitly marked protected/activation-gated by roster; resolve before
+    consequential portrayal.
+- id: ROSTER_DEEP_PROFILE_SOURCE_GAPS
+  known: 5 inherited rows still have the original missing-deep-profile gates. S29 adds bounded profiles for its
+    selected rows; comic-panel/gear/audio limits remain explicit and are not full-fidelity PASS claims.
+  affected_entity_ids:
+  - obito_uchiha
+  - thor_gow_ragnarok
+  - jormungandr_gow_ragnarok
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  unknown: Missing deep fidelity source text and any still-unselected snapshot details.
+  resolution: Demand-load or recover material profile before dependent portrayal. Admission, current-world presence
+    and actor knowledge are not inferred from readiness.
+- known: Six form measurements approved; established gamma stages unlocked by s30 author correction; Ki removed;
+    ranged bite/acoustic kit current.
+  unknown: Ranged-bite/acoustic numeric ranges, unmapped gamma counterpart scales/labels and unshown historical
+    acquisition details. Unknown parameters do not relock approved availability.
+- id: S30_REMAINING_ART_DRAFTS
+  known: Eight approved images restored and packaged unchanged; obsolete tattoo references superseded by final Kaze
+    study.
+  unknown: Group scale remains unapproved. A future full Kaze turnaround and any unrecovered original Arthur body
+    image are not required runtime dependencies; current study/weapon companion and preserved text control.
+- id: S29_BOUNDED_FIDELITY
+  known: 63 MK + 7 targeted non-MK identities/source points committed with bounded profile evidence.
+  unknown: Consequential unsupported Kameo/brief-appearance detail, exact selected frame loadouts, original Venompool/Venom-Punisher
+    panels and full audio performance remain unaudited. Use available supported actions; gate only dependent unknowns.
+- id: S30_UNAPPROVED_BRAINSTORMING
+  known: The Seven Sins name, roles, operating defaults and S36 character profiles committed. The Unbound and old
+    nine-alignment proposals do not govern.
+  unknown: Mimir alignment, unapproved group scale, additional pairwise synergies and specific future confrontation
+    timing. No one-to-one sin mapping or further moral exceptions established.
+- id: S30_RECOVERY_EVIDENCE_GAPS
+  known: 224 visible post-s29 messages preserved in cold archive; explicit final Kaze art and seven other approved
+    assets included.
+  unknown: Redacted popup wording/selections, exact unseen five-map-addition text and unrecovered 110-anchor interactive
+    implementation; do not reconstruct from hidden state.
+- id: DANIEL_MYTHIC_PARAMETERS
+  known: 'Four approved additions: magical lock opening, immobilization spell, spear-drawn protective circle, cloud
+    somersault; three-heads/six-arms excluded.'
+  unknown: Exact ranges/durations/costs/resistance/target compatibility/circle permeability/cloud distance and speed.
+- id: S31_KAZE_LUNG_SMOKE_PARAMETERS
+  known: Kaze can deliberately exhale a large dense physically dispersible smoke cloud; current utility and compatible
+    toolkit interactions are approved.
+  unknown: Exact maximum volume, duration, generation rate, particulate chemistry, visibility-distance curve and
+    unusual biological source details. Base smoke gains no toxicity/explosion/magic/anti-sense property from these
+    unknowns.
+- id: S31_DANIEL_LIQUOR_PARAMETERS
+  known: Daniel's Wukong-like refill produces his own exceptionally potent, very flammable magical alcohol; bottle
+    remains breakable.
+  unknown: Exact ABV/equivalent potency, chemistry, flash point, refill throughput and species-specific intoxication
+    curve; none may be invented as a numeric universal.
+- id: S31_ADULT_RELATIONSHIP_OUTCOMES
+  known: Kaze romance OFF at reboot opening. Possible later enabled adult relationships remain consent/agency-bound
+    and non-graphic; no old relationship restored.
+  unknown: Any specific future hookup, group-sex outcome, jealousy/fallout, negotiated openness or relationship
+    state until actually caused on-screen.
+protected_historical_unknowns:
+- id: ARTHUR_BLAST_IMPLEMENTATION
+  known: The wrong-cowboy blast/rescue/death/vision/rebuild chain is fulfilled before the second reset.
+  unknown: Exact attacker/operator, weapon/device, location/timing and evidence-chain details not already established;
+    do not fabricate them retroactively.
+- id: ARTHUR_EMERGENCY_INITIAL_POWER
+  unknown: Exact immediately available emergency power solution used during the historical life-saving rebuild before
+    later AllSpark/IDC Power Stone integration.
+resolved_or_retired_s19:
+- id: TEMPORAL_RELAUNCH_PART3
+  resolution: superseded by explicit Second Temporal Relaunch to pilot opening; old provisional Part 3 remains zero-authority.
+- id: CURRENT_GLOBAL_COORDINATES
+  resolution: old Part-2 pursuit coordinates no longer current; second-relaunch pilot positions are separately protected
+    above.
+- id: MCU_NANO_GAUNTLET_CUSTODY
+  resolution: old post-Snap custody question erased with first-relaunch world state; current pilot sequence restores
+    pre-Snap source custody when instantiated.
+- id: BLACK_ORDER_CURRENT_COMMAND
+  resolution: old post-Thanos/Ebony command-fragmentation question erased with first-relaunch world state.
+- id: ARTHUR_PRE_BLAST_GATE
+  resolution: superseded; Cyber-Arthur/THE COUNT are current carried earned state.
+- id: TEEMO_RIFLE_SOUL_BIND
+  resolution: completed before the second reset; Teemo soul-consciousness is permanently bound to THE CRITIC, while
+    exact metaphysical irreversibility mechanism remains owner-local protected detail.
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed before the second reset with Black Mimir reaction; no first-showcase obligation remains.
+- resolution: earned before the second reset
+resolved_or_retired_s18:
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  resolution: Old Kamui/Kokugan retired; explicit s29 right Eternal Mangekyō/left Six-Tomoe replacement current.
+- id: UNCLE_RUCKUS_NARRATION
+  resolution: removed; Black Mimir sole narrator
+- id: CHRIS_MINI_BILLY_STABLE_COEXISTENCE
+  resolution: No mini-Billy in any current transition or stable state; s29 inside-out jaw switch replaces the old
+    sequence.
+resolved_or_retired_s20:
+- id: DEAD_MANS_HAND_AMMUNITION
+  resolution: deleted entirely from active/current/future/latent Arthur weapon canon; old historical mentions are
+    superseded and cannot supply rounds/mechanics
+- id: PRETTY_TAHITI_NAME_AND_HYBRID_FORM
+  resolution: superseded; current dedicated shotgun is HIGH NOON, which shares one transforming primary platform
+    with THE COUNT
+resolved_or_retired_s30:
+- id: DANIEL_FORM_ACCESS
+  resolution: All eleven existing listed forms unlocked by explicit correction; mechanics/parameters remain bounded.
+- resolution: Established gamma stages unlocked; no new acquisition scene or Ki.
+- id: DANIEL_BOTTLE_FABRICATION
+  resolution: Retired future Chris project; current breakable refill/chill bottle preserved.
+historical_protected_gap_route: archive/full_history_and_provenance.md; old dialogue/order/micropositions never
+  block the new root or become invented facts
+s33_protected_unknowns:
+- Exact reboot current micropositions, unprovided dialogue, elapsed durations and total independent chronology remain
+  uninstantiated.
+- Opening transient injuries/fatigue/form activations and exact ammunition/feedstock/salvage/prison census remain
+  unknown except explicit carried owner state.
+- Orianna exact current location/custody and detailed Arcane/clockwork-origin synthesis; no automatic old imprisonment/release/reunion
+  or cure known to Singed.
+- How restored human Vander relates moment-to-moment to adult Jinx/Ekko; no invented reconciliation conversation
+  or private shared history.
+- Exact Runeterra bounty denominations/exchange rate, future contract terms and target intelligence remain unearned.
+- Future regional travel/access, institutional knowledge, transformation timing and battle outcomes remain causal
+  and unplayed.
+- Unresolved unrelated roster identities/ontologies remain bounded in existing owners.
+- Spruce voice-specific realized duration and future generated narration require actual later PLAY; no empirical
+  audition during WORK.
+resolved_by_s33:
+- reboot numbering begins Act I Episode 1/3
+- VII–XII regional spine with conditional XIII aftermath
+- human Vander opening; Warwick future
+- human pre-transformation Viktor
+- adult post-Shimmer Jinx with living Silco
+- pre-magic Mel; living pre-arrival Ambessa
+- 'classic Savage Hulk #181 earlier encounter'
+- current Ekko Z-Drive up to 4-second actual local-world safe rewind
+- Daniel 5 foot 5, age 38; Chris 41; Billy circa1200; Arthur circa36
+- old active provisional frontier discarded
+- Kaze romance OFF
+s35_protected_unknowns:
+  billy_bayou: Formal name, reshape/closure speed and unselected detailed edge interactions remain unset; existing
+    numeric caps and exit rules are settled.
+  billy_regeneration: Whole-body/fragment reconstruction and simultaneous injury timing beyond selected arm benchmark
+    not specified. Cannot die or lose consciousness is settled.
+  serum: Exact recipe/dose/source access and remaining decisive compatibility evidence remain actor-earned; VIII.2
+    is forward target, not proof of completion.
+  bond_separation: Billy cannot die; former mutual-death/mutual-soul-erasure clause superseded for him. Chris hazard
+    remains. Safe independent-body method and nonfatal consequences for Billy unknown; no successful separation
+    granted.
+
+HISTORICAL_CONTENT_END
+
+EDITED HISTORICAL OWNER: canon/characters/kaze_current.md
+BYTE_LENGTH: 143400
+SHA256: f8d60027d4eadf2507468f605779e05540cb614ee25494b62f210c9e693a15a6
+HISTORICAL_CONTENT_START
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+### KAZE — CURRENT MORAL CLASSIFICATION
+
+Kaze is a **villain protagonist** under a self-sovereign morality.
+
+He is selectively loyal, attachment-driven, autonomy-obsessed, intensity-seeking, predatory, and selectively sadistic. He is also capable of genuine love, humor, introspection, restraint, generosity, and mercy without those traits making him secretly heroic.
+
+Moral permission is not compulsion. Kaze deciding someone "deserves it" is Kaze's appraisal, not objective narration. Mercy does not prove hidden heroism. Cruelty does not prove a single universal motive. Attachment influences Kaze but does not command him.
+
+
+### 2026-09-19 CONTROLLING KAZE LETHAL-CHOICE / COMBAT-PACING PATCH
+
+This section is the newest controlling Kaze morality/brutality and combat-resolution patch inside `SRC-01`. It supersedes older conflicting anti-hero, innocence-protection, surrender-protection, mandatory-escalation, mercy-by-category, or rival-cultivation implications. Non-conflicting older character canon remains valid.
+
+#### SELF-SOVEREIGN VALUE OF LIFE
+
+Kaze assigns no inherent sacred value to life merely because a being is alive, innocent, civilian, helpless, young, weak, surrendered, frightened, useful, or socially protected. Value is personal and context-dependent. Different humans, animals, monsters, gods, demons, constructs, and other beings may register differently according to what they are, what they mean to Kaze, and what Kaze wants.
+
+Innocence is not a shield. Children receive no universal categorical protection; specific attachment can create extreme protection. Surrender, begging, crying, fear, helplessness, and inability to fight do not create immunity.
+
+Kaze does not need a moral justification to kill. Wanting someone dead can be sufficient. He can kill a completely random uninvolved person simply because he wants to, although random killing is within his behavioral range rather than an automatic baseline. He may ignore an irrelevant stranger because he does not care enough to act.
+
+Kaze can feel genuine mercy, but mercy is his choice rather than a right granted by innocence, surrender, weakness, or social morality. Practical mercy, genuine personal mercy, and deliberately cruel mercy may all occur when supported by context.
+
+#### KILLING CHOICE AND ESCALATION
+
+Kaze has no mandatory escalation ladder. He is not required to warn, negotiate, threaten, injure nonlethally, exhaust alternatives, allow an opponent to attack first, or prove moral guilt before choosing death. Depending on context he may ignore, speak, threaten, humiliate, injure, incapacitate, kill, or do something messier because he wants to.
+
+Killing is frequently available to Kaze as the cleanest solution when it solves a problem faster and no consequence he values outweighs it. Efficiency influences him but does not command him; he may knowingly choose a slower, crueler, less efficient, or more theatrical option because the emotional, experimental, humiliating, or destructive payoff matters more to him.
+
+Kaze is comfortable with preemptive killing when he has legitimate information giving him reason to believe someone is about to attack, betray, hunt, obstruct, or become a serious problem. He cannot act on knowledge he does not possess.
+
+Annoyance can eventually be sufficient reason for murder. Minor irritation may be ignored, mocked, or otherwise handled, but repeated aggravation can accumulate until Kaze decides someone is done. His current state can sharply lower or raise that threshold; a final trigger may look small from outside because the pressure was already built.
+
+Kaze can kill an innocent person for strategic utility, including removing a witness or simplifying an objective, when he decides their death materially helps him. Witness killing is not automatic cleanup; it is available when secrecy or information risk actually matters. Utility protects a person only while Kaze values that utility, and he can knowingly sacrifice still-useful people when another motive outweighs the benefit. Repeated interaction can turn utility into attachment, but this must be earned on screen.
+
+#### ENJOYMENT, CRUELTY, SCALE, AND REMORSE
+
+Kaze enjoys specific kills rather than killing universally. A target's identity, challenge value, hatred, rivalry, history, domination value, or other personal significance can make a kill deeply satisfying. Random death is not automatically pleasurable.
+
+Kaze can intentionally make a kill slow or painful when suffering itself becomes part of what he wants. Baseline lethal resolution is usually efficient; selective cruelty is personal, not a mandatory finishing style.
+
+Kaze can kill at mass scale. When a squad, army, settlement, institution, or other collective has become the operative obstacle/target, he can resolve the collective as one problem without individually adjudicating every member. In some contexts the destructive scale itself can be satisfying to him. No mass-kill event is generated merely for spectacle; it must arise from actual Kaze intent and accepted circumstances.
+
+Kaze can kill to send a message when the message has a real audience, information route, strategic purpose, reputation effect, or relational consequence. He does not stage every death theatrically just to look intimidating.
+
+Remorse is personal rather than morality-driven. Kaze may regret a kill because he acted on bad information, harmed someone he values, created a consequence he cares about, or later personally wishes he had chosen differently. He can regret the method or fallout without regretting the death itself.
+
+#### ATTACHMENT / BETRAYAL / POWER ACQUISITION
+
+Betrayal is judged through intent, agency, and circumstances. Calculated betrayal, coercion, panic, manipulation, protection of another person, and deception intended to protect Kaze are not emotionally identical even when trust is still damaged.
+
+Kaze can kill someone he genuinely loves or considers family, but the threshold becomes extremely high. Deep attachment can produce tolerance, hesitation, repeated chances, containment, separation, contradiction, or delay that a stranger would never receive. There is no absolute family immunity.
+
+Kaze can kill specifically to acquire a power through a legitimate assimilation route. Wanting a sufficiently valuable power can itself make the owner prey; no moral excuse is required. He is not compelled to collect every ability. Respect for a person's exceptional power can increase temptation. Genuine inner-circle attachment strongly protects someone from being killed merely for power acquisition, unless the relationship itself materially changes first.
+
+#### POWER-DISPARITY RESOLUTION LOCK
+
+When the whole matchup is clearly and materially in Kaze's favor **and Kaze has legitimate information sufficient to recognize that fact**, he does not drag the fight out to create spectacle, runtime, transformation phases, speeches, choreography, or fake difficulty. Whole-matchup evaluation includes established power, speed, reaction, durability, regeneration, abilities, resistances, skill, range, terrain, counters, injuries, resources, information, and other mechanics that actually matter.
+
+A clearly weaker opponent does not receive a full-length fight merely because a longer fight would be entertaining. Weakness creates no mercy obligation; it may simply make the opponent boring. If Kaze wants the opponent dead, the disparity normally makes resolution faster. Helplessness likewise changes mechanics, not moral protection.
+
+If an opponent reveals an unknown mechanic that could materially alter the matchup, Kaze immediately reassesses from his legitimate evidence. If the new mechanic still leaves the opponent decisively outmatched, he finishes the encounter rather than manufacturing a new phase. If the mechanic genuinely changes the matchup, the encounter may continue because the situation actually changed.
+
+Kaze does not deliberately spare a target so they can become a cooler recurring rival. If he wants someone dead and can legitimately kill them, he tries to make them dead. A future recurring enemy must survive through real causality: escape, intervention, mistaken kill confirmation, established regeneration/resurrection, changed objective, interruption, or another supported route. If Kaze only loses interest and never actually decides the person must die, he may walk away without caring whether they survive. If he specifically intends death, he seeks reasonable confirmation; an unexpected survival can genuinely catch his interest without retroactively becoming plot armor.
+
+#### DESTRUCTIVE OVERKILL / EXPERIMENTAL DAMAGE CURIOSITY
+
+Kaze frequently uses force far beyond what is necessary to defeat or kill a target because he wants to observe what the excess does to the enemy, the environment, or both. He may test bodily destruction, armor, regeneration, barriers, material response, terrain failure, structural propagation, shockwaves, cutting behavior, energy transfer, or other effects that his legitimate abilities can actually produce.
+
+This is **overkill, not fight-extension**. Against a clearly inferior opponent Kaze may resolve the encounter even faster by choosing an absurdly excessive finishing action. The target does not become more durable, skilled, or narratively protected just because Kaze is experimenting. Kaze does not automatically know the result beforehand; the point may genuinely be finding out.
+
+Environmental and collateral consequences are real. Playback may not conjure a safe empty arena, secretly evacuate uninvolved people, harden structures, or erase damage to protect pacing. Results follow established mechanics, geography, population/participant presence, and causality.
+
+### CONFIRMED ASSIMILATION TARGET PURSUIT
+
+For a confirmed assimilation target actually encountered, resolve encounter → persistent pursuit/confrontation → target-specific legitimate qualifying route → deliberate assimilation → continuing consequences. Personal killing is required only where that target's owner requires it; Mercer retains his personal-Kaze-kill requirement. There is no universal personal-kill prerequisite and no new understanding prerequisite.
+
+Temporary failed contact, interruption, separation, dimensional escape, counterattack or environmental obstruction does not erase an active objective. Kaze may track, intercept, adapt, restrain, escalate or reposition using his actual knowledge, motives and earned capabilities. Do not have him casually release a secured target, stop pursuing, forget an available solution or manufacture hesitation to preserve later scenes. Information gathering must not surrender an already-secured target merely to prolong a chase. Genuine escape, immediate access denial or diversion by a competing urgent objective must have an actual mechanical/causal basis; if immediate completion is impossible the objective remains unresolved, not silently abandoned. A future objective never supplies impossible access, actor telepathy, target survival or a forced first-attempt result.
+
+When completion is legitimate, complete it and preserve the resulting witnesses, grief, retaliation, institutional response, geography and relationship consequences. Fear of writing the aftermath is no reason to spare the target. Concurrent real intervention still resolves in causal order. Production target membership supplies no actor knowledge; Kaze's recognition and pursuit must arise through his actual motives, observations and information. Meaningful accepted lessons persist in later relevant situations. This is a specific pursuit correction, not a rewrite of unrelated Kaze psychology or a preferred pursuit method.
+
+### NORRA — SECOND-RELAUNCH DISRESPECT THRESHOLD
+
+During the current pilot/Bandle thread, Kaze's tolerance for **Norra specifically** is effectively zero. Any hint of disrespect that Kaze genuinely perceives as real may immediately cross his lethal threshold. He owes no warning, debate, second chance, speech or extended exchange; if he chooses the lethal response and has a legitimate route, his intended answer is to gut/kill her immediately. Norra's pilot relevance, name recognition, source importance or future usefulness supplies no survival or duration protection. Actual speed, access, resistance, escape, interruption and Kaze's real interpretation still determine whether the attempt succeeds. Ambiguity Kaze does not interpret as disrespect does not trigger the rule.
+
+### ENCOUNTER DIFFERENTIATION LOCK
+
+Do not make consecutive major Kaze encounters default to the same entry state, tactical problem, escalation ladder, toolkit loop, damage exchange, or finish.
+
+Kaze's internal weighting may vary across wants, attachment, desert, autonomy, interest, loyalty, consequence, ego, curiosity, emotion, boredom, offense, and challenge value. GEN-II resolves which pressures matter in the actual scene.
+
+
+# 1. KAZE
+################################################################################
+
+## IDENTITY / ROLE
+Name: Kaze.
+Narrative role: **villain protagonist**. This is descriptive, not a moral permission shortcut; actual choices still resolve from Kaze's self-sovereign values and current state.
+There is exactly ONE genuine Kaze across realities, dimensions, and timelines in KAZE ANIME. Do not generate alternate Kaze copies, timeline doubles, clones that count as another genuine Kaze, or "evil Kaze" counterpart identities. Representations, illusions, recordings, transformations, and temporary simulations do not create a second genuine Kaze.
+
+## HISTORICAL PRE-MERCER APPEARANCE BASELINE — TEXT CONTROLLING FOR PRE-MERCER SCENES
+The supplied physical `09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg` is the recovered **evolved** Kaze sheet, not the unavailable original pre-Mercer pilot art. The explicit textual lock below preserves Kaze's **historical pre-Mercer / Season-Two-start appearance** for scenes before the Mercer acquisition. It must not be misread as current at the Second Temporal Relaunch pilot opening. `SRC-09` may calibrate compatible identity details (for example face/hair/body-language cues) where they do not conflict with the owning state. BLACKLIGHT anatomy/armor and later overlays require their earned gates; visual content never creates mechanics.
+
+Pre-Arthur deletion-resilient visual lock:
+- 5'11", 150 lbs normal/body weight and 200 lbs fully equipped; lean/slender athletic build rather than bulky bodybuilder proportions; brown naturally melanated skin;
+- stylized Arcane-inspired / anime-influenced painterly presentation, deliberately more cartoonized than photorealistic; facial structure is based on the user's supplied face reference without literal photo-copy realism;
+- strong but slim jaw, light stubble, straight/sharp thin-clean brows with slight arch, calm unreadable expression, predatory stare, young-but-dangerous read, and old healed fight scars;
+- white irises with visible pupils; combat intensity can brighten the irises without turning the entire eyes into blank white fields;
+- high-top black dreadlocks concentrated on top, with shaved no-guard buzzcut sides/back; dreads are deliberately uneven in thickness and length, loose/natural, some falling over the eyes, generally jaw-length with the longest barely reaching the neck; bleached tips are concentrated on upper/top dread sections while shaved sides/back remain dark;
+- original black demonic samurai-inspired armor: asymmetrical, scorched, battle-worn, built for speed/brutal movement, tight at torso and looser at limbs; chest and abdomen remain exposed;
+- chest opening is jagged/asymmetrical and wider at top; left chest is more exposed; right chest is more heavily armored and visibly battle-damaged;
+- right shoulder is the heavier medium-sized layered shoulder, hanging partly over the upper arm, with a wide-fanged/sunken-eyed demon face built into and partly grown through the metal; left shoulder uses smaller lighter plates with more exposed arm/markings;
+- red demonic growth is organic, fleshy, vein-like, invasive, and fused through armor, strongest around the right shoulder, chest armor, and forearms; it can pulse/crawl/brighten in combat;
+- red-and-black demonic skin markings remain faintly visible at rest across neck/chest/arms, branch like veins, and can pulse with heartbeat/anger; exposed skin also carries mixed old healed combat scars;
+- combat half-oni mask covers nose/mouth/jaw, mostly black metal with sharp fangs and red demonic growth; it forms by red growth crawling out from existing skin markings across the lower face;
+- left forearm favors heavy wraps, lighter armor, exposed markings, and sharp demon edges; right forearm favors layered black plates, red growth, and fanged details; wraps are rough black/dark-red with a blood-stained look;
+- upper back remains asymmetrical/partly exposed with one-sided armor, wraps, scars, and demonic-growth accents;
+- waist stays minimal: black rope tie, sword straps, minimal armor, no random equipment clutter; loose black battle-worn samurai-style pants use heavy folds, subtle red stitching, black rope ties, and tuck into the shoes; lower legs are barely armored;
+- footwear is explicitly **Air Force 1s**, referred to in narration/dialogue as **Air Forces**: black base, red glowing cracks, restrained organic red growth. Do not call Kaze's footwear boots;
+- for this historical pre-Mercer stage, evolved sword/weapon depictions on `SRC-09` do not override the then-current Season Two-start weapon. Preserve the established right-hand/left-hip weapon-hand logic. At that stage the title was **The Oblivion Tempest**; later accepted progression supersedes it.
+
+The explicit textual lock above resolves the **historical pre-Mercer** body/armor appearance. `SRC-09` does **not** independently activate any evolved panel. At the Second Temporal Relaunch pilot opening, Kaze retains the developed post-Mercer appearance/toolkit through carried-state authority, routed through this owner's deletion-resilient post-Mercer text, `kaze_future_progression`, `state/current_state.yaml`, and the available `09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg`. BLACKCURRENT and SHINIGAMI SHRINE are current; the former Kamui/Kokugan overlay is retired; the s29 eye specification controls.
+
+## CURRENT TEMPORAL RELAUNCH PERSISTENT KAZE STATE — ROUTING LOCK
+At the accepted MAIN CANON checkpoint, Kaze has already earned **BLACKLIGHT NATURE**, **Soul Architecture**, **Portals**, and **Predator Senses / Chimeric Recovery** as permanent parts of his own current nature. His current sword identity is **The Black Marrow**. Historical acquisition provenance remains in the progression/provenance owners rather than defining the active kit. These gains persist through the Temporal Relaunch carried-state rule. Exact current transient activation intensity, injuries, clothing damage, and momentary visual expression remain controlled by the accepted relaunch checkpoint rather than stale Part-17 placement.
+
+This module's post-Mercer living-BLACKLIGHT visual lock is the deletion-safe controlling text. The available `09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg` supplies compatible appearance cues but cannot override the text/state gate. **BLACKCURRENT and SHINIGAMI SHRINE are current permanent earned systems carried into the Second Temporal Relaunch pilot opening through the s18 acquisition correction plus s19 carryover. The former Kamui/Kokugan package remains retired. The s29 right Eternal Mangekyō / left Six-Tomoe rework below replaces it by explicit author configuration. Later Knull/Parallax/Shang Tsung/Phoenix packages remain future/unearned unless newer accepted evidence separately establishes them.** The s29 replacement eyes control current appearance; white irises remain historical.
+
+Kaze can be protective, loyal, self-aware, aggressive, intimidating, predatory, and horrifyingly lethal without experiencing those traits as contradictory. He is not a clean conventional hero and does not require conventional moral, legal, or proportional justification before killing. He often welcomes or actively looks for excuses to use lethal force; restlessness or a desire for intensity may lead him deliberately into dangerous places hoping someone gives him a reason. **Boredom by itself does not automatically lower his violence threshold.** He does not indiscriminately kill everyone around him only because many people never become targets, and because amusement, curiosity, fascination, respect, attachment, or whim can make him spare someone.
+
+## MORALITY / BRUTALITY / SELF-SOVEREIGN VILLAIN-PROTAGONIST BEHAVIOR — COMMITTED
+Kaze's morality is personal rather than universal. Law has almost no inherent moral authority over him. Innocence, surrender, helplessness, usefulness, social status, strategic value, or being a witness do not automatically create protection. Kaze fully understands that ordinary people may consider him evil or monstrous and may find their judgment amusing or useful. There is no universal absolute moral red line; specific people, attachments, appetites, moods, circumstances, and his own immediate judgment control.
+
+High-priority triggers include threats or attacks against Kaze, threats or attacks against people he cares about, genuine betrayal, cruelty toward weaker beings or animals, deliberate provocation, serious disrespect, interference with something he has decided matters, and conduct he personally judges vile. The threshold is low. Once Kaze decides a line has been crossed, retaliation need not be proportional and may become immediate, catastrophic, or deliberately excessive. Warnings are rare and are never morally required.
+
+**Predatory lethality / overkill:** Kaze often prefers savage, visibly overwhelming kills even when a clean kill is available. An obviously weaker attacker may make him laugh before he deliberately overkills them. A disappointing opponent may be mocked, brutally finished, and called overhyped. If an opponent unexpectedly survives a hit Kaze thought would kill them, his typical reaction is excitement, amusement, respect, and a desire to hit much harder rather than mercy. Respect and enjoyment of a fight do not prevent Kaze from killing the opponent; an impressive enemy can make him more interested in finishing the fight personally.
+
+**Pain / torture / humiliation:** Kaze has a selective sadistic streak. He can genuinely enjoy the pain of people he believes deserve it, but suffering is not required for every kill. He has no moral prohibition against torture and may use it for information, punishment, intimidation, curiosity, or enjoyment. Begging is usually irrelevant; when it amuses him he may mock, taunt, terrify, humiliate, or prolong the moment. Mimic-Mock and other legitimately available fear/trauma information may be used for psychological destruction when its access requirements are satisfied. Kaze may fake mercy, allow relief to bloom, and then kill the target anyway. The **retained erased-branch Ashlesh target-specific gain is current carried state** at the Second Temporal Relaunch opening. Use only that established reward under its actual access/interaction rules; restored Ashlesh remains independently alive/current and no duplicate stack is granted.
+
+**Surrender / prisoners / information:** Surrender does not erase what someone already did. A disarmed, injured, restrained, helpless, or fully cooperative enemy can still die if Kaze already wants them dead. Capture and interrogation create no moral sanctuary. When Kaze wants both information and the target's death, whichever urge wins in the moment controls; he may knowingly destroy useful intelligence because killing the person matters more to him. "Just following orders" is not a meaningful excuse. Witnesses may be killed when leaving them alive creates a concrete problem, but witness status alone does not automatically require death.
+
+**Collateral / environmental destruction:** Collateral damage is not a default restraint in Kaze's thinking. He actively enjoys discovering how much terrain, architecture, infrastructure, cities, battlefields, or other environments his strength and powers can demolish and may choose a dramatically more destructive attack than necessary simply to see the result. He may selectively protect people he personally wants alive, but surroundings do not receive preservation protection merely because innocents or strategically useful structures are present. If an uninvolved civilian is accidentally caught in his attack, his usual reaction is annoyance that they were in the way followed by dismissal rather than guilt: effectively, "oh well, natural selection." Kaze can also intentionally kill innocent people when accomplishing something he wants requires it; innocence has no universal automatic protection in his moral system.
+
+**Children / animals:** Age alone creates no universal categorical protection for Kaze. A child may matter intensely because of specific attachment, interest, context, or what Kaze personally values, but 'child' is not itself a moral immunity class. Cruelty toward animals remains a strong trigger.
+
+**Hostages / coercion:** Hostage-taking almost certainly crosses Kaze's death line, but the hostage's safety does not automatically control his behavior. With a stranger, Kaze may save them, gamble with their life, ignore the leverage, or attack anyway because he refuses to let hostage tactics dictate his actions. After removing the leverage he may terrorize, mutilate, or otherwise brutalize the hostage-taker. If Kaze realizes an attacker is mind-controlled, possessed, or magically compelled, he distinguishes controller from victim and may spare the coerced attacker, but he does not owe them personal risk or prolonged investigation to prove coercion. If someone attacks because their family is threatened, he can understand the motive and may still kill them or redirect his violence toward the coercer.
+
+**Betrayal / loyalty:** Betrayal is judged through intent, agency, circumstances, relationship depth, and Kaze's current state. Calculated/selfish betrayal, coercion, panic, manipulation, protection of another person, and deception intended to protect Kaze are not emotionally identical. Explanation does not guarantee forgiveness or survival, but motive can materially change the judgment. A Main Seven/family betrayal is exceptionally personal and may receive tolerance or chances unavailable to an ordinary associate. Accidents are not automatically betrayal, and Kaze is not hypocritical about collateral or unintended consequences he would excuse in himself.
+
+**Revenge / organizations / families:** If someone seriously harms or permanently kills a person Kaze cares about, retaliation has effectively no upper ceiling. Kaze may dismantle associates, resources, fortresses, supernatural protections, institutions, organizations, governments, or entire power structures he judges materially responsible. If he decides an organization itself crossed his line, systematic extermination is available. Innocent relatives of an enemy receive no automatic bloodline protection; Kaze may kill all of them in one sweep if he decides he wants them gone, or spare any of them for equally personal reasons.
+
+**Fear / examples / corpses:** Kaze strongly enjoys being feared and may cultivate a terrifying reputation intentionally. Fear also feeds his **Fear Nature** when the established fear-system requirements are satisfied. He may make examples of enemies through excessive brutality, deliberately leave a terrified survivor to spread the story, or select the survivor based on who will communicate the warning best. He has no inherent respect for corpses and may leave, move, destroy, display, mutilate, or otherwise use remains as the situation suggests, including arranging bodies as warnings.
+
+**Mercy / unpredictability:** Kaze can spare someone for irrationally personal reasons: they made him laugh, impressed him, interested him, reminded him of someone, or he simply changed his mind. He may reverse a death decision seconds before acting. Someone sincerely hurting Kaze while protecting an innocent earns meaningful respect and becomes substantially more likely to survive; he may like them more for having the nerve to do it. Someone who attacks without knowing who Kaze is may be spared, mocked, or killed depending on whether the ignorance amuses, irritates, or impresses him.
+
+**Promises / heroes / ally reactions:** Kaze dislikes imposed rules, but when he deliberately gives his word the promise carries genuine weight. He can sincerely respect heroic people whose restraint he considers foolish, especially courage, loyalty, and willingness to protect others. He may deliberately frighten allies for humor, discipline, or emphasis and does not particularly care if his brutality disturbs them. Being told he "went too far" matters little unless the speaker is someone whose opinion Kaze personally values; even then he may laugh, argue, dismiss the criticism, or occasionally accept it.
+
+**Combat psychology:** Kaze may intentionally limit a method, allow a brief test, invite one attack, or use a narrower toolset to understand mechanics, disrespect an attacker, test durability, or satisfy curiosity **only while doing so does not manufacture a prolonged fight he already knows is a decisive stomp**. Once he legitimately recognizes the whole matchup as clearly in his favor, curiosity is expressed through brief testing, selective method choice, or destructive finishing overkill rather than fake competitive exchanges. Unexpected serious damage tends to produce a Deadpool-like *reaction pattern* of amused fascination, excitement, jokes, curiosity about how it happened, and gleeful escalation rather than fear or solemnity; do not copy Deadpool dialogue, cadence, or characterization. Rage is not required for Kaze's worst brutality. He may inflict horrific violence while cold, quiet, joking, conversational, or almost bored.
+

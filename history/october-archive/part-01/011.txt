@@ -1,0 +1,1425 @@
+# INTEGRATED APPENDIX — RUNETERRA CHAMPION CANON PROFILES v1.0.0
+################################################################################
+
+RUNETERRA CHAMPION CANON PROFILES
+Version 1.0.0
+Roster snapshot: 2026-09-12
+
+SCOPE
+CONFIRMED: Current League champion roster at Data Dragon 16.18.1. Base Runeterra continuity only.
+EXCLUDED: Every skin universe, alternate-universe skin biography, promotional persona, literal gameplay rule, fanon, and unsupported estimate presented as fact.
+PROJECT FIREWALL: Newer KAZE project corrections override this base reference during playback. This source cannot erase story-local continuity.
+EVIDENCE LABELS: CONFIRMED = directly supported; INFERENCE = reasoned estimate; CONDITIONAL = context-dependent; UNKNOWN = unsupported or unresolved.
+MEASUREMENTS: Height and weight are community visual estimates unless Riot explicitly confirms them elsewhere. They are always labeled INFERENCE here.
+
+GENERATION-WIDE SAFEGUARDS
+- Treat ability names as provenance leads, not automatic proof that every literal gameplay effect exists diegetically.
+- Before dialogue-heavy or plot-critical activation, reconcile this profile with the latest official biography, Riot-authored story, cinematic, comic, and current base VO.
+- Never import skins, obsolete retcons, fan estimates, game balance numbers, lanes, cooldowns, respawns, items, or match logic as canon.
+- Never convert a tendency into an absolute or grant knowledge the champion has no evidence path to possess.
+- Preserve species, ontology, factional knowledge, relationships, injuries, chronology, limitations, and current state.
+
+SHARED PROFILE RULES — SINGLE OWNER FOR EXACT REPEATED POLICY
+Each “Shared profile rule RPnn.” inside a champion section incorporates the complete corresponding rule below into that same section. These references replace exact duplicate policy sentences only. Identity, biography snippets, evidence labels, measurements, source links, named ability leads and all character-specific overrides remain in their original entries. Expand the references when reviewing a standalone profile. The snapshot is a verification index, not a substitute for the mandatory current official biography/base-VO activation check; truncated summaries and INFERENCE measurements are not complete profiles or exact combat geometry. Restoration recovers the existing 172 entries; it does not certify every inherited field. An uncorroborated roster label such as unaffiliated cannot establish faction neutrality. Inconsistent estimated unit pairs remain conflicting estimates, not a license to select one as exact anatomy. Resolve a materially needed reference claim through applicable primary evidence without changing a protected KAZE unknown.
+
+RP01: UNKNOWN — NARRATIVE ROLE/CLASSIFICATION: No compact roster field establishes a complete diegetic role, species, or ontology; resolve these from the cited official biography before activation.
+
+RP02: CONFIRMED — IMMUTABLE RULE/LIMIT: Classification, metaphysical rules, exact limits, and private knowledge extend only as far as current official evidence supports; gameplay is not an ontology source.
+
+RP03: UNKNOWN — KNOWLEDGE BOUNDARY: Any unstated knowledge, hidden capability, exact power ceiling, or universal awareness.
+
+RP04: CONDITIONAL: Current chronology and relationships must be reconciled against newer Riot-authored material when the champion becomes active.
+
+RP05: CONFIRMED: Preserve every objective, loyalty, conflict, fear, desire, and moral pressure explicitly established by the current biography and narrative corpus.
+
+RP06: INFERENCE: The canon synopsis may support situational behavioral expectations, but it does not establish a complete personality by itself.
+
+RP07: UNKNOWN: Unstated motive hierarchy, reactions to unprecedented events, trust, allegiance changes, and private feelings.
+
+RP08: CONFIRMED: Current base voice-over and Riot-authored dialogue control tone, register, cadence, vocabulary, humor, rhetoric, emotional shifts, and interaction patterns.
+
+RP09: UNKNOWN: A complete static speech model is not established by the short biography. Reverify base VO before substantial dialogue; never copy skin VO into base continuity.
+
+RP10: CONFIRMED: Current base splash, model, Riot cinematics, and canonical illustrations control anatomy, silhouette, face, hair, attire, equipment, movement, motifs, and power presentation.
+
+RP11: CONDITIONAL: Transforming, mounted, incorporeal, cosmic, elastic, or variable-size bodies may invalidate a single measurement.
+
+RP12: DO: Use current base canon, preserve evidence boundaries, and verify official material before plot-critical activation.
+
+RP13: DON'T: Import skins, fanon, obsolete characterization, literal gameplay balance, invented relationships, or unsupported capabilities.
+
+RP14: NEVER: Grant omniscience, erase defining conflicts, flatten the champion into their title/gameplay role, or present INFERENCE as CONFIRMED.
+
+RP15: BEHAVIORAL FORMULA: supported goal + established relationship + available knowledge + immediate pressure + canonical capability/limit -> context-dependent action.
+
+ALPHABETICAL CHAMPION INDEX
+- Aatrox
+- Ahri
+- Akali
+- Akshan
+- Alistar
+- Ambessa
+- Amumu
+- Anivia
+- Aphelios
+- Ashe
+- Aurelion Sol
+- Aurora
+- Azir
+- Bard
+- Bel'Veth
+- Blitzcrank
+- Brand
+- Braum
+- Briar
+- Caitlyn
+- Camille
+- Cassiopeia
+- Cho'Gath
+- Corki
+- Darius
+- Diana
+- Dr. Mundo
+- Draven
+- Ekko
+- Elise
+- Evelynn
+- Ezreal
+- Fiddlesticks
+- Fiora
+- Fizz
+- Galio
+- Gangplank
+- Garen
+- Gnar
+- Gragas
+- Graves
+- Gwen
+- Hecarim
+- Heimerdinger
+- Hwei
+- Illaoi
+- Irelia
+- Ivern
+- Janna
+- Jarvan IV
+- Jax
+- Jayce
+- Jhin
+- Jinx
+- K'Sante
+- Kai'Sa
+- Kalista
+- Karma
+- Karthus
+- Kassadin
+- Katarina
+- Kayle
+- Kayn
+- Kennen
+- Kha'Zix
+- Kindred
+- Kled
+- Kog'Maw
+- LeBlanc
+- Lee Sin
+- Leona
+- Lillia
+- Lissandra
+- Locke
+- Lucian
+- Lulu
+- Lux
+- Malphite
+- Malzahar
+- Maokai
+- Master Yi
+- Mel
+- Milio
+- Miss Fortune
+- Mordekaiser
+- Morgana
+- Naafiri
+- Nami
+- Nasus
+- Nautilus
+- Neeko
+- Nidalee
+- Nilah
+- Nocturne
+- Nunu & Willump
+- Olaf
+- Orianna
+- Ornn
+- Pantheon
+- Poppy
+- Pyke
+- Qiyana
+- Quinn
+- Rakan
+- Rammus
+- Rek'Sai
+- Rell
+- Renata Glasc
+- Renekton
+- Rengar
+- Riven
+- Rumble
+- Ryze
+- Samira
+- Sejuani
+- Senna
+- Seraphine
+- Sett
+- Shaco
+- Shen
+- Shyvana
+- Singed
+- Sion
+- Sivir
+- Skarner
+- Smolder
+- Sona
+- Soraka
+- Swain
+- Sylas
+- Syndra
+- Tahm Kench
+- Taliyah
+- Talon
+- Taric
+- Teemo
+- Thresh
+- Tristana
+- Trundle
+- Tryndamere
+- Twisted Fate
+- Twitch
+- Udyr
+- Urgot
+- Varus
+- Vayne
+- Veigar
+- Vel'Koz
+- Vex
+- Vi
+- Viego
+- Viktor
+- Vladimir
+- Volibear
+- Warwick
+- Wukong
+- Xayah
+- Xerath
+- Xin Zhao
+- Yasuo
+- Yone
+- Yorick
+- Yunara
+- Yuumi
+- Zaahen
+- Zac
+- Zed
+- Zeri
+- Ziggs
+- Zilean
+- Zoe
+- Zyra
+
+==============================================================================
+PROFILE 1 / 172
+AATROX
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Aatrox.
+CONFIRMED — IDENTITY/TITLE: the Darkin Blade. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: unaffiliated.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Once honored defenders of Shurima against the Void, Aatrox and his brethren would eventually become an even greater threat to Runeterra, and were defeated only…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/aatrox/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Deathbringer Stance, The Darkin Blade, Infernal Chains, Umbral Dash, World Ender.
+INFERENCE — ESTIMATED HEIGHT: 22’3 / 7.78m.
+INFERENCE — ESTIMATED WEIGHT: 2 tons / 1.8 tonnes.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 2 / 172
+AHRI
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Ahri.
+CONFIRMED — IDENTITY/TITLE: the Nine-Tailed Fox. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: ionia.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Innately connected to the magic of the spirit realm, Ahri is a fox-like vastaya who can manipulate her prey's emotions and consume their essence—receiving flashes…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/ahri/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Essence Theft, Orb of Deception, Fox-Fire, Charm, Spirit Rush.
+INFERENCE — ESTIMATED HEIGHT: 5’5" / 1.65m.
+INFERENCE — ESTIMATED WEIGHT: 145 lbs / 65 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 3 / 172
+AKALI
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Akali.
+CONFIRMED — IDENTITY/TITLE: the Rogue Assassin. Full name: Akali Jhomen Tethi.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: ionia.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Abandoning the Kinkou Order and her title of the Fist of Shadow, Akali now strikes alone, ready to be the deadly weapon her people need.…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/akali/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Assassin's Mark, Five Point Strike, Twilight Shroud, Shuriken Flip, Perfect Execution.
+INFERENCE — ESTIMATED HEIGHT: 5'3" / 1.60m.
+INFERENCE — ESTIMATED WEIGHT: 110 lbs / 49 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 4 / 172
+AKSHAN
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Akshan.
+CONFIRMED — IDENTITY/TITLE: the Rogue Sentinel. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: shurima.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Raising an eyebrow in the face of danger, Akshan fights evil with dashing charisma, righteous vengeance, and a conspicuous lack of shirts. He is highly…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/akshan/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Dirty Fighting, Avengerang, Going Rogue, Heroic Swing, Comeuppance.
+INFERENCE — ESTIMATED HEIGHT: approximately 5'10" / 1.78m.
+INFERENCE — ESTIMATED WEIGHT: approximately 165 lbs / 75 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 5 / 172
+ALISTAR
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Alistar.
+CONFIRMED — IDENTITY/TITLE: the Minotaur. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: unaffiliated.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Always a mighty warrior with a fearsome reputation, Alistar seeks revenge for the death of his clan at the hands of the Noxian empire. Though…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/alistar/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Triumphant Roar, Pulverize, Headbutt, Trample, Unbreakable Will.
+INFERENCE — ESTIMATED HEIGHT: 10’5 / 3.17m.
+INFERENCE — ESTIMATED WEIGHT: 1500 lbs / 680 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 6 / 172
+AMBESSA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Ambessa.
+CONFIRMED — IDENTITY/TITLE: Matriarch of War. Full name: Ambessa Medarda.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: noxus.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: All who know the name Medarda respect and fear the family's leader, Ambessa. As a Noxian general, she embodies a deadly combination of ruthless strength…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/ambessa/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Drakehound's Step, Cunning Sweep, Sundering Slam, Repudiation, Lacerate, Public Execution.
+INFERENCE — ESTIMATED HEIGHT: approximately 6'2" / 1.88m.
+INFERENCE — ESTIMATED WEIGHT: approximately 220 lbs / 100 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 7 / 172
+AMUMU
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Amumu.
+CONFIRMED — IDENTITY/TITLE: the Sad Mummy. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: shurima.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Legend claims that Amumu is a lonely and melancholy soul from ancient Shurima, roaming the world in search of a friend. Doomed by an ancient…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/amumu/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Cursed Touch, Bandage Toss, Despair, Tantrum, Curse of the Sad Mummy.
+INFERENCE — ESTIMATED HEIGHT: 3’7" / 1.09m.
+INFERENCE — ESTIMATED WEIGHT: 35 lbs / 15 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 8 / 172
+ANIVIA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Anivia.
+CONFIRMED — IDENTITY/TITLE: the Cryophoenix. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: freljord.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Anivia is a benevolent winged spirit who endures endless cycles of life, death, and rebirth to protect the Freljord. A demigod born of unforgiving ice…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/anivia/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Rebirth, Flash Frost, Crystallize, Frostbite, Glacial Storm.
+INFERENCE — ESTIMATED HEIGHT: UNKNOWN.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+
+==============================================================================
+PROFILE 9 / 172
+APHELIOS
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Aphelios.
+CONFIRMED — IDENTITY/TITLE: the Weapon of the Faithful. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: mount-targon.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Emerging from moonlight's shadow with weapons drawn, Aphelios kills the enemies of his faith in brooding silence—speaking only through the certainty of his aim, and…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/aphelios/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: The Hitman and the Seer, Calibrum, Severum, Gravitum, Infernum, Crescendum, Weapons of the Faithful, Moonshot, Onslaught, Binding Eclipse, Duskwave, Sentry, Phase, Weapon Queue System, Moonlight Vigil.
+INFERENCE — ESTIMATED HEIGHT: 6’0" / 1.82m.
+INFERENCE — ESTIMATED WEIGHT: 130 lbs / 58 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 10 / 172
+ASHE
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Ashe.
+CONFIRMED — IDENTITY/TITLE: the Frost Archer. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: freljord.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Iceborn warmother of the Avarosan tribe, Ashe commands the most populous horde in the north. Stoic, intelligent, and idealistic, yet uncomfortable with her role as…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/ashe/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Frost Shot, Ranger's Focus, Volley, Hawkshot, Enchanted Crystal Arrow.
+INFERENCE — ESTIMATED HEIGHT: 5’9" / 1.75m.
+INFERENCE — ESTIMATED WEIGHT: 145 lbs / 65 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 11 / 172
+AURELION SOL
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Aurelion Sol.
+CONFIRMED — IDENTITY/TITLE: The Star Forger. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: unaffiliated.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Aurelion Sol once graced the vast emptiness of the cosmos with celestial wonders of his own devising. Now, he is forced to wield his awesome…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/aurelion-sol/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Cosmic Creator, Breath of Light, Astral Flight, Singularity, Falling Star, The Skies Descend.
+INFERENCE — ESTIMATED HEIGHT: UNKNOWN.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 12 / 172
+AURORA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Aurora.
+CONFIRMED — IDENTITY/TITLE: the Witch Between Worlds. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: freljord.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: From the moment she was born, Aurora navigated life with a unique ability to move between the spirit and material realms. Determined to learn more…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/aurora/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Spirit Abjuration, Twofold Hex, Across the Veil, The Weirding, Between Worlds.
+INFERENCE — ESTIMATED HEIGHT: approximately 5'3" / 1.60m.
+INFERENCE — ESTIMATED WEIGHT: approximately 115 lbs / 52 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 13 / 172
+AZIR
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Azir.
+CONFIRMED — IDENTITY/TITLE: the Emperor of the Sands. Full name: Omah Azir.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: shurima.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Azir was a mortal emperor of Shurima in a far distant age, a proud man who stood at the cusp of immortality. His hubris saw…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/azir/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Shurima's Legacy, Conquering Sands, Arise!, Shifting Sands, Emperor's Divide.
+INFERENCE — ESTIMATED HEIGHT: 8’5" / 2.56m.
+INFERENCE — ESTIMATED WEIGHT: 400 lbs / 181 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 14 / 172
+BARD
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Bard.
+CONFIRMED — IDENTITY/TITLE: the Wandering Caretaker. Full name: Bard.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: unaffiliated.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: A traveler from beyond the stars, Bard is an agent of serendipity who fights to maintain a balance where life can endure the indifference of…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/bard/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Traveler's Call, Cosmic Binding, Caretaker's Shrine, Magical Journey, Tempered Fate.
+INFERENCE — ESTIMATED HEIGHT: UNKNOWN.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 15 / 172
+BEL'VETH
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Bel'Veth.
+CONFIRMED — IDENTITY/TITLE: the Empress of the Void. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: void.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: A nightmarish empress created from the raw material of an entire devoured city, Bel'Veth is the end of Runeterra itself... and the beginning of a…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/bel-veth/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Death in Lavender, Void Surge, Above and Below, Royal Maelstrom, Endless Banquet.
+INFERENCE — ESTIMATED HEIGHT: UNKNOWN.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 16 / 172
+BLITZCRANK
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Blitzcrank.
+CONFIRMED — IDENTITY/TITLE: the Great Steam Golem. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: zaun.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Blitzcrank is an enormous, near-indestructible automaton from Zaun, originally built to dispose of hazardous waste. However, he found this primary purpose too restricting, and modified…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/blitzcrank/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+INFERENCE — ESTIMATED HEIGHT: 9’ / 2.74m.
+INFERENCE — ESTIMATED WEIGHT: 950 lbs / 430 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 17 / 172
+BRAND
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Brand.
+CONFIRMED — IDENTITY/TITLE: the Burning Vengeance. Full name: Kegan Rodhe.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: unaffiliated.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Once a tribesman of the icy Freljord named Kegan Rodhe, the creature known as Brand is a lesson in the temptation of greater power. Seeking…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/brand/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Blaze, Sear, Pillar of Flame, Conflagration, Pyroclasm.
+INFERENCE — ESTIMATED HEIGHT: 5’10" / 1.77m.
+INFERENCE — ESTIMATED WEIGHT: 160 lbs / 72 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 18 / 172
+BRAUM
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Braum.
+CONFIRMED — IDENTITY/TITLE: the Heart of the Freljord. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: freljord.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Blessed with massive biceps and an even bigger heart, Braum is a beloved hero of the Freljord. Every mead hall north of Frostheld toasts his…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/braum/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Concussive Blows, Winter's Bite, Stand Behind Me, Unbreakable, Glacial Fissure.
+INFERENCE — ESTIMATED HEIGHT: 7’5" / 2.26m.
+INFERENCE — ESTIMATED WEIGHT: 610 lbs / 276 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 19 / 172
+BRIAR
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Briar.
+CONFIRMED — IDENTITY/TITLE: the Restrained Hunger. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: noxus.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: A failed experiment by the Black Rose, Briar's uncontrollable bloodlust required a special pillory to focus her frenzied mind. After years of confinement, this living…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/briar/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Crimson Curse, Head Rush, Blood Frenzy, Snack Attack, Chilling Scream, Certain Death.
+INFERENCE — ESTIMATED HEIGHT: approximately 5'2" / 1.57m.
+INFERENCE — ESTIMATED WEIGHT: approximately 105 lbs / 48 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 20 / 172
+CAITLYN
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Caitlyn.
+CONFIRMED — IDENTITY/TITLE: the Sheriff of Piltover. Full name: Caitlyn Kiramman.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: piltover.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Renowned as its finest peacekeeper, Caitlyn Kiramman is also Piltover's best shot at ridding the city of its elusive criminal elements. She is often paired…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/caitlyn/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Headshot, Piltover Peacemaker, Yordle Snap Trap, 90 Caliber Net, Ace in the Hole.
+INFERENCE — ESTIMATED HEIGHT: 5’7" / 1.70m.
+INFERENCE — ESTIMATED WEIGHT: 135 lbs / 61 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 21 / 172
+CAMILLE
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Camille.
+CONFIRMED — IDENTITY/TITLE: the Steel Shadow. Full name: Camille Ferros.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: piltover.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Weaponized to operate outside the boundaries of the law, Camille is the Principal Intelligencer of Clan Ferros—an elegant and elite agent who ensures the Piltover…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/camille/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Adaptive Defenses, Precision Protocol, Tactical Sweep, Hookshot, Wall Dive, The Hextech Ultimatum.
+INFERENCE — ESTIMATED HEIGHT: 6’10" / 2.08m.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 22 / 172
+CASSIOPEIA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Cassiopeia.
+CONFIRMED — IDENTITY/TITLE: the Serpent's Embrace. Full name: Cassiopeia Du Couteau.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: noxus.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Cassiopeia is a deadly creature bent on manipulating others to her sinister will. Youngest and most beautiful daughter of the noble Du Couteau family of…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/cassiopeia/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Serpentine Grace, Noxious Blast, Miasma, Twin Fang, Petrifying Gaze.
+INFERENCE — ESTIMATED HEIGHT: 13’ / 3.96m.
+INFERENCE — ESTIMATED WEIGHT: 380 lbs / 172 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 23 / 172
+CHO'GATH
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Cho'Gath.
+CONFIRMED — IDENTITY/TITLE: the Terror of the Void. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: void.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: From the moment Cho'Gath first emerged into the harsh light of Runeterra's sun, the beast was driven by the most pure and insatiable hunger. A…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/cho-gath/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Carnivore, Rupture, Feral Scream, Vorpal Spikes, Feast.
+INFERENCE — ESTIMATED HEIGHT: 72’ / 21.9m.
+INFERENCE — ESTIMATED WEIGHT: UNKNOWN.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 24 / 172
+CORKI
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Corki.
+CONFIRMED — IDENTITY/TITLE: the Daring Bombardier. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: bandle-city.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: The yordle pilot Corki loves two things above all others: flying, and his glamorous mustache... though not necessarily in that order. After leaving Bandle City,…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/corki/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Hextech Munitions, Phosphorus Bomb, Valkyrie, Gatling Gun, Missile Barrage.
+INFERENCE — ESTIMATED HEIGHT: 2’10" / 0.86m.
+INFERENCE — ESTIMATED WEIGHT: 40 lbs / 18 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 25 / 172
+DARIUS
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Darius.
+CONFIRMED — IDENTITY/TITLE: the Hand of Noxus. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: noxus.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: There is no greater symbol of Noxian might than Darius, the nation's most feared and battle-hardened commander. Rising from humble origins to become the Hand…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/darius/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Hemorrhage, Decimate, Crippling Strike, Apprehend, Noxian Guillotine.
+INFERENCE — ESTIMATED HEIGHT: 6’5" / 1.95m.
+INFERENCE — ESTIMATED WEIGHT: 266 lbs / 120 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 26 / 172
+DIANA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Diana.
+CONFIRMED — IDENTITY/TITLE: Scorn of the Moon. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: mount-targon.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Bearing her crescent moonblade, Diana fights as a warrior of the Lunari—a faith all but quashed in the lands around Mount Targon. Clad in shimmering…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/diana/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Moonsilver Blade, Crescent Strike, Pale Cascade, Lunar Rush, Moonfall.
+INFERENCE — ESTIMATED HEIGHT: 5’10" / 1.77m.
+INFERENCE — ESTIMATED WEIGHT: 150 lbs / 68 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 27 / 172
+DR. MUNDO
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Dr. Mundo.
+CONFIRMED — IDENTITY/TITLE: the Madman of Zaun. Full name: 'Doctor' Mundo.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: zaun.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Utterly mad, tragically homicidal, and horrifyingly purple, Dr. Mundo is what keeps many of Zaun's citizens indoors on particularly dark nights. Now a self-proclaimed physician,…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/dr-mundo/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Goes Where He Pleases, Infected Bonesaw, Heart Zapper, Blunt Force Trauma, Maximum Dosage.
+INFERENCE — ESTIMATED HEIGHT: 8’8" / 2.64m.
+INFERENCE — ESTIMATED WEIGHT: 1100 lbs / 498 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 28 / 172
+DRAVEN
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Draven.
+CONFIRMED — IDENTITY/TITLE: the Glorious Executioner. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: noxus.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: In Noxus, warriors known as Reckoners face one another in arenas where blood is spilled and strength tested—but none has ever been as celebrated as…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/draven/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: League of Draven, Spinning Axe, Blood Rush, Stand Aside, Whirling Death.
+INFERENCE — ESTIMATED HEIGHT: 6’1" / 1.85m.
+INFERENCE — ESTIMATED WEIGHT: 200 lbs / 90 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 29 / 172
+EKKO
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Ekko.
+CONFIRMED — IDENTITY/TITLE: the Boy Who Shattered Time. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: zaun.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: A prodigy from the rough streets of Zaun, Ekko is able to manipulate time to twist any situation to his advantage. He uses his own…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/ekko/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Z-Drive Resonance, Timewinder, Parallel Convergence, Phase Dive, Chronobreak.
+INFERENCE — ESTIMATED HEIGHT: 5’9" / 1.75m.
+INFERENCE — ESTIMATED WEIGHT: 130 lbs / 58 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 30 / 172
+ELISE
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Elise.
+CONFIRMED — IDENTITY/TITLE: the Spider Queen. Full name: Elise Kythera Zaavan.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: shadow-isles.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Elise is a deadly predator who dwells in a shuttered, lightless palace, deep within the oldest city of Noxus. Once mortal, she was the mistress…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/elise/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Spider Queen, Neurotoxin, Venomous Bite, Volatile Spiderling, Skittering Frenzy, Cocoon, Rappel, Spider Form / Human Form.
+INFERENCE — ESTIMATED HEIGHT: 4’0" / 1.21m; 6’1" / 1.85m.
+INFERENCE — ESTIMATED WEIGHT: 200 lbs / 90 kg; 570 lbs / 258 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.

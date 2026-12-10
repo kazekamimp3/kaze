@@ -1,0 +1,388 @@
+{
+  "status": "SOLO_OPPORTUNITY_SCHEDULE_AFTER_E20_NO_NEW_DUEL",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "records": [
+    {
+      "actor": "Kaze",
+      "opponent": "Kayn/Rhaast",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": true,
+      "provisional_individual": false,
+      "id": "DUEL-01",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/0",
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "actor": "Kaze",
+      "opponent": "Fiddlesticks",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": true,
+      "provisional_individual": false,
+      "id": "DUEL-02",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/1",
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "actor": "Kaze",
+      "opponent": "Yone",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": true,
+      "provisional_individual": false,
+      "id": "DUEL-03",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/2",
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "actor": "Kaze",
+      "opponent": "Mordekaiser",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": true,
+      "provisional_individual": false,
+      "id": "DUEL-04",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/3",
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "actor": "Kaze",
+      "opponent": "Zaahen",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": true,
+      "provisional_individual": false,
+      "id": "DUEL-05",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/4",
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "actor": "Chris",
+      "opponent": "Micah Bell",
+      "selected_outcome": "Micah/Bob killed E3; later buried E12.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-11",
+      "status": "COMPLETED_E3",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/10",
+      "result_policy": "Fresh telling of the selected earlier arc under latest sources, retaining author locks and confirmed campfire dependencies; never double-count effects."
+    },
+    {
+      "actor": "Chris",
+      "opponent": "Jack Marston (adult 1914, RDR1)",
+      "selected_outcome": "Adult Jack/Clifford fatal E4; one authorized revival E11, separation/reconstruction E12. Current living Clifford is same actor.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-12",
+      "status": "COMPLETED_E4",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/11",
+      "result_policy": "Fresh telling of the selected earlier arc under latest sources, retaining author locks and confirmed campfire dependencies; never double-count effects."
+    },
+    {
+      "actor": "Chris",
+      "opponent": "Eyehole Man",
+      "selected_outcome": "Eyehole Man killed E1.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-13",
+      "status": "COMPLETED_E1",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/12",
+      "result_policy": "Fresh telling of the selected earlier arc under latest sources, retaining author locks and confirmed campfire dependencies; never double-count effects."
+    },
+    {
+      "actor": "Chris",
+      "opponent": "Colm O'Driscoll",
+      "selected_outcome": "Apparent Colm/Hawking fatal encounter E5, aftermath E6; Busta/Brian expulsion and Billy recognition preserved.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-14",
+      "status": "COMPLETED_E5",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/13",
+      "result_policy": "Fresh telling of the selected earlier arc under latest sources, retaining author locks and confirmed campfire dependencies; never double-count effects."
+    },
+    {
+      "actor": "Chris",
+      "opponent": "Mr. Nimbus",
+      "selected_outcome": "Nimbus ALIVE, wounded, departed under agreement E2. Old death superseded.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-15",
+      "status": "COMPLETED_E2",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/14",
+      "result_policy": "Fresh telling of the selected earlier arc under latest sources, retaining author locks and confirmed campfire dependencies; never double-count effects."
+    },
+    {
+      "actor": "Billy",
+      "opponent": "Tahm Kench",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-16",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/15",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Billy",
+      "opponent": "Nautilus",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-17",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/16",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Billy",
+      "opponent": "Pyke",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-18",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/17",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Billy",
+      "opponent": "Illaoi",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-19",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/18",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Billy",
+      "opponent": "Nami",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-20",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/19",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Daniel",
+      "opponent": "Wukong",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-21",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/20",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Daniel",
+      "opponent": "Gragas",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-22",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/21",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Daniel",
+      "opponent": "Lee Sin",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-23",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/22",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Daniel",
+      "opponent": "Sett",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-24",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/23",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Daniel",
+      "opponent": "Akali",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-25",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/24",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Arthur",
+      "opponent": "Graves",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-26",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/25",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Arthur",
+      "opponent": "Gangplank",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-27",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/26",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Arthur",
+      "opponent": "Twisted Fate",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-28",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/27",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Arthur",
+      "opponent": "Samira",
+      "selected_outcome": "Samira killed by Arthur E14; weapons looted.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-29",
+      "status": "COMPLETED_E14",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/28"
+    },
+    {
+      "actor": "Arthur",
+      "opponent": "Miss Fortune",
+      "selected_outcome": "Retain actual author-selected outcome and source gates; no old completion inferred. Execute through new choices and valid mechanics.",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-30",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/29",
+      "schedule_lane": "ENSEMBLE_HELD_PRESERVED"
+    },
+    {
+      "actor": "Frank Castle",
+      "opponent": "Lucian",
+      "selected_outcome": "See full card and source conditions",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-31",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/30"
+    },
+    {
+      "actor": "Frank Castle",
+      "opponent": "Vayne",
+      "selected_outcome": "See full card and source conditions",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-32",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/31"
+    },
+    {
+      "actor": "Frank Castle",
+      "opponent": "Akshan",
+      "selected_outcome": "See full card and source conditions",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-33",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/32"
+    },
+    {
+      "actor": "Frank Castle",
+      "opponent": "Kalista",
+      "selected_outcome": "See full card and source conditions",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-34",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/33"
+    },
+    {
+      "actor": "Frank Castle",
+      "opponent": "Talon",
+      "selected_outcome": "See full card and source conditions",
+      "geographic_destruction_required": false,
+      "provisional_individual": false,
+      "id": "DUEL-35",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_record": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip!preserved/source_snapshot/20-16_ROSTER_DUELS_TRAVEL-2-.md -> topic_sources/Season_3_Duel_Ledger.json#/records/34"
+    },
+    {
+      "id": "DUEL-46",
+      "actor": "Kaze",
+      "opponent": "Baldur",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "selected_outcome": "Separate author-selected matchup; outcome unawarded. Real motive, access and researched mechanics control.",
+      "source_record": "research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+      "geographic_destruction_required": true,
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    },
+    {
+      "id": "DUEL-47",
+      "actor": "Kaze",
+      "opponent": "Kratos",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "selected_outcome": "Separate author-selected matchup; outcome unawarded. Real motive, access and researched mechanics control.",
+      "source_record": "research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+      "geographic_destruction_required": true,
+      "schedule_lane": "KAZE_SOLO_WITH_BRIAR",
+      "scheduling_note": "Selected solo opportunity, unordered. Noxus first; actual agency, route, access and consequences govern timing. No completed outcome or removed reward granted."
+    }
+  ],
+  "counts": {
+    "historical_positions": 30,
+    "new_author_selected": 2,
+    "total_records": 32,
+    "by_status": {
+      "PROSPECTIVE_NOT_OCCURRED": 21,
+      "COMPLETED_E3": 1,
+      "COMPLETED_E4": 1,
+      "COMPLETED_E1": 1,
+      "COMPLETED_E5": 1,
+      "COMPLETED_E2": 1,
+      "COMPLETED_E14": 1,
+      "RETIRED_BY_AUTHOR": 5
+    },
+    "count_is_quota": false
+  },
+  "additional_confrontations": [
+    "Kaze / Heimdall: COMPLETED E15, Heimdall dead; no repeat.",
+    "Daniel / Tai Lung: COMPLETED E13, Tai Lung alive injured; no automatic rematch.",
+    "Remaining native/crossover conflicts require independent motives and real access."
+  ],
+  "completed_new_branch_events": [
+    "DUEL-11",
+    "DUEL-12",
+    "DUEL-13",
+    "DUEL-14",
+    "DUEL-15",
+    "DUEL-29"
+  ],
+  "completion_rule": "Future delivery must be keyed to this branch. Old completed-only-S3 markers confer nothing. Frank’s five and Meatwad’s duel stay retired; no replacement quota.",
+  "owner": "state/Post_Chris_Restart.json"
+}

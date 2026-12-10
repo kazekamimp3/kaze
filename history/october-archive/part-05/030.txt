@@ -1,0 +1,551 @@
+### S37 predecessor owner — state/unresolved.yaml
+HISTORICAL ONLY; NOT EXECUTABLE CURRENT AUTHORITY.
+BYTE_LENGTH: 14597
+SHA256: 5e871a9f327fa4cffb1cfd594df7722fc889e5a06595ff4457aaa70637867c37
+HISTORICAL_CONTENT_START
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s37-SEASONS-2-3
+module_id: unresolved
+policy: Unknown stays unknown. Character/event owners may contain narrower protected unknowns; this ledger records
+  cross-cutting/current blockers and does not erase owner-local unknowns.
+current_blockers:
+- id: CATFISH_PENITENTIARY_EXACT_ROSTER_COUNT
+  known: Selected delivered evidence establishes two captured exchange guards and VI.3 attempted restraint loosening;
+    full roster remains unknown. No older discarded-route population imported. One living Warwick is also established
+    inside Billy by retained VII/repair and X.2; sisters await visit outside.
+  unknown: Unprovided later changes, complete individual inmate identities/social map and later containment-failure
+    details; do not invent from roster membership or future plans.
+- id: SECOND_RELAUNCH_TRANSIENT_CARRYOVER
+  known: Legitimately earned permanent progression, memories and owned signature equipment carry for Kaze, Chris/Catfish
+Billy, Arthur and Daniel.
+  unknown: Exact temporary injury/fatigue persistence, intoxication, temporary charge states and non-established
+    transient transformations. do not turn this blocker
+    into a reason to erase known form state.
+- id: SECOND_RELAUNCH_ERASED_BRANCH_INCIDENTAL_CUSTODY
+  known: BELLY OF THE BILLY and specifically established persistent pre-second-reset possessions such as Teemo's
+    preserved remains and the current THE CRITIC/Teemo bind remain available under their owners.
+  unknown: Whether any incidental pre-second-relaunch Paragon prisoners, debris, generic salvage or other temporary
+    custody/resources cross the reset; fail closed unless explicit persistent ownership/evidence establishes an
+    exception.
+- id: COUNT_FEEDSTOCK_AND_AMMO_INVENTORY
+  known: Arthur currently owns UNSHAKEN, HIGH NOON and THE COUNT with shared feedstock-bounded generated-ammunition
+    architecture.
+  unknown: Exact compatible feedstock/material/energy reserves carried at the second-relaunch opening; derive from
+    established carried custody or later fabrication.
+- id: KAZE_BLACK_CURRENT_OFFSCREEN_ACQUISITION
+  known: BLACKCURRENT is current/earned/carried.
+  unknown: Exact unshown qualifying route/timing/access and whether Cole died; do not invent.
+- id: KAZE_SHINIGAMI_SHRINE_OFFSCREEN_ACQUISITION
+  known: Complete Sukuna assimilation/SHINIGAMI SHRINE is current/earned/carried using selected ch238 full-reincarnation
+    package.
+  unknown: Exact unshown encounter/access/assimilation choreography; do not invent.
+- id: CHRIS_CRITIC_PROVENANCE_AND_FUTURE_SERUM
+  known: Core THE CRITIC/Teemo retained; VIOLET ASCENDANCY successfully administered VII.2, Billy evolved VII.3
+    under selected repair. Prior future gate is satisfied, no repeat.
+  unknown: Unshown Critic chronology and unavailable literal VII source detail remain unknown; do not fabricate
+    recipe/dose or extra donor route. These coverage gaps do not relock earned serum.
+- id: TEEMO_REVEAL_WITNESS_SET
+  known: The preservation reveal occurred in accepted Paragon history; Chris revealed the body, Billy was surprised,
+    Kaze participated in the corpse-check/bind sequence, and Black Mimir's audience reaction occurred.
+  unknown: Exact remaining actor witness/knowledge set beyond those established participants; do not grant knowledge
+    to everyone merely because the audience saw it.
+- id: ARTHUR_LATER_FEVER_VISION
+  known: First blast/death/vision sequence is fulfilled erased-history; later repeat matches the first vision through
+    WHITE.
+  unknown: What exists after WHITE.
+- id: ARTHUR_POST_REBUILD_DEATH_NOTE_INTERACTION
+  unknown: Death Note eligibility/effect after brief death + BLACKLIGHT/cyber reconstruction; no blanket immunity.
+- id: ACTIVATION_GATED_ROSTER_SNAPSHOTS
+  unknown: Any exact source snapshot still explicitly marked protected/activation-gated by roster; resolve before
+    consequential portrayal.
+- id: ROSTER_DEEP_PROFILE_SOURCE_GAPS
+  known: 4 inherited rows retain their original missing-deep-profile gates. Thor's exact selected snapshot and bounded research are now resolved in the S37 roster and embedded Crossover_Fidelity_Audit; his remaining individual performance limits do not reopen that decision. Other comic-panel/gear/audio limits remain explicit.
+  affected_entity_ids:
+  - obito_uchiha
+  - jormungandr_gow_ragnarok
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  unknown: Missing deep fidelity source text and any still-unselected snapshot details.
+  resolution: Demand-load or recover material profile before dependent portrayal. Admission, current-world presence
+    and actor knowledge are not inferred from readiness.
+  known: Six form measurements approved; established gamma stages unlocked by s30 author correction; Ki removed;
+    ranged bite/acoustic kit current.
+  unknown: Ranged-bite/acoustic numeric ranges, unmapped gamma counterpart scales/labels and unshown historical
+    acquisition details. Unknown parameters do not relock approved availability.
+- id: S30_REMAINING_ART_DRAFTS
+  known: Eight approved images restored and packaged unchanged; obsolete tattoo references superseded by final Kaze
+    study.
+  unknown: Group scale remains unapproved. A future full Kaze turnaround and any unrecovered original Arthur body
+    image are not required runtime dependencies; current study/weapon companion and preserved text control.
+- id: S29_BOUNDED_FIDELITY
+  known: 63 MK + 7 targeted non-MK identities/source points committed with bounded profile evidence.
+  unknown: Consequential unsupported Kameo/brief-appearance detail, exact selected frame loadouts, original Venompool/Venom-Punisher
+    panels and full audio performance remain unaudited. Use available supported actions; gate only dependent unknowns.
+- id: S30_UNAPPROVED_BRAINSTORMING
+  known: The Seven Sins name, roles, operating defaults and S36 character profiles committed. The Unbound and old
+    nine-alignment proposals do not govern.
+  unknown: Mimir alignment, unapproved group scale, additional pairwise synergies and specific future confrontation
+    timing. No one-to-one sin mapping or further moral exceptions established.
+- id: S30_RECOVERY_EVIDENCE_GAPS
+  known: 224 visible post-s29 messages preserved in cold archive; explicit final Kaze art and seven other approved
+    assets included.
+  unknown: Redacted popup wording/selections, exact unseen five-map-addition text and unrecovered 110-anchor interactive
+    implementation; do not reconstruct from hidden state.
+- id: DANIEL_MYTHIC_PARAMETERS
+  known: 'Four approved additions: magical lock opening, immobilization spell, spear-drawn protective circle, cloud
+    somersault; three-heads/six-arms excluded.'
+  unknown: Exact ranges/durations/costs/resistance/target compatibility/circle permeability/cloud distance and speed.
+- id: S31_KAZE_LUNG_SMOKE_PARAMETERS
+  known: Kaze can deliberately exhale a large dense physically dispersible smoke cloud; current utility and compatible
+    toolkit interactions are approved.
+  unknown: Exact maximum volume, duration, generation rate, particulate chemistry, visibility-distance curve and
+    unusual biological source details. Base smoke gains no toxicity/explosion/magic/anti-sense property from these
+    unknowns.
+- id: S31_DANIEL_LIQUOR_PARAMETERS
+  known: Daniel's Wukong-like refill produces his own exceptionally potent, very flammable magical alcohol; bottle
+    remains breakable.
+  unknown: Exact ABV/equivalent potency, chemistry, flash point, refill throughput and species-specific intoxication
+    curve; none may be invented as a numeric universal.
+- id: S31_ADULT_RELATIONSHIP_OUTCOMES
+  known: Kaze romance OFF at reboot opening. Possible later enabled adult relationships remain consent/agency-bound
+    and non-graphic; no old relationship restored.
+  unknown: Any specific future hookup, group-sex outcome, jealousy/fallout, negotiated openness or relationship
+    state until actually caused on-screen.
+protected_historical_unknowns:
+- id: ARTHUR_BLAST_IMPLEMENTATION
+  known: The wrong-cowboy blast/rescue/death/vision/rebuild chain is fulfilled before the second reset.
+  unknown: Exact attacker/operator, weapon/device, location/timing and evidence-chain details not already established;
+    do not fabricate them retroactively.
+- id: ARTHUR_EMERGENCY_INITIAL_POWER
+  unknown: Exact immediately available emergency power solution used during the historical life-saving rebuild before
+    later AllSpark/IDC Power Stone integration.
+resolved_or_retired_s19:
+- id: TEMPORAL_RELAUNCH_PART3
+  resolution: superseded by explicit Second Temporal Relaunch to pilot opening; old provisional Part 3 remains zero-authority.
+- id: CURRENT_GLOBAL_COORDINATES
+  resolution: old Part-2 pursuit coordinates no longer current; second-relaunch pilot positions are separately protected
+    above.
+- id: MCU_NANO_GAUNTLET_CUSTODY
+  resolution: old post-Snap custody question erased with first-relaunch world state; current pilot sequence restores
+    pre-Snap source custody when instantiated.
+- id: BLACK_ORDER_CURRENT_COMMAND
+  resolution: old post-Thanos/Ebony command-fragmentation question erased with first-relaunch world state.
+- id: ARTHUR_PRE_BLAST_GATE
+  resolution: superseded; Cyber-Arthur/THE COUNT are current carried earned state.
+- id: TEEMO_RIFLE_SOUL_BIND
+  resolution: completed before the second reset; Teemo soul-consciousness is permanently bound to THE CRITIC, while
+    exact metaphysical irreversibility mechanism remains owner-local protected detail.
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed before the second reset with Black Mimir reaction; no first-showcase obligation remains.
+resolution: earned before the second reset
+resolved_or_retired_s18:
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  resolution: Old Kamui/Kokugan retired; explicit s29 right Eternal Mangekyō/left Six-Tomoe replacement current.
+- id: UNCLE_RUCKUS_NARRATION
+  resolution: removed; Black Mimir sole narrator
+- id: CHRIS_MINI_BILLY_STABLE_COEXISTENCE
+  resolution: No mini-Billy in any current transition or stable state; s29 inside-out jaw switch replaces the old
+    sequence.
+resolved_or_retired_s20:
+- id: DEAD_MANS_HAND_AMMUNITION
+  resolution: deleted entirely from active/current/future/latent Arthur weapon canon; old historical mentions are
+    superseded and cannot supply rounds/mechanics
+- id: PRETTY_TAHITI_NAME_AND_HYBRID_FORM
+  resolution: superseded; current dedicated shotgun is HIGH NOON, which shares one transforming primary platform
+    with THE COUNT
+resolved_or_retired_s30:
+- id: DANIEL_FORM_ACCESS
+  resolution: All eleven existing listed forms unlocked by explicit correction; mechanics/parameters remain bounded.
+  resolution: Established gamma stages unlocked; no new acquisition scene or Ki.
+- id: DANIEL_BOTTLE_FABRICATION
+  resolution: Retired future Chris project; current breakable refill/chill bottle preserved.
+historical_protected_gap_route: archive/full_history_and_provenance.md; old dialogue/order/micropositions never
+  block the new root or become invented facts
+s33_protected_unknowns:
+- Exact reboot current micropositions, unprovided dialogue, elapsed durations and total independent chronology remain
+  uninstantiated.
+- Opening transient injuries/fatigue/form activations and exact ammunition/feedstock/salvage/prison census remain
+  unknown except explicit carried owner state.
+- Orianna exact current location/custody and detailed Arcane/clockwork-origin synthesis; no automatic old imprisonment/release/reunion
+  or cure known to Singed.
+- How restored human Vander relates moment-to-moment to adult Jinx/Ekko; no invented reconciliation conversation
+  or private shared history.
+- Exact Runeterra bounty denominations/exchange rate, future contract terms and target intelligence remain unearned.
+- Future regional travel/access, institutional knowledge, transformation timing and battle outcomes remain causal
+  and unplayed.
+- Unresolved unrelated roster identities/ontologies remain bounded in existing owners.
+- Spruce voice-specific realized duration and future generated narration require actual later PLAY; no empirical
+  audition during WORK.
+resolved_by_s33:
+- reboot numbering begins Act I Episode 1/3
+- VII–XII regional spine with conditional XIII aftermath
+- human Vander opening; Warwick future
+- human pre-transformation Viktor
+- adult post-Shimmer Jinx with living Silco
+- pre-magic Mel; living pre-arrival Ambessa
+- 'classic Savage Hulk #181 earlier encounter'
+- current Ekko Z-Drive up to 4-second actual local-world safe rewind
+- Daniel 5 foot 5, age 38; Chris 41; Billy circa1200; Arthur circa36
+- old active provisional frontier discarded
+- Kaze romance OFF
+s35_protected_unknowns:
+  billy_bayou: Formal name, reshape/closure speed and unselected detailed edge interactions remain unset; existing
+    numeric caps and exit rules are settled.
+  billy_regeneration: Whole-body/fragment reconstruction and simultaneous injury timing beyond selected arm benchmark
+    not specified. Cannot die or lose consciousness is settled.
+  serum: Successful VII.2 administration and VII.3 Billy evolution are established by retained selected repair.
+    Exact unavailable recipe/dose/dialogue remains unknown; original VIII target is superseded, not a future gate.
+  bond_separation: Billy cannot die; former mutual-death/mutual-soul-erasure clause superseded for him. Chris hazard
+    remains. Safe independent-body method and nonfatal consequences for Billy unknown; no successful separation
+    granted.
+s37_continuation_coverage:
+  exact:
+  - X.1
+  - X.2
+  - Selected replacement VIII.2 and VIII.3 inside repair
+  retained_summary:
+  - VII early serum/evolved Billy/Warwick/Silco/Smeech
+  - VIII.1 Frank/barge recovery
+  - Later amendment Cassandra death/Caitlyn appointment
+  unavailable:
+  - Full original VII episodes
+  - Full VIII.1
+  - Full IX episodes
+  protected:
+  - Exact total elapsed duration before X.2
+  - Unrecorded current actor micropositions/inventory/repair status
+  - Exact later THE COUNT full-charge total
+  - Mel awakening choreography without recovered IX transcript
+  - Death Note human succession unproved by prior pickup text
+  cursor: X.2 complete; X.3 unwritten
+  acceptance: PRE-PLAY / zero accepted remains unchanged
+
+HISTORICAL_CONTENT_END
+
+
+### S37 predecessor owner — visuals/visual_manifest.yaml
+HISTORICAL ONLY; NOT EXECUTABLE CURRENT AUTHORITY.
+BYTE_LENGTH: 6511
+SHA256: ded542093ce8a3881847d7933e7733e42038254df8a137fec8421ab423dbc6d3
+HISTORICAL_CONTENT_START
+schema_version: 4
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s36-SEVEN-SINS
+source_scope: appearance_and_reference_geography_only
+mechanics_from_images: false
+visuals:
+- visual_id: billy_baseline
+  path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Current closed-mouth swamp-horror design; compass Scout badge. Text mechanics and measurements control.
+  approved_source_filename: 9440C854-6634-4C9F-8F36-EB1647F4FA97.jpeg
+  byte_length: 723022
+  sha256: 8bda731f301989a9e660469af306af19cb7dbc5e25a800d2bbb3269ba7ba3da6
+- visual_id: kaze_reference
+  path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/kaze_future_progression.md
+  scope: Final explicit user lock; supersedes all earlier Kaze sheets, neck and arm references. Current owner locks
+    RIGHT red Eternal Mangekyo / LEFT purple Six-Tomoe eyes with no white-eye fallback, exposed KAZE abdomen/DNR
+    forehead identification cues and living right-side BLACKLIGHT; assets unchanged.
+  approved_source_filename: 50067575-3869-4C6A-A2C9-40A6B6CEB219.jpeg
+  byte_length: 801443
+  sha256: 72a7674cc8b2f4904d6a7988618f2feee1d089c8a97502efdcdeeb7656f4d4dc
+- visual_id: chris_current
+  path: 10_CHRIS_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Hidden-blade panel is FUTURE concept, not current equipment; CHOW MAIN spelling controls over inset typo.
+  approved_source_filename: EF51F8FD-6737-4759-BD61-6EBB1C630CC2.jpeg
+  byte_length: 861095
+  sha256: b78081aa07c4cfcc53ba1679e021c5223e5e8d4735395e16e6067fede1a7019e
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Gamma FUTURE/NOT YET EARNED captions superseded by later explicit unlock; no Ki restored; heights at shoulder;
+    panels not to scale.
+  approved_source_filename: 3E0D87D3-EE54-49AD-BB20-FBDEB15EDFFE.jpeg
+  byte_length: 716456
+  sha256: 55b042b8f1514d7cd2152939d10c51b7bfd1a63e2d5ae0013297c8502b6215a4
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Earned six states through Sovereign; post-Sovereign tree remains future. Charge illustration does not create
+    current charge.
+  approved_source_filename: DF128FB7-B71D-40A8-A14E-30FFAB970E41.jpeg
+  byte_length: 882466
+  sha256: 3006499782c2d0a0451740949e738ca2954f564102e8f7a5893476f417fffa5a
+- visual_id: daniel_current
+  path: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/daniel.md
+  scope: UNLOCKS STORY-GATED caption superseded; eleven listed forms current. Literal ice hands/forearms in combat;
+    not all design illustrations instantiate current form.
+  approved_source_filename: 9F5DFD7E-5836-458D-BA24-C1A01261D47A.jpeg
+  byte_length: 983730
+  sha256: 841763b5828725399196c6c1baa6044281731539007c5f9570e2ebdc10daa0f6
+- visual_id: arthur_weapon_companion
+  path: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_future.md
+  scope: Weapon appearance companion; preserved body text remains authoritative. UNSHAKEN pair and HIGH NOON/THE
+    COUNT one transforming platform.
+  approved_source_filename: 289DC421-0FCC-4E34-AC9E-02B3BC8804F2.jpeg
+  byte_length: 1029681
+  sha256: 423b507227e86a99e1f44df74c28ba690dc85f135efc5a8dd734e7a059fc10f4
+- visual_id: runeterra_atlas
+  path: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+  authority: reference_geography_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: reference/runeterra/core.md
+  scope: Reference geography only; no actor positions, numeric scale, travel times or full-planet claim.
+  approved_source_filename: 99B52966-C229-47DB-B0EE-6AB6BF8328C1.jpeg
+  byte_length: 346219
+  sha256: 1358b31001963bfc52c19632c881e047c37ddcbc94c2728d06cf71e35772e40d
+authority_policy: Newest explicit correction > current written owner scope > selected approved reference > older
+  art. Printed stale gates cannot relock approved forms or build future equipment. Never infer a power from an illustration.
+superseded_visuals:
+- old Billy reference
+- earlier Kaze references
+- 10_KAZE_NECK_TATTOO_REFERENCE.jpeg
+- 11_KAZE_LEFT_ARM_TATTOO_REFERENCE.jpeg
+pending_artwork:
+- Group scale lineup remains UNAPPROVED DRAFT, excluded from controlling package
+- Future full Kaze turnaround if requested; final locked correction study is current foundation
+no_external_image_dependency: true
+s32_visual_overrides:
+  Kaze:
+    baseline: Asymmetrical RIGHT-side living BLACKLIGHT; Black Marrow not visible/carried at baseline
+    variation: Kaze may consciously suppress all visible BLACKLIGHT or expand to full-body armor + full mask
+    sword: Official reference sword depiction is manifested-state only; text owner controls summon/reintegration
+  Chris:
+    baseline: Current scavenger-gunslinger headlamp appearance while Predator mask build remains incomplete
+    predator_mask: Authentic 1987 Jungle Hunter shell/finish is text-owned active build; completed transforming-mask
+      visual is not yet an approved replacement image and must not be preloaded before build/test state.
+s33_text_overrides:
+  Daniel: 'Superseded by s35: 5 foot 8, 170 lb, age 38'
+  Chris: '41'
+  Billy: approximately1200; bayou region later known as Louisiana
+  Kaze: RIGHT biomass/EMS; LEFT Six-Tomoe; Black Marrow manifested only
+  Chris_mask: authentic mask starts with Kaze; build/appearance gated by actual transfer and engineering
+s35_text_overrides:
+  Daniel: 5 foot 8 / 170 lb / 38 years; text supersedes printed conflicting stats
+  Billy: Existing image remains pre-serum 8 foot 6 / 900 lb. Post-serum text owner supplies 10 foot 6 / 1700 lb
+    and evolved anatomy; no new image claimed.
+
+HISTORICAL_CONTENT_END
+
+
+### S37 predecessor owner — canon/characters/global_originals.md
+HISTORICAL ONLY; NOT EXECUTABLE CURRENT AUTHORITY.
+BYTE_LENGTH: 22359
+SHA256: 7e24212ab74955d0f6653f7c74d6532cd7e7b314359087732b3c72fbe4bf7294
+HISTORICAL_CONTENT_START
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+## PURPOSE AND AUTHORITY
+This file owns the current KAZE ANIME canon for the seven original leads: Kaze, Chris/Catfish Billy, Brian, Zion, Daniel. Kratos was separately recruited on-screen as the official additional squad member for the completed Dragon Ball campaign, never replaced or renumbered the Main Seven, and has since parted ways with Kaze after that campaign. His recruitment-era rules remain historical canon and reactivate only if later causality legitimately reunites him with the group. It supersedes older Dragon Ball sandbox guesses and any INTER-DIMENSIONAL CABLE-specific character ontology when those older rules conflict with this KAZE ANIME continuity.
+
+The separate **KAZE — Psychological, Personality & Speech Character Bible** now owns Kaze-specific psychology, personality, emotional logic, decision behavior, natural speech fidelity, and movement/physical/behavioral/vocal portrayal fidelity. This Main Seven Canon continues to own Kaze's identity, morality/brutality, relationships, powers, mechanics, metafictional permissions, and project-specific behavioral consequences. The Psychological Bible's physical-fidelity rules govern portrayal but do not create, remove, or override explicit power mechanics owned here. If an apparent conflict remains, classify it by responsibility first: Main Seven controls identity, morality/brutality permissions, relationships, powers, mechanics, metafictional permissions, and hard project consequences; the Psychological Bible controls psychology, speech, decision process, and portrayal. Apply the global authority hierarchy to any true same-responsibility conflict. If the controlling value is genuinely unresolved, preserve it as unresolved rather than inventing a reconciliation.
+
+Global precedence is owned by `SRC-00` / `authority/RUNTIME.md` and is not duplicated here. `SRC-05` owns the current clock and accepted playback state; `SRC-07` owns protected unknowns. Within that routing, this source owns Main Seven identity, powers, relationships, morality/brutality permissions, and character mechanics. Unknown stays unknown.
+
+## GLOBAL MAIN-SEVEN RULES
+- The seven must remain behaviorally, visually, mechanically, and comedically distinct.
+- Species diversity is intentional. Earthlings are allowed, but do not default the cast to interchangeable humans.
+- Similar powers require separate provenance when they come from different systems.
+- All meaningful character development must occur on-screen through pressure, choice, consequence, and changed behavior. Do not move decisive maturity, loyalty, trust, recruitment, death, transformation, acquisition, or relationship change between episodes.
+- Training may compress repetition, drills, travel, failures, conditioning and incremental improvement. **Montage the repetition; dramatize the breakthroughs.** The s11 Chris-specific fast-track overlaps earned Arthur practice, causally available salvage hunts and engineering; routine material acquisition can receive a concrete compressed mini-scene, while decisive acquisitions, deaths, recruitment, assimilation, first successful major tests and irreversible relationship changes remain fully dramatized. Elapsed time advances the whole world, not only the training room.
+- Never universalize one character's unique ability to their species.
+- Exact numerical power levels are NOT assigned unless the user later locks them.
+- Power can be enormous without a fabricated Scouter number.
+- Within the original Main Seven, Kaze, Catfish Billy, Chris and reworked Daniel possess literal fourth-wall/audience awareness. Kaze/Billy had their independent routes; Chris learned from Billy without retroactive private knowledge; Daniel has the expressly approved rework permission. Shared reciprocal narrator banter/roast relays route to `canon/presentation/PRESENTATION.md`. Other actors require their own source-supported meta route
+- KAZE ANIME is separate from INTER-DIMENSIONAL CABLE. Imported traits become KAZE ANIME canon only where this file or a newer user instruction explicitly carries them over.
+
+
+### KNOCKTURNAL ACTIVE ORIGINAL-CHARACTER SET
+
+For the active Second Temporal Relaunch at the pilot opening, the original-character set is **Kaze, Chris/Catfish Billy, and Daniel**. Daniel is a returning developed traveler in this branch, not a later rediscovery/rejoin.
+
+**Zion is explicitly removed from KNOCKTURNAL by the newest user correction.** His prior KNOCKTURNAL lane, scenes, off-camera presence, and downstream event consequences are void. He receives no fallback/re-entry route unless a newer explicit user instruction restores him. **Brian** and other prior traveling members are likewise not automatically active. Daniel's first-relaunch asleep-in-Runeterra rediscovery remains erased-history only; in the Second Temporal Relaunch he travels back with Kaze/Chris-Billy/Arthur and begins from the pilot opening with his legitimately earned permanent progression/memories. This event-specific cast rule does not erase broader non-KNOCKTURNAL canon unless separately stated.
+
+
+## CURRENT SIZE-SCALE OWNER ROUTES
+The former duplicated scale table is retired. Current measurements, equipment-state distinctions and relative scale come from the individual owners and state; generated art never overrides newer text corrections. Kaze: `canon/characters/kaze_current.md`; Chris/Billy pre-serum: `canon/characters/chris_catfish_billy_current.md`; Billy permanent post-serum baseline: `canon/characters/chris_catfish_billy_future.md#s35-permanent-evolution`; Daniel: `canon/characters/daniel.md`. Compare the actors' actually active forms rather than imposing a permanent cross-form height ranking. The old scale values are preserved only in the predecessor archive.
+
+## ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+The following baseline governed the beginning of the pilot episode. At that opening, no later episode, training arc, recruitment, assimilation, death, sword evolution, relationship development, transformation unlock, or permanent consequence was already completed merely because its destination was documented in this file. The current playback override immediately below now controls the active clock.
+
+For interpreting the historical original-series pilot baseline, this file distinguishes:
+- **original-series-pilot opening canon:** identity, personality, birth biology, innate/base abilities, pre-original-series-pilot bonds, mission motive, and equipment explicitly established as present at the opening;
+- **then-future roadmap canon:** committed destinations and mechanics that activate only when their prerequisite event is depicted in continuous story; milestones since depicted are active under the current playback override;
+- **unresolved material:** facts still requiring a user decision.
+
+Earned-on-screen rule:
+1. Training-derived skills and relationships activate only after the relevant training is shown.
+2. Recruits are not current squad members until their recruitment occurs on-screen.
+3. Assimilations, Soul Harvest gains, sword renames/evolutions, and imported nature layers do not exist before their qualifying events.
+4. Named deaths—including Teemo's—had not occurred at original-series pilot start and must occur on-screen before becoming current story history.
+5. Brian begins intact. His severed-head state cannot be used until the complete transition is shown.
+6. Kratos begins outside the group. His post-Valhalla provenance controls his later portrayal, but recruitment had not occurred at original-series pilot start.
+7. Future mechanics may be foreshadowed only through already-valid pilot abilities; foreshadowing cannot grant the completed reward early.
+8. Once a milestone is shown, its documented permanent consequences become active from that point forward.
+
+This was an origin-state rollback, not deletion of the approved roadmap. It did not erase intended later canon or change Kaze's main Dragon Ball extermination goal.
+
+### CURRENT PLAYBACK ROUTE
+The historical original-series pilot baseline above is provenance context only. Current accepted playback, void-state boundaries, Season Two opening spine, global destination routing, and current checkpoint are owned by `SRC-00` + `SRC-05`; unresolved implementation details are owned by `SRC-07`. This file does not duplicate those volatile values.
+
+
+################################################################################
+
+- Kaze: detailed transformation visuals, exact unlock events, exact numerical multipliers, and any form-specific costs not otherwise established.
+- Kaze permanent-death condition: intentionally mysterious.
+- Kaze sword: **The Oblivion Tempest** is the historical first-Season-Two-start stage; **The Black Marrow is current carried state** at the Second Temporal Relaunch opening under the post-Mercer living-weapon redesign. Its singularity, indestructibility, living organic geometry, left-hip/right-hand formation-draw/dismissal behavior, and non-automatic-infection rule are resolved. Exact unrecovered transition choreography from The Oblivion Tempest, complete energy-conduction list beyond committed overlays, and any later post-Black-Marrow title/evolution remain unresolved until earned/locked.
+- Kaze Darkin inheritance: Aatrox-specific memories, personality, named techniques, World Ender, vessel-building, combat experience, and full moveset remain excluded; no additional Darkin inheritance beyond the committed general package may be invented without approval.
+- Kaze meta-breaking limitation: intentionally mysterious; even whether Kaze fully understands it is audience-unknown.
+- External-source conduits: whether every permanent conduit becomes a full remote body/space/curse combat route.
+- Fear Avatar: normal merged-state damage relationship outside the separately resolved fully scaled merged distributed-damage application.
+- Hex/Curse Stacking: exact mark-combination rules.
+- Kaze: any sword evolution/name **after The Black Marrow** remains unresolved until explicitly established. The Black Marrow itself is already a hard post-Mercer destination with Kaze's current owner controlling its earned post-Mercer visual presentation; historical scenes still obey their state gate.
+- Season Two pilot implementation: the opening spine is fixed, but Norra's exact motive/knowledge/access route, first retaliation actors, information chain, regional escalation, intermediate battles/consequences, and Kaze's exact reactions remain story-discovered rather than preassigned.
+The oath wording itself is resolved.
+- Catfish Billy: unselected intermediate forms remain unspecified and unavailable; the s35 serum evolution is a permanent baseline, not an additional required transformation mode.
+- Catfish Billy post-mentor training: which mentor pairing was clearly hardest for him.
+- Catfish Billy marsupial pocket: complete inventory, capacity limits, and every possible retrieval maneuver remain unresolved; its combat-item-storage function and the confirmed Pocket Sand/aluminum-bat uses are resolved.
+- Catfish Billy hat: exact origin/history/full mechanics intentionally hidden.
+- Catfish Billy final-form numerical power level.
+- Brian: exact learned Ki/martial-arts techniques and any special transformations.
+- Brian: exact identity of the enemy-created mechanism and scene-specific location/antagonist circumstances that produce the committed beheading mechanics.
+- Zion: exact learned Ki/martial-arts techniques and any special transformations.
+- Daniel: `daniel.md` and its repertoire define the selected rework; exact origin/energy interoperability, form costs/limits and future new-form thresholds, clone-transfer limits, spear/footwear interface, retired Chris bottle-upgrade proposal and entry details remain under SRC-07. Vastayan magic is removed, not unresolved.
+
+
+## Source relationships and current adult-romance scope
+
+Other characters retain source-supported independent relationships. Kaze romantic behavior is OFF under current_state.KAZE_ROMANCE_ENABLED; later direct toggles create only prospective possibilities. `authority/ENGINE.md` owns the global relationship rule; `kaze_psychology.md` owns Kaze’s adult chemistry behavior. Preserve family, partners and existing loyalties without manufacturing encounters or outcomes.
+
+## S30 GROUP RECOVERY BOUNDARIES
+The recovered conversation reports shared banter and talking through serious disagreements across all members; exact popup wording/choices were redacted. Treat that as an attributed assistant summary, not verbatim user testimony or a mandatory reaction script. Explicit later owner-level behavior approvals control. THE UNBOUND is a superseded unaccepted name proposal; The Seven Sins is the committed S36 gang name. Earlier nine-alignment proposals are historical, non-governing interpretations, not character rules; consult S36 individual decision profiles. Mimir alignment remains unresolved. Kaze's established villain-protagonist identity remains.
+
+Other members' further pairwise interactions and combat/everyday synergies remain open for brainstorming. No hidden Work-only proposal, missing popup or unseen “five additions” list is reconstructed as canon.
+
+## Reboot roster recognition
+Chris may obsessively fan out; Kaze filters recognition through mocking, curiosity, excitement, dismissal and dark humor; Daniel through jokes, impressions, questions and drunken enthusiasm Recognition grants no hidden weaknesses, exact current loadouts, private plans/events, unobserved transformations or precise snapshot knowledge. Other actors do not automatically share this media knowledge or understand opaque Chicago slang.
+
+
+<a id="s36-seven-sins"></a>
+## S36 THE SEVEN SINS — GROUP OPERATING CONTRACT
+
+Committed by explicit esketit qapx on 2026-10-05. Owns group identity, roles and operating defaults; individual moral profiles remain in character owners. This configuration creates no story, recruitment, knowledge acquisition or elapsed time.
+
+```yaml
+name: The Seven Sins
+classification: Chosen-family gang; morally mixed independent members
+membership:
+- Kaze
+- Chris
+- Catfish Billy
+- Daniel
+- Arthur
+membership_ontology: Seven members/persons; Chris and Billy remain independent persons sharing one exterior body.
+  No additional body, recruit, split or revival is created. Historical Main Seven is a separate roster designation.
+leadership: No permanent boss. Relevant expertise guides the situation; anyone can refuse and the others work around
+  it.
+bonds:
+- Genuine love and chosen family
+- Shared pleasure, adventure and chaos
+- Mutual protection and survival
+- Shared ambitions and practical benefits
+operating_pattern: Pursue separate interests and regroup; a default, not mandatory scene splitting.
+emergency_support: Refusing a plan does not cancel emergency support. Back their own first and argue afterward;
+  protect their own regardless of outside blame and address responsibility privately. Actual awareness, access and
+  capability still govern aid.
+internal_boundaries:
+- Deliberate betrayal or selling a member out
+- Trying to control or coerce a member
+- Stealing or sabotaging something important to a member
+- Knowingly endangering someone a member loves
+conflict: Separate goals are respected unless they directly harm another member. Others mediate without binding
+  final authority; if neither backs down, hold off the disputed action and keep talking.
+first_response_to_violation: Confrontation and a chance to make it right.
+enforcement:
+  usual_enforcer: Kaze
+  scope: Any serious violation, usually after a warning; repeated deliberate betrayal included.
+  response: Beats the violator to teach them a lesson.
+  challenge: Anyone can challenge or intervene if punishment is considered unfair.
+  aftermath: The member stays; the matter is settled unless they repeat it. This is social resolution, not erasure
+    of injuries, damage, knowledge or relationship consequences.
+  distinction: Not punishment for mere disagreement, plan refusal or peaceful departure; no automatic unchallengeable
+    command authority, guaranteed hit, kill permission or magical compliance.
+peaceful_departure: Respect it; they remain loved and welcome back.
+new_family_membership: Everyone must agree before a newcomer becomes family. Approval here does not create any new
+  recruitment event.
+roles:
+  Kaze: Ace / enforcer
+  Chris: Gunslinger / inventor
+  Arthur: Heavy gunner / marksman
+  Catfish Billy: Predator / captor
+  Daniel: Trickster / skirmisher
+role_policy: Specialties, not limits, compulsory forms or prescribed choreography. Full earned kits and independent
+  agency remain active.
+symbolism: No one-to-one assignment of seven deadly sins is established.
+behavior_policy: Default dispositions, not mandatory reactions. No numerical morality, universal alignment or invented
+  missing values.
+```
+
+
+<a id="s36-evolving-reputation"></a>
+## S36 EVOLVING GANG NAME AND REPUTATION
+
+The Seven Sins is the selected current gang name, not an immutable future title or proof of existing public knowledge. As story progresses, actual deeds, witnesses, survivors, rumors, propaganda, institutions and encounters can change its reputation, public names, aliases and epithets. The gang may itself adopt a changed name through an on-page decision; do not silently rename it or force a scheduled rebrand. Outsider labels may differ from the name members use. No assigned seven-sins personality system follows from a name.
+
+Reputation is local, audience-specific and evidence-driven, not a universal fame/fear score. Track who knows which name, what deeds they attribute to whom, confidence or disputed claims, actual information carriers, delay and resulting behavior. A faction may fear, admire, hate, dismiss, misunderstand or remain unaware of the gang; public claims need not be true. Distinguish individual notoriety from group attribution, actual membership from public assumptions, established deeds from claims and current names from historical aliases. No audience-to-actor knowledge leak or automatic recognition across regions/universes.
+
+Current_state owns only actual earned public-knowledge/reputation/name deltas through existing knowledge/belief, relationship, institutional, information-map and consequence records. Materialize sparse records when a deed or explicit story decision earns them, retaining source, audience, carrier/time or unknown, former names and consequences. This configuration alone adds no public notoriety, current rumor, renaming event, introduction or story time. Prior legitimate information does not vanish when a name changes. Use earned reputation to affect recognition, access, alliances, hostility, bounties, pursuit, trade and intimidation only where the actor's goals, evidence and available institutions support it; no guaranteed fear or surrender.
+
+
+## S36 EVOLVING INTIMIDATION
+Intimidation changes with actual deeds, reputation, recognized name/alias, visible presence, demonstrated capability, delivery of threats and the target's experience. A previously dismissed gang may later inspire dread; a bluff exposed or failure witnessed can weaken its credibility. Direct menace can matter without prior fame; reputation can arrive before the gang does. Individual members can intimidate differently and their notoriety does not automatically transfer to all members.
+
+Resolve each target's response from what they perceive/believe, their goals, attachments, courage, resources, authority and ability to resist or escape. Outcomes can include fear, hesitation, bargaining, bluffing, appeasement, retreat, surrender, defiance, prepared countermeasures or retaliation; none is guaranteed by a label or name. Fear is not loyalty, surrender is not affection and public bravado is not proof of no fear. No universal intimidation meter, automatic aura/hypnosis, invented supernatural effect or forced cowardice. Existing explicit abilities keep their own mechanics. Record actual intimidation-driven knowledge, behavior, access/control, relationships and consequence debt in current_state; never pre-create an encounter in WORK/QA.
+
+
+<a id="s37-kit-and-state-routing"></a>
+## S37 current-state and full-kit routing
+
+Retrieve canon/characters/s37_kit_application.md for the committed efficient-use contract and signature behavior, together with this complete mechanic owner. Current availability is state/current_state.yaml, which reconciles delivered X.2. Pre-administration labels describe historical gates, not a relock after earned VII.2/VII.3 progression. Forward applications, Frank/47 enhancements and future story cards are configuration only until delivered. Explicit protection rules are in event/objectives.yaml#/s37_survival_constraints. No role label replaces the full kit.
+
+HISTORICAL_CONTENT_END
+
+
+### S37 predecessor owner — canon/characters/s37_kit_application.md
+HISTORICAL ONLY; NOT EXECUTABLE CURRENT AUTHORITY.
+BYTE_LENGTH: 44695
+SHA256: 1d0241915bffbaef63f26215e84184e015f81f42d17f61736640b1b8650188a8
+HISTORICAL_CONTENT_START
+# S37 Sins kit application
+
+Status: COMMITTED authoring/application contract. Source mechanics remain with each character owner; state/current_state.yaml owns actual availability. All dated scene opportunities remain prospective, not events already delivered.
+
+
+Latest user direction applies to **every member**, not only Daniel. The following action opportunities are part of the episode planning pass. Use the best sensible current option, including a signature joke or cruel flourish when that character would choose it. No move quota, forced weakness or discarded personality is introduced. Future victims and exact lethal-use placements stay undisclosed.
+
+## 1. Verified owner rules
+
+The newest owner corrections govern older summaries. Existing visuals were not re-audited.
+
+### Daniel: hair is a main trick, not an emergency footnote
+
+- **Already approved:** hair-made tools, small animal scouts and decoys. These may materially change an approach, distract an observer, test what can be seen, or supply a small practical tool.
+- **Not approved:** independent full-power Daniel copies, soul duplicates, a limitless clone army, duplicate actual inventory, automatic ice-transfer exits, telepathic reconnaissance or a perfect remote recording of conversations.
+- A scout obtains only information it actually senses **and conveys**. If a scene needs an unestablished remote sensory link, do not silently add one. Prefer a nearby monitored scout or a returning scout whose specific information/communication is actually established.
+- Exact maximum count, range and duration are unchosen. Use the qualitative approved ability at a modest visible local scale when a numerical maximum is not decisive; do not disable it just because no global cap was supplied. A dependent long-distance/many-body feat still needs its missing rule settled.
+- Hair creation does not automatically change Daniel's physical location or escape any restraint. Hair decoys and existing **ice clones** are distinct systems.
+

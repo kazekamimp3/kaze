@@ -1,0 +1,1341 @@
+### PREDECESSOR OWNER: event/roster.yaml
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: 5224eda639fa1e42c208ba47957a45c4f23218264f2370b7384289a27a1b12fc
+````text
+schema_version: 2
+cutover: KAZE-CUTOVER-2026-10-03-GENII-s33-SEASON2-REBOOT
+logical_owner: SRC-15 roster registry
+historical_slot_constraint: 124
+historical_slot_map: unresolved; do not reconstruct
+baseline_s9_rows: 185
+new_s10_rows: 39
+global_onset_rule: Second Temporal Relaunch current branch preserves the no-later-KNOCKTURNAL-wave rule. Ordinary
+  accepted imported participants with onset_presence present_at_global_onset/present_by_post_p3_heartbeat belong
+  to the existing global onset population; future_causal_entry is a narrow source-caused exception and is NOT a
+  later Knockturnal wave. Protected/externally anchored rows require their own legitimate route.
+meaningful_use_rule: Main group retains roughly 55–70% Season-Two presentation overall. Fixed imported roster participants
+  and fixed Season-Two Runeterra roster participants carry a meaningful-viewpoint obligation while causally available;
+  accepted death, destruction, permanent removal or blocking may end that obligation before any POV. No equal-time
+  quota, forced rotation, cameo dump, teleportation, forced alliance, stupidity, fight delay or survival protection.
+explicit_nonroster_choice:
+- Spider-Man 2099 / Miguel O’Hara — do not add or recommend unless the user explicitly asks later
+external_system_actors:
+- entity_id: uatu_watcher_what_if
+  display_name: Uatu / The Watcher — Marvel Studios What If...?
+  entity_class: external_observer
+  status: accepted_system_actor
+  activation: Evidence/domain-dependent notice and noninterference decision; no scheduled staircase or guaranteed
+    delay
+  physical_onset: false
+  notes: Not an ordinary Runeterra-map roster body unless later causally enters.
+  snapshot_status: activation_gated
+  snapshot: Exact animated What If...? Uatu snapshot unresolved; do not combine Season 1 and later knowledge/powers.
+- entity_id: loki_mcu_tva_variant
+  display_name: Loki — MCU TVA Variant
+  entity_class: external_anchored_participant
+  status: accepted_system_participant
+  activation: Post-Loki Season 2 temporal-nexus participant; KNOCKTURNAL relevance is evidence/domain dependent.
+  physical_onset: false
+  anchored_location: Temporal nexus sustaining branching timelines (post-Loki Season 2 finale state)
+  later_physical_entry: Requires a legitimate source-faithful intervention/manifestation route; never a new displacement
+    wave.
+  notes: Distinct from Earth-616 Loki; no omniscience, unrestricted remote action or automatic TVA solution.
+  snapshot_status: placement_resolved_fidelity_activation_gated
+- entity_id: tva_post_loki_s2
+  display_name: Time Variance Authority — post-Loki Season 2
+  entity_class: institution
+  status: accepted_system_actor
+  activation: timeline/multiversal anomaly investigation; no automatic pruning
+  physical_onset: false
+  personnel_candidates:
+  - Hunter B-15
+  - O.B.
+  - Casey
+  - Mobius subject to exact post-finale location
+  - source-faithful analysts/hunters as bounded support
+- entity_id: marvel_abstract_thresholds
+  display_name: Marvel abstract-cosmic threshold layer
+  entity_class: cosmic_system
+  status: accepted_system_actor
+  activation: domain-threshold only
+  members:
+  - Eternity
+  - Infinity
+  - Death
+  - Oblivion
+  - Living Tribunal
+  - Celestials as applicable
+  physical_onset: false
+host_native_response_systems:
+- entity_id: runeterra_cosmic_response
+  display_name: Runeterra cosmological response layer
+  entity_class: host_native_system
+  members:
+  - Aurelion Sol
+  - Bard
+  - Zoe / Aspect of Twilight
+  - Soraka
+  - Celestial Realm / Aspects
+  rule: independent domain-bounded detection/response; no automatic root-cause knowledge
+- entity_id: runeterra_void_response
+  display_name: Runeterra Void response layer
+  entity_class: host_native_system
+  members:
+  - Watchers
+  - Lissandra
+  - Bel'Veth
+  - Kai'Sa when causally relevant
+  rule: Watchers and Bel'Veth remain distinct agendas; prison integrity tested rather than auto-failing
+- entity_id: runeterra_death_response
+  display_name: Runeterra death/spirit response layer
+  entity_class: host_native_system
+  members:
+  - Kindred
+  - Mask Mother/deeper death spirits when threshold reached
+  - Viego
+  - Thresh
+  - Shadow Isles/Black Mist
+  rule: foreign death does not auto-enter any native death jurisdiction
+- entity_id: runeterra_divine_response
+  display_name: Runeterra spirit-god / Buhru response layer
+  entity_class: host_native_system
+  members:
+  - Nagakabouros / Illaoi
+  - Ornn
+  - Volibear
+  - Anivia
+  rule: respond through actual domain, perception, geography and motive
+- entity_id: runeterra_temporal_spirit_institutional
+  display_name: Runeterra temporal/spirit/institutional response layer
+  entity_class: host_native_system
+  members:
+  - Zilean
+  - Ryze
+  - Shen / Kinkou
+  - Karma
+  - Swain / Noxus
+  - LeBlanc / Black Rose
+  - Targon / Solari / Lunari
+  rule: independent institutional/realm responses; no universal Runeterra government
+entourage_policy:
+  group_onset_clusters:
+  - Avengers / MCU Endgame Battle-of-Earth contingent
+  - Furious Five
+  - Parr family block
+  - Ed Edd &, Eddy
+  - Mickey Mouse Clubhouse
+  - Telatubbies
+  - Elmo's world
+  - Fantastic 4
+  - Inhumans
+  - Rick & Morty
+  - Light Yagami + Ryuk
+  - Phish (original four band members)
+  - Chris / Catfish Billy
+  explicit_detached_at_onset:
+  - Arthur Morgan — detached from Entire Van Der Linde Gang
+  snapshot_support_candidates:
+    Doctor Doom: bounded Doombots / Latverian security if snapshot/geography supports
+    Darkseid: Parademon detachment if snapshot supports
+    Emperor Palpatine: appropriate Sith Eternal / Final Order security/cult support; not whole Final Order by default
+    Sauron: bounded Orc/Uruk command force if selected snapshot/geography supports
+    Voldemort: Death Eater cell when exact snapshot supports
+    Skelator: core Evil Warriors if selected continuity supports
+    Ultron: source-faithful drone bodies where selected snapshot/deployable resources support
+    Sung Jinwoo: Shadow Army if selected snapshot already possesses it
+    Dormammu: bounded Dark Dimension servants if snapshot/realm-interface supports
+    Trigon: bounded demonic servants if snapshot supports
+    God Emperor Doom: bounded Battleworld/Thor-Corps support only after exact dependency research
+    Maestro: regime guards/followers if selected rule-state supports
+    Genghis Khan: documented military retinue, not entire empire
+    King Kamehameha: documented warrior/royal retinue, not entire historical force
+  already_rostered_faction_clusters:
+    Bayverse Decepticons:
+    - Megatron
+    - Starscream
+    - Shockwave
+    - Soundwave
+    - Barricade
+    Bayverse Autobots:
+    - Optimus Prime
+    - Bumblebee
+    - Ironhide
+    - Drift
+    - Ratchet
+    - Grimlock
+  post_onset_faction_builders:
+  - Joker
+  - Batman Who Laughs
+  - Magneto
+  - Makima
+  - Emperor Palpatine
+  - Doctor Doom
+  - Nick Fury
+  - Optimus Prime
+  - Megatron
+  - Ultron
+  - Voldemort
+  - Loki
+  mass_force_cap: No blanket numerical cap. Do not import a whole empire without authorization; retain an intrinsic
+    deployable force actually possessed by the selected snapshot.
+  independent_contract_actor: Lockdown retains his own source-supported contracts/objectives; no automatic Megatron
+    subordination.
+total_registry_rows: 296
+counting_rule: Registry rows are admission records, not a count of imported bodies. Original participants, paired/group
+  slots and the EXTERNAL-ANCHORED TVA-Loki row are included. Expanded members and accepted-scene support are not
+  new admission rows.
+state_owner: 'state/current_state.yaml: presentation.roster_coverage and accepted entity state; no mutable coverage
+  duplicated here'
+registry_rows:
+- entity_id: kaze
+  display_name: Kaze
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: KAZE ANIME current KNOCKTURNAL entry state
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: kaze
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: kaze_current
+    selectors:
+    - Kaze
+    verification: project_owned_canon_with_current_state
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: chris_catfish_billy
+  display_name: Chris / Catfish Billy
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: paired_slot; Separate consciousnesses/entities sharing one accepted roster unit; not aliases.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: paired_slot
+  identity_key: chris_catfish_billy
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: chris_catfish_billy_current
+    selectors:
+    - Chris / Catfish Billy
+    verification: project_owned_canon_with_current_state
+  member_refs:
+  - chris
+  - catfish_billy
+  group_scope_status: specified_members
+- entity_id: jason_voorhees
+  display_name: Jason Voorhees
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jason_voorhees
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Jason Voorhees
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: freddy_krueger
+  display_name: Freddy Krueger
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: freddy_krueger
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Freddy Krueger
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: michael_myers
+  display_name: Michael Myers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: michael_myers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Michael Myers
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: chucky
+  display_name: Chucky
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: chucky
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Chucky
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: joker
+  display_name: Joker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: joker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Joker
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: batman_who_laughs
+  display_name: Batman Who Laughs
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: batman_who_laughs
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Batman Who Laughs
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spawn
+  display_name: Spawn
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: spawn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Spawn
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: voldemort
+  display_name: Voldemort
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Harry Potter; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: voldemort
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Voldemort
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: alucard
+  display_name: Alucard
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Hellsing Ultimate
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: alucard
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Alucard
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mahito
+  display_name: Mahito
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Jujutsu Kaisen; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mahito
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mahito
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sukuna
+  display_name: Sukuna
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Jujutsu Kaisen manga; **chapter 238, immediately after full reincarnation into his true four-arm/two-mouth
+    form and before launching the World-Cutting Slash at Hajime Kashimo**. World-Cutting Slash is already learned
+    from Mahoraga's model; the Gojo-killing emergency binding vow has already imposed the later hand-sign + chant
+    + directed-palm conditions. Mahoraga is destroyed and Ten Shadows is no longer usable. Gojo-inflicted brain
+    damage still blocks normal Domain Expansion at this pin, and reverse-cursed-technique output remains impaired
+    relative to Sukuna's healthy peak. Kamutoke is present; Hiten is not assumed present. This exact condition is
+    the donor/portrayal snapshot; it does not reduce the committed SHINIGAMI SHRINE package, which assimilates Sukuna's
+    completed natural + learned architecture rather than copying temporary battle damage.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sukuna
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Sukuna
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: makima
+  display_name: Makima
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Chainsaw Man; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: makima
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Makima
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: woody
+  display_name: Woody
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Toy Story; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: woody
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Woody
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: buzz_lightyear
+  display_name: Buzz Lightyear
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Toy Story; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: buzz_lightyear
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Buzz Lightyear
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: master_shifu
+  display_name: Master Shifu
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: master_shifu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Master Shifu
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: tai_lung
+  display_name: Tai Lung
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: tai_lung
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tai Lung
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: po_kung_fu_panda
+  display_name: Po (Kung Fu Panda)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: po_kung_fu_panda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: furious_five
+  display_name: Furious Five
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot; Kung Fu Panda; member snapshots unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: furious_five
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Furious Five
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - furious_five__tigress
+  - furious_five__monkey
+  - furious_five__crane
+  - furious_five__viper
+  - furious_five__mantis
+  group_scope_status: specified_members
+- entity_id: sergio
+  display_name: Sergio
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Chronicles of Lānaʻi; exact accepted source identity preserved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sergio
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: saitama
+  display_name: Saitama
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: One-Punch Man; exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: saitama
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Saitama
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: denji_chainsaw_man
+  display_name: Denji / Chainsaw Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: alias_state; Chainsaw Man standard Denji hybrid; not automatically Black Chainsaw Man / Hero of
+    Hell
+  variant_family: null
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: denji_chainsaw_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Denji / Chainsaw Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: courage_the_cowardly_dog
+  display_name: Courage the Cowardly Dog
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Courage the Cowardly Dog; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: courage_the_cowardly_dog
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Courage
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king
+  display_name: King
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Source identity not re-proven in recovery
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mike_wazowski
+  display_name: Mike Wazowski
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Monsters, Inc. franchise; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mike_wazowski
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mike Wazowski
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: tow_mater
+  display_name: Tow Mater
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Cars; recovered from user label 'Tow Mator'; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: tow_mater
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tow Mater
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: nemo
+  display_name: Nemo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Finding Nemo; recovered as 'Nemo the Clown Fish'; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: nemo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Nemo
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: puss_in_boots
+  display_name: Puss in Boots
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact film/franchise snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: puss_in_boots
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Puss in Boots
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: herobrine
+  display_name: Herobrine
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Minecraft-associated; exact accepted ontology/source unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: herobrine
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: parr_family_block
+  display_name: Parr family block
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot; The Incredibles; exact film snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: parr_family_block
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Parr family
+    - Parr family block
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - parr_family_block__mr_incredible_bob_parr
+  - parr_family_block__elastigirl_helen_parr
+  - parr_family_block__violet_parr
+  - parr_family_block__dash_parr
+  group_scope_status: specified_members
+- entity_id: ed_edd_eddy
+  display_name: Ed Edd &, Eddy
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: ed_edd_eddy
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ed/Edd/Eddy
+    - Ed / Edd / Eddy
+    - Ed, Edd n Eddy
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - ed_edd_eddy__ed
+  - ed_edd_eddy__edd_double_d
+  - ed_edd_eddy__eddy
+  group_scope_status: specified_members
+- entity_id: telatubbies
+  display_name: Telatubbies
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: telatubbies
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Teletubbies
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - telatubbies__tinky_winky
+  - telatubbies__dipsy
+  - telatubbies__laa_laa
+  - telatubbies__po_teletubbies
+  group_scope_status: specified_members
+- entity_id: mickey_mouse_clubhouse
+  display_name: Mickey Mouse Clubhouse
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: mickey_mouse_clubhouse
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mickey Mouse Clubhouse core six
+    - Mickey Mouse Clubhouse
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - mickey_mouse_clubhouse__mickey_mouse
+  - mickey_mouse_clubhouse__minnie_mouse
+  - mickey_mouse_clubhouse__donald_duck
+  - mickey_mouse_clubhouse__daisy_duck
+  - mickey_mouse_clubhouse__goofy
+  - mickey_mouse_clubhouse__pluto
+  group_scope_status: specified_members
+- entity_id: peppa_pig
+  display_name: Peppa Pig
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: peppa_pig
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Peppa Pig
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: elmo_s_world
+  display_name: Elmo's world
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot; Program/group label explicitly accepted; exact participating cast not recovered.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: elmo_s_world
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Elmo's World
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - elmo_s_world__elmo
+  - elmo_s_world__dorothy
+  - elmo_s_world__mr_noodle_bill_irwin
+  - elmo_s_world__mr_noodle_s_brother_mr_noodle_michael_jeter
+  group_scope_status: specified_members
+- entity_id: big_bird_sesame_street
+  display_name: Big Bird(Sesame Street)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Sesame Street; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: big_bird_sesame_street
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: barney
+  display_name: Barney
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Barney franchise; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: barney
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Barney
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cailou
+  display_name: Cailou
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label preserved; likely Caillou but exact source/normalization not silently rewritten.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: cailou
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Caillou
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: tomas_the_tank_engine
+  display_name: Tomas the tank engine
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label preserved; exact source/snapshot to verify.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: tomas_the_tank_engine
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Thomas the Tank Engine
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: thanos
+  display_name: Thanos
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: thanos
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616
+  aliases:
+  - Thanos (Earth-616)
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Thanos
+    verification: inherited_source_binding_not_new_full_scene_research
+  state_link: No accepted MCU Thanos death transfers to this Earth-616 incarnation.
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: doctor_doom
+  display_name: Doctor Doom
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: doctor_doom
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Doctor Doom
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: magneto
+  display_name: Magneto
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: magneto
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Magneto
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: daredevil
+  display_name: Daredevil
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: pinned_reboot
+  legacy_detail: 'MCU Daredevil: Born Again Season 2 Episode 7 exact selected window from imported snapshot owner;
+    no later finale/CIA knowledge.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: daredevil
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Daredevil / Matt Murdock
+    verification: S33 explicit pin + preserved completed fidelity
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bullseye
+  display_name: Bullseye
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: pinned_reboot
+  legacy_detail: 'MCU Daredevil: Born Again Season 2 Episode 7 selected window; unstable self-directed; physical
+    projectile geometry, no magic.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: bullseye
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Bullseye / Benjamin Poindexter
+    verification: S33 explicit pin + preserved completed fidelity
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ultron
+  display_name: Ultron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: MCU
+  variant_family: ultron
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ultron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_age_of_ultron
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ultron
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: nick_fury
+  display_name: Nick Fury
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: alias_state; MCU Samuel L. Jackson incarnation
+  variant_family: null
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: nick_fury
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Nick Fury
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: miles_morales_spider_man
+  display_name: Miles Morales / Spider-Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: alias_state; Sony Spider-Verse
+  variant_family: spider_family
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: miles_morales_spider_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: sony_animated_across_spider_verse
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Miles Morales / Spider-Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_parker_spider_man_night_monkey_tom_holland
+  display_name: Peter Parker / Spider-Man / Night Monkey (Tom Holland)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: accepted_scene_with_protected_reconciliation
+  legacy_detail: alias_state; MCU Tom Holland; Night Monkey is same person/state, not separate entity
+  variant_family: spider_family
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: peter_parker_spider_man_night_monkey_tom_holland
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_peter_parker
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tom Holland Peter Parker / Spider-Man / Night Monkey
+    verification: inherited_source_binding_not_new_full_scene_research
+  accepted_scene_ref: state/evidence/accepted_parts_1_3.md#PART-3
+  reconciliation_gate: MCU_PETER_SNAPSHOT_RECONCILIATION
+  state_link: The MCU Peter who acts in accepted P2-P3 is the existing Tom-Holland participant; do not spawn an
+    extra Peter or backfill an explanation for NWH/Endgame memory/gear differences.
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_parker_spider_man_tobey_maguire
+  display_name: Peter Parker / Spider-Man (Tobey Maguire)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Tobey Maguire film incarnation; exact snapshot unresolved
+  variant_family: spider_family
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: peter_parker_spider_man_tobey_maguire
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: raimi_peter_no_way_home_extraction
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tobey Maguire Peter Parker / Spider-Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_parker_spider_man_andrew_garfield
+  display_name: Peter Parker / Spider-Man (Andrew Garfield)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Andrew Garfield film incarnation; exact snapshot unresolved
+  variant_family: spider_family
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: peter_parker_spider_man_andrew_garfield
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: tasm_peter_no_way_home_extraction
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Andrew Garfield Peter Parker / Spider-Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: doctor_strange
+  display_name: Doctor Strange
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: MCU/Endgame-era association recovered; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: doctor_strange
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Doctor Strange
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: fantastic_4
+  display_name: Fantastic 4
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot; Explicit group slot. Exact adaptation/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: fantastic_4
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Fantastic Four
+    - Fantastic Four core four
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - fantastic_4__reed_richards
+  - fantastic_4__susan_storm_richards
+  - fantastic_4__johnny_storm
+  - fantastic_4__ben_grimm
+  group_scope_status: specified_members
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent
+  display_name: Avengers / MCU Endgame Battle-of-Earth contingent
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile

@@ -1,0 +1,60 @@
+{
+  "status": "AUTHOR_APPROVED_CURRENT_LIFE_OVERRIDE_SAVED_NOT_PROJECT_INSTALLED",
+  "mode": "WORK_NO_PLAY",
+  "effective_boundary": "After delivered S3 E20; no elapsed story time or new scene",
+  "instruction": "Restore deceased female roster characters except Grayson, Sky Young and Cassandra Kiramman, who remain dead by latest explicit author instruction.",
+  "scope": "Named/individually identified women in the retained project rosters and living-world reference catalog. Broad rule also covers a later-verified female roster death; it does not invent missing people, unrecorded deaths, unnamed family membership, extra imports or an inactive actor’s S3 selection.",
+  "confirmed_current_branch_dead_now_living": [
+    "Samira",
+    "Vi",
+    "Jinx",
+    "Caitlyn Kiramman",
+    "Ambessa Medarda"
+  ],
+  "additional_explicit_living_pins": [
+    "Isolde",
+    "Norra",
+    "Tristana"
+  ],
+  "additional_pin_explanation": "Isolde’s standing dead lock is superseded. Norra/Tristana have conflicting historical-branch death material: set living now without asserting those obsolete deaths occurred in this reset. Tristana’s age18 is retained separately.",
+  "source_historical_or_phase_dependent_returns": [
+    "Felicia",
+    "Quilletta Varn",
+    "Catherine",
+    "Grena",
+    "Kalkia",
+    "Avarosa",
+    "Serylda",
+    "Setaka",
+    "Shadya",
+    "Kassadin’s wife",
+    "Renni",
+    "Maddie Nolen",
+    "Amara",
+    "Elora"
+  ],
+  "conditional_rule": "These source-history/phase-dependent women are available living under the author override if a death would otherwise remove them. This does not falsely certify every source death as a played event in the branch. Disappearance/uncertain fate is not rewritten into a confirmed death.",
+  "mechanism": "Author-level continuity amendment, not a power performed by Kaze or another actor. No resurrection scene, ritual, new ability, source-world history rewrite or secret mastermind is established.",
+  "presentation": "Living return approved, offstage placement unassigned. PLAY remains forbidden until requested. Before staging any return, use the individual source and select a physically coherent point of entry; do not materialize a crowd in BELLY.",
+  "memory": "Returnees retain memories actually acquired before their last confirmed consciousness in this branch. No old S3 outcomes, superseded romances, death-gap surveillance or E20 knowledge granted.",
+  "relationships": "Preserve confirmed retained S1-S2 and current S3 relationships. Do not restore an erased partner ledger or pregnancy. No default forgiveness, attraction, allegiance, membership or consensual intimacy is granted by revival.",
+  "property": "Keep actual custody and consequences. In particular Samira returns without duplicating guns or sword held as Sins loot. No second copy of any unique item, new money, healing technique or earned upgrade.",
+  "body": "A return removes fatal incapacitation sufficiently to be alive, not all lasting scars, disabilities or source body traits. Already-active undead/spirits/Darkin are not automatically humanized, unbound or replaced.",
+  "world": "Past deaths and surviving witnesses’ grief, fear, anger, institutions and crimes remain historical. Knowledge of return requires actual contact or credible transmission; no automatic office restoration. No source mother’s return erases her child’s upbringing.",
+  "pregnancy": "Isolde’s erased pregnancy and old Kaze relationship remain absent. No restoration creates pregnancy.",
+  "male_and_erased_characters": "No male death/identity removal superseded; latest character-removal owner remains controlling outside this female-life override.",
+  "future": "One current restoration instruction, not permanent immortality or an automatic future respawn rule.",
+  "evidence": {
+    "Vi_Jinx_Caitlyn_Ambessa": "state/Post_Chris_Restart.json retained_world.deaths; topic_sources/Season_3_Continuity_and_Crossover_Source.txt retained XV.3 accounting",
+    "Samira": "E14 death; E19 matching clerk report body moved, destination unknown",
+    "Grayson_Sky_Cassandra": "state/evidence/pre_update_selected_state.yaml native_actors records; state/evidence/s37_delivered_continuation.md; retained II.1/II.2 and repaired VII.2 / later Council amendment",
+    "Isolde": "reference/runeterra/core.md explicit dead lock; champion_appendix isolde record",
+    "Norra_Tristana": "Older archive deaths are provenance; no forced import of obsolete branch killings"
+  },
+  "explicit_exceptions_remain_dead": [
+    "Grayson",
+    "Sky Young",
+    "Cassandra Kiramman"
+  ],
+  "exception_precedence": "The three named exceptions override the earlier blanket restoration everywhere. They are not candidates for a living return, clone or replacement body."
+}

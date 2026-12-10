@@ -1,0 +1,5 @@
+source: state/accepted_events.jsonl
+source_sha256: 3de188d6bd0b52af25f2cb1db2e2479bcee4ce103ec8116b043c4b8dcad027af
+projection_kind: route_only_no_duplicated_state
+current_state: state/current_state.yaml / current delivered IV.3, accepted PRE-PLAY separate, no update acceptance
+rule: Read actual source; fame/roster/old readiness is not location, notice, access or knowledge.

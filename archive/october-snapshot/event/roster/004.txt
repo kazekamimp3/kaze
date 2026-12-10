@@ -1,0 +1,1212 @@
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: phish_original_four_band_members__mike_gordon
+  display_name: Mike Gordon
+  admission_rows:
+  - phish_original_four_band_members
+  continuity_id: null
+  identity_key: phish_original_four_band_members__mike_gordon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: phish_original_four_band_members__page_mcconnell
+  display_name: Page McConnell
+  admission_rows:
+  - phish_original_four_band_members
+  continuity_id: null
+  identity_key: phish_original_four_band_members__page_mcconnell
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__dutch_van_der_linde
+  display_name: Dutch van der Linde
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__dutch_van_der_linde
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__hosea_matthews
+  display_name: Hosea Matthews
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__hosea_matthews
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: arthur_morgan
+  display_name: Arthur Morgan
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: arthur_morgan
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  onset_exception: alone_detached_from_gang
+- entity_id: entire_van_der_linde_gang__john_marston
+  display_name: John Marston
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__john_marston
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__abigail_roberts_marston
+  display_name: Abigail Roberts / Marston
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__abigail_roberts_marston
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__susan_grimshaw
+  display_name: Susan Grimshaw
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__susan_grimshaw
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__bill_williamson
+  display_name: Bill Williamson
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__bill_williamson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__javier_escuella
+  display_name: Javier Escuella
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__javier_escuella
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__charles_smith
+  display_name: Charles Smith
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__charles_smith
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__sadie_adler
+  display_name: Sadie Adler
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__sadie_adler
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__micah_bell
+  display_name: Micah Bell
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__micah_bell
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__lenny_summers
+  display_name: Lenny Summers
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__lenny_summers
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__sean_macguire
+  display_name: Sean MacGuire
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__sean_macguire
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__karen_jones
+  display_name: Karen Jones
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__karen_jones
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__mary_beth_gaskill
+  display_name: Mary-Beth Gaskill
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__mary_beth_gaskill
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__tilly_jackson
+  display_name: Tilly Jackson
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__tilly_jackson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__leopold_strauss
+  display_name: Leopold Strauss
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__leopold_strauss
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__simon_pearson
+  display_name: Simon Pearson
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__simon_pearson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__reverend_swanson
+  display_name: Reverend Swanson
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__reverend_swanson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__uncle
+  display_name: Uncle
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__uncle
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__molly_oshea
+  display_name: Molly O’Shea
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__molly_oshea
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__kieran_duffy
+  display_name: Kieran Duffy
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__kieran_duffy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: entire_van_der_linde_gang__josiah_trelawny
+  display_name: Josiah Trelawny
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: null
+  identity_key: entire_van_der_linde_gang__josiah_trelawny
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__professor_charles_xavier_earth_838
+  display_name: Professor Charles Xavier — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__professor_charles_xavier_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__captain_carter_peggy_carter_earth_838
+  display_name: Captain Carter / Peggy Carter — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__captain_carter_peggy_carter_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838
+  display_name: Black Bolt / Blackagar Boltagon — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__captain_marvel_maria_rambeau_earth_838
+  display_name: Captain Marvel / Maria Rambeau — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__captain_marvel_maria_rambeau_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__reed_richards_mister_fantastic_earth_838
+  display_name: Reed Richards / Mister Fantastic — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__reed_richards_mister_fantastic_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: earth_838_illuminati__karl_mordo_baron_mordo_earth_838
+  display_name: Karl Mordo / Baron Mordo — Earth-838
+  admission_rows:
+  - earth_838_illuminati
+  continuity_id: mcu_earth_838
+  identity_key: earth_838_illuminati__karl_mordo_baron_mordo_earth_838
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__leonardo
+  display_name: Leonardo
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__leonardo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__raphael
+  display_name: Raphael
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__raphael
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__donatello
+  display_name: Donatello
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__donatello
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__michelangelo
+  display_name: Michelangelo
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__michelangelo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mcu_thanos_2014
+  display_name: Thanos — MCU Endgame 2014 combatant
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: mcu_endgame_2014
+  identity_key: mcu_thanos_2014
+  entity_kind: accepted_scene_participant
+  soul_ontology: unresolved
+  accepted_evidence: state/evidence/accepted_parts_1_3.md#PART-3
+- entity_id: daniel
+  display_name: Daniel
+  admission_rows:
+  - daniel
+  continuity_id: kaze_original_daniel
+  identity_key: daniel
+  entity_kind: participant
+  soul_ontology: project_owned_Daniel_identity
+- entity_id: sun_wukong_mythological
+  display_name: Sun Wukong — mythological Monkey King
+  admission_rows:
+  - sun_wukong_mythological
+  continuity_id: null
+  identity_key: sun_wukong_mythological
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_until_selected_snapshot
+- entity_id: thor_gow_ragnarok
+  display_name: Thor — God of War Ragnarök
+  admission_rows:
+  - thor_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: thor_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jormungandr_gow_ragnarok
+  display_name: Jörmungandr / World Serpent — God of War Ragnarök
+  admission_rows:
+  - jormungandr_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: jormungandr_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: heimdall_mcu
+  display_name: Heimdall — MCU
+  admission_rows:
+  - heimdall_mcu
+  continuity_id: mcu
+  identity_key: heimdall_mcu
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: heimdall_gow_ragnarok
+  display_name: Heimdall — God of War Ragnarök
+  admission_rows:
+  - heimdall_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: heimdall_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: venompool_what_if
+  display_name: Venompool — What If? Venom/Deadpool
+  admission_rows:
+  - venompool_what_if
+  continuity_id: marvel_what_if_venom_deadpool_2010
+  identity_key: venompool_what_if
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: headpool_earth_2149
+  display_name: Headpool — Earth-2149
+  admission_rows:
+  - headpool_earth_2149
+  continuity_id: marvel_earth_2149
+  identity_key: headpool_earth_2149
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: venom_punisher_earth_92164
+  display_name: Venom Punisher — Earth-92164
+  admission_rows:
+  - venom_punisher_earth_92164
+  continuity_id: marvel_earth_92164
+  identity_key: venom_punisher_earth_92164
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: drahmin_mortal_kombat
+  display_name: Drahmin — Mortal Kombat
+  admission_rows:
+  - drahmin_mortal_kombat
+  continuity_id: mk_classic_midway
+  identity_key: drahmin_mortal_kombat
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: meat_mortal_kombat
+  display_name: Meat — Mortal Kombat
+  admission_rows:
+  - meat_mortal_kombat
+  continuity_id: mk_classic_midway
+  identity_key: meat_mortal_kombat
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: john_marston_rdr1_post_death
+  display_name: John Marston — RDR1 post-death 1911
+  admission_rows:
+  - john_marston_rdr1_post_death
+  continuity_id: rdr1_1911_post_death
+  identity_key: john_marston_rdr1_post_death
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jack_marston_1914_adult
+  display_name: Jack Marston — adult 1914
+  admission_rows:
+  - jack_marston_1914_adult
+  continuity_id: rdr1_1914_post_remember_my_family
+  identity_key: jack_marston_1914_adult
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_ashrah
+  display_name: Ashrah — Mortal Kombat
+  admission_rows:
+  - mk_ashrah
+  continuity_id: mk_new_era
+  identity_key: mk_ashrah
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_baraka
+  display_name: Baraka — Mortal Kombat
+  admission_rows:
+  - mk_baraka
+  continuity_id: mk_new_era
+  identity_key: mk_baraka
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_blaze
+  display_name: Blaze — Mortal Kombat
+  admission_rows:
+  - mk_blaze
+  continuity_id: mk_classic_midway
+  identity_key: mk_blaze
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_bo_rai_cho
+  display_name: Bo' Rai Cho — Mortal Kombat
+  admission_rows:
+  - mk_bo_rai_cho
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_bo_rai_cho
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_chameleon
+  display_name: Chameleon — Mortal Kombat
+  admission_rows:
+  - mk_chameleon
+  continuity_id: mk_classic_midway
+  identity_key: mk_chameleon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_cyrax
+  display_name: Cyrax — Mortal Kombat
+  admission_rows:
+  - mk_cyrax
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_cyrax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_daegon
+  display_name: Daegon — Mortal Kombat
+  admission_rows:
+  - mk_daegon
+  continuity_id: mk_classic_midway
+  identity_key: mk_daegon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_dairou
+  display_name: Dairou — Mortal Kombat
+  admission_rows:
+  - mk_dairou
+  continuity_id: mk_classic_midway
+  identity_key: mk_dairou
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_darrius
+  display_name: Darrius — Mortal Kombat
+  admission_rows:
+  - mk_darrius
+  continuity_id: mk_new_era
+  identity_key: mk_darrius
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_ermac
+  display_name: Ermac — Mortal Kombat
+  admission_rows:
+  - mk_ermac
+  continuity_id: mk_new_era
+  identity_key: mk_ermac
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_frost
+  display_name: Frost — Mortal Kombat
+  admission_rows:
+  - mk_frost
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_frost
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_fujin
+  display_name: Fujin — Mortal Kombat
+  admission_rows:
+  - mk_fujin
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_fujin
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_havik
+  display_name: Havik — Mortal Kombat
+  admission_rows:
+  - mk_havik
+  continuity_id: mk_classic_midway
+  identity_key: mk_havik
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_hotaru
+  display_name: Hotaru — Mortal Kombat
+  admission_rows:
+  - mk_hotaru
+  continuity_id: mk_classic_midway
+  identity_key: mk_hotaru
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_hsu_hao
+  display_name: Hsu Hao — Mortal Kombat
+  admission_rows:
+  - mk_hsu_hao
+  continuity_id: mk_classic_midway
+  identity_key: mk_hsu_hao
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jade
+  display_name: Jade — Mortal Kombat
+  admission_rows:
+  - mk_jade
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_jade
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jarek
+  display_name: Jarek — Mortal Kombat
+  admission_rows:
+  - mk_jarek
+  continuity_id: mk_classic_midway
+  identity_key: mk_jarek
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jax
+  display_name: Jax — Mortal Kombat
+  admission_rows:
+  - mk_jax
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_jax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_johnny_cage
+  display_name: Johnny Cage — Mortal Kombat
+  admission_rows:
+  - mk_johnny_cage
+  continuity_id: mk_new_era
+  identity_key: mk_johnny_cage
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kabal
+  display_name: Kabal — Mortal Kombat
+  admission_rows:
+  - mk_kabal
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kabal
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kai
+  display_name: Kai — Mortal Kombat
+  admission_rows:
+  - mk_kai
+  continuity_id: mk_classic_midway
+  identity_key: mk_kai
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kano
+  display_name: Kano — Mortal Kombat
+  admission_rows:
+  - mk_kano
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kano
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kenshi
+  display_name: Kenshi — Mortal Kombat
+  admission_rows:
+  - mk_kenshi
+  continuity_id: mk_new_era
+  identity_key: mk_kenshi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_khameleon
+  display_name: Khameleon — Mortal Kombat
+  admission_rows:
+  - mk_khameleon
+  continuity_id: mk_new_era
+  identity_key: mk_khameleon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kintaro
+  display_name: Kintaro — Mortal Kombat
+  admission_rows:
+  - mk_kintaro
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kintaro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kira
+  display_name: Kira — Mortal Kombat
+  admission_rows:
+  - mk_kira
+  continuity_id: mk_classic_midway
+  identity_key: mk_kira
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kitana
+  display_name: Kitana — Mortal Kombat
+  admission_rows:
+  - mk_kitana
+  continuity_id: mk_new_era
+  identity_key: mk_kitana
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kobra
+  display_name: Kobra — Mortal Kombat
+  admission_rows:
+  - mk_kobra
+  continuity_id: mk_classic_midway
+  identity_key: mk_kobra
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kung_lao
+  display_name: Kung Lao — Mortal Kombat
+  admission_rows:
+  - mk_kung_lao
+  continuity_id: mk_new_era
+  identity_key: mk_kung_lao
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_li_mei
+  display_name: Li Mei — Mortal Kombat
+  admission_rows:
+  - mk_li_mei
+  continuity_id: mk_new_era
+  identity_key: mk_li_mei
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_liu_kang
+  display_name: Liu Kang — Mortal Kombat
+  admission_rows:
+  - mk_liu_kang
+  continuity_id: mk_new_era
+  identity_key: mk_liu_kang
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mavado
+  display_name: Mavado — Mortal Kombat
+  admission_rows:
+  - mk_mavado
+  continuity_id: mk_classic_midway
+  identity_key: mk_mavado
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mileena
+  display_name: Mileena — Mortal Kombat
+  admission_rows:
+  - mk_mileena
+  continuity_id: mk_new_era
+  identity_key: mk_mileena
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mokap
+  display_name: Mokap — Mortal Kombat
+  admission_rows:
+  - mk_mokap
+  continuity_id: mk_classic_midway
+  identity_key: mk_mokap
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_moloch
+  display_name: Moloch — Mortal Kombat
+  admission_rows:
+  - mk_moloch
+  continuity_id: mk_classic_midway
+  identity_key: mk_moloch
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_motaro
+  display_name: Motaro — Mortal Kombat
+  admission_rows:
+  - mk_motaro
+  continuity_id: mk_new_era
+  identity_key: mk_motaro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_nightwolf
+  display_name: Nightwolf — Mortal Kombat
+  admission_rows:
+  - mk_nightwolf
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_nightwolf
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_nitara
+  display_name: Nitara — Mortal Kombat
+  admission_rows:
+  - mk_nitara
+  continuity_id: mk_new_era
+  identity_key: mk_nitara
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_noob_saibot
+  display_name: Noob Saibot — Mortal Kombat
+  admission_rows:
+  - mk_noob_saibot
+  continuity_id: mk_new_era
+  identity_key: mk_noob_saibot
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_onaga
+  display_name: Onaga — Mortal Kombat
+  admission_rows:
+  - mk_onaga
+  continuity_id: mk_classic_midway
+  identity_key: mk_onaga
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_quan_chi
+  display_name: Quan Chi — Mortal Kombat
+  admission_rows:
+  - mk_quan_chi
+  continuity_id: mk_new_era
+  identity_key: mk_quan_chi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_raiden
+  display_name: Raiden — Mortal Kombat
+  admission_rows:
+  - mk_raiden
+  continuity_id: mk_new_era
+  identity_key: mk_raiden
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_rain
+  display_name: Rain — Mortal Kombat
+  admission_rows:
+  - mk_rain
+  continuity_id: mk_new_era
+  identity_key: mk_rain
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_reiko
+  display_name: Reiko — Mortal Kombat
+  admission_rows:
+  - mk_reiko
+  continuity_id: mk_new_era
+  identity_key: mk_reiko
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_reptile
+  display_name: Reptile — Mortal Kombat
+  admission_rows:
+  - mk_reptile
+  continuity_id: mk_new_era
+  identity_key: mk_reptile
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sareena
+  display_name: Sareena — Mortal Kombat
+  admission_rows:
+  - mk_sareena
+  continuity_id: mk_new_era
+  identity_key: mk_sareena
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sektor
+  display_name: Sektor — Mortal Kombat
+  admission_rows:
+  - mk_sektor
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sektor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shang_tsung
+  display_name: Shang Tsung — Mortal Kombat
+  admission_rows:
+  - mk_shang_tsung
+  continuity_id: mk_new_era
+  identity_key: mk_shang_tsung
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shao_kahn
+  display_name: General Shao — Armageddon Shao Kahn slot
+  admission_rows:
+  - mk_shao_kahn
+  continuity_id: mk_new_era
+  identity_key: mk_shao_kahn
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sheeva
+  display_name: Sheeva — Mortal Kombat
+  admission_rows:
+  - mk_sheeva
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sheeva
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shinnok
+  display_name: Shinnok — Mortal Kombat
+  admission_rows:
+  - mk_shinnok
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_shinnok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shujinko
+  display_name: Shujinko — Mortal Kombat
+  admission_rows:
+  - mk_shujinko
+  continuity_id: mk_classic_midway
+  identity_key: mk_shujinko
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sindel
+  display_name: Sindel — Mortal Kombat
+  admission_rows:
+  - mk_sindel
+  continuity_id: mk_new_era
+  identity_key: mk_sindel
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_smoke
+  display_name: Smoke — Mortal Kombat
+  admission_rows:
+  - mk_smoke
+  continuity_id: mk_new_era
+  identity_key: mk_smoke
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sonya
+  display_name: Sonya — Mortal Kombat
+  admission_rows:
+  - mk_sonya
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sonya
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_stryker
+  display_name: Stryker — Mortal Kombat
+  admission_rows:
+  - mk_stryker
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_stryker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sub_zero
+  display_name: Sub-Zero — Mortal Kombat
+  admission_rows:
+  - mk_sub_zero
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sub_zero
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_tanya
+  display_name: Tanya — Mortal Kombat
+  admission_rows:
+  - mk_tanya
+  continuity_id: mk_new_era
+  identity_key: mk_tanya
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_taven
+  display_name: Taven — Mortal Kombat
+  admission_rows:
+  - mk_taven
+  continuity_id: mk_classic_midway
+  identity_key: mk_taven
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: lord_starkiller_sith_stalker
+  display_name: Lord Starkiller — Sith Stalker
+  admission_rows:
+  - lord_starkiller_sith_stalker
+  continuity_id: star_wars_tfu_dark_ending
+  identity_key: lord_starkiller_sith_stalker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+classification_counts:
+  original_participant: 5
+  imported_participant: 291
+  external_anchored_participant: 1
+fidelity_counts:
+  inherited_profile: 125
+  activation_gated: 82
+  protected_blocker: 5
+  accepted_scene_with_protected_reconciliation: 1
+  source_point_selected_bounded_profile: 77
+  pinned_reboot: 5
+  pinned_s34_branch: 1
+  placement_resolved_fidelity_activation_gated: 1
+onset_positions: 'state/current_state.yaml: topology and onset_placement; unrecorded coordinates are unknown, never
+  absence or convenience placement'
+new_s11_rows: 2
+ensemble_density_rule: Intercut consequential solo/group/faction POV without forced rotation; main group remains
+  roughly 55–70% of Season-Two presentation. Develop the selected cast across its blueprint-assigned season, not
+  a finale cameo dump. S3 cohort displaced at S2 onset may remain unshown during S2 while living independently.
+season2_fixed_runeterra_roster:
+  status: fixed_s16
+  selection_rule: Regional/faction importance + hard/retained assimilation relevance + strong crossover potential.
+    Every listed participant inherits POV/faction/lethality obligations. Additions require later explicit roster
+    revision.
+  groups:
+    Bandle / spirit-linked:
+    - Norra
+    - Lulu
+    - Tristana
+    - Yuumi
+    - Veigar
+    Noxus / Black Rose:
+    - Swain
+    - LeBlanc
+    - Darius
+    - Katarina
+    - Ambessa
+    - Riven
+    - Samira
+    - Sion
+    - Vladimir
+    - Rell
+    Demacia:
+    - Jarvan IV
+    - Garen
+    - Lux
+    - Sylas
+    - Galio
+    - Shyvana
+    - Vayne
+    Piltover / Zaun:
+    - Caitlyn
+    - Vi
+    - Jinx
+    - Jayce
+    - Viktor
+    - Ekko
+    - Heimerdinger
+    - Singed
+    - Warwick
+    - Renata Glasc
+    - Camille
+    - Zeri
+    - Orianna
+    Ionia:
+    - Karma
+    - Shen
+    - Akali
+    - Zed
+    - Yasuo
+    - Yone
+    - Irelia
+    - Jhin
+    - Syndra
+    - Sett
+    Freljord:
+    - Ashe
+    - Sejuani
+    - Lissandra
+    - Braum
+    - Ornn
+    - Volibear
+    - Anivia
+    - Udyr
+    Bilgewater / Buhru:
+    - Miss Fortune
+    - Gangplank
+    - Illaoi
+    - Pyke
+    - Twisted Fate
+    - Graves
+    - Nautilus
+    Shadow Isles:
+    - Viego
+    - Thresh
+    - Yorick
+    - Gwen
+    - Hecarim
+    - Kalista
+    - Maokai
+    - Karthus
+    Shurima / Void:
+    - Azir
+    - Nasus
+    - Renekton
+    - Xerath
+    - Taliyah
+    - Kai'Sa
+    - Kassadin
+    - Rek'Sai
+    - Bel'Veth
+    - Malzahar
+    Targon / celestial:
+    - Leona
+    - Diana
+    - Pantheon
+    - Zoe
+    - Aurelion Sol
+    - Soraka
+    - Taric
+    Ixtal / wilds:
+    - Qiyana
+    - Nidalee
+    - Rengar
+    - Milio
+    - Neeko
+    Transregional / demons / cosmological:
+    - Ryze
+    - Bard
+    - Kindred
+    - Nilah
+    - Fiddlesticks
+    - Evelynn
+    - Nocturne
+    - Tahm Kench
+    - Shaco
+    - Atakhan
+    - Ashlesh
+    - Camphor
+    - Raum
+new_s16_rows: 11
+new_s29_rows:
+- mk_ashrah
+- mk_baraka
+- mk_blaze
+- mk_bo_rai_cho
+- mk_chameleon
+- mk_cyrax
+- mk_daegon
+- mk_dairou
+- mk_darrius
+- mk_ermac
+- mk_frost
+- mk_fujin
+- mk_havik
+- mk_hotaru
+- mk_hsu_hao
+- mk_jade
+- mk_jarek
+- mk_jax
+- mk_johnny_cage
+- mk_kabal
+- mk_kai
+- mk_kano
+- mk_kenshi
+- mk_khameleon
+- mk_kintaro
+- mk_kira
+- mk_kitana
+- mk_kobra
+- mk_kung_lao
+- mk_li_mei
+- mk_liu_kang
+- mk_mavado
+- mk_mileena
+- mk_mokap
+- mk_moloch
+- mk_motaro
+- mk_nightwolf
+- mk_nitara
+- mk_noob_saibot
+- mk_onaga
+- mk_quan_chi
+- mk_raiden
+- mk_rain
+- mk_reiko
+- mk_reptile
+- mk_sareena
+- mk_sektor
+- mk_shang_tsung
+- mk_shao_kahn
+- mk_sheeva
+- mk_shinnok
+- mk_shujinko
+- mk_sindel
+- mk_smoke
+- mk_sonya
+- mk_stryker
+- mk_sub_zero
+- mk_tanya
+- mk_taven
+s29_rework:
+  MK_expected_names:
+  - Ashrah
+  - Baraka
+  - Blaze
+  - Bo' Rai Cho
+  - Chameleon
+  - Cyrax
+  - Daegon
+  - Dairou
+  - Darrius
+  - Drahmin
+  - Ermac
+  - Frost
+  - Fujin
+  - Goro
+  - Havik
+  - Hotaru
+  - Hsu Hao
+  - Jade
+  - Jarek
+  - Jax
+  - Johnny Cage
+  - Kabal
+  - Kai
+  - Kano
+  - Kenshi
+  - Khameleon
+  - Kintaro
+  - Kira
+  - Kitana
+  - Kobra
+  - Kung Lao
+  - Li Mei
+  - Liu Kang
+  - Mavado
+  - Meat
+  - Mileena
+  - Mokap
+  - Moloch
+  - Motaro
+  - Nightwolf
+  - Nitara
+  - Noob Saibot
+  - Onaga
+  - Quan Chi
+  - Raiden
+  - Rain
+  - Reiko
+  - Reptile
+  - Sareena
+  - Scorpion
+  - Sektor
+  - Shang Tsung
+  - Shao Kahn
+  - Sheeva
+  - Shinnok
+  - Shujinko
+  - Sindel
+  - Smoke
+  - Sonya
+  - Stryker
+  - Sub-Zero
+  - Tanya
+  - Taven
+  existing_slots_reused:
+    Scorpion: scorpion_mortal_kombat
+    Goro: goro
+    Drahmin: drahmin_mortal_kombat
+    Meat: meat_mortal_kombat
+  added_count: 59
+  new_placements: 0
+  new_custody_records: 0
+  policy:
+  - MK games only
+  - 63 Wii Armageddon named fighters, no Kreate-a-Fighter
+  - Cyrax and Sektor remain cyborgs
+  - Preserve distinct Hanzo Scorpion, Kuai Liang Sub-Zero, Bi-Han Noob and independent Dairou/Havik
+  - Use the latest well-documented active portrayal of each selected identity, with an explicit source-story point;
+    preserve all user-locked identities and existing fixed snapshots.
+  roster_is_not_local_presence: true
+  later_arrival_wave_created: false
+  new_admission_scope: Roster membership only. No geographic site, prior encounter, prisoner, chronology or immediate
+    arrival is instantiated. First material placement needs legitimate established world/displacement routes.
+s33_branch_routes:
+  mutable: state/current_state.yaml
+  native_profiles: reference/runeterra/key_profiles.md
+  reboot_spine: event/objectives.yaml
+  imported_fidelity: reference/imported_snapshot_fidelity.md
+  no_automatic_presence: true
+  Jungle_Hunter_1987: selected deceased historical individual; distinct from admitted Marvel-Comics Predator
+s34_branch_routes:
+  punisher: reference/imported_snapshot_fidelity.md#s34-selected-frank-castle
+  kaze_frank_preference: canon/characters/kaze_psychology.md#s34-punisher-preference
+  prospective_47_contract: event/objectives.yaml#/agent_47_contract
+  walter_takeover: event/objectives.yaml#/heisenberg_takeover
+s37_season3_selected_cohort:
+  status: COMMITTED_AUTHOR_CONFIGURATION_NOT_ENACTED_SCENES
+  new_admission_rows: 1
+  new_admission_identity: lord_starkiller_sith_stalker
+  displacement_window: Around the beginning of Season 2 / E0; exact earlier elapsed interval remains unknown. No
+    later arrival wave is created.
+  arrival_region: Noxus; exact onset coordinates and current locations remain state-owned and are not inferred from
+    roster admission.
+  crossover_entries:
+  - thor_gow_ragnarok
+  - heimdall_gow_ragnarok
+  - deadpool
+  - tai_lung
+  - darth_maul
+  - mk_shang_tsung
+  - riddick
+  - entire_van_der_linde_gang
+  - magneto
+  - lord_starkiller_sith_stalker
+  group_scope: 23 approved Van der Linde names including the already present Arthur; 22 newcomers. No child Jack,
+    duplicate Arthur, companion Gulltoppr, Jormungandr or transported support organizations.
+  native_selections:
+  - Swain
+  - LeBlanc
+  - Darius
+  - Draven
+  - Katarina
+  - Talon
+  - Riven
+  - Vladimir
+  - Elise
+  - Sion
+  - Briar
+  - Samira
+  native_scope: Native selection is not an Elsewhere arrival or proof of simultaneous capital presence. Phase and
+    location follow branch configuration and actual state.
+  fidelity_owner: reference/imported_snapshot_fidelity.md#s37-selected-season-3-crossover-baselines
+  evidence_owner: reference/research/Crossover_Fidelity_Audit.md
+  no_automatic_offscreen_biography: true
+  no_new_playback_or_story_acceptance: true

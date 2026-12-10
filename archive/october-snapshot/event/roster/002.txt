@@ -1,0 +1,2735 @@
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Bob Ross
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: harambe
+  display_name: Harambe
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: harambe
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Harambe
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mr_rogers
+  display_name: Mr, Rogers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label punctuation preserved; identity research required.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mr_rogers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Fred Rogers / Mister Rogers (`Mr, Rogers`)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: busta_rhymes
+  display_name: Busta Rhymes
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: busta_rhymes
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Busta Rhymes
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: optimus_prime
+  display_name: Optimus Prime
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: optimus_prime
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: megatron
+  display_name: Megatron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: megatron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ironhide
+  display_name: Ironhide
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ironhide
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bumblebee
+  display_name: Bumblebee
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: bumblebee
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: drift
+  display_name: Drift
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: drift
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: lockdown
+  display_name: Lockdown
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: lockdown
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sentinel_prime
+  display_name: Sentinel Prime
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sentinel_prime
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: starscream
+  display_name: Starscream
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: starscream
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: shockwave
+  display_name: Shockwave
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: shockwave
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: soundwave
+  display_name: Soundwave
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: soundwave
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: grimlock
+  display_name: Grimlock
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: grimlock
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: barricade
+  display_name: Barricade
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: barricade
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ratchet
+  display_name: Ratchet
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Recovered acceptance token; likely Bayverse but source binding not fully recovered
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ratchet
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ratchet
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_cullen
+  display_name: Peter Cullen
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Recovered acceptance token; whether actor-as-participant or Optimus voice attribution is unresolved.
+    Do not instantiate until resolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: peter_cullen
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: warwick
+  display_name: Warwick
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane mature pre-Viktorized Season 2 Episode 6-era Warwick
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: warwick
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Warwick
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: viktor
+  display_name: Viktor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: viktor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Viktor
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ambessa
+  display_name: Ambessa
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ambessa
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: jinx
+  display_name: Jinx
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jinx
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: singed
+  display_name: Singed
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: singed
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Singed
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ekko
+  display_name: Ekko
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ekko
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: vi
+  display_name: Vi
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: vi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Vi
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: caitlyn_kiramman
+  display_name: Caitlyn Kiramman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: caitlyn_kiramman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: jayce_talis
+  display_name: Jayce Talis
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jayce_talis
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: entire_van_der_linde_gang
+  display_name: Entire Van Der Linde Gang
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed
+    are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not
+    transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: entire_van_der_linde_gang
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Arthur Morgan / Van der Linde group
+    - Entire Van der Linde Gang
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - entire_van_der_linde_gang__dutch_van_der_linde
+  - entire_van_der_linde_gang__hosea_matthews
+  - arthur_morgan
+  - entire_van_der_linde_gang__john_marston
+  - entire_van_der_linde_gang__abigail_roberts_marston
+  - entire_van_der_linde_gang__susan_grimshaw
+  - entire_van_der_linde_gang__bill_williamson
+  - entire_van_der_linde_gang__javier_escuella
+  - entire_van_der_linde_gang__charles_smith
+  - entire_van_der_linde_gang__sadie_adler
+  - entire_van_der_linde_gang__micah_bell
+  - entire_van_der_linde_gang__lenny_summers
+  - entire_van_der_linde_gang__sean_macguire
+  - entire_van_der_linde_gang__karen_jones
+  - entire_van_der_linde_gang__mary_beth_gaskill
+  - entire_van_der_linde_gang__tilly_jackson
+  - entire_van_der_linde_gang__leopold_strauss
+  - entire_van_der_linde_gang__simon_pearson
+  - entire_van_der_linde_gang__reverend_swanson
+  - entire_van_der_linde_gang__uncle
+  - entire_van_der_linde_gang__molly_oshea
+  - entire_van_der_linde_gang__kieran_duffy
+  - entire_van_der_linde_gang__josiah_trelawny
+  group_scope_status: specified_members
+- entity_id: walter_white_heisenberg
+  display_name: Walter White / Heisenberg
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Breaking Bad; immediately after Season 4 Episode 13, *Face Off*, before Jesse learns Walt poisoned
+    Brock; s5 accepted future Billy checklist; fidelity research COMPLETE / authoring-ready when causally activated.
+    One person, not a split-personality or duplicate body. S34 iconic Heisenberg wardrobe exception is appearance
+    only; naturally acquire it; no later-S5 history/resources/status.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: walter_white_heisenberg
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Walter White
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+  current_branch_state_ref: state/current_state.yaml#/imported_actors/walter_white_heisenberg
+- entity_id: jesse_pinkman
+  display_name: Jesse Pinkman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Breaking Bad; same post-*Face Off*, pre-Brock-poisoning-discovery snapshot; s5 accepted future
+    Billy checklist; fidelity research COMPLETE / authoring-ready when causally activated. No automatic arrival,
+    swallow, capture or cooperation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jesse_pinkman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Jesse Pinkman
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+  current_branch_state_ref: state/current_state.yaml#/imported_actors/jesse_pinkman
+- entity_id: obito_uchiha
+  display_name: Obito Uchiha
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: accepted s7 roster addition. Naruto manga continuity; adult white-mask chapter 563/564 pre-contact
+    snapshot remains the inherited portrayal reference. The former Kaze ocular-donor purpose is retired/deleted
+    and grants no acquisition objective.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: obito_uchiha
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/163/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Obito Uchiha
+      verification: inherited_bounded_profile_material_use_requires_exact_check
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: isshiki_otsutsuki
+  display_name: Isshiki Ōtsutsuki
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: accepted s7 roster addition. Boruto manga continuity; actual resurrected Isshiki after chapter
+    48 Koji confrontation/before chapter 49 Konoha arrival, with finite failing-vessel life retained. The former
+    Kaze ocular-donor purpose is retired/deleted and grants no acquisition objective.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: isshiki_otsutsuki
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: parallax
+  display_name: Parallax
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics fear entity; exact host/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: parallax
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: lobo
+  display_name: Lobo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact mainline snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: lobo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cosmic_ghost_rider
+  display_name: Cosmic Ghost Rider
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Frank Castle; exact chronology/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: cosmic_ghost_rider
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: maestro
+  display_name: Maestro
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics future Hulk; exact snapshot unresolved.
+  variant_family: hulk
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: maestro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king_thor_old_king_thor
+  display_name: King Thor / Old King Thor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics future Thor; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king_thor_old_king_thor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: herald_thor
+  display_name: Herald Thor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Thor as a Herald of Galactus / Black-Winter-era branch; exact instant unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: herald_thor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: silver_surfer
+  display_name: Silver Surfer
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Norrin Radd; exact Earth-616 snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: silver_surfer
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: nimrod
+  display_name: Nimrod
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Sentinel; exact iteration/snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: nimrod
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sinister_strange
+  display_name: Sinister Strange
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: MCU *Doctor Strange in the Multiverse of Madness* variant; exact scene-state/power condition requires
+    bounded fidelity before portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sinister_strange
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: strange_supreme
+  display_name: Strange Supreme
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Studios *What If…?* Doctor Strange variant; exact episode/state unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: strange_supreme
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: molecule_man
+  display_name: Molecule Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Owen Reece; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: molecule_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sentry_void
+  display_name: Sentry / Void
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Bob Reynolds / linked Void problem; exact manifestation/state/body accounting unresolved
+    and may not be guessed.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sentry_void
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: trigon
+  display_name: Trigon
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: trigon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: darkseid
+  display_name: Darkseid
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics; exact snapshot/Anti-Life state unresolved; roster approval alone does not silently grant
+    a selected Anti-Life-equipped state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: darkseid
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: dark_phoenix
+  display_name: Dark Phoenix
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel Comics Jean Grey / Phoenix-linked Dark Phoenix state; exact snapshot and Phoenix/Jean relationship
+    at extraction unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: dark_phoenix
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: dormammu
+  display_name: Dormammu
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel; exact comics/adaptation snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: dormammu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: god_emperor_doom
+  display_name: God Emperor Doom
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Marvel *Secret Wars* (2015) Battleworld divine Doom state; exact issue-instant/dependency condition
+    remains to be fixed before consequential portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: god_emperor_doom
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sung_jinwoo
+  display_name: Sung Jinwoo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: '*Solo Leveling*; exact novel/webcomic/anime/endgame snapshot unresolved. Shadow-resurrection mechanics
+    require the selected continuity before use.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sung_jinwoo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: weasel
+  display_name: Weasel
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: '*The Suicide Squad* film incarnation.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: weasel
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king_shark
+  display_name: King Shark
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: DC Comics Nanaue; exact comics snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king_shark
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: loki_mcu_tva_variant
+  display_name: Loki — MCU TVA Variant
+  entity_class: external_anchored_participant
+  status: accepted
+  onset_presence: external_anchored
+  snapshot_status: placement_resolved_fidelity_activation_gated
+  snapshot: post-Loki Season 2 finale
+  legacy_detail: 'MCU Loki; 2012 variant through post-Loki Season 2 finale. Distinct from Earth-616 God-of-Stories
+    Loki. Placement is resolved: remains externally anchored at the temporal nexus; later physical Runeterra entry
+    requires a legitimate intervention route.'
+  slot_type: individual
+  variant_family: loki
+  first_orientation_required: true
+  identity_key: loki_mcu_tva_variant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_2012_loki_tva
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+  placement_rule: EXTERNAL_ANCHORED; not part of ordinary post-P3 physical roster blink.
+- entity_id: mario
+  display_name: Mario
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; mainline continuity; exact current snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: mario
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: luigi
+  display_name: Luigi
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; mainline continuity; exact current snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: luigi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bowser
+  display_name: Bowser
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario. Corrects staged typo Browser -> Bowser; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: bowser
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: paper_mario
+  display_name: Paper Mario
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Paper Mario; explicitly separate incarnation/entity from mainline Mario; exact game/snapshot
+    activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: paper_mario
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: link_the_legend_of_zelda
+  display_name: Link — The Legend of Zelda
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact Link incarnation/game/timeline protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: link_the_legend_of_zelda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: earth_838_illuminati
+  display_name: Earth-838 Illuminati
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: Functioning Illuminati immediately before Wanda attacks headquarters; all six listed members alive;
+    executed Earth-838 Strange excluded.
+  legacy_detail: MCU Doctor Strange in the Multiverse of Madness group; functioning Earth-838 Illuminati immediately
+    before Wanda attack; Earth-838 Doctor Strange already dead and excluded.
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: earth_838_illuminati
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu_earth_838
+  aliases: []
+  snapshot_ref: null
+  member_refs:
+  - earth_838_illuminati__professor_charles_xavier_earth_838
+  - earth_838_illuminati__captain_carter_peggy_carter_earth_838
+  - earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838
+  - earth_838_illuminati__captain_marvel_maria_rambeau_earth_838
+  - earth_838_illuminati__reed_richards_mister_fantastic_earth_838
+  - earth_838_illuminati__karl_mordo_baron_mordo_earth_838
+  group_scope_status: specified_members
+- entity_id: america_chavez_mcu
+  display_name: America Chavez — MCU
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: MCU Multiverse of Madness America Chavez; multiversal traveler; exact scene snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: america_chavez_mcu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: kang_the_conqueror_earth_616
+  display_name: Kang the Conqueror — Earth-616
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Comics Earth-616 Kang; also Chris salvage objective. Exact comics snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: kang_the_conqueror_earth_616
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: infinity_ultron
+  display_name: Infinity Ultron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Studios What If...? six-Infinity-Stone Ultron from late Season 1; distinct from ordinary
+    MCU Ultron.
+  slot_type: individual
+  variant_family: ultron
+  first_orientation_required: true
+  identity_key: infinity_ultron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_what_if_season_1
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: princess_peach
+  display_name: Princess Peach
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; Mushroom Kingdom political/heroic center; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: princess_peach
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bowser_jr
+  display_name: Bowser Jr.
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Super Mario; Bowser family/Koopa lane; exact snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: bowser_jr
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: princess_zelda
+  display_name: Princess Zelda
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact incarnation/timeline paired to selected Hyrule continuity;
+    protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: princess_zelda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ganondorf
+  display_name: Ganondorf
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo The Legend of Zelda; exact incarnation/timeline paired to selected Hyrule continuity;
+    protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: ganondorf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: samus_aran
+  display_name: Samus Aran
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Metroid; post-Metroid Dread direction accepted; exact extraction instant activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: samus_aran
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: kirby
+  display_name: Kirby
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Nintendo Kirby; exact game/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: kirby
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_punk_hobie_brown
+  display_name: Spider-Punk / Hobie Brown
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Animated Spider-Verse incarnation accepted; exact Across the Spider-Verse scene-state activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_punk_hobie_brown
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: sony_animated_across_spider_verse
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_parker_spider_man_earth_616
+  display_name: Peter Parker / Spider-Man — Earth-616
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Mainline Marvel Comics Earth-616 Peter Parker; distinct from film Peters and other variants; exact
+    snapshot activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: peter_parker_spider_man_earth_616
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: teenage_mutant_ninja_turtles
+  display_name: Teenage Mutant Ninja Turtles
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: 'TMNT group slot: Leonardo, Raphael, Donatello, Michelangelo. Exact adaptation continuity protected
+    until selected.'
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: teenage_mutant_ninja_turtles
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs:
+  - teenage_mutant_ninja_turtles__leonardo
+  - teenage_mutant_ninja_turtles__raphael
+  - teenage_mutant_ninja_turtles__donatello
+  - teenage_mutant_ninja_turtles__michelangelo
+  group_scope_status: specified_members
+- entity_id: master_splinter
+  display_name: Master Splinter
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: TMNT; exact continuity must match selected Turtles/Shredder continuity unless explicitly separated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: master_splinter
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: shredder
+  display_name: Shredder
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: TMNT; exact identity/adaptation must match selected Turtles/Splinter continuity unless explicitly
+    separated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: shredder
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: invincible_mark_grayson
+  display_name: Invincible / Mark Grayson
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Invincible; Mark Grayson. Exact adaptation/snapshot activation-gated; distinct from existing animated
+    Omni-Man row.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: invincible_mark_grayson
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_man_noir
+  display_name: Spider-Man Noir
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Spider-Man Noir variant; exact comics/animated incarnation protected until selected.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_man_noir
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cosmic_captain_universe_spider_man
+  display_name: Cosmic / Captain Universe Spider-Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: High-end Captain Universe/Cosmic Spider-Man state; distinct Spider variant; exact comics snapshot
+    protected until selected.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: cosmic_captain_universe_spider_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: huey_freeman
+  display_name: Huey Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: huey_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: riley_freeman
+  display_name: Riley Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: riley_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: robert_granddad_freeman
+  display_name: Robert “Granddad” Freeman
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: The Boondocks TV continuity; compatible late-series baseline.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: robert_granddad_freeman
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: green_goblin_norman_osborn
+  display_name: Green Goblin / Norman Osborn
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Green Goblin; Norman Osborn identity accepted; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: green_goblin_norman_osborn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: hobgoblin
+  display_name: Hobgoblin
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Hobgoblin mantle accepted; exact identity/continuity protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: hobgoblin
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: cable_nathan_summers
+  display_name: Cable / Nathan Summers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Cable; exact comics continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: cable_nathan_summers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: iceman_bobby_drake
+  display_name: Iceman / Bobby Drake
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Iceman; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: iceman_bobby_drake
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: quicksilver_pietro_maximoff
+  display_name: Quicksilver / Pietro Maximoff
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Quicksilver; exact continuity/snapshot activation-gated.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: quicksilver_pietro_maximoff
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_flash
+  display_name: The Flash
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: DC Flash; Barry Allen vs Wally West identity/continuity remains protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: the_flash
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: watchmen
+  display_name: Watchmen
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Watchmen group slot; exact adaptation/timeline/member scope protected until selected.
+  slot_type: group_slot
+  variant_family: null
+  first_orientation_required: true
+  identity_key: watchmen
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: protected_unresolved
+- entity_id: the_spider_earth_15_peter_parker
+  display_name: The Spider — Earth-15 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Earth-15 Peter Parker; murderous symbiote-bonded Spider variant. Exact extraction instant
+    activation-gated.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: the_spider_earth_15_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_15
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spider_carnage_earth_98311_peter_parker
+  display_name: Spider-Carnage — Earth-98311 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: 1994 animated Spider-Man multiverse Spider-Carnage; Earth-98311 Peter Parker.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: spider_carnage_earth_98311_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_animated_1994_earth_98311
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: zombie_spider_man_earth_2149_peter_parker
+  display_name: Zombie Spider-Man — Earth-2149 Peter Parker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Marvel Zombies Earth-2149 Peter Parker.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: zombie_spider_man_earth_2149_peter_parker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_2149
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mac_gargan_dark_avengers_spider_man
+  display_name: Mac Gargan — Dark Avengers Spider-Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Earth-616 Mac Gargan/Venom operating publicly as Spider-Man during Dark Reign/Dark Avengers.
+  slot_type: individual
+  variant_family: spider_family
+  first_orientation_required: true
+  identity_key: mac_gargan_dark_avengers_spider_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_616_dark_reign
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_ancient_one
+  display_name: The Ancient One
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  snapshot: null
+  legacy_detail: Ancient One accepted; exact MCU vs comics incarnation remains protected until selected.
+  slot_type: individual
+  variant_family: null
+  first_orientation_required: true
+  identity_key: the_ancient_one
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: daniel
+  display_name: Daniel
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: First-relaunch asleep-in-Runeterra rediscovery is erased-history only. In the Second Temporal Relaunch
+    Daniel travels back with the developed main group; current mutable placement/form comes from current_state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: daniel
+  soul_ontology: project_owned_Daniel_identity
+  continuity_id: kaze_original_daniel
+  aliases: []
+  snapshot_ref:
+    module_id: daniel
+    selectors:
+    - Daniel
+    verification: explicit_user_rework_with_protected_entry_details
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sun_wukong_mythological
+  display_name: Sun Wukong — mythological Monkey King
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Journey to the West novel, completed pilgrimage — Final investiture scene, immediately after Wukong
+    receives the Victorious Fighting Buddha title and finds the tightening band gone. Use the novel's demonstrated
+    capabilities and end-of-journey knowledge; the title alone grants no invented omnipotence, omniscience or adaptation
+    feats. Daniel does not inherit this entire state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sun_wukong_mythological
+  soul_ontology: source_specific_unresolved_until_selected_snapshot
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Sun Wukong — mythological Monkey King
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: thor_gow_ragnarok
+  display_name: Thor — God of War Ragnarök
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: God of War Ragnarök Thor while fighting Jörmungandr during Ragnarök, before his later refusal of
+    Odin. Elsewhered around Season 2 onset into the Noxian region with the approved cohort; no transported Jörmungandr
+    or later source memories. Current coordinates and earned offscreen actions remain separately evidenced state.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: thor_gow_ragnarok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: gow_ragnarok
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S37 selected Season 3 crossover baselines
+    - Thor — God of War Ragnarök
+    verification: S37 user-selected source point; bounded completed audit routes and explicit remaining evidence
+      limits
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: BOUNDED_AUDIT_WITH_REMAINING_PERFORMANCE_LIMITS
+    resolution: reference/research/Crossover_Fidelity_Audit.md records completed text/visual coverage and unheard
+      audio limits; do not restart completed checks or certify unviewed material.
+    admission_unchanged: true
+- entity_id: jormungandr_gow_ragnarok
+  display_name: Jörmungandr / World Serpent — God of War Ragnarök
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: future_causal_entry
+  snapshot_status: activation_gated
+  legacy_detail: Ragnarök-battle Jörmungandr source snapshot retained; no arrival with the separately selected S37
+    Thor cohort. Any later entry requires its own supported route and authorization; no current Noxian presence
+    is inferred.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jormungandr_gow_ragnarok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: gow_ragnarok
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/227/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Jörmungandr / World Serpent — God of War Ragnarök
+      verification: s16 explicit roster admission; fidelity activation gate where marked
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: heimdall_mcu
+  display_name: Heimdall — MCU
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'Idris Elba''s MCU Heimdall, living refugee-ship period — Thor: Ragnarok, final refugee-ship sequence
+    before Thanos''s attack. Last established intact active portrayal selected before Infinity War''s severe injuries
+    and death. No knowledge of that later attack''s outcome or Valhalla granted.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: heimdall_mcu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mcu
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Heimdall — MCU
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: heimdall_gow_ragnarok
+  display_name: Heimdall — God of War Ragnarök
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: God of War Ragnarök, living Heimdall — Vanaheim encounter immediately before the fight with Kratos
+    begins, with Gulltoppr still alive. Pre-fight body and knowledge; no later severed arm, Bifrost replacement
+    arm or defeat memories. Gulltoppr is source context, not a newly admitted companion.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: heimdall_gow_ragnarok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: gow_ragnarok
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Heimdall — God of War Ragnarök
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: venompool_what_if
+  display_name: Venompool — What If? Venom/Deadpool
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'Earth-90211 comic symbiote-bonded Wade — Venom/Deadpool: What If? #1, end of the chapter-two period
+    after the failed team-recruitment/Secret Wars XI attempt, before he reacquires the Retcon Expungifier. Active
+    symbiote-bonded baseline before the situational reality-erasing weapon returns. No later universal destruction,
+    cosmic payment or external weapon is imported as an innate power.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: venompool_what_if
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_what_if_venom_deadpool_2010
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Venompool — What If? Venom/Deadpool
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+  material_fidelity_limits: Exact comic panel / loadout verification remains incomplete; no dependent gear/feat
+    may be assumed.
+- entity_id: headpool_earth_2149
+  display_name: Headpool — Earth-2149
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Comic Deadpool Corps Headpool — His active Corps period before the attack that destroys him in
+    a microwave. Severed zombie head and equipment-dependent propeller flight; preserve the official biography's
+    loss of healing and changed hunger. Later Battleworld resurrection is not silently blended into this Corps snapshot.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: headpool_earth_2149
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_2149
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Headpool — Earth-2149
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+  material_fidelity_limits: Exact comic panel / loadout verification remains incomplete; no dependent gear/feat
+    may be assumed.
+- entity_id: venom_punisher_earth_92164
+  display_name: Venom Punisher — Earth-92164
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'What If...? (1989) #44 Frank Castle — Ending state after Frank reasserts control over the symbiote.
+    Do not carry forward the preceding loss of control as his permanent agency. Exact retained weapons and panel
+    details require the original issue.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: venom_punisher_earth_92164
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: marvel_earth_92164
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 Venom Punisher — Earth-92164
+    verification: Approved source point; bounded text profile with explicit evidence limits
+  member_refs: []
+  group_scope_status: not_group
+  material_fidelity_limits: Exact comic panel / loadout verification remains incomplete; no dependent gear/feat
+    may be assumed.
+- entity_id: drahmin_mortal_kombat
+  display_name: Drahmin — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic Oni — Published Armageddon fighter/bio baseline, before any arcade victory
+    ending. No location invented; later death references do not replace the selected active body.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: drahmin_mortal_kombat
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Drahmin
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: meat_mortal_kombat
+  display_name: Meat — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Flesh
+    creation and demonstrated body techniques; no omnipotent ladder reward.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: meat_mortal_kombat
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Meat
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: john_marston_rdr1_post_death
+  display_name: John Marston — RDR1 post-death 1911
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: inherited_profile
+  legacy_detail: Separate temporal incarnation. Extraction only after canonical Beecher's Hope firing-squad death;
+    wakes alive/viable in Runeterra with healed/scar evidence and memory of dying.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: john_marston_rdr1_post_death
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: rdr1_1911_post_death
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/235/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - John Marston — RDR1 post-death 1911
+      verification: s16 explicit roster admission; fidelity activation gate where marked
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: jack_marston_1914_adult
+  display_name: Jack Marston — adult 1914
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_by_post_p3_heartbeat
+  snapshot_status: inherited_profile
+  legacy_detail: Separate temporal incarnation immediately after Remember My Family / Edgar Ross killing.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jack_marston_1914_adult
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: rdr1_1914_post_remember_my_family
+  aliases: []
+  snapshot_ref:
+    module_id: roster
+    json_pointer: /registry_rows/236/legacy_detail
+    verification: RETAINED_ROSTER_BINDING_ONLY; missing deep profile is an explicit material authoring gate, not
+      completed research
+  member_refs: []
+  group_scope_status: not_group
+  fidelity_gap:
+    status: MISSING_DEEP_PROFILE
+    missing_previous_route:
+      module_id: imported_snapshots
+      selectors:
+      - Jack Marston — adult 1914
+      verification: s16 explicit roster admission; fidelity activation gate where marked
+    resolution: Retain all explicit snapshot/identity facts in legacy_detail; recover or research only needed fidelity
+      detail before consequential use. Never select an unknown snapshot implicitly.
+    admission_unchanged: true
+- entity_id: mk_ashrah
+  display_name: Ashrah — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of Ashrah's ending, after Sareena is freed and the Order of Light is founded.
+    Use the demonstrated purification kit; no future complete purification assumed.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_ashrah
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Ashrah
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_baraka
+  display_name: Baraka — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of Baraka's ending, after Mileena begins improving conditions at the Tarkatan
+    colony. Tarkat remains; aid is source history, not imported resources or a placed colony.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_baraka
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Baraka
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_blaze
+  display_name: Blaze — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — After the Konquest confrontation involving Taven and Daegon, before the final fight
+    against Blaze. Keep elemental guardian identity; no one has already claimed his reward.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_blaze
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Blaze
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_bo_rai_cho
+  display_name: Bo' Rai Cho — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MKX — Sky Temple conversation with Raiden in chapter 10, before Shinnok's assault injures him.
+    Active teacher; later assault injuries and outcome are not his current knowledge.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_bo_rai_cho
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Bo' Rai Cho
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_chameleon
+  display_name: Chameleon — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. No named
+    source scene is established; do not invent one or add an unlimited composite ninja kit.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_chameleon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Chameleon
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_cyrax
+  display_name: Cyrax — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 cyborg — After Sub-Zero frees his mind and Sektor is defeated at the cyber factory, immediately
+    before Cyrax shuts the system down. Independent will, intact robot body; his distress about mechanization remains.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_cyrax
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Cyrax
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_daegon
+  display_name: Daegon — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'Armageddon — Konquest: immediately before his final duel with Taven, after Blaze intervenes. New
+    Era ending cameo is recorded but does not replace a full standalone profile.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_daegon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Daegon
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_dairou
+  display_name: Dairou — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic independent Dairou — Published Armageddon fighter/bio baseline, before any
+    arcade victory ending. Independent mercenary; not MK1 Havik's underlying identity.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_dairou
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Dairou
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_darrius
+  display_name: Darrius — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — Shang Tsung's laboratory, during the scene where he and Havik seek assurance that
+    Quan Chi will fulfill their bargain. Latest directly established active role; thin dialogue remains thin, with
+    no imported old-timeline biography.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_darrius
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Darrius
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_ermac
+  display_name: Ermac — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: 'MK1 New Era — Chapter 12: the active Jerrod-controlled collective, before Sindel receives her
+    fatal wound and before her soul is absorbed. Paired source boundary with living Sindel avoids importing a second
+    Sindel soul; later collective takeover and ending events excluded.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_ermac
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Ermac
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_frost
+  display_name: Frost — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 cybernetic Frost — Immediately before her fight with Raiden during the Sea of Blood assault,
+    before defeat shuts down the linked cyber army. Her own body and demonstrated systems; no free imported army.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_frost
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Frost
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_fujin
+  display_name: Fujin — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath — Immediately before crown-bearing Shang Tsung fights him during the final betrayal.
+    Preserve accumulated condition and knowledge; no crown ownership or Shang Tsung ending servitude.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_fujin
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Fujin
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_havik
+  display_name: Havik — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic Chaosrealm Havik — Published Armageddon fighter/bio baseline, before any arcade
+    victory ending. Selected under the independent-Dairou rule; neither MK1 Dairou-Havik nor Titan Havik.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_havik
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Havik
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_hotaru
+  display_name: Hotaru — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. New Era
+    refugee mentions do not supply a complete replacement profile.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_hotaru
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Hotaru
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_hsu_hao
+  display_name: Hsu Hao — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Games-only
+    Red Dragon identity; no comic-only endpoint imposed.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_hsu_hao
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Hsu Hao
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jade
+  display_name: Jade — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 living time-displaced Jade — After Kitana's accession and before the Aftermath confrontation
+    with Sindel and Shao Kahn. Living body and its actual memories; not a fusion with revenant Jade.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jade
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jade
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jarek
+  display_name: Jarek — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Black
+    Dragon survivor; no optional Blaze reward.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jarek
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jarek
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_jax
+  display_name: Jax — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 mature cybernetic Jackson Briggs — After rejoining the resistance, at the Aftermath assault
+    on Kronika's island, before the attackers overwhelm the defenders. Full older cybernetic portrayal; do not graft
+    MK1 FBI history or use a Kameo to prove New Era implants.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_jax
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Jax
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_johnny_cage
+  display_name: Johnny Cage — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after beginning the media projects intended to introduce the public
+    to other realms. No borrowed older-timeline ancestry powers.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_johnny_cage
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Johnny Cage
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kabal
+  display_name: Kabal — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 living time-displaced Kabal — At the Black Dragon fight club, immediately before his fight
+    with young Sonya. Use this living variant's speed, gear and knowledge; no merged revenant memories.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kabal
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kabal
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kai
+  display_name: Kai — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon — Published Armageddon fighter/bio baseline, before any arcade victory ending. Master
+    Kai's newer mentions remain reference evidence, not a complete new kit.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kai
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kai
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kano
+  display_name: Kano — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 mature Kano — At the Black Dragon fight club before the final Sonya confrontation and before
+    the younger Kano's death erases him. Mature cyber-eye criminal; no extra younger self admitted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kano
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kano
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kenshi
+  display_name: Kenshi — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after joining Jackson Briggs in the Outworld Investigation Agency.
+    Knows his own New Era Jax; this does not make roster MK11 Jax the same acquaintance.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kenshi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kenshi
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_khameleon
+  display_name: Khameleon — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — Established active Umgadi/Kameo baseline associated with Tanya during the MK1 story.
+    Body, allegiance and demonstrated techniques selected; unshown personal history and exact off-screen instant
+    remain unasserted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_khameleon
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Khameleon
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kintaro
+  display_name: Kintaro — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK2011 — Immediately before his street battle with Stryker. Tigrar Shokan body and demonstrated
+    kit; no optional traitor ending or comic death imported.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kintaro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kintaro
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kira
+  display_name: Kira — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, independent Kira — Published Armageddon fighter/bio baseline, before any arcade victory
+    ending. Ghostface accomplice evidence retained separately; it is too thin for a full standalone replacement
+    biography.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kira
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kira
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kitana
+  display_name: Kitana — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her ending, with her command under Mileena and the new specialist warrior
+    unit established. Her actual royal and military position; not automatically Empress.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kitana
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kitana
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kobra
+  display_name: Kobra — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, independent Kobra — Published Armageddon fighter/bio baseline, before any arcade victory
+    ending. Ghostface accomplice evidence retained separately; no Billy Loomis identity or memories.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kobra
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kobra
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_kung_lao
+  display_name: Kung Lao — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his ending, after the Shujinko disaster and the decision to train the reset
+    student jointly with Raiden. Knows the young New Era student; roster classic Shujinko is a different source
+    incarnation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_kung_lao
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Kung Lao
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_li_mei
+  display_name: Li Mei — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted

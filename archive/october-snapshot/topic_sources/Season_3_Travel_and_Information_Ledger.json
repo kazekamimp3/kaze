@@ -1,0 +1,153 @@
+{
+  "status": "RESET_TRAVEL_NO_COMPLETED_S3_JOURNEYS_IMPORTED",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "retained_S2_finale_D": 120,
+  "ordinary_Noxus_passage_days": 28,
+  "historical_arrival_D": 148,
+  "campfire_absolute_date": null,
+  "retelling_order": [
+    "Eyehole Man",
+    "Mr. Nimbus",
+    "Micah / Bob Ross",
+    "adult 1914 Jack Marston",
+    "apparent Colm / Stephen Hawking"
+  ],
+  "rules": [
+    "Eyehole and Nimbus consecutive at actual coastal access; injury and gear damage carry between them.",
+    "Do not treat inland Noxian capital as coast. Roads and shipping require actual elapsed time.",
+    "Noxus–Zaun ordinary passage retains the supported 28-day planning allowance, subject to conditions.",
+    "Matt’s selected outbound journey, Zaun work and consenting witness return stay planned; no carried completed R15/R43/R54/R82 windows.",
+    "No removed Kaze portals, automatic new portal provider, instantaneous letter/news, or remote witness knowledge.",
+    "No absolute new calendar until route and retained transition are reconciled."
+  ],
+  "selected_journey_directions": [
+    {
+      "traveler": "Matt Murdock",
+      "route": "ordinary sea voyage to Zaun",
+      "arrival_R": 43,
+      "return_R": 82,
+      "qualification": "Preserve established outbound/return legs and witness interval; no magical report."
+    },
+    {
+      "traveler": "Sins",
+      "route": "Noxus to Zaun",
+      "departure_R": 107,
+      "sailing_R": [
+        107,
+        134
+      ],
+      "arrival_R": 135,
+      "days": 28
+    },
+    {
+      "traveler": "Sins",
+      "route": "Zaun to Bilgewater with Nami coastal encounter",
+      "window_R": [
+        152,
+        169
+      ],
+      "arrival_R": 170,
+      "qualification": "Window includes sailing, actual Nami fight and care; not eighteen sailing days plus uncounted fight."
+    },
+    {
+      "traveler": "Sins",
+      "route": "Bilgewater to Ixtali approach",
+      "window_R": [
+        192,
+        213
+      ],
+      "qualification": "Includes ordinary voyage/landing/inland access and Nidalee encounter."
+    },
+    {
+      "traveler": "Sins and separately booked Naafiri pack",
+      "route": "Shuriman eastern route to Ionia",
+      "window_R": [
+        247,
+        286
+      ],
+      "qualification": "Forty-day card allowance includes booking, ordinary sea passage, landing and Sett fight; do not spend forty days at sea then add an undated fight."
+    },
+    {
+      "traveler": "Sins",
+      "route": "Ionia to Freljord/northern landing",
+      "window_R": [
+        321,
+        360
+      ],
+      "qualification": "Includes coastal damage detour, sailing, stops and Gragas/Anaakca conflict."
+    },
+    {
+      "traveler": "Bloodletters shipment, separate from Sins",
+      "route": "paid Ionian handover to Noxus, then guarded local road",
+      "sailing_R": [
+        321,
+        354
+      ],
+      "arrival_R": 355,
+      "qualification": "Thirty-four-day sea leg, custody receipt and local keeper precede XI.2; not instantaneous theft to finale."
+    },
+    {
+      "traveler": "Sins",
+      "route": "northern overland road to Demacian border",
+      "window_R": [
+        361,
+        393
+      ],
+      "qualification": "Travel plus actual estate/Galio conflict."
+    },
+    {
+      "traveler": "Sins",
+      "route": "western return to Noxus",
+      "window_R": [
+        421,
+        449
+      ],
+      "qualification": "Ordinary travel, terrain detours, reconnaissance and start of assault share this allowance."
+    }
+  ],
+  "journey_payload_scope": "Routes/durations only. Every old scheduled date and completed label in retained journey specifications is historical, not an occurred new-branch journey.",
+  "information_route_rules": [
+    {
+      "thread": "Bandle staff refusal",
+      "seed_card": 24,
+      "received_card": 41,
+      "carrier": "Caretaker refusal through buyer’s ordinary courier packet; actual staff stays Bandle-side."
+    },
+    {
+      "thread": "Isles halberd refusal",
+      "seed_card": 26,
+      "received_card": 41,
+      "carrier": "Maritime keeper sends signed refusal by sea; no gang visit."
+    },
+    {
+      "thread": "Targon lodestone refusal",
+      "request_card": 27,
+      "seed_card": 33,
+      "received_card": 41,
+      "carrier": "Nami-connected intermediary and ordinary written courier; moonstone quest remains unresolved."
+    },
+    {
+      "thread": "Zaun counterfeit and contract",
+      "cards": [
+        8,
+        18,
+        21,
+        33,
+        46
+      ],
+      "carrier": "Actual witnesses, samples, receipts and delayed reports; Heisenberg/47/Ryuk remain separately located."
+    },
+    {
+      "thread": "Shang offer",
+      "card": 36,
+      "carrier": "Correspondence and paid agent from actual Noxian operation; not simultaneous Shang appearance."
+    },
+    {
+      "thread": "Rhaast and Naafiri finale",
+      "card": 44,
+      "carrier": "Default holders/pack remain in Ionia; absent cooperation and actual reports affect Noxus, no free transport."
+    }
+  ],
+  "information_payload_scope": "Transport and provenance rules only; no report has arrived by planning.",
+  "state_owner": "state/Post_Chris_Restart.json"
+}

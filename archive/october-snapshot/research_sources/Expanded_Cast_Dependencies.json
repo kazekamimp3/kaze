@@ -1,0 +1,83 @@
+{
+  "not_additional_scene_roster": true,
+  "subjects": [
+    {
+      "subject": "Alune / Lunari / spirit sanctuary",
+      "owner": "Aphelios",
+      "rule": "Twin oracle’s existing remote support is genuine. Her distant existence does not place an extra person in Noxus or grant infinite information.",
+      "source": "DEV_APHELIOS"
+    },
+    {
+      "subject": "Nagakabouros / Buhru",
+      "owner": "Illaoi",
+      "rule": "Faith, spirit tests and divine tentacles remain connected; a priestess is not the deity itself. Divine support is not an automatically imported independent army.",
+      "source": "CHAMP_illaoi"
+    },
+    {
+      "subject": "Ascended / Shurima / Sun Disc / Void",
+      "owner": "Darkin",
+      "rule": "Historical origin and war context do not establish current presence, common motives or universal possession mechanics.",
+      "source": "DARKIN_LEGEND"
+    },
+    {
+      "subject": "Myisha / Targon / Chalicar / ancient gathering",
+      "owner": "historical Darkin",
+      "rule": "Keep historical host, weapon and seven deaths distinct. Modern Zoe does not personally own every old deed.",
+      "source": "TWILIGHT"
+    },
+    {
+      "subject": "Hemolith / Black Rose / Swain",
+      "owner": "Briar",
+      "rule": "Creator restraint precedes later capture; blood-magic origin does not make Briar Darkin or establish kinship with Vladimir.",
+      "source": "DEV_BRIAR"
+    },
+    {
+      "subject": "Absolution / Sentinels",
+      "owner": "Akshan",
+      "rule": "Conditional killer-victim restoration is not a general resurrection or a retroactive cancellation of branch deaths.",
+      "source": "CHAMP_akshan"
+    },
+    {
+      "subject": "Ne’Zuk / Monolith / Ixtal and brackern",
+      "owner": "Malphite / Skarner",
+      "rule": "Preserve current Ixtali profiles and flag stale webpage snippets rather than backport old alien/crystal lore.",
+      "source": "CHAMP_skarner"
+    },
+    {
+      "subject": "Senna / Thresh",
+      "owner": "Lucian",
+      "rule": "Preserve a coherent selected relationship stage; do not assume permanently dead wife when source baseline has her returned.",
+      "source": "CHAMP_lucian"
+    },
+    {
+      "subject": "Jun / Mihira / LoR Darkin Saga",
+      "owner": "Xolaani",
+      "rule": "Weapons, characters and conditional card scenarios are distinguished. No auto possession, Aspect absorption or world-ending climax.",
+      "source": "CARD_xolaani-aspects-bane"
+    },
+    {
+      "subject": "Kayn / Zed / Rhaast",
+      "owner": "Kayn and Rhaast",
+      "rule": "Noxian origin, Ionian upbringing and contested weapon possession are distinct. Later alternate forms remain alternatives.",
+      "source": "CHAMP_kayn"
+    }
+  ],
+  "s3_reblocked_21_card_owner": "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt",
+  "new_fictional_actor_dependencies": {
+    "Busta_and_Brian": [
+      "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md",
+      "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+      "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+      "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt"
+    ],
+    "Frank_final_exit": [
+      "character_sources/Frank_Character_Source.txt",
+      "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt",
+      "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+    ],
+    "Charles_receipt": [
+      "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+    ]
+  }
+}

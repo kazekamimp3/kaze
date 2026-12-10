@@ -1,0 +1,2058 @@
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        }
+      ]
+    },
+    {
+      "identity": "Eyehole Man",
+      "source": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Enforce his proprietary cereal obsession after Chris actually samples Eyeholes.",
+      "entry_or_information_route": "Hessa identifies a reachable coastal salvage lot where the Sins can inspect goods owed and foreign salvage; they choose their own profitable trip rather than accepting another employer. Location: Capital departure, ordinary inland road, coastal salvage landing. The road journey occupies real days. At the landing, exterior Chris explores a mixed salvage shed while the others handle actual separate tasks nearby. An already local helicopter and Eyehole Man have crossed together through a closed displacement; a landing witness establishes that recent arrival without exposing future lore.",
+      "conflict": "Enforce his proprietary cereal obsession after Chris actually samples Eyeholes.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The road journey occupies real days. At the landing, exterior Chris explores a mixed salvage shed while the others handle actual separate tasks nearby. An already local helicopter and Eyehole Man have crossed together through a closed displacement; a landing witness establishes that recent arrival without exposing future lore.",
+          "Chris opens a physical Eyeholes cereal box, samples one, then hears rotor blades. Eyehole Man descends and screams through his megaphone. His proprietary obsession, blue alien body, tight costume and frantic assault are apparent before a lecture is needed.",
+          "Chris draws, shoots and uses actual cover and Teemo warnings. A violent close landing disrupts his line of fire; the mascot stays inside useful rifle distance. The selected near-fatal result is a narrow custom matchup outcome, NOT evidence of a new universal Eyehole strength tier. Contact and damage must satisfy the full Chris durability/serum rules; no forgotten Dead Eye, disabled mask, frozen allies or unexplained one-hit bypass.",
+          "Chris buys the real opening for rescue by injuring/dislodging the attacker and getting a warning out. The first family member with actual access ends the assault rather than observing duel etiquette. Eyehole Man's withdrawal, incapacitation or death follows the actual injuries; the default construction expels him from Chris and removes immediate attack access, not a reusable comic rival. Begin real stabilization at the landing. Nimbus arrives in the immediate R32 aftermath before a later healing interval; authorized BELLY recovery follows, not an invisible reset.",
+          "Nimbus is physically present at the waterline in that immediate aftermath. He has been protesting the salvage crew's enclosure of sea creatures, not waiting offscreen for Chris's episode to finish."
+        ]
+      },
+      "consequence": "Chris survives gravely injured; damaged equipment stays damaged. Nimbus's claim on the seized marine stock makes the same salvage dispute continue. No Eyehole repeat fight is reserved.",
+      "episode_numbers": [
+        5
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        }
+      ]
+    },
+    {
+      "identity": "Colm O'Driscoll",
+      "source": "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Apparent identity only: the fatal attack exposes fictional Hawking during dying; genuine source Colm stays historical.",
+      "entry_or_information_route": "The last exchange counterparty is the man calling himself Colm. Chris's grief makes him insist on a direct answer and hesitate before violence; the contact chooses a genuine armed betrayal to retain money, not an accidental familiar face. Location: The exchange's remaining inland contact and courtyard. Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+      "conflict": "Apparent identity only: the fatal attack exposes fictional Hawking during dying; genuine source Colm stays historical.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+          "The fictional scientist is in his wheelchair and speaks through synthesis. His astronomical self-destruct boast promises a black hole; the device instead produces the user-selected bowel catastrophe, expelling full-sized Busta with a miniature adult Brian physically joined at the shoulder. No true blast destroys the chair, no medical reality is asserted, and Hawking dies from the earlier wound.",
+          "Busta thanks Chris for freeing him and offers a solid. Brian hijacks the moment with pride about being attached to Busta, returning after Kaze's offscreen killing, and future DJ/training threats. This return is the narrow fictional exception; no completed training, new power or omniscient plot access.",
+          "The then-current Sins roast Brian through their actual personalities and perception channels. Chris/Billy switch if Billy's exterior contribution requires it; Chris speaks through the real banjo route. Brian responds to the interruptions rather than reciting a source-engine checklist.",
+          "Brian says exactly “alrightt babe lets get outta here. time to spin some fucken drum and bass.” Busta chooses to leave with Brian still conjoined. The family secures Hawking's actual corpse and the same wheelchair. Billy's recognition starts when he can perceive the revealed person, not after an artificial weeks-long secret."
+        ]
+      },
+      "consequence": "Busta and Brian leave; gratitude is an uncalled favor, boasts are unfulfilled. Hawking is dead; corpse and chair remain for the memorial. All five Chris encounters now have actual resolutions in the future sequence.",
+      "episode_numbers": [
+        9
+      ],
+      "placements": [
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        }
+      ]
+    },
+    {
+      "identity": "Mr. Nimbus",
+      "source": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Release captive marine life and obtain royal acknowledgment at the actual landing.",
+      "entry_or_information_route": "Hessa identifies a reachable coastal salvage lot where the Sins can inspect goods owed and foreign salvage; they choose their own profitable trip rather than accepting another employer. Location: Capital departure, ordinary inland road, coastal salvage landing. The road journey occupies real days. At the landing, exterior Chris explores a mixed salvage shed while the others handle actual separate tasks nearby. An already local helicopter and Eyehole Man have crossed together through a closed displacement; a landing witness establishes that recent arrival without exposing future lore.",
+      "conflict": "Release captive marine life and obtain royal acknowledgment at the actual landing.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The road journey occupies real days. At the landing, exterior Chris explores a mixed salvage shed while the others handle actual separate tasks nearby. An already local helicopter and Eyehole Man have crossed together through a closed displacement; a landing witness establishes that recent arrival without exposing future lore.",
+          "Chris opens a physical Eyeholes cereal box, samples one, then hears rotor blades. Eyehole Man descends and screams through his megaphone. His proprietary obsession, blue alien body, tight costume and frantic assault are apparent before a lecture is needed.",
+          "Chris draws, shoots and uses actual cover and Teemo warnings. A violent close landing disrupts his line of fire; the mascot stays inside useful rifle distance. The selected near-fatal result is a narrow custom matchup outcome, NOT evidence of a new universal Eyehole strength tier. Contact and damage must satisfy the full Chris durability/serum rules; no forgotten Dead Eye, disabled mask, frozen allies or unexplained one-hit bypass.",
+          "Chris buys the real opening for rescue by injuring/dislodging the attacker and getting a warning out. The first family member with actual access ends the assault rather than observing duel etiquette. Eyehole Man's withdrawal, incapacitation or death follows the actual injuries; the default construction expels him from Chris and removes immediate attack access, not a reusable comic rival. Begin real stabilization at the landing. Nimbus arrives in the immediate R32 aftermath before a later healing interval; authorized BELLY recovery follows, not an invisible reset.",
+          "Nimbus is physically present at the waterline in that immediate aftermath. He has been protesting the salvage crew's enclosure of sea creatures, not waiting offscreen for Chris's episode to finish."
+        ]
+      },
+      "consequence": "Chris survives gravely injured; damaged equipment stays damaged. Nimbus's claim on the seized marine stock makes the same salvage dispute continue. No Eyehole repeat fight is reserved.",
+      "episode_numbers": [
+        5,
+        6
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 6,
+          "episode": "II.3",
+          "r": [
+            32,
+            35
+          ],
+          "d": [
+            180,
+            183
+          ],
+          "location": "The same coastal landing, quay and tide channel",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "II.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 6
+        }
+      ]
+    },
+    {
+      "identity": "Tahm Kench",
+      "source": "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Turn hospitality and Billy’s vanity into a predatory bargain.",
+      "entry_or_information_route": "Illaoi challenges Billy's attempt to treat every obligation as something to swallow or bargain away. Later Tahm offers a personally tailored escape from the same grievance. Location: Serpent Isles landing, temple approach and departing coast. Illaoi insists on a test through Nagakabouros, her deity of motion and life. Billy refuses to mistake her religious authority for ownership. Their actual duel uses her idol, spiritual tentacles and real soul-contact conditions against his own capabilities; no guaranteed revelation of every secret.",
+      "conflict": "Turn hospitality and Billy’s vanity into a predatory bargain.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Illaoi insists on a test through Nagakabouros, her deity of motion and life. Billy refuses to mistake her religious authority for ownership. Their actual duel uses her idol, spiritual tentacles and real soul-contact conditions against his own capabilities; no guaranteed revelation of every secret.",
+          "Billy accepts responsibility for one chosen action without submitting to permanent control. The test ends through demonstrated choice and actual combat conditions, not a universal saint-or-sinner verdict.",
+          "Tahm approaches afterward with cultivated hospitality and a bargain that appeals to Billy's independence and vanity. Billy recognizes the predatory intent, becomes offended at being treated as another mark, and chooses a separate fight.",
+          "Their mouths, banjo, water movement, appetites and source-specific demonic limits matter. Sharing a broad demon-type ancestry grants neither automatic possession nor immunity. Do not resolve it as endless swallowing recursion.",
+          "Tahm loses the immediate bargain and access to this prey when Billy physically breaks its local leverage. A permanently destroyed demon requires its genuine death conditions; retreat must be an actual route, not a closing joke."
+        ]
+      },
+      "consequence": "Billy gets two distinct confrontations: being tested and being preyed upon. He leaves with chosen obligations, not a new god or a Tahm power harvest.",
+      "episode_numbers": [
+        27
+      ],
+      "placements": [
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        }
+      ]
+    },
+    {
+      "identity": "Nautilus",
+      "source": "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Collect the real unpaid maritime obligation.",
+      "entry_or_information_route": "The seized ship belonged to people on Pyke's murderous list, while its captain deliberately skipped a sea tithe. Two separate maritime obligations catch up with the gang in successive phases. Location: Bilgewater departure channel, wreck field and sea-tithe marker. Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+      "conflict": "Collect the real unpaid maritime obligation.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+          "Billy fights the revenant in flooded wreckage using genuine aquatic perception, banjo offense and swallowing access. Pyke's reappearance/physical condition obey his own mechanics; a wound or swallow is not automatically a final death or free escape from BELLY.",
+          "End Pyke's immediate hunt by a real defeat or loss of access to the list's relevant target. Then Nautilus rises at the unpaid route, independently demanding the concrete obligation instead of acting as Pyke's boss.",
+          "Billy and Nautilus clash over the vessel and tithe. The enormous anchor changes geography while Billy's movement and strength change the leverage. The Sins can satisfy an actual debt while fighting off an attempt to take more; no unlimited ocean command is bestowed on either.",
+          "Ibaaros's harpoon is recovered from its independently established local custody, not Nautilus secretly being a Darkin. A would-be bearer is stopped before a body claim completes. It remains separately isolated, not fused into Billy or the anchor."
+        ]
+      },
+      "consequence": "Two principal Billy confrontations close different obligations; the retained harpoon creates a custody decision, not a new weapon bonus.",
+      "episode_numbers": [
+        26
+      ],
+      "placements": [
+        {
+          "card": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 26
+        }
+      ]
+    },
+    {
+      "identity": "Pyke",
+      "source": "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Pursue a fallible supernatural list grievance linked through the carrier’s actual papers.",
+      "entry_or_information_route": "The seized ship belonged to people on Pyke's murderous list, while its captain deliberately skipped a sea tithe. Two separate maritime obligations catch up with the gang in successive phases. Location: Bilgewater departure channel, wreck field and sea-tithe marker. Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+      "conflict": "Pursue a fallible supernatural list grievance linked through the carrier’s actual papers.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+          "Billy fights the revenant in flooded wreckage using genuine aquatic perception, banjo offense and swallowing access. Pyke's reappearance/physical condition obey his own mechanics; a wound or swallow is not automatically a final death or free escape from BELLY.",
+          "End Pyke's immediate hunt by a real defeat or loss of access to the list's relevant target. Then Nautilus rises at the unpaid route, independently demanding the concrete obligation instead of acting as Pyke's boss.",
+          "Billy and Nautilus clash over the vessel and tithe. The enormous anchor changes geography while Billy's movement and strength change the leverage. The Sins can satisfy an actual debt while fighting off an attempt to take more; no unlimited ocean command is bestowed on either.",
+          "Ibaaros's harpoon is recovered from its independently established local custody, not Nautilus secretly being a Darkin. A would-be bearer is stopped before a body claim completes. It remains separately isolated, not fused into Billy or the anchor."
+        ]
+      },
+      "consequence": "Two principal Billy confrontations close different obligations; the retained harpoon creates a custody decision, not a new weapon bonus.",
+      "episode_numbers": [
+        26
+      ],
+      "placements": [
+        {
+          "card": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 26
+        }
+      ]
+    },
+    {
+      "identity": "Illaoi",
+      "source": "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Test chosen action and motion through her actual deity and soul-contact conditions.",
+      "entry_or_information_route": "Illaoi challenges Billy's attempt to treat every obligation as something to swallow or bargain away. Later Tahm offers a personally tailored escape from the same grievance. Location: Serpent Isles landing, temple approach and departing coast. Illaoi insists on a test through Nagakabouros, her deity of motion and life. Billy refuses to mistake her religious authority for ownership. Their actual duel uses her idol, spiritual tentacles and real soul-contact conditions against his own capabilities; no guaranteed revelation of every secret.",
+      "conflict": "Test chosen action and motion through her actual deity and soul-contact conditions.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Illaoi insists on a test through Nagakabouros, her deity of motion and life. Billy refuses to mistake her religious authority for ownership. Their actual duel uses her idol, spiritual tentacles and real soul-contact conditions against his own capabilities; no guaranteed revelation of every secret.",
+          "Billy accepts responsibility for one chosen action without submitting to permanent control. The test ends through demonstrated choice and actual combat conditions, not a universal saint-or-sinner verdict.",
+          "Tahm approaches afterward with cultivated hospitality and a bargain that appeals to Billy's independence and vanity. Billy recognizes the predatory intent, becomes offended at being treated as another mark, and chooses a separate fight.",
+          "Their mouths, banjo, water movement, appetites and source-specific demonic limits matter. Sharing a broad demon-type ancestry grants neither automatic possession nor immunity. Do not resolve it as endless swallowing recursion.",
+          "Tahm loses the immediate bargain and access to this prey when Billy physically breaks its local leverage. A permanently destroyed demon requires its genuine death conditions; retreat must be an actual route, not a closing joke."
+        ]
+      },
+      "consequence": "Billy gets two distinct confrontations: being tested and being preyed upon. He leaves with chosen obligations, not a new god or a Tahm power harvest.",
+      "episode_numbers": [
+        27
+      ],
+      "placements": [
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        }
+      ]
+    },
+    {
+      "identity": "Nami",
+      "source": "character_sources/runeterra_extended/Nami_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Restore the obstructed channel while preserving her own ongoing search.",
+      "entry_or_information_route": "The gang sails with the paid sale and its own cargo. Near the destination, the merchant claims rights over a Marai passage-marker and nets used across a ceremonial channel; Nami opposes the physical obstruction. Location: Ordinary sea passage, Serpent Isles approach and coastal shallows. The sea voyage has real elapsed days. Nami is already traveling for her people; no specific new moonstone theft or solved Targon pact is invented.",
+      "conflict": "Restore the obstructed channel while preserving her own ongoing search.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The sea voyage has real elapsed days. Nami is already traveling for her people; no specific new moonstone theft or solved Targon pact is invented.",
+          "Billy values a profitable tow and dislikes being ordered away from water. Nami demands the marker and channel be restored. Their disagreement becomes a genuine aquatic fight when Billy refuses to yield the actual obstructing barge.",
+          "Use Nami's staff, moving water and mobility against Billy's deliberate swimming, banjo, weight and swallowing access. No universal charm, fish-command over Billy or cancellation of his bayou without a valid interaction.",
+          "The outcome is not a required death: Billy deliberately swallows the obstructing nonliving hull for his own salvage value, leaving the passage clear while denying the merchant the levy. Nami gets the immediate safe channel but not ownership of Billy.",
+          "They part with mutual irritation and observed limits. Nami keeps her unresolved search, and the Sins keep the salvaged hull rather than become a permanent rescue crew."
+        ]
+      },
+      "consequence": "The maritime buyer loses a toll, the gang gains cargo and a credible local grievance. Nami remains an autonomous traveler.",
+      "episode_numbers": [
+        22
+      ],
+      "placements": [
+        {
+          "card": 22,
+          "episode": "VI.4",
+          "r": [
+            152,
+            169
+          ],
+          "d": [
+            300,
+            317
+          ],
+          "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 22
+        }
+      ]
+    },
+    {
+      "identity": "Wukong",
+      "source": "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Protect the messenger and prevent seizure of the actual record.",
+      "entry_or_information_route": "A messenger seeks refuge near Wukong's teaching ground. Daniel wants the actual buyer record; Wukong refuses armed strangers demanding a person under his protection. Location: Ionian forest road and martial teaching ground. Wukong is the Ionian Shimon student of Master Yi, not Daniel's mythic identity or an automatic relative. Their recognition is of resemblance and skill, not shared biography.",
+      "conflict": "Protect the messenger and prevent seizure of the actual record.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Wukong is the Ionian Shimon student of Master Yi, not Daniel's mythic identity or an automatic relative. Their recognition is of resemblance and skill, not shared biography.",
+          "A disputed attempt to take the record produces the staff-versus-spear duel. Wukong's deceptive movement and Daniel's drunken footwork create specific reversals; no invisible clones or extra weapons are added beyond the selected source.",
+          "Each uses mischief with intent. Daniel can discover that a taunt cost him a useful angle and correct it, while Wukong can laugh without becoming inattentive.",
+          "The messenger voluntarily gives a bounded copy after the actual claim is established, removing the immediate seizure objective. Daniel stops because he gets what he came for, not because a universal morality lecture reformed the Sins.",
+          "Wukong declines further involvement and keeps the protected person. A real consequence is that the local community now knows which faction wants the weapon."
+        ]
+      },
+      "consequence": "The duel resolves without coerced recruitment or copied identity. The copied trail identifies a shadow-order buyer and an actual weapon approach.",
+      "episode_numbers": [
+        34
+      ],
+      "placements": [
+        {
+          "card": 34,
+          "episode": "IX.2",
+          "r": [
+            287,
+            291
+          ],
+          "d": [
+            435,
+            439
+          ],
+          "location": "Ionian forest road and martial teaching ground",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IX.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 34
+        }
+      ]
+    },
+    {
+      "identity": "Gragas",
+      "source": "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Recover or divide a contested brew ingredient/cask lot.",
+      "entry_or_information_route": "The gang follows a real purchaser's northern payment and wants scarce materials at the same market where Gragas seeks brewing ingredients. A desperate scout is being sold Anaakca's spear as easy protection. Location: Northern sea passage, Freljord trading coast and snow route. Travel occupies actual weeks, with sheltered stops and ordinary supply consequences. Gragas's origin stays unknown; the Freljord is his search ground, not an invented birthplace.",
+      "conflict": "Recover or divide a contested brew ingredient/cask lot.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Travel occupies actual weeks, with sheltered stops and ordinary supply consequences. Gragas's origin stays unknown; the Freljord is his search ground, not an invented birthplace.",
+          "Daniel takes or stakes a contested cask/ingredient lot and Gragas answers physically. The brawl is hearty and dangerous, using drink, weight, a real barrel and Daniel's precise drunken movement rather than a duplicate Sett wrestling script.",
+          "The contest ends when the actual lot is divided or one claimant is physically beaten off it. Nobody gets universal alcohol immunity or an automatic drunken friendship. Daniel may sincerely admire the brew while paying for the damaged room.",
+          "The scout's proposed weapon bargain brings Anaakca's own temptation into view. Her promise exploits a real desire to protect people. The gang interrupts a coerced transfer for its own interest in denying a rival control, not because every Sin has become a healer.",
+          "Anaakca remains bound in separately guarded custody after the immediate bearer refuses or loses contact. Her anger and persuasion persist; she is not turned off like a machine. A real northern custodian retains her rather than gifting the Sins every artifact."
+        ]
+      },
+      "consequence": "Daniel's final selected duel resolves; the spear remains a dangerous individual and the northern buyer loses a promised weapon.",
+      "episode_numbers": [
+        39
+      ],
+      "placements": [
+        {
+          "card": 39,
+          "episode": "X.2",
+          "r": [
+            321,
+            360
+          ],
+          "d": [
+            469,
+            508
+          ],
+          "location": "Northern sea passage, Freljord trading coast and snow route",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "X.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 39
+        }
+      ]
+    },
+    {
+      "identity": "Lee Sin",
+      "source": "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Limit an actually hazardous weapon movement through a guarded passage.",
+      "entry_or_information_route": "Lee Sin opposes the movement of dangerous seized material through a populated spiritual crossing. The Sins refuse to surrender their entire legitimate haul to a stranger's religious authority. Location: Ionian monastery approach and contested crossing. Lee Sin judges the actual hazardous custody and violent approach, not a supernatural alignment label. His blindness does not make him helpless or omniscient.",
+      "conflict": "Limit an actually hazardous weapon movement through a guarded passage.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Lee Sin judges the actual hazardous custody and violent approach, not a supernatural alignment label. His blindness does not make him helpless or omniscient.",
+          "Daniel and Lee Sin fight over the guarded passage. Lee's disciplined hearing, forceful martial technique and committed movement contrast with Daniel's perceptive drunken misdirection.",
+          "No joke, alcohol smell or closed eyes turns Lee's perception off. Daniel wins useful space by physical timing and terrain; Lee can understand the deception and still be unable to answer every valid speed difference.",
+          "The gang can take a physically available alternate road while Billy protects cargo inside rather than imply the weapon was destroyed. The Sins accept a specific hazard restriction in exchange for passage while refusing permanent control.",
+          "The monastery's own records establish a spirit-bound fan route relevant to Praa. The information is knowingly shared for a concrete safety reason, not automatically granted after defeat."
+        ]
+      },
+      "consequence": "The duel changes passage terms and preserves a local community's agency. Both sides pay something tangible in access, time or damage.",
+      "episode_numbers": [
+        35
+      ],
+      "placements": [
+        {
+          "card": 35,
+          "episode": "IX.3",
+          "r": [
+            292,
+            296
+          ],
+          "d": [
+            440,
+            444
+          ],
+          "location": "Ionian monastery approach and contested crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IX.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 35
+        }
+      ]
+    },
+    {
+      "identity": "Sett",
+      "source": "character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Defend escrow, business and reputation from changing sponsor terms.",
+      "entry_or_information_route": "The recorded Bloodletters traffic and a valuable Noxian purchaser's remaining assets bring the gang to Ionia after a forty-day travel allowance. Sett controls the pit whose escrow funds that purchaser. Location: Ordinary eastern sea passage, Ionian port and fighting pit. Create an actual booked voyage and landing. Native residents have lived through Noxian invasion and are not generic exotic hosts. Sett cares about his business, reputation and private family boundaries, not a Darkin lecture.",
+      "conflict": "Defend escrow, business and reputation from changing sponsor terms.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Create an actual booked voyage and landing. Native residents have lived through Noxian invasion and are not generic exotic hosts. Sett cares about his business, reputation and private family boundaries, not a Darkin lecture.",
+          "Daniel challenges Sett over the escrow and insult rather than waiting for Kaze to assign a fight. His real drunkenness, simian movement and strategic intelligence contrast with Sett's close wrestling and deliberate brutality.",
+          "The fight uses actual accepted terms, but neither has magical death protection. Daniel changes rhythm, uses feet/tail/weapons only as the specific agreement permits, and refuses a sponsor trying to change the stakes mid-fight.",
+          "The fight resolves when the escrow is physically controlled and Sett chooses his continuing business over a false patron's unpaid demands. This is a chosen objective, not Sett becoming weak to accommodate a joke.",
+          "Dutch offers a larger scheme; Arthur refuses to fund it with everyone's share. The earlier Jack loss influences the exchange through actual silence and distrust."
+        ]
+      },
+      "consequence": "Daniel earns a distinctive close-combat victory or material stake; Sett keeps an independent business and a memory of what was actually promised.",
+      "episode_numbers": [
+        33
+      ],
+      "placements": [
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        }
+      ]
+    },
+    {
+      "identity": "Akali",
+      "source": "character_sources/runeterra_extended/Akali_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Finish the culpable intermediary’s contract despite the Sins buying an answer.",
+      "entry_or_information_route": "Akali pursues an exploitative weapons intermediary also holding the Sins' debt. Daniel wants him alive long enough to deliver access; she intends to end his harm now. Location: Ionian rooftops and shadow-order exchange. The conflict is openly stated. Akali is not tricked into attacking random tourists; she rejects the Sins' willingness to bargain with a culpable man.",
+      "conflict": "Finish the culpable intermediary’s contract despite the Sins buying an answer.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The conflict is openly stated. Akali is not tricked into attacking random tourists; she rejects the Sins' willingness to bargain with a culpable man.",
+          "Daniel intercepts through actual rooftop movement. Smoke, thrown weapons, close blades, foot grips and his own perception make the duel visually and audibly distinct from the previous monk fight.",
+          "Akali uses concealment to change an actual attack angle, not turn the whole location blank to every sense. Daniel can be hit and adapt; no automatic choreography loop.",
+          "The intermediary attempts a real escape during the clash. Daniel secures the access object or answer and then does not preserve the man merely to spite Akali. His action resolves his own want; her decision about the target remains her own.",
+          "The recovered correspondence exposes Shang's separate offer to the buyer and a Bloodletters transfer. Shang is not teleported here if still in Noxus; use his real letter, paid agent and travel delay."
+        ]
+      },
+      "consequence": "The duel closes on a meaningful, possibly ugly target disposition and a usable route. No mandatory moral agreement between Daniel and Akali.",
+      "episode_numbers": [
+        36
+      ],
+      "placements": [
+        {
+          "card": 36,
+          "episode": "IX.4",
+          "r": [
+            297,
+            301
+          ],
+          "d": [
+            445,
+            449
+          ],
+          "location": "Ionian rooftops and shadow-order exchange",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IX.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 36
+        }
+      ]
+    },
+    {
+      "identity": "Graves",
+      "source": "character_sources/runeterra_extended/Graves_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Hold the escape lane while his partner takes the stake.",
+      "entry_or_information_route": "Graves and Twisted Fate steal the gang's actual sale receipt and deposit after a legitimate auction. Arthur follows them because the money is his share too, not because they received a random bounty. Location: Bilgewater, auction wharf and cramped freight lanes. Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+      "conflict": "Hold the escape lane while his partner takes the stake.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+          "Arthur forces Graves out of the lane by a material disarm/wound and captures the deposit bag. Graves's survival, if achieved, rests on cover and the changed cash objective; Arthur does not promise a fair rematch.",
+          "Twisted Fate then confronts Arthur separately to recover his partner's stake, using actual cards, deception and bounded transport rather than mind-reading every cybernetic trick. The second duel is its own principal exchange within the same theft pursuit.",
+          "Arthur trades neither his freedom nor the entire haul: he keeps the verified gang money and leaves a physically wounded/disarmed partner accessible to Twisted Fate. The thieves choose recovery over an already-lost second attempt.",
+          "The stolen paperwork exposes the auction's naval backer. Chris does not take either named weapon as an automatic trophy."
+        ]
+      },
+      "consequence": "Two distinct duels resolve one robbery. The gang keeps its due money, the thieves retain an actual grievance, and their relationship changes who they are willing to work for next.",
+      "episode_numbers": [
+        23
+      ],
+      "placements": [
+        {
+          "card": 23,
+          "episode": "VII.1",
+          "r": [
+            170,
+            172
+          ],
+          "d": [
+            318,
+            320
+          ],
+          "location": "Bilgewater, auction wharf and cramped freight lanes",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 23
+        }
+      ]
+    },
+    {
+      "identity": "Gangplank",
+      "source": "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Keep the ship and cargo, destroying a load rather than surrendering it.",
+      "entry_or_information_route": "The broker and shipping records establish the exact support vessel holding payment and replacement arms for the Noxian patron. Gangplank personally intervenes because the cargo belongs to his recovery effort. Location: Gangplank’s reachable support vessel and supply anchorage. The gang boards through real maritime access. Gangplank directs an independent crew using firearms, blade work, explosives and a captain's knowledge of his own ship.",
+      "conflict": "Keep the ship and cargo, destroying a load rather than surrendering it.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The gang boards through real maritime access. Gangplank directs an independent crew using firearms, blade work, explosives and a captain's knowledge of his own ship.",
+          "Arthur faces him in the confined deck lanes while the other Sins fight for their chosen cargo. The Count's actual charge, firing lane and collateral cost govern use; barrels are physical explosives, not magical infinite game respawns.",
+          "Gangplank attempts to destroy a valuable load rather than lose it. Arthur's decisive counter ends his control of the deck. If the actual fight is lethal, do not preserve him for a future pirate arc; otherwise escape requires a real boat, passage and surviving body.",
+          "Billy swallows accessible secured cargo and an intact portion only after its living occupants are routed by the established intake rules. The sea, crew and ammunition do not vanish for convenience.",
+          "The seized amount materially cripples the Noxian buyer's planned replacement. Billy's prisoner can identify a harpoon shrine account, but he does not know every Darkin in the world."
+        ]
+      },
+      "consequence": "The pirate operation loses a specific ship/cargo and access. The Sins profit while workers, crews and rival captains react through real knowledge.",
+      "episode_numbers": [
+        25
+      ],
+      "placements": [
+        {
+          "card": 25,
+          "episode": "VII.3",
+          "r": [
+            177,
+            180
+          ],
+          "d": [
+            325,
+            328
+          ],
+          "location": "Gangplank’s reachable support vessel and supply anchorage",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 25
+        }
+      ]
+    },
+    {
+      "identity": "Twisted Fate",
+      "source": "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Recover the stake and preserve access to his wounded partner.",
+      "entry_or_information_route": "Graves and Twisted Fate steal the gang's actual sale receipt and deposit after a legitimate auction. Arthur follows them because the money is his share too, not because they received a random bounty. Location: Bilgewater, auction wharf and cramped freight lanes. Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+      "conflict": "Recover the stake and preserve access to his wounded partner.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+          "Arthur forces Graves out of the lane by a material disarm/wound and captures the deposit bag. Graves's survival, if achieved, rests on cover and the changed cash objective; Arthur does not promise a fair rematch.",
+          "Twisted Fate then confronts Arthur separately to recover his partner's stake, using actual cards, deception and bounded transport rather than mind-reading every cybernetic trick. The second duel is its own principal exchange within the same theft pursuit.",
+          "Arthur trades neither his freedom nor the entire haul: he keeps the verified gang money and leaves a physically wounded/disarmed partner accessible to Twisted Fate. The thieves choose recovery over an already-lost second attempt.",
+          "The stolen paperwork exposes the auction's naval backer. Chris does not take either named weapon as an automatic trophy."
+        ]
+      },
+      "consequence": "Two distinct duels resolve one robbery. The gang keeps its due money, the thieves retain an actual grievance, and their relationship changes who they are willing to work for next.",
+      "episode_numbers": [
+        23
+      ],
+      "placements": [
+        {
+          "card": 23,
+          "episode": "VII.1",
+          "r": [
+            170,
+            172
+          ],
+          "d": [
+            318,
+            320
+          ],
+          "location": "Bilgewater, auction wharf and cramped freight lanes",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 23
+        }
+      ]
+    },
+    {
+      "identity": "Miss Fortune",
+      "source": "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Protect harbor control and her independent revenge interests from unregistered armed cargo.",
+      "entry_or_information_route": "Miss Fortune demands a share and inspection of armed cargo entering territory she is trying to keep from Gangplank. Arthur refuses confiscation under a claim the gang never agreed to. Location: Bilgewater harbor defenses. Miss Fortune is neither a random bounty hunter nor automatically a friendly anti-pirate hero. Her control and revenge are at stake; the gang's unregistered weapons are a real risk to her.",
+      "conflict": "Protect harbor control and her independent revenge interests from unregistered armed cargo.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Miss Fortune is neither a random bounty hunter nor automatically a friendly anti-pirate hero. Her control and revenge are at stake; the gang's unregistered weapons are a real risk to her.",
+          "The confrontation begins with terms and becomes an armed contest over the actual cargo gate. Arthur and Fortune use movement, cover, their distinct firearms and firing angles; neither receives bullet immunity from reputation.",
+          "Arthur removes the immediate block without gaining rule of the harbor. Fortune can cut off their profitable market rather than endlessly duel an overwhelmingly augmented opponent.",
+          "They settle on a verified sale outside her contested quay and a bounded payment for the service actually used. It is a costly resolution of a real fight, not the Sins hired to kill every pirate.",
+          "Her information identifies Gangplank's buyer as the backer of the deposit theft. She supplies only what she wants them to know and retains her own plans."
+        ]
+      },
+      "consequence": "The Sins retain cargo but lose easy access and pay a real cost. Fortune remains independent, and the Gangplank link comes from actual evidence.",
+      "episode_numbers": [
+        24
+      ],
+      "placements": [
+        {
+          "card": 24,
+          "episode": "VII.2",
+          "r": [
+            173,
+            176
+          ],
+          "d": [
+            321,
+            324
+          ],
+          "location": "Bilgewater harbor defenses",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 24
+        }
+      ]
+    },
+    {
+      "identity": "Lucian",
+      "source": "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt",
+      "status": "RETIRED_MATCHUP_REFERENCE_ONLY",
+      "role": "Complete source retained; no new deployment authorized by this integration.",
+      "entry_or_information_route": "Historical Frank portfolio only.",
+      "motive": "No new present motive assigned.",
+      "conflict": "Frank has no portrayal after III.4.",
+      "decisive_choice": "Retire the matchup; do not invent an independent encounter to fill a count.",
+      "consequence": "No duel completed, imported presence or resurrection inferred.",
+      "episode_numbers": [],
+      "placements": [],
+      "scene_routes": []
+    },
+    {
+      "identity": "Vayne",
+      "source": "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "status": "RETIRED_MATCHUP_REFERENCE_ONLY",
+      "role": "Complete source retained; no new deployment authorized by this integration.",
+      "entry_or_information_route": "Historical Frank portfolio only.",
+      "motive": "No new present motive assigned.",
+      "conflict": "Frank has no portrayal after III.4.",
+      "decisive_choice": "Retire the matchup; do not invent an independent encounter to fill a count.",
+      "consequence": "No duel completed, imported presence or resurrection inferred.",
+      "episode_numbers": [],
+      "placements": [],
+      "scene_routes": []
+    },
+    {
+      "identity": "Akshan",
+      "source": "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt",
+      "status": "RETIRED_MATCHUP_REFERENCE_ONLY",
+      "role": "Complete source retained; no new deployment authorized by this integration.",
+      "entry_or_information_route": "Historical Frank portfolio only.",
+      "motive": "No new present motive assigned.",
+      "conflict": "Frank has no portrayal after III.4.",
+      "decisive_choice": "Retire the matchup; do not invent an independent encounter to fill a count.",
+      "consequence": "No duel completed, imported presence or resurrection inferred.",
+      "episode_numbers": [],
+      "placements": [],
+      "scene_routes": []
+    },
+    {
+      "identity": "Kalista",
+      "source": "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt",
+      "status": "RETIRED_MATCHUP_REFERENCE_ONLY",
+      "role": "Complete source retained; no new deployment authorized by this integration.",
+      "entry_or_information_route": "Historical Frank portfolio only.",
+      "motive": "No new present motive assigned.",
+      "conflict": "Frank has no portrayal after III.4.",
+      "decisive_choice": "Retire the matchup; do not invent an independent encounter to fill a count.",
+      "consequence": "No duel completed, imported presence or resurrection inferred.",
+      "episode_numbers": [],
+      "placements": [],
+      "scene_routes": []
+    },
+    {
+      "identity": "Rengar",
+      "source": "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Take a worthy trophy through an actual lethal hunt.",
+      "entry_or_information_route": "Location: Jungle escarpment and hunting trails. Rengar's patience and actual senses precede the attack. the hunter must adapt rather than vanish by narration.",
+      "conflict": "Take a worthy trophy through an actual lethal hunt.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Rengar's patience and actual senses precede the attack. the hunter must adapt rather than vanish by narration.",
+          "The first ambush creates a limited separate encounter while the gang crosses a different physical obstacle. Rengar has skill and tools, not automatically matching raw power.",
+          "Once the others hear or see the threat they move; the duel label gives Rengar no protection.",
+          "The wounded ground and lost trophy gear draw Kha'Zix by a physical prey trail, not a magically scheduled rematch between famous rivals."
+        ]
+      },
+      "episode_numbers": [
+        29
+      ],
+      "placements": [
+        {
+          "card": 29,
+          "episode": "VIII.2",
+          "r": [
+            214,
+            218
+          ],
+          "d": [
+            362,
+            366
+          ],
+          "location": "Jungle escarpment and hunting trails",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 29
+        }
+      ]
+    },
+    {
+      "identity": "Rek’Sai",
+      "source": "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Ambush the moving load through her actual burrow/senses.",
+      "entry_or_information_route": "The quarry account follows a real overland buyer route. The gang encounters burrowing predators near ruined waystations used by the carriers, while Naafiri's pack is pursuing a separate Darkin lead. Location: Ordinary overland journey to Shuriman border ruins. Her underground ambush and the family's moving load create a genuine beast confrontation, not a monster waiting in an arena.",
+      "conflict": "Ambush the moving load through her actual burrow/senses.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Her underground ambush and the family's moving load create a genuine beast confrontation, not a monster waiting in an arena.",
+          "Naafiri's independent pack arrives because the waystation held a genuine Darkin-related trail. Her desire to unite the Darkin conflicts with Kaze's private strength and refusal of collective ownership.",
+          "A local historical custodian and actual surviving inscriptions introduce Ta'anari's doomed gathering. The seven confirmed dead are explained through the distinct decisions that killed them, not summoned as ghosts. Cebotaru and Valeeva's recorded escape prevents the gang from treating a list of attendees as proof of death or present location.",
+          "The copied evidence names the Bloodletters and a real Ionian custody route but does not reveal all host identities. Naafiri chooses her own approach to that lead and departs as an autonomous dangerous faction."
+        ]
+      },
+      "episode_numbers": [
+        32
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        }
+      ]
+    },
+    {
+      "identity": "Kha’Zix",
+      "source": "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Hunt and evolve through real prior adaptations, not instant counters to all attacks.",
+      "entry_or_information_route": "His own consumption has already supplied any currently used adaptations. Location: Rocky jungle edge and predator feeding site. The Void predator isolates by physical terrain and stealth.",
+      "conflict": "Hunt and evolve through real prior adaptations, not instant counters to all attacks.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "The Void predator isolates by physical terrain and stealth.",
+          "Show an adaptation Kha'Zix already earned from a witnessed or sourced prior kill",
+          "An opponent who is outmatched can die promptly and spectacularly. Kha'Zix does not get a new healing phase because he is famous.",
+          "The attack has revealed an underground disturbance near the quarry access, not knowledge of all Void creatures or a universal biological antidote."
+        ]
+      },
+      "episode_numbers": [
+        30
+      ],
+      "placements": [
+        {
+          "card": 30,
+          "episode": "VIII.3",
+          "r": [
+            219,
+            222
+          ],
+          "d": [
+            367,
+            370
+          ],
+          "location": "Rocky jungle edge and predator feeding site",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 30
+        }
+      ]
+    },
+    {
+      "identity": "Nidalee",
+      "source": "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Investigate a cage/injured animal and challenge the apparent animal traffickers.",
+      "entry_or_information_route": "A twenty-two-day travel allowance covers sea passage and a real approach to the quarry fringe. Nidalee has been attacking wildlife traffickers using that path; the gang has seized one of their cages and is mistaken for its current operator. Location: Sea journey, Ixtali fringe and jungle transport path. Nidalee observes a real cage and injured animal rather than instinctively recognizing villain alignment.",
+      "conflict": "Investigate a cage/injured animal and challenge the apparent animal traffickers.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Nidalee observes a real cage and injured animal rather than instinctively recognizing villain alignment.",
+          "Their one-on-one hunt uses terrain, actual scent, traps, changing form and canine judgment. Nidalee is an intelligent shapeshifting hunter",
+          "He continues the physical encounter and kills the actual intelligent shapeshifter through valid contact and force. Her prior agency and reason remain; no convenient evil reveal justifies the death. Distinguish cougar/human transformation state from a second victim.",
+          "No automatic bond, adopted pet, mount or resurrection follows. The surviving local witnesses mourn Nidalee and refuse to assist her killers.",
+          "The gang obtains the traffickers’ used route from physically recoverable marked equipment and a surviving independent carrier, not helpful new dialogue from dead Nidalee or an invented posthumous thought."
+        ]
+      },
+      "episode_numbers": [
+        28
+      ],
+      "placements": [
+        {
+          "card": 28,
+          "episode": "VIII.1",
+          "r": [
+            192,
+            213
+          ],
+          "d": [
+            340,
+            361
+          ],
+          "location": "Sea journey, Ixtali fringe and jungle transport path",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 28
+        }
+      ]
+    },
+    {
+      "identity": "Skarner",
+      "source": "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Defend his actual Ixtali underground territory.",
+      "entry_or_information_route": "The contractor's quarry is extracting an actual protected mineral structure. Skarner and Malphite oppose different physical parts of that damage, not the same patron's orders. Location: Ixtali quarry fringe and unstable subterranean approach. Use the current Ixtali brackern, not the retired Shuriman crystal-soul version.",
+      "conflict": "Defend his actual Ixtali underground territory.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Use the current Ixtali brackern, not the retired Shuriman crystal-soul version.",
+          "Malphite is not a mindless rock summoned for exercise. His own purpose makes stopping the extraction more important than chasing a fleeing target.",
+          "Two principal duels occur at distinct, intelligible locations within one quarry crisis. The family coordinates through actual sound, movement and line of sight, not mind-sharing.",
+          "The action changes Malphite's immediate reason to continue."
+        ]
+      },
+      "episode_numbers": [
+        31
+      ],
+      "placements": [
+        {
+          "card": 31,
+          "episode": "VIII.4",
+          "r": [
+            223,
+            228
+          ],
+          "d": [
+            371,
+            376
+          ],
+          "location": "Ixtali quarry fringe and unstable subterranean approach",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 31
+        }
+      ]
+    },
+    {
+      "identity": "Aatrox",
+      "source": "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "HISTORICAL_IDENTITY_ERASURE_HOLD",
+      "entry_or_information_route": "The harp identification first introduces the history of Darkin weapons. The authenticated Shuriman gathering record later makes Aatrox's former leadership relevant to Kaze's own distinct history.",
+      "motive": "Historical Aatrox sought oblivion after unbearable imprisonment. Do not assign a living current objective to an erased identity.",
+      "conflict": "Independent restoration remains unresolved. No clone, remnant consciousness, new Aatrox dialogue or resurrection is created.",
+      "decisive_choice": "Kaze refuses a buyer's assertion that Black Marrow is an independently inhabited Aatrox prison. Chris and the custodian separate likeness, provenance and the actual identity-erasure record.",
+      "consequence": "A false classification would have justified trafficking Kaze as somebody else's weapon; exposing it changes how a patron tries to control him.",
+      "planned_resolution": "No independent Aatrox manifests. The claimed Aatrox commodity is denied sale; the original Kaze gains remain untouched.",
+      "episode_numbers": [
+        21,
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Naafiri",
+      "source": "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "EXISTING_PACK_ACTOR",
+      "entry_or_information_route": "Her actual pack follows the desert weapon traffic. The Shuriman encounter establishes her physical body and a real reason to follow the Bloodletters trail.",
+      "motive": "Unite Darkin through a pack-like collective rather than repeat individual failure.",
+      "conflict": "Pack consciousness does not confer global Darkin telepathy, infinite bodies or a strict single-body duel.",
+      "decisive_choice": "She chooses an ordinary eastern passage for the pack through an actual ship arrangement, then offers coalition rather than automatic slavery. Kaze and other wills reject the terms.",
+      "consequence": "The private patron cannot rely on a unified Darkin army. Her refusal to become Xolaani's subordinate divides interests.",
+      "planned_resolution": "She loses this recruitment and cannot seize all prisons. Her pack withdraws by actual travel with whatever wounds and losses the confrontations produce.",
+      "episode_numbers": [
+        32,
+        37,
+        38,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Xolaani",
+      "source": "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "WEAPON_WITH_SPECIFIC_LOCAL_INFLUENCE",
+      "entry_or_information_route": "A documented Bloodletters custody trail is established before physical access in Ionia. The prison remains distinct from a hypothetical Legends of Runeterra Jun incarnation.",
+      "motive": "End conflict by denying independent will, framing domination as care.",
+      "conflict": "No automatic Mihira consumption, world-ender form, universal blood-network range, host generation or protected weapon transfer.",
+      "decisive_choice": "She exploits an actually contacted adult bearer's fear and offers safety through obedience. Briar later rejects a parallel demand based on genuine experience rather than an author lecture.",
+      "consequence": "Her methods divide Vladimir, Naafiri, Rhaast and the private buyers rather than making them one faction. The failure of this actual control attempt closes the central coercion thread.",
+      "planned_resolution": "Initial contact broken; introduced buyer steals Bloodletters in X.2/R321. Actual thirty-four-day shipping R321–354 reaches Noxus R355, then keeper/road custody before XI.2. Final apparatus is broken; weapon remains isolated under actual play disposition.",
+      "episode_numbers": [
+        21,
+        32,
+        36,
+        37,
+        38,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 36,
+          "episode": "IX.4",
+          "r": [
+            297,
+            301
+          ],
+          "d": [
+            445,
+            449
+          ],
+          "location": "Ionian rooftops and shadow-order exchange",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "IX.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 36
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Taarosh",
+      "source": "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "WEAPON_BOUND_SHADOW_ISLES_CUSTODY",
+      "entry_or_information_route": "A maritime custodian's real account names the halberd; a short independently dated Isles scene establishes the current keeper and the buyer attempting access.",
+      "motive": "Finish his interrupted opposition to Xolaani if he can gain a legitimate vessel.",
+      "conflict": "No automatic death-island body, new ghost army or transfer to the Sins. His participation is a complete attempted-release plot, not a living cameo.",
+      "decisive_choice": "The keeper refuses to take the promised living bearer to the halberd after the buyer's coercive plan is exposed. Any weapon communication uses an established permitted channel, not invented spoken-room audio.",
+      "consequence": "The final Noxian operation lacks the promised overwhelming reinforcement. Its replacement force must be paid and can refuse.",
+      "planned_resolution": "The halberd remains bound and locally guarded. The paid delivery fails; the buyer loses the deposit and access.",
+      "episode_numbers": [
+        25,
+        26,
+        27,
+        41,
+        46
+      ],
+      "placements": [
+        {
+          "card": 25,
+          "episode": "VII.3",
+          "r": [
+            177,
+            180
+          ],
+          "d": [
+            325,
+            328
+          ],
+          "location": "Gangplank’s reachable support vessel and supply anchorage",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 25
+        },
+        {
+          "episode": "VII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 26
+        },
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Joraal",
+      "source": "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "SHIELD_BOUND_DEMACIAN_CUSTODY",
+      "entry_or_information_route": "A broker offers access to a shield guarded by the Fortis household. Establish an adult custodian and the actual attempted transfer, not an unnamed child used for shock.",
+      "motive": "Find relief from remembered war, without a writer converting suffering into stupidity.",
+      "conflict": "His traumatic speech is fragmented but meaningful; no psychiatric diagnosis, automatic host possession or lore-invented shield immunity.",
+      "decisive_choice": "The custodian recognizes that the sales pitch exploits a conscious prisoner and refuses.",
+      "consequence": "This choice loses immediate money but denies a Noxian buyer its defensive prize.",
+      "planned_resolution": "The broker's access ends. Joraal stays with protected local custody, not a falsely cured mind or obedient Sin weapon.",
+      "episode_numbers": [
+        32,
+        39,
+        40,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 39,
+          "episode": "X.2",
+          "r": [
+            321,
+            360
+          ],
+          "d": [
+            469,
+            508
+          ],
+          "location": "Northern sea passage, Freljord trading coast and snow route",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 40,
+          "episode": "X.3",
+          "r": [
+            361,
+            393
+          ],
+          "d": [
+            509,
+            541
+          ],
+          "location": "Ordinary western land route, Demacian border and guarded estate",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 39
+        },
+        {
+          "episode": "X.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 40
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Horazi",
+      "source": "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "LODESTONE_BOUND_TARGON_TRACK",
+      "entry_or_information_route": "Nami's independent Targon-related route introduces a real intermediary with a request to buy a celestial lodestone. A short remote scene establishes its guarded local prison; the Sins do not travel there by magic.",
+      "motive": "Gain freedom and pursue hatred despite a grand perspective on the cosmos.",
+      "conflict": "No automatic stone-guardian vessel, omniscient star vision, new Nami quest resolution or unexplained direct voice channel.",
+      "decisive_choice": "The intermediary refuses to put a living guardian in direct contact merely because the buyer promises restoration. Horazi can tempt through whatever source-bound channel actually exists, without learning the gang's private plans.",
+      "consequence": "The buyer cannot use supposed celestial vision as perfect intelligence. Its plan loses a real information promise and money.",
+      "planned_resolution": "The offered host contact and sale are denied. A refusal travels back by ordinary route and is received before the Noxian assault.",
+      "episode_numbers": [
+        27,
+        33,
+        41,
+        46
+      ],
+      "placements": [
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Naganeka of Zuretta",
+      "source": "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "BALLISTA_BOUND_NОXIAN_PROCUREMENT",
+      "entry_or_information_route": "After Sion's deployment loss, a distinct procurement officer seeks an older siege solution. The ancient gathering evidence later identifies Naganeka as a survivor, not one of the dead.",
+      "motive": "Obtain a compatible physical escape and preserve her own strategic interests.",
+      "conflict": "No arbitrary beast host, automatic summon, duplicated weapon, card-stat artillery output or uninformed cross-continent arrival.",
+      "decisive_choice": "At an actual local transfer the ballista's offered bearer hesitates, bargains or resists instead of becoming mindless ammunition. The Sins choose to destroy the supporting hardware while leaving the conscious prison separate.",
+      "consequence": "Darius distinguishes imperial defense from private trafficking and loses trust in the officer's representations. The patron is denied a falsely promised siege guarantee.",
+      "planned_resolution": "The commissioned transfer is interrupted. If the genuine weapon is later carried into the final facility, the transport and guard custody are shown; otherwise its absence is the material payoff.",
+      "episode_numbers": [
+        18,
+        32,
+        41,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Anaakca",
+      "source": "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "SPEAR_BOUND_FRELJORD_TRACK",
+      "entry_or_information_route": "The northern payment route brings the gang to a scout being offered the spear as a way to protect his people. His material desperation is established before the offer.",
+      "motive": "Gain a body through a desperate warrior's desire for strength.",
+      "conflict": "No silent Sejuani cameo, completed possession from a card picture, invented immunities or new permanent gang spear.",
+      "decisive_choice": "The scout receives actual evidence of the bargain's loss of will and refuses; alternatively physical contact is interrupted during the conflict before completed possession. His choice matters, not merely a Sin confiscating a toy.",
+      "consequence": "The northern broker's failure exposes a route to the Demacian transaction and changes a community's willingness to accept Noxian help.",
+      "planned_resolution": "The spear remains with an identified local keeper under controlled access. The false guarantee loses its buyer and payment.",
+      "episode_numbers": [
+        32,
+        39,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 39,
+          "episode": "X.2",
+          "r": [
+            321,
+            360
+          ],
+          "d": [
+            469,
+            508
+          ],
+          "location": "Northern sea passage, Freljord trading coast and snow route",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 39
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Ibaaros",
+      "source": "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "HARPOON_BOUND_SEA_TRACK",
+      "entry_or_information_route": "A real shipboard account names the object before the gang encounters its separate guarded maritime custody. He is not secretly Pyke's body or Nautilus's anchor.",
+      "motive": "Reach a usable vessel through dangerous sea trade.",
+      "conflict": "His exact potential vessel species remains unknown. No universal seawater possession or automatic fusion with Billy.",
+      "decisive_choice": "A buyer attempts to pair the harpoon with a captive creature. Billy breaks that particular access while fighting his own dispute; the creature and weapon receive distinct physical dispositions.",
+      "consequence": "The shipping patron loses the monster it hoped to commission, while the gang gains ordinary saleable cargo rather than supernatural ownership.",
+      "planned_resolution": "The harpoon remains isolated with an actual qualified maritime custodian; a local bearer is not created.",
+      "episode_numbers": [
+        22,
+        25,
+        26,
+        27,
+        46
+      ],
+      "placements": [
+        {
+          "card": 22,
+          "episode": "VI.4",
+          "r": [
+            152,
+            169
+          ],
+          "d": [
+            300,
+            317
+          ],
+          "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 25,
+          "episode": "VII.3",
+          "r": [
+            177,
+            180
+          ],
+          "d": [
+            325,
+            328
+          ],
+          "location": "Gangplank’s reachable support vessel and supply anchorage",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],

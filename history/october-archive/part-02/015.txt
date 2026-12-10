@@ -1,0 +1,1067 @@
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__leonardo
+  display_name: Leonardo
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__leonardo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__raphael
+  display_name: Raphael
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__raphael
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__donatello
+  display_name: Donatello
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__donatello
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: teenage_mutant_ninja_turtles__michelangelo
+  display_name: Michelangelo
+  admission_rows:
+  - teenage_mutant_ninja_turtles
+  continuity_id: null
+  identity_key: teenage_mutant_ninja_turtles__michelangelo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mcu_thanos_2014
+  display_name: Thanos — MCU Endgame 2014 combatant
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: mcu_endgame_2014
+  identity_key: mcu_thanos_2014
+  entity_kind: accepted_scene_participant
+  soul_ontology: unresolved
+  accepted_evidence: state/evidence/accepted_parts_1_3.md#PART-3
+- entity_id: daniel
+  display_name: Daniel
+  admission_rows:
+  - daniel
+  continuity_id: kaze_original_daniel
+  identity_key: daniel
+  entity_kind: participant
+  soul_ontology: project_owned_Daniel_identity
+- entity_id: sun_wukong_mythological
+  display_name: Sun Wukong — mythological Monkey King
+  admission_rows:
+  - sun_wukong_mythological
+  continuity_id: null
+  identity_key: sun_wukong_mythological
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_until_selected_snapshot
+- entity_id: entire_van_der_linde_gang__jack_marston_1899_child
+  display_name: Jack Marston — child, 1899
+  admission_rows:
+  - entire_van_der_linde_gang
+  continuity_id: rdr2_1899_late_ch3
+  identity_key: entire_van_der_linde_gang__jack_marston_1899_child
+  entity_kind: participant
+  soul_ontology: human_source_standard_unless_event_changes
+- entity_id: thor_gow_ragnarok
+  display_name: Thor — God of War Ragnarök
+  admission_rows:
+  - thor_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: thor_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jormungandr_gow_ragnarok
+  display_name: Jörmungandr / World Serpent — God of War Ragnarök
+  admission_rows:
+  - jormungandr_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: jormungandr_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: heimdall_mcu
+  display_name: Heimdall — MCU
+  admission_rows:
+  - heimdall_mcu
+  continuity_id: mcu
+  identity_key: heimdall_mcu
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: heimdall_gow_ragnarok
+  display_name: Heimdall — God of War Ragnarök
+  admission_rows:
+  - heimdall_gow_ragnarok
+  continuity_id: gow_ragnarok
+  identity_key: heimdall_gow_ragnarok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: venompool_what_if
+  display_name: Venompool — What If? Venom/Deadpool
+  admission_rows:
+  - venompool_what_if
+  continuity_id: marvel_what_if_venom_deadpool_2010
+  identity_key: venompool_what_if
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: headpool_earth_2149
+  display_name: Headpool — Earth-2149
+  admission_rows:
+  - headpool_earth_2149
+  continuity_id: marvel_earth_2149
+  identity_key: headpool_earth_2149
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: venom_punisher_earth_92164
+  display_name: Venom Punisher — Earth-92164
+  admission_rows:
+  - venom_punisher_earth_92164
+  continuity_id: marvel_earth_92164
+  identity_key: venom_punisher_earth_92164
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: drahmin_mortal_kombat
+  display_name: Drahmin — Mortal Kombat
+  admission_rows:
+  - drahmin_mortal_kombat
+  continuity_id: mk_classic_midway
+  identity_key: drahmin_mortal_kombat
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: meat_mortal_kombat
+  display_name: Meat — Mortal Kombat
+  admission_rows:
+  - meat_mortal_kombat
+  continuity_id: mk_classic_midway
+  identity_key: meat_mortal_kombat
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: john_marston_rdr1_post_death
+  display_name: John Marston — RDR1 post-death 1911
+  admission_rows:
+  - john_marston_rdr1_post_death
+  continuity_id: rdr1_1911_post_death
+  identity_key: john_marston_rdr1_post_death
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jack_marston_1914_adult
+  display_name: Jack Marston — adult 1914
+  admission_rows:
+  - jack_marston_1914_adult
+  continuity_id: rdr1_1914_post_remember_my_family
+  identity_key: jack_marston_1914_adult
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_ashrah
+  display_name: Ashrah — Mortal Kombat
+  admission_rows:
+  - mk_ashrah
+  continuity_id: mk_new_era
+  identity_key: mk_ashrah
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_baraka
+  display_name: Baraka — Mortal Kombat
+  admission_rows:
+  - mk_baraka
+  continuity_id: mk_new_era
+  identity_key: mk_baraka
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_blaze
+  display_name: Blaze — Mortal Kombat
+  admission_rows:
+  - mk_blaze
+  continuity_id: mk_classic_midway
+  identity_key: mk_blaze
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_bo_rai_cho
+  display_name: Bo' Rai Cho — Mortal Kombat
+  admission_rows:
+  - mk_bo_rai_cho
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_bo_rai_cho
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_chameleon
+  display_name: Chameleon — Mortal Kombat
+  admission_rows:
+  - mk_chameleon
+  continuity_id: mk_classic_midway
+  identity_key: mk_chameleon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_cyrax
+  display_name: Cyrax — Mortal Kombat
+  admission_rows:
+  - mk_cyrax
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_cyrax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_daegon
+  display_name: Daegon — Mortal Kombat
+  admission_rows:
+  - mk_daegon
+  continuity_id: mk_classic_midway
+  identity_key: mk_daegon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_dairou
+  display_name: Dairou — Mortal Kombat
+  admission_rows:
+  - mk_dairou
+  continuity_id: mk_classic_midway
+  identity_key: mk_dairou
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_darrius
+  display_name: Darrius — Mortal Kombat
+  admission_rows:
+  - mk_darrius
+  continuity_id: mk_new_era
+  identity_key: mk_darrius
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_ermac
+  display_name: Ermac — Mortal Kombat
+  admission_rows:
+  - mk_ermac
+  continuity_id: mk_new_era
+  identity_key: mk_ermac
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_frost
+  display_name: Frost — Mortal Kombat
+  admission_rows:
+  - mk_frost
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_frost
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_fujin
+  display_name: Fujin — Mortal Kombat
+  admission_rows:
+  - mk_fujin
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_fujin
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_havik
+  display_name: Havik — Mortal Kombat
+  admission_rows:
+  - mk_havik
+  continuity_id: mk_classic_midway
+  identity_key: mk_havik
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_hotaru
+  display_name: Hotaru — Mortal Kombat
+  admission_rows:
+  - mk_hotaru
+  continuity_id: mk_classic_midway
+  identity_key: mk_hotaru
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_hsu_hao
+  display_name: Hsu Hao — Mortal Kombat
+  admission_rows:
+  - mk_hsu_hao
+  continuity_id: mk_classic_midway
+  identity_key: mk_hsu_hao
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jade
+  display_name: Jade — Mortal Kombat
+  admission_rows:
+  - mk_jade
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_jade
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jarek
+  display_name: Jarek — Mortal Kombat
+  admission_rows:
+  - mk_jarek
+  continuity_id: mk_classic_midway
+  identity_key: mk_jarek
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_jax
+  display_name: Jax — Mortal Kombat
+  admission_rows:
+  - mk_jax
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_jax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_johnny_cage
+  display_name: Johnny Cage — Mortal Kombat
+  admission_rows:
+  - mk_johnny_cage
+  continuity_id: mk_new_era
+  identity_key: mk_johnny_cage
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kabal
+  display_name: Kabal — Mortal Kombat
+  admission_rows:
+  - mk_kabal
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kabal
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kai
+  display_name: Kai — Mortal Kombat
+  admission_rows:
+  - mk_kai
+  continuity_id: mk_classic_midway
+  identity_key: mk_kai
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kano
+  display_name: Kano — Mortal Kombat
+  admission_rows:
+  - mk_kano
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kano
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kenshi
+  display_name: Kenshi — Mortal Kombat
+  admission_rows:
+  - mk_kenshi
+  continuity_id: mk_new_era
+  identity_key: mk_kenshi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_khameleon
+  display_name: Khameleon — Mortal Kombat
+  admission_rows:
+  - mk_khameleon
+  continuity_id: mk_new_era
+  identity_key: mk_khameleon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kintaro
+  display_name: Kintaro — Mortal Kombat
+  admission_rows:
+  - mk_kintaro
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_kintaro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kira
+  display_name: Kira — Mortal Kombat
+  admission_rows:
+  - mk_kira
+  continuity_id: mk_classic_midway
+  identity_key: mk_kira
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kitana
+  display_name: Kitana — Mortal Kombat
+  admission_rows:
+  - mk_kitana
+  continuity_id: mk_new_era
+  identity_key: mk_kitana
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kobra
+  display_name: Kobra — Mortal Kombat
+  admission_rows:
+  - mk_kobra
+  continuity_id: mk_classic_midway
+  identity_key: mk_kobra
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_kung_lao
+  display_name: Kung Lao — Mortal Kombat
+  admission_rows:
+  - mk_kung_lao
+  continuity_id: mk_new_era
+  identity_key: mk_kung_lao
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_li_mei
+  display_name: Li Mei — Mortal Kombat
+  admission_rows:
+  - mk_li_mei
+  continuity_id: mk_new_era
+  identity_key: mk_li_mei
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_liu_kang
+  display_name: Liu Kang — Mortal Kombat
+  admission_rows:
+  - mk_liu_kang
+  continuity_id: mk_new_era
+  identity_key: mk_liu_kang
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mavado
+  display_name: Mavado — Mortal Kombat
+  admission_rows:
+  - mk_mavado
+  continuity_id: mk_classic_midway
+  identity_key: mk_mavado
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mileena
+  display_name: Mileena — Mortal Kombat
+  admission_rows:
+  - mk_mileena
+  continuity_id: mk_new_era
+  identity_key: mk_mileena
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_mokap
+  display_name: Mokap — Mortal Kombat
+  admission_rows:
+  - mk_mokap
+  continuity_id: mk_classic_midway
+  identity_key: mk_mokap
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_moloch
+  display_name: Moloch — Mortal Kombat
+  admission_rows:
+  - mk_moloch
+  continuity_id: mk_classic_midway
+  identity_key: mk_moloch
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_motaro
+  display_name: Motaro — Mortal Kombat
+  admission_rows:
+  - mk_motaro
+  continuity_id: mk_new_era
+  identity_key: mk_motaro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_nightwolf
+  display_name: Nightwolf — Mortal Kombat
+  admission_rows:
+  - mk_nightwolf
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_nightwolf
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_nitara
+  display_name: Nitara — Mortal Kombat
+  admission_rows:
+  - mk_nitara
+  continuity_id: mk_new_era
+  identity_key: mk_nitara
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_noob_saibot
+  display_name: Noob Saibot — Mortal Kombat
+  admission_rows:
+  - mk_noob_saibot
+  continuity_id: mk_new_era
+  identity_key: mk_noob_saibot
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_onaga
+  display_name: Onaga — Mortal Kombat
+  admission_rows:
+  - mk_onaga
+  continuity_id: mk_classic_midway
+  identity_key: mk_onaga
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_quan_chi
+  display_name: Quan Chi — Mortal Kombat
+  admission_rows:
+  - mk_quan_chi
+  continuity_id: mk_new_era
+  identity_key: mk_quan_chi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_raiden
+  display_name: Raiden — Mortal Kombat
+  admission_rows:
+  - mk_raiden
+  continuity_id: mk_new_era
+  identity_key: mk_raiden
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_rain
+  display_name: Rain — Mortal Kombat
+  admission_rows:
+  - mk_rain
+  continuity_id: mk_new_era
+  identity_key: mk_rain
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_reiko
+  display_name: Reiko — Mortal Kombat
+  admission_rows:
+  - mk_reiko
+  continuity_id: mk_new_era
+  identity_key: mk_reiko
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_reptile
+  display_name: Reptile — Mortal Kombat
+  admission_rows:
+  - mk_reptile
+  continuity_id: mk_new_era
+  identity_key: mk_reptile
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sareena
+  display_name: Sareena — Mortal Kombat
+  admission_rows:
+  - mk_sareena
+  continuity_id: mk_new_era
+  identity_key: mk_sareena
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sektor
+  display_name: Sektor — Mortal Kombat
+  admission_rows:
+  - mk_sektor
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sektor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shang_tsung
+  display_name: Shang Tsung — Mortal Kombat
+  admission_rows:
+  - mk_shang_tsung
+  continuity_id: mk_new_era
+  identity_key: mk_shang_tsung
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shao_kahn
+  display_name: General Shao — Armageddon Shao Kahn slot
+  admission_rows:
+  - mk_shao_kahn
+  continuity_id: mk_new_era
+  identity_key: mk_shao_kahn
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sheeva
+  display_name: Sheeva — Mortal Kombat
+  admission_rows:
+  - mk_sheeva
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sheeva
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shinnok
+  display_name: Shinnok — Mortal Kombat
+  admission_rows:
+  - mk_shinnok
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_shinnok
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_shujinko
+  display_name: Shujinko — Mortal Kombat
+  admission_rows:
+  - mk_shujinko
+  continuity_id: mk_classic_midway
+  identity_key: mk_shujinko
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sindel
+  display_name: Sindel — Mortal Kombat
+  admission_rows:
+  - mk_sindel
+  continuity_id: mk_new_era
+  identity_key: mk_sindel
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_smoke
+  display_name: Smoke — Mortal Kombat
+  admission_rows:
+  - mk_smoke
+  continuity_id: mk_new_era
+  identity_key: mk_smoke
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sonya
+  display_name: Sonya — Mortal Kombat
+  admission_rows:
+  - mk_sonya
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sonya
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_stryker
+  display_name: Stryker — Mortal Kombat
+  admission_rows:
+  - mk_stryker
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_stryker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_sub_zero
+  display_name: Sub-Zero — Mortal Kombat
+  admission_rows:
+  - mk_sub_zero
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: mk_sub_zero
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_tanya
+  display_name: Tanya — Mortal Kombat
+  admission_rows:
+  - mk_tanya
+  continuity_id: mk_new_era
+  identity_key: mk_tanya
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mk_taven
+  display_name: Taven — Mortal Kombat
+  admission_rows:
+  - mk_taven
+  continuity_id: mk_classic_midway
+  identity_key: mk_taven
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+classification_counts:
+  original_participant: 5
+  imported_participant: 290
+  external_anchored_participant: 1
+fidelity_counts:
+  inherited_profile: 136
+  activation_gated: 83
+  protected_blocker: 5
+  accepted_scene_with_protected_reconciliation: 1
+  source_point_selected_bounded_profile: 70
+  placement_resolved_fidelity_activation_gated: 1
+onset_positions: 'state/current_state.yaml: topology and onset_placement; unrecorded coordinates are unknown, never
+  absence or convenience placement'
+new_s11_rows: 2
+ensemble_density_rule: Intercut solo/group/faction POV allowed with no forced rotation; main group remains roughly
+  55–70% of Season-Two presentation overall. Fixed imported + fixed Runeterra roster coverage must be developed
+  across the season, not dumped at the end.
+season2_fixed_runeterra_roster:
+  status: fixed_s16
+  selection_rule: Regional/faction importance + hard/retained assimilation relevance + strong crossover potential.
+    Every listed participant inherits POV/faction/lethality obligations. Additions require later explicit roster
+    revision.
+  groups:
+    Bandle / spirit-linked:
+    - Norra
+    - Lulu
+    - Tristana
+    - Yuumi
+    - Veigar
+    Noxus / Black Rose:
+    - Swain
+    - LeBlanc
+    - Darius
+    - Katarina
+    - Ambessa
+    - Riven
+    - Samira
+    - Sion
+    - Vladimir
+    - Rell
+    Demacia:
+    - Jarvan IV
+    - Garen
+    - Lux
+    - Sylas
+    - Galio
+    - Shyvana
+    - Vayne
+    Piltover / Zaun:
+    - Caitlyn
+    - Vi
+    - Jinx
+    - Jayce
+    - Viktor
+    - Ekko
+    - Heimerdinger
+    - Singed
+    - Warwick
+    - Renata Glasc
+    - Camille
+    - Zeri
+    - Orianna
+    Ionia:
+    - Karma
+    - Shen
+    - Akali
+    - Zed
+    - Yasuo
+    - Yone
+    - Irelia
+    - Jhin
+    - Syndra
+    - Sett
+    Freljord:
+    - Ashe
+    - Sejuani
+    - Lissandra
+    - Braum
+    - Ornn
+    - Volibear
+    - Anivia
+    - Udyr
+    Bilgewater / Buhru:
+    - Miss Fortune
+    - Gangplank
+    - Illaoi
+    - Pyke
+    - Twisted Fate
+    - Graves
+    - Nautilus
+    Shadow Isles:
+    - Viego
+    - Thresh
+    - Yorick
+    - Gwen
+    - Hecarim
+    - Kalista
+    - Maokai
+    - Karthus
+    Shurima / Void:
+    - Azir
+    - Nasus
+    - Renekton
+    - Xerath
+    - Taliyah
+    - Kai'Sa
+    - Kassadin
+    - Rek'Sai
+    - Bel'Veth
+    - Malzahar
+    Targon / celestial:
+    - Leona
+    - Diana
+    - Pantheon
+    - Zoe
+    - Aurelion Sol
+    - Soraka
+    - Taric
+    Ixtal / wilds:
+    - Qiyana
+    - Nidalee
+    - Rengar
+    - Milio
+    - Neeko
+    Transregional / demons / cosmological:
+    - Ryze
+    - Bard
+    - Kindred
+    - Nilah
+    - Fiddlesticks
+    - Evelynn
+    - Nocturne
+    - Tahm Kench
+    - Shaco
+    - Atakhan
+    - Ashlesh
+    - Camphor
+    - Raum
+new_s16_rows: 11
+new_s29_rows:
+- mk_ashrah
+- mk_baraka
+- mk_blaze
+- mk_bo_rai_cho
+- mk_chameleon
+- mk_cyrax
+- mk_daegon
+- mk_dairou
+- mk_darrius
+- mk_ermac
+- mk_frost
+- mk_fujin
+- mk_havik
+- mk_hotaru
+- mk_hsu_hao
+- mk_jade
+- mk_jarek
+- mk_jax
+- mk_johnny_cage
+- mk_kabal
+- mk_kai
+- mk_kano
+- mk_kenshi
+- mk_khameleon
+- mk_kintaro
+- mk_kira
+- mk_kitana
+- mk_kobra
+- mk_kung_lao
+- mk_li_mei
+- mk_liu_kang
+- mk_mavado
+- mk_mileena
+- mk_mokap
+- mk_moloch
+- mk_motaro
+- mk_nightwolf
+- mk_nitara
+- mk_noob_saibot
+- mk_onaga
+- mk_quan_chi
+- mk_raiden
+- mk_rain
+- mk_reiko
+- mk_reptile
+- mk_sareena
+- mk_sektor
+- mk_shang_tsung
+- mk_shao_kahn
+- mk_sheeva
+- mk_shinnok
+- mk_shujinko
+- mk_sindel
+- mk_smoke
+- mk_sonya
+- mk_stryker
+- mk_sub_zero
+- mk_tanya
+- mk_taven
+s29_rework:
+  MK_expected_names:
+  - Ashrah
+  - Baraka
+  - Blaze
+  - Bo' Rai Cho
+  - Chameleon
+  - Cyrax
+  - Daegon
+  - Dairou
+  - Darrius
+  - Drahmin
+  - Ermac
+  - Frost
+  - Fujin
+  - Goro
+  - Havik
+  - Hotaru
+  - Hsu Hao
+  - Jade
+  - Jarek
+  - Jax
+  - Johnny Cage
+  - Kabal
+  - Kai
+  - Kano
+  - Kenshi
+  - Khameleon
+  - Kintaro
+  - Kira
+  - Kitana
+  - Kobra
+  - Kung Lao
+  - Li Mei
+  - Liu Kang
+  - Mavado
+  - Meat
+  - Mileena
+  - Mokap
+  - Moloch
+  - Motaro
+  - Nightwolf
+  - Nitara
+  - Noob Saibot
+  - Onaga
+  - Quan Chi
+  - Raiden
+  - Rain
+  - Reiko
+  - Reptile
+  - Sareena
+  - Scorpion
+  - Sektor
+  - Shang Tsung
+  - Shao Kahn
+  - Sheeva
+  - Shinnok
+  - Shujinko
+  - Sindel
+  - Smoke
+  - Sonya
+  - Stryker
+  - Sub-Zero
+  - Tanya
+  - Taven
+  existing_slots_reused:
+    Scorpion: scorpion_mortal_kombat
+    Goro: goro
+    Drahmin: drahmin_mortal_kombat
+    Meat: meat_mortal_kombat
+  added_count: 59
+  new_placements: 0
+  new_custody_records: 0
+  policy:
+  - MK games only
+  - 63 Wii Armageddon named fighters, no Kreate-a-Fighter
+  - Cyrax and Sektor remain cyborgs
+  - Preserve distinct Hanzo Scorpion, Kuai Liang Sub-Zero, Bi-Han Noob and independent Dairou/Havik
+  - Use the latest well-documented active portrayal of each selected identity, with an explicit source-story point;
+    preserve all user-locked identities and existing fixed snapshots.
+  roster_is_not_local_presence: true
+  later_arrival_wave_created: false
+  new_admission_scope: Roster membership only. No geographic site, prior encounter, prisoner, chronology or immediate
+    arrival is instantiated. First material placement needs legitimate established world/displacement routes.
+s33_branch_routes:
+  mutable: state/current_state.yaml
+  native_profiles: reference/runeterra/key_profiles.md
+  reboot_spine: event/objectives.yaml
+  imported_fidelity: reference/imported_snapshot_fidelity.md
+  no_automatic_presence: true
+  Jungle_Hunter_1987: selected deceased historical individual; distinct from admitted Marvel-Comics Predator
+
+````
+
+### PREDECESSOR OWNER: reference/imported_snapshot_fidelity.md
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: dd8381ca3440514dbde97862de104908e3345610eb4e4a4833c428fe82f4ee7d
+````text
+# IMPORTED SNAPSHOT / FIDELITY COLD REFERENCE — RETAINED FROM s7.1
+
+> COLD REFERENCE ONLY. Live event/state/progression mechanics above and current owners supersede any temporal, acquisition, part-count, narrator, or objective wording in this retained text. Use only source-identity/snapshot/fidelity/knowledge evidence that remains non-conflicting. The former Kaze Kamui/Kokugan donor route remains retired; the explicit s29 replacement is an author rework, not a new acquisition quest.
+
+### Arthur Morgan deep-pass requirement
+
+Arthur Morgan receives an especially deep dedicated pass before his BELLY OF THE BILLY arc because his role depends on high-fidelity interaction with Chris.
+
+The research pass must verify, at minimum:
+- exact RDR2 chapter/timeline snapshot;
+- tuberculosis status and progression;
+- honor-dependent/player-variable behavior versus fixed canon;
+- psychology, morality, humor, cadence, slang, and social habits;
+- relationship state with Dutch, Micah, and the Van der Linde gang;
+- gunfighting habits and the game's Dead Eye representation;
+- firearms/equipment;
+- smoking, drinking, poker, and gambling behavior;
+- health limitations;
+- knowledge boundaries;
+- likely reactions to Chris, Catfish Billy, BELLY OF THE BILLY, seeing RDR2 itself, and Chris's impossible foreknowledge.
+
+Arthur must not be portrayed from generic pop-culture memory.
+
+## ACCEPTED IMPORT SNAPSHOT LOCKS RECOVERED FOR THIS PATCH
+
+This section records only snapshot locks explicitly recovered in the accepted patch state. It is **not** the complete roster enumeration.
+
+- **Cole MacGrath:** inFAMOUS 1 Evil Cole, after the second Ray Sphere activation, permanently Infamous rank; red/black electricity and corrupted presentation.
+- **Delsin Rowe:** full Infamous-rank Evil Delsin, post-Augustine evil-ending branch, complete late-game evil-path state.
+- **Bayverse Transformers:** individual peak-canonical snapshots researched per character. Different Transformers may come from different Bayverse dates. Later canonical death does not block an earlier valid snapshot.
+- **Arcane participants:** individually researched optimal snapshots that preserve the desired identity rather than blindly using a final frame.
+- **Daredevil and Bullseye:** MCU / Daredevil: Born Again continuity controls; compatible Earth-616 details may supplement psychology, tactics, habits, sensory nuance, and background only when MCU material leaves them unstated. No unsupported comic-only scaling, powers, equipment, or conflicting history.
+- **Emperor Palpatine:** The Rise of Skywalker restored Palpatine after draining the Rey/Ben dyad and regaining body/power, before final destruction.
+- **Alex Mercer:** PROTOTYPE 2 antagonist Mercer, late/final canonical game-state, pursuing the global Blacklight superorganism/infection agenda.
+- **The Spot:** mature animated Spider-Verse Spot after the Mumbattan collider escalation.
+- **Arcane Warwick assimilation basis:** mature pre-Viktorized Season 2 Episode 6-era Warwick, not League gameplay logic and not the final Viktor-altered form.
+- **MCU Ultron:** MCU continuity.
+- **Arthur Morgan:** accepted participant; dedicated deep pass completed. Current snapshot is late Chapter 3 Clemens Point after `Friends in Very Low Places` and before `Blessed are the Peacemakers`, with latent pre-diagnosis TB and player-variable honor.
+
+## s7 — COMPLETE CHRIS / BILLY SALVAGE CHECKLIST
+
+This is the CLOSED / COMPLETE AUTHORITATIVE Chris/Billy salvage list: **23 distinct entries**. No further entry may be added without newer user instruction. Heimerdinger is TOP PRIORITY. The newest six-Astra handoff directly confirms membership; earlier checklist recovery and s5 Walter/Jesse additions remain corroborating provenance. Aliases identify one entry and roster overlap creates no duplicate body.
+
+1. **Heimerdinger — TOP PRIORITY**
+2. **Caitlyn Kiramman**
+3. **Jayce Talis**
+4. **Jinx**
+5. **James Rhodes / War Machine**
+6. **Tony Stark / Iron Man**
+7. **Pepper Potts / Rescue**
+8. **Ultron**
+9. **Rocket**
+10. **Jungle Hunter Predator — 1987 Predator**
+11. **General Grievous**
+12. **Optimus Prime — Bayverse**
+13. **Ironhide — Bayverse**
+14. **Lockdown — Bayverse**
+15. **Shockwave — Bayverse**
+16. **Grimlock — Bayverse**
+17. **Megatron — Bayverse**
+18. **Sentinel Prime — Bayverse**
+19. **Starscream — Bayverse**
+20. **Barricade — Bayverse**
+21. **Bumblebee — Bayverse**
+22. **Walter White / Heisenberg**
+23. **Jesse Pinkman**
+
+Use the existing SRC-15 continuity/snapshot binding for each entry; Arcane characters remain Arcane, MCU participants remain MCU, Jungle Hunter is not the separate Marvel Predator row, and the ten Transformers here are Bayverse. Names/aliases above identify one entry each. Membership is a target objective, not current acquisition, automatic cooperation, a component blueprint, or permission to invent a separate person. The existing roster's named/group overlaps do not duplicate bodies.
+
+SRC-01 owns the post-training/earned-GLORY-HOLE Chris → Billy → present-group handoff, legitimate swallow attempts, pursuit, assistance and occupant agency. No handoff/disclosure has occurred at PRE-PART-1. Historical experimental playback may corroborate wording but supplies no accepted episode state. No recovered assistant-only betrayal/digestion proposal is promoted by this inventory recovery.
+
+## s7 — FUTURE SINGED / JINX RELATIONSHIP DESTINATIONS
+
+The pilot reset removes all present-tense claims from the supplied Singed/Jinx patch. Preserve the requested relationship outcomes as future beats with causal access and agency, no preselected part or forced number of attempts:
+
+- Kaze negotiates one voluntary biological sample for Singed's applicable ongoing collaboration with Chris; collection and disclosure create possession/knowledge only when actually earned.
+- Jinx is eventually swallowed alive and enters a practical negotiation with Chris about agreed equipment inspection, questions, voluntary demonstrations and agreed damaged/discarded components. Swallowing does not transfer her equipment ownership, engineering expertise or consent. She can refuse, conceal, bargain and protect important gear.
+- Technical cooperation/inspection moves the bargain toward eventual release, with exact completion and release timing scene-causal. Do not digest Jinx while Chris wants her alive for technical access, including while the terms are still being negotiated. Her legitimate interior abilities/agency remain active. Once Vi legitimately knows Jinx is alive inside Billy, she remains strongly motivated to recover her; that knowledge requires actual evidence or disclosure. No opening scene, swallow or Vi knowledge is preinstantiated.
+- Chris's full list is transferred and disclosed naturally once its prerequisites are earned. Subsequent accepted playback retains recipients' knowledge rather than repeating the handoff.
+- Singed learns Chris's advanced-project work and VIOLET ASCENDANCY goals only through actual disclosure; he does not know every secret project or unacquired ingredient. Chris remains technical project owner.
+
+The prior patch's phrase 'after multiple attempts' is rejected as a required attempt count: the first attempt remains real. These destinations do not move the pilot to a later checkpoint, bypass applicable physical-access or negotiation requirements or guarantee cooperation on a first encounter. Exact implementation, timing and contradictions must pass the existing Reality Court. They create no invented intermediate scenes.
+
+## s7 — ARTHUR / RDR2 EXTRACTION AND FULL-GAME KNOWLEDGE MODEL
+
+**Scope/evidence:** This model separates accepted KAZE rules from source-game research. The extraction snapshot and future full-game playthrough are user-authorized. The mission index below is a researched, secondary-corroborated navigation aid, not a claim that every game scene or the complete licensed guide has been viewed. Consequential exact dialogue, optional-content dependencies and disputed order require the actual game scene or licensed-guide check before use. Do not turn an unverified detail into Arthur's memory. The completed earlier extraction pass remains distinct from this expanded full-game model; its broad coverage is researched, while the concrete exact-detail gates below remain local.
+
+### Extraction ledger
+
+Fixed pin: late Chapter 3, Clemens Point, **after Friends in Very Low Places / before Blessed are the Peacemakers**; latent pre-diagnosis TB; honor/player choices unresolved. A walkthrough's ordinal number is not a canonical clock. The two named missions are a partial-order boundary, not an instruction to assume every other Chapter 3 activity completed.
+
+| Category | Safe contents | What it does not establish |
+|---|---|---|
+| A — guaranteed lived past | Earlier required story needed to reach Clemens Point; the move from Horseshoe Overlook; Trelawny's rescue in the prerequisite Magicians for Sport; Friends in Very Low Places and its Trelawny/Alden coach-robbery experience. The accepted snapshot independently establishes the earlier Downes infection. | All optional scenes, every conversation, inventory choices, or a particular honor score. |
+| B — player/order-variable past | Optional help, companion activities, camp conversations, stranger missions, exploration, purchases, custom weapons/clothes, horses, journal discoveries, moral choices; independent Chapter 3 mission branches unless their dependencies prove completion. | That a listed activity happened merely because it was available. |
+| C — guaranteed future relative to extraction | Blessed are the Peacemakers; subsequent Rhodes collapse and relocation; all Chapter 4–6 main-story events; the later diagnosis; both John epilogues. | Present knowledge of those outcomes or certainty that the real displaced Arthur must repeat them. |
+
+The early required story includes surviving the flight from Blackwater, the Colter refuge, Sadie's rescue, Arthur/Javier rescuing John and the later escape from Valentine to Clemens Point. Blackwater itself must distinguish Arthur's direct experience from what others told him; do not give him a camera's omniscient view of unseen events. Within already-completed missions, optional choices are still variable: for example, completing The New South does not prove Arthur accepted the optional fishing continuation with Dutch and Hosea.
+
+The currently checked secondary chain is **Advertising, the New American Art → Magicians for Sport → Friends in Very Low Places**. Do not expand it into a total order. Secondary guides vary in prerequisite completeness and even mission numbering; claims about The Fine Joys of Tobacco availability and all independent Chapter 3 branches remain unpromoted until checked against a primary scene/save or licensed mission flowchart. The source pin is valid without inventing one exhaustive completed-mission list.
+
+### Full-game revelation index — production only
+
+| Play segment | Research anchors and possible new information | Arthur-at-extraction boundary |
+|---|---|---|
+| Chapter 1 — Colter | Outlaws from the West; Enter, Pursued by a Memory; Old Friends; The Aftermath of Genesis; Who the Hell Is Leviticus Cornwall?; Eastward Bound. Snowbound flight, Sadie's loss/rescue, John rescue, O'Driscoll conflict and Cornwall robbery context. | Lived past; reactions compare depiction with memory. Optional player actions are not proof he personally acted that way. |
+| Chapter 2 — Horseshoe Overlook | Money Lending and Other Sins III/Downes; The First Shall Be Last; A Fisher of Men; The Sheep and the Goats; A Strange Kindness. Loan collection, Sean rescue, Pinkerton/Cornwall pressure and camp relocation. | Required events are past; Mary-related help, strangers, camp intimacy and optional activities need their own flags. Seeing the infection scene may support a new inference, not retroactive medical knowledge at extraction. |
+| Chapter 3 — Clemens Point | The New South; Advertising; Magicians for Sport; Friends in Very Low Places. After the boundary: Blessed are the Peacemakers, A Short Walk in a Pretty Town, Blood Feuds, Ancient and Modern, The Battle of Shady Belle. | Arthur has not endured the Peacemakers abduction/wound/recovery. Sean's death, Jack's abduction and Shady Belle relocation are not extraction memories. |
+| Chapter 4 — Shady Belle / Saint Denis | The Joys of Civilization; Angelo Bronte, a Man of Honor; No, No and Thrice, No; Horsemen, Apocalypses; Urban Pleasures; Revenge Is a Dish Best Eaten; Banking, the Old American Art. | Bronte, Jack recovery, Tilly rescue, Kieran's death, the failed trolley job and fatal bank escape are future revelations. Hosea and Lenny's deaths must be distinct discoveries, not one generic gang-loss reaction. |
+| Chapter 5 — Guarma / return | Welcome to the New World; A Kind and Benevolent Despot; Savagery Unleashed; Hell Hath No Fury; Paradise Mercifully Departed; Dear Uncle Tacitus; Fleeting Joy; That's Murfree Country. | Shipwreck, separation, Dutch's island behavior, return and regrouping are future. Off-camera events are known only as the game reveals them. |
+| Late Chapter 5 / early Chapter 6 diagnosis | A Fork in the Road, triggered around the Saint Denis route toward Icarus and Friends. | The diagnosis is after the extraction and after Guarma; its chapter-label placement can vary by ordering. Do not hard-code one walkthrough's ordinal. Honor-dependent framing does not change the TB diagnosis. |
+| Chapter 6 — Beaver Hollow | Visiting Hours; Just a Social Call; A Rage Unleashed; Goodbye, Dear Friend; The Bridge to Nowhere; The Fine Art of Conversation; The King's Son; My Last Boy; Our Best Selves; Red Dead Redemption. Optional/honor-sensitive branches include Do Not Seek Absolution, late Strauss debts, Archeology for Beginners, Honor, Amongst Thieves, and Sadie/other side content. | John rescue, Dutch's worsening choices, Wapiti exploitation/conflict, illness/decline and gang fracture are future. Exact optional visits, dialogue partners and reconciliations depend on playthrough choices. |
+| Arthur's ending | Red Dead Redemption exposes Milton's allegation identifying Micah, Abigail's rescue, the camp split and the John-versus-money choice. Honor and final choice change ending presentation. | Dislike of Micah at extraction is not proof of the later informant revelation. One viewed ending does not reveal every alternate ending or prove one honor state for the living Arthur. |
+| Epilogue Part I — Pronghorn Ranch | The Wheel begins John's playable section; ranch work, Jim Milton identity, family tension, Gainful Employment and Home of the Gentry? lead toward a new home. | The switch to John is a genuine discovery when reached unless actually spoiled. John, Abigail and Jack's later circumstances are not preloaded. |
+| Epilogue Part II — Beecher's Hope | Bare Knuckle Friendships; Home Improvement for Beginners; An Honest Day's Labors; The Tool Box; A New Jerusalem; A Quick Favor for an Old Friend; Uncle's Bad Day; A Really Big Bastard; Trying Again; A New Future Imagined; American Venom. | Arthur can progressively learn of reunion, construction, family life, Sadie/Charles/Uncle and the final Micah pursuit. Main-story completion includes the epilogue and its ending, not just Arthur's death. Credits scenes reveal only what is actually shown. No automatic RDR1 future. |
+
+This index is not a compulsory scene list for KAZE, a guaranteed order for independent missions, or a promise to play every optional side activity. Arthur completes the entire main narrative including both epilogues; 100-percent completion, gold medals and every alternate branch are not required by this destination.
+
+### Relationship and knowledge ledger
+
+All group members retain the accepted same-window snapshot. Names below identify a research/knowledge relationship, not a new arrival. The retained event group contains its existing 23 named members; mentioning **Jack** or another known person does not add that person to the event roster.
+
+| Person(s) | Extraction-safe relationship axis | Later facts require exposure |
+|---|---|---|
+| Dutch | Leader/father-figure loyalty, responsibility and emerging skepticism can coexist. Do not substitute late-game abandonment for present certainty. | Specific future betrayals, Guarma actions, the camp split and American Venom. |
+| Hosea | Senior mentor/cofounder; planning and tempering Dutch. | Saint Denis death; Arthur has not already mourned it. |
+| Micah | Distrust, dislike and rivalry are available; he is still a gang associate. | Confirmed future information from Milton and the later showdown. Do not backdate post-Guarma informant knowledge. |
+| John | Longstanding family-like bond with friction; the Colter rescue is lived history. | Prison rescue, abandonment, survival, playable switch and 1907 life. |
+| Abigail / Jack | Established family relationships; Jack is a child Arthur knows. | Abduction/recovery, later capture/rescue and epilogue family developments. No automatic imported Jack body. |
+| Sean | Rescued gang companion; bravado and friction need not erase affection. | Rhodes death remains future. |
+| Kieran | Former captive/O'Driscoll association and earned assistance create a specific trust history. | Chapter 4 disappearance/death is future; do not retroactively assume betrayal. |
+| Lenny | Younger capable companion; respect/mentorship and social contact. | Bank-escape death is future. |
+| Sadie | Rescued widow; grief and growing agency. Her exact demonstrated competence depends on completed scenes. | Later revenge, Arthur partnership, bounty-hunting and epilogue actions. |
+| Charles | Trusted practical ally; tracking and camp-scouting collaboration. | Later aid, burial knowledge and epilogue reunion. |
+| Javier / Bill | Existing gang comrades with separate personalities and frictions. | Later allegiances/split are not predetermined actor knowledge. |
+| Susan Grimshaw | Established camp authority; discipline and protectiveness. | Later actions/death require actual revelation. |
+| Karen / Mary-Beth / Tilly | Distinct camp companions; conversations, robberies and confidences remain individually tracked. | Tilly's Chapter 4 rescue and later fortunes; do not merge their voices or fates. |
+| Strauss / Pearson | Debt-collection relationship versus camp provisioning/cooking. | Late debt choices, expulsions or later lives require exposure. |
+| Swanson / Uncle | Separate longstanding camp relationships; shortcomings do not erase attachment. | Later sobriety/departure or epilogue events as shown. |
+| Molly | Her relationship to Dutch and her place in camp do not grant Arthur access to every private feeling. | Later accusation/death and what subsequently disproves or reframes it. |
+| Trelawny | Associate/information broker; the locked recent coach job is experienced. | Private family information, departures and exact conversations only if witnessed. |
+
+These axes are conservative characterization scaffolding carried from the retained fidelity basis, not newly invented mandatory reactions. Precise intimate knowledge, optional camp dialogue and opinions not already sourced remain gated. Arthur may revise beliefs after seeing the game, dispute its omissions/compression, or distinguish player conduct from his own conduct. No single optimized response is mandated.
+

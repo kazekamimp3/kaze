@@ -1,0 +1,6 @@
+status: DERIVED_ROUTE
+branch_id: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+current_state: state/Post_Chris_Restart.json
+rule: 'Two narrative positions: earlier Chris retelling, retained later campfire anchor.
+  No superseded S3 event is imported by an old cursor.'
+new_events: []

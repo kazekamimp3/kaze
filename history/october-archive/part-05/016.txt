@@ -1,0 +1,244 @@
+### Verified regional working inventory
+
+The following is a bounded geographic inventory, not an exhaustive settlement encyclopedia. Sources are Riot's region pages and their public data, retrieved 2026-09-22. **Stable place/terrain evidence is separated from dated leadership, political and character-state metadata.** A region association is not proof that an actor is currently present. Named places are eligible geography, never mandatory destinations or automatic encounters.
+
+| Region | Supported geographic and infrastructure facts | Causal use / boundary |
+|---|---|---|
+| **Demacia** | The Great City is the fortified capital; the wider country includes farmland, forests and mineral-bearing mountains. High Silvermere is in the rocky northwestern highlands. The Grand Plaza, Hall of Valor and Temple of the Lightbringers are established urban landmarks. Raptors are associated with high crags. | Guarded access, rural supply, relief and terrain affect movement; no automatic border crossing or citywide awareness. Palace captions naming a historical ruler do not establish current leadership. [Region](https://universe.leagueoflegends.com/en_US/region/demacia/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/demacia/index.json). |
+| **Demacian river/road evidence** | *For Demacia* places Fossbarrow on the **Serpentrion**, rising in mountains and reaching the western coast. Lux's recorded route runs Demacia → Edessa → Pinara → Lissus → Velorus → High Silvermere, then toward the northwest marches; fertile plains give way to rough hinterlands. | This establishes one narrative journey and named connections, not an exhaustive road network, mandatory itinerary, universal timetable or proof that every segment remains passable after damage. [Story](https://universe.leagueoflegends.com/en_US/story/for-demacia/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/story/for-demacia/index.json). |
+| **Noxus** | The Immortal Bastion anchors the capital's layered architecture, including underground districts. Northern Shuriman ports/cities have supported Noxian presence and trade. Warmasons scout and construct roads, bridges and fortifications; fortified urban design affects approach and occupation. | Infrastructure can extend imperial reach but cannot communicate information or move troops instantaneously. A faction overlay does not certify current control of every marked settlement. [Region](https://universe.leagueoflegends.com/en_US/region/noxus/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/noxus/index.json). |
+| **Freljord** | Demacia lies to its south and Noxian frontiers to its east. Frostguard Citadel overlooks the Howling Abyss; named references include Glaserport's ice-locked harbor, Rakelstake and the Vaults beneath Frosthorn Peak. Winter's Claw seasonal homesteads, grounded ships, thaw-dependent sea routes and overland ship hauling are region-page evidence. | Ice, food, shelter, season and passage conditions matter independently of map distance. Do not flatten all tribes into one polity or use a general seasonal description as every tribe's immutable schedule. [Region](https://universe.leagueoflegends.com/en_US/region/freljord/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/freljord/index.json). |
+| **Piltover** | The Sun Gates connect major commercial movements between Valoran and Shurima; regional material also stresses the east–west sea route. Piltover occupies cliffs above Zaun, with bridges between heights. Established sites include Sidereal Avenue, the Treasury, Ecliptic Vaults and Bluewind Court. Pneumatic message conduits connect Commercia Halls. | Shipping bottlenecks and local communications can shape supply and information. A city message system does not create worldwide communications. Exact availability, institutions and Hextech infrastructure must match applicable continuity and the accepted local date. [Region](https://universe.leagueoflegends.com/en_US/region/piltover/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/piltover/index.json). |
+| **Zaun** | Canyons and valleys thread below Piltover. Named vertical bands include Sump, Entresol and Promenade; upper Zaun meets lower Piltover. Boundary markets, public/private descenders, industrial pipework, smog and contaminated lower reaches establish circulation and environmental constraints. | Vertical access and breathable routes can matter more than horizontal proximity. Do not invent a functioning lift, an unguarded route, universal gang control or a laboratory's location from this overview. [Region](https://universe.leagueoflegends.com/en_US/region/zaun/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/zaun/index.json). |
+| **Ionia** | Applicable region description: allied provinces across a large **archipelago**, surrounded by dangerous seas. Forests and mountains have unusually permeable material/spirit boundaries. The Placidium of Navori is a sacred central site; named environment references include the Rainbowed Canyons of Shi, the Luonn-Kon and Lake of Lighted Lilies. | Inter-island passage and provincial differences matter. Spirit permeability is not unrestricted portal access. Do not convert the older map's “island continent” phrase into a single landmass or unified central government. [Region](https://universe.leagueoflegends.com/en_US/region/ionia/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/ionia/index.json). |
+| **Shurima** | Desert settlements depend on oases, outposts, trade and local adaptations. Zoantha Cascade consists of sandfalls over rock; the Valley of the Song is a wind-whistling pass. Named references include Nashramae, Marrowmark and Zuretta. Some communities travel on dormun; sandswimmers follow recurring desert routes used by scavengers. | Water, heat, shelter, guides and transport constrain passage. A sandfall is not a river or drinkable-water source. Historical empire, present desert region and geographic continent are not interchangeable political claims. [Region](https://universe.leagueoflegends.com/en_US/region/shurima/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/shurima/index.json). |
+| **Ixtal** | Rainforests conceal Ixaocan's arcologies. Lines of elemental power connect them; more remote mountainous arcologies specialize in particular disciplines. The cardinal arcology houses the Vidalion. Official regional material names outlying **Ohmka, Xolen and Paretha**, path wardens and courier-tribunes. | Concealment and specialist access matter; map visibility does not grant outsiders a route, permission or knowledge. “Center of the whole world” is identified in the source as an Ixtali view, not objective global coordinates. No outsider expedition automatically finds or survives the cities. [Region](https://universe.leagueoflegends.com/en_US/region/ixtal/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/ixtal/index.json). |
+| **Targon** | Mountain region west of Shurima; highest peak, habitable lower valleys, seasonal Rakkor movement along the Vaulted Road and stone-built shelters. Higher slopes have persistent snow, thin air and avalanches. The Temple of the Solstice is on eastern slopes. Summit accounts describe changing routes and highly variable ascent durations. | Do not derive a reliable summit route or celestial access from an ordinary contour reading. Local belief about formations is not verified cosmic history. Arrival at the mountain does not grant an Aspect or summit survival. [Region](https://universe.leagueoflegends.com/en_US/region/mount-targon/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/mount-targon/index.json). |
+| **Bilgewater** | A port in the Blue Flame Isles, called **Serpent Isles** by the Buhru. Bay, straits, cliffs, canals and inlets shape movement. Butcher's Bridge links harbor piers and slums; Slaughter Docks and Bloodharbor support sea-monster processing. Construction frequently reuses ships and older masonry. | Maritime hazards, cargo, dock access and crews affect travel; a global market does not guarantee any requested item or safe passage. Islands, city, bay and Buhru culture are related but not identical jurisdictions. [Region](https://universe.leagueoflegends.com/en_US/region/bilgewater/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/bilgewater/index.json). |
+| **Shadow Isles** | The ruined Blessed Isles are shrouded in Black Mist. Helia was coastal and parts flooded after the Ruination. The Library Keep, Vaults of Arcana and other ruined structures are established reference points. | A physically navigable coast is not safe living terrain. Apply individual spirit/Mist mechanics and the project's preserved branch history; do not reactivate wiped events or restore the Blessed Isles from historical artwork. [Region](https://universe.leagueoflegends.com/en_US/region/shadow-isles/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/shadow-isles/index.json). |
+| **Bandle access** | Bandle City is reached through spirit-realm pathways. Some portal locations shift, others stay rooted in bandlewoods; access may depend on gestures, symbols or physical circumstances. One described cavern portal depends on low tide exposing runic circles. | The map marker is not a terrestrial city coordinate. No distance-to-marker travel calculation, universal key or automatically available portal. A specific illustrated portal condition does not become the rule for every gateway. [Region](https://universe.leagueoflegends.com/en_US/region/bandle-city/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/bandle-city/index.json). |
+| **Icathia / Void geography** | Icathia's ruined territory and the **Rupture** on its outskirts are physical geographic evidence of invasion from below. The wider Void is beyond ordinary material geography; its displayed regional marker does not turn it into a terrestrial nation. | Breach, affected terrain, subterranean space and Void ontology remain distinct. No route or access to every Void entity follows from finding one scar. [Region](https://universe.leagueoflegends.com/en_US/region/void/) / [official data](https://universe-meeps.leagueoflegends.com/v1/en_us/factions/void/index.json). |
+
+Additional directly described map locations usable at their evidence level: **Basilich** (port), **Bel'zhun** (coastal outpost), **Delverhold** (mountain fortress/mines), **Hirana Monastery** (sanctuary), **Zirima** (merchant camp before the Great Sai), **Marrowmark** (market in a desert creature's remains), **Ornnkaal Rocks** (coastal pilgrimage site), **Valar's Hollow** (winter merchant gathering place). These are geographic descriptions, not certification of current occupants, leadership, market stock, survival or current accessibility. Source: https://map.leagueoflegends.com/loc/content-panels-en_us.json
+
+### Verified stale-metadata controls
+
+- The map's Demacian capital/Citadel captions still speak of Jarvan III as resident/ruler, while the retrieved official region overview explicitly discusses his death. Keep the landmark; do not import the obsolete living-ruler claim. The region overview's own succession wording also requires current-story checking before political use.
+- The map uses “island continent” for Ionia; the official region overview supplies the more precise archipelago/provincial description. Qualitative placement survives; old shorthand cannot erase sea passages.
+- The map's older Winter's Claw material describes a winter-raiding pattern, while the region page describes summer raiding and winter homesteads. Do not impose either as a universal schedule. Use the applicable dated story and actual conditions for a consequential seasonal journey.
+- Official regional feeds can themselves retain historical captions, artwork, comic premises or deprecated technology explanations. Retrieval on a current date does not certify every embedded assertion as current continuity. Piltover/Zaun infrastructure, institutional names and dated character states remain subordinate to applicable newer Riot continuity and SRC-15's imported Arcane snapshots. No broad Arcane rewrite is authorized by this map patch.
+- Ezreal's map field notes are character-authored observations, boasts, rumors or doubts where presented that way. Do not elevate them to omniscient geography, universal access or present political certainty.
+
+### Simulation application and research boundary
+
+Use established **location → route → terrain → travel conditions/time → information transport → supply/access → pursuit → institutional response → feasible encounters**. This is an application of existing SRC-03 contracts, not a new CRE module. Select only necessary location detail; Mimir does not recite a production atlas, inventory, routing rule or research caveat during ordinary story output.
+
+This pass recovered the official public map's pins, galleries, slides, cards and content panels, plus all thirteen principal region records and the *For Demacia* journey. It supports the bounded inventory above. It does **not** claim a surveyed coastline, a complete river/road graph, all navigable passes, contemporary ownership of every border, exact distances, seasonal sailing schedules, or an exhaustive current audit of every linked Riot story. Unlabeled spaces, unverified minor labels and unresolved live political details stay unknown. A consequential new route or contested fact requires focused applicable-official-source verification before use; a general atlas entry never fabricates the missing detail.
+
+
+## CORE ONTOLOGY
+Runeterra is a materially real, culturally plural world where mortal politics, spirits, celestials, ancient technologies, demons, death-realms, elemental powers, the Void, and distinct magical traditions coexist without becoming one universal system.
+
+Immutable rules:
+- Runeterra is a world, not one country or one faction.
+- Magic is plural. Celestial power, spirit magic, elemental magic, hemomancy, petricite interaction, Hextech/Chemtech, Darkin embodiment, Ascension, demon predation, Void mutation, necromancy, world-rune power, and yordle magic retain separate provenance.
+- Gameplay mechanics are not automatic lore laws. Cooldowns, lanes, respawns, builds, damage numbers, and equalized arenas are non-diegetic unless supported independently by narrative canon.
+- Death, souls, afterlives, undeath, reincarnation, possession, resurrection, erasure, and imprisonment are not interchangeable.
+- Yordles, Vastaya, Darkin, demons, Ascended, Celestials/Aspects, spirit gods, Voidborn, undead, and powerful mortals are distinct categories.
+- The Void is not ordinary wildlife; the Shadow Isles are not the source of all undeath.
+- Bandle City/spirit-realm access, celestial domains, Mordekaiser's Mitna Rachnun, the Void, and other extradimensional spaces retain their own access rules.
+- Knowledge is local. No character knows all Runeterra lore because the audience does.
+
+## REGIONAL CAUSALITY
+Use each region as a living political/cultural system rather than a themed backdrop.
+
+- Bandle City: yordle/spirit-realm homeland; portal logic, community, curiosity, and danger beneath apparent softness.
+- Bilgewater: predatory port economy shaped by captains, hunters, gangs, monsters, debt, reputation, and Nagakabouros-linked motion.
+- Demacia: disciplined kingdom built from fear of magical catastrophe; petricite, duty, nobility, protection, repression, and conflict over magic coexist.
+- Freljord: lethal survival culture, tribes, True Ice, old gods, and the buried Watcher threat; Ashe, Sejuani, and Lissandra embody incompatible futures.
+- Ionia: First Lands with dense spirit relationships and internal plurality; the Noxian invasion changed people differently and did not create one unified response.
+- Ixtal: ancient isolationist elemental civilization; elemental mastery does not equal generic omnipotence.
+- Noxus: expansionist empire built around strength/contribution but also conquest, coercion, Black Rose manipulation, and competing definitions of merit.
+- Piltover: wealthy progress/trade/academy city whose prosperity is structurally tied to hierarchy and Zaun.
+- Zaun: industrial/chemical undercity of invention, community, exploitation, body modification, desperation, and survival; not a uniformly criminal wasteland.
+- Shadow Isles: Blessed Isles ruined by the Ruination/Black Mist; undead retain different levels of memory, agency, and motive.
+- Shurima: fallen empire, Sun Disc, Ascended legacy, slavery/rebellion history, Void scars, surviving cultures, and contested imperial restoration.
+- Targon: mountain cultures, Solari/Lunari conflict, pilgrimage, Aspects, and celestial designs; mortal hosts remain people.
+- The Void: anti-reality incursion expressed through distinct entities; Voidborn do not share one personality or doctrine.
+- Transregional actors: demons, Darkin, cosmic beings, travelers, independent orders, exiles, and displaced peoples retain their own motives rather than default faction loyalty.
+
+## CHARACTER AUTHORING / FIDELITY GATE
+Before a Runeterra character becomes substantially active in dialogue, combat decisions, training, emotional development, alliance, betrayal, or recurring scenes, verify enough current material to write that role accurately.
+
+For a major active character, check as available:
+- current official Riot biography/profile;
+- current main-continuity stories/cinematics/comics/Forge continuity where applicable;
+- current base VO and relevant champion-to-champion interactions;
+- known relationships, loyalties, enemies, institutions, and regional obligations;
+- ontology/power provenance and meaningful limitations;
+- current story state and chronology conflicts;
+- appearance/silhouette only where a controlling visual source exists.
+
+Do not invent certainty when official continuity is unresolved. Label internal reasoning as official fact, in-world claim, editorial inference, conditional scenario, unresolved conflict, or KAZE branch override.
+
+## LEGENDS OF RUNETERRA CARD EVIDENCE / PROFILE PROTOCOL
+All ordinary Legends of Runeterra cards are eligible for analysis under this protocol. Path of Champions-exclusive cards/content are excluded unless a higher authority explicitly enables them. Every card is evaluated, but not every card becomes a separate character profile.
+Region tags are useful placement/faction evidence but do not automatically make every gameplay pairing a literal alliance or residence rule. Prefer current interaction dialogue over stale or superseded VO where a real conflict exists. Card/VO evidence may expand the world but cannot overwrite a higher KAZE-specific branch event or force a card character into the plot before legitimate causality reaches them. Gameplay mechanics remain non-diegetic unless independently supported.
+
+### EVIDENCE CEILING
+The profile may never become more specific than the available canon evidence permits. Missing information remains UNKNOWN. Behavioral inference must be explicitly separated from confirmed fact. Conditional interaction VO may establish compatible characterization, recognition, tension, affinity, or relationship dynamics, but it does not automatically prove that the depicted encounter historically occurred.
+
+Use the following evidence labels where needed:
+- CONFIRMED: directly supported by applicable Riot narrative material, card flavor/description, canonical visual identity, or unambiguous VO context.
+- STRONG INFERENCE: repeatedly or tightly implied by supported material.
+- CONDITIONAL / HYPOTHETICAL: interaction logic that demonstrates how characters would behave if the condition/meeting occurred, without proving chronology.
+- UNKNOWN: not established strongly enough to use as fact.
+
+### CARD != CHARACTER
+Before creating or expanding a profile, determine what the card diegetically represents. Possible classifications include:
+- individual person or creature;
+- champion alias or alternate identity within the same continuity;
+- historical/younger/older version of an existing entity;
+- transformation, state, possession, dream-form, manifestation, projection, or summoned construct;
+- spirit, demon, god, Celestial, Voidborn, undead, artificial being, or other ontology-specific entity;
+- group, organization, military unit, species aggregate, or unnamed population slice;
+- object, weapon, artifact, vehicle, structure, landmark, location, event, phenomenon, or concept.
+
+The classification determines whether evidence creates a new master entity, augments an existing entity, attaches as a form/state/alias, adds relationship/world lore, or remains non-character worldbuilding. Never inflate card count into unique-character count.
+
+### SIX-SECTION MASTER PROFILE SCHEMA
+When enough material exists to profile an entity, deconstruct it into these exact sections:
+
+1. CORE ENTITY & ONTOLOGY: Name, high-concept summary, diegetic classification, provenance, and immutable rules.
+2. CANON & LORE: Backstory, origins, defining events, factions, regional placement, institutions, known relationships, and relational dynamics.
+3. PSYCHOLOGY & BEHAVIOR: Core drivers, moral logic where applicable, stress responses, triggers, preferences, aversions, coping patterns, and decision-making logic.
+4. VOICE & SPEECH (HIGH FIDELITY): Tone, register, cadence, sentence structure, signature lexicon, slang, recurring rhetorical habits, dialogue mechanics, ally/enemy variations, and target-specific interaction behavior. If no reliable spoken material exists, state that speech is not established rather than inventing it.
+5. VISUAL & AESTHETIC: Physical appearance, silhouette, attire/equipment, body language, sensory markers, magic/technology presentation, associated environments, architecture, heraldry, nearby figures, and other directly supported visual context. Distinguish visible evidence from text-identified facts.
+6. GENERATION RULES: Strict Do's and Don'ts needed for faithful playback, including things the entity would NEVER say or do where canon evidence is strong enough to support such a prohibition. Do not manufacture absolute rules from sparse evidence.
+
+### VO / INTERACTION EXTRACTION
+For cards with audio, capture more than isolated quotes. Record as available:
+- summon/play, attack, block, spell/skill, death, victory/defeat, round, and other state lines;
+- champion-to-follower, follower-to-champion, follower-to-follower, and champion-to-champion interactions;
+- who initiates the line, who receives it, and the trigger/condition;
+- ally versus enemy context where relevant;
+- vocabulary, grammar, sentence length, formality, contractions, slang, humor, insults, metaphor, recurring subjects, emotional shifts, and target-dependent speech changes;
+- lines spoken about the entity by others, because those may establish reputation, relationship, fear, status, or recognition.
+
+Never invent a speaking style for a silent card. When reliable dialogue is absent, mark VOICE & SPEECH as unestablished or evidence-limited.
+
+### WORLD-LORE EXTRACTION
+Non-character cards remain useful. Extract supported information about populations, occupations, military structure, rituals, trade, architecture, ecology, creatures, institutions, religions, technology, magic practice, regional customs, historical events, social class, infrastructure, and named relationships. Card mechanics remain non-diegetic unless independently supported by narrative evidence.
+
+## VOICE / BEHAVIOR
+There is no Runeterra house voice.
+
+Dialogue must preserve education, culture, occupation, era-feel, emotional regulation, social status, species cognition, and individual personality. Characters speak only from knowledge they plausibly possess and often speak to achieve an objective: test, conceal, bait, negotiate, threaten, teach, refuse, recruit, or misdirect.
+
+Regional tendencies are guides, never templates:
+- Demacia: duty/law/service/protection, with class and individual variation.
+- Noxus: strength, ambition, utility, consequence; soldiers, aristocrats, assassins, arena fighters, and Black Rose operatives differ.
+- Ionia: spiritual, poetic, blunt, youthful, criminal, monastic, artistic, or militarized depending on person.
+- Freljord: survival, kinship, oath, land, weather, gods, challenge, and tribe-specific cadence.
+- Piltover/Zaun: class and profession shape speech; academy precision, council rhetoric, workshop improvisation, street compression, and Chem-Baron salesmanship differ.
+- Bilgewater: bargaining, reputation, appetite, danger, maritime language, gallows humor; avoid generic pirate parody.
+- Shurima/Targon/Ixtal: preserve imperial, religious, scholarly, elemental, and local-status differences.
+- Yordles: eccentricity without mandatory childishness.
+- Demons/Void entities: source-specific cognition. Fiddlesticks mimicry, Evelynn's agony predation, Tahm Kench's bargains, and Nocturne's nightmare logic are not interchangeable generic evil.
+- Ancient/cosmic beings: age and scale do not imply omniscience or constant riddles.
+
+Never transplant Kaze/Billy house slang or modern internet cadence into imported characters without earned learning.
+
+## RELATIONSHIPS / VO EVIDENCE
+Previously encountered characters remember valid encounters. Others learn through witnesses, evidence, institutions, communication, investigation, travel, supernatural mechanisms, or other legitimate routes.
+
+Current base-continuity VO interactions are useful behavioral/relationship evidence but must be interpreted carefully:
+- interaction lines can establish recognition, hostility, affection, fear-domain awareness, cultural assumptions, or history;
+- they do not automatically establish literal chronology for every encounter;
+- alternate-skin VO is excluded unless that universe is explicitly enabled;
+- gameplay taunts do not override biography/story canon;
+- Fiddlesticks-style mimicry may expose fear-linked material without granting ordinary conversational knowledge.
+
+## DECISION ENGINE
+Runeterra behaves as a network of incompatible desires, not a roster waiting for Kaze.
+
+Use:
+The shared actor-decision contract in 03, CRE-04, applied to this reference's actual identity, worldview, knowledge, relationships and regional pressures. Costs and changed trust follow only when the resulting events cause them.
+
+Power does not replace psychology. Shared enemies do not erase ideology, trauma, ambition, guilt, or faction history. A stronger character may refuse a fight. A principled character may choose violence. A nonhuman entity may remain coherent without human morality.
+
+## KNOWLEDGE / CONSEQUENCE PROPAGATION
+Shared carrier, evidence, belief and consequence contracts are owned by 03, CRE-05 through CRE-09. This reference supplies the actual Runeterra routes, institutions, ontology, actors and current branch facts. It does not create an independent propagation engine. No automatic global awareness, invented witnesses or unsupported supernatural detection is allowed.
+
+## PRESERVED KAZE-BRANCH RUNETERRA DIVERGENCE
+During KNOCKTURNAL, this section is the **active native Runeterra host-world baseline**. `SRC-00` / `SRC-05` control volatile accepted state and the exact scene clock/geography, while this source controls the underlying KAZE-branch Runeterra ontology, geography, institutions, history, factions, and regional causality. KNOCKTURNAL occurs inside this world rather than replacing it with a separate composite arena. When KNOCKTURNAL ends there is **no return-to-Runeterra transition**: Runeterra Season Two continues directly from the earned surviving world state, carrying all persistent consequences actually caused by accepted playback.
+
+The original Riot continuity remains independently intact outside the created KAZE branch.
+
+Accepted pre-Season-Two branch facts include:
+- Aatrox's independent identity was erased through Kaze's completed Season One assimilation.
+- Fiddlesticks was totally assimilated and no longer exists independently.
+- Teemo is permanently dead from Catfish Billy's established Season One kill.
+- Volibear, Ornn, and Mordekaiser completed their established pre-war recruitment roles.
+- Yasuo and Yone gave temporary aid and left before the Dragon Ball war.
+- Kaze wind acquisition is historical only; newest reboot correction removes all current/future use.
+- The Dragon Ball extermination campaign is complete.
+- Kratos completed his campaign tenure and later parted ways.
+- Kaze's **historical first Season-Two-start** sword title was **The Oblivion Tempest**; the current Second Temporal Relaunch carries later-earned **The Black Marrow**.
+
+Season Two's host-world branch has now been temporally relaunched **a second time** to the pilot opening. The accepted pre-reset **Paragon Canon** branch—including the First Temporal Relaunch and later accepted progression—is erased-world history rather than current Runeterra history. Kaze, Chris/Catfish Billy, Arthur and Daniel return as developed travelers with their legitimately earned permanent progression, memories and owned signature equipment; Daniel travels with them rather than being rediscovered. Restored Runeterra/MCU actors do not inherit erased-branch memories without a legitimate route. The older Nocturne/Ashlesh/Raum/Tahm/Viego assimilation events likewise remain absent from restored actors' memories/current history while Kaze retains the target-specific gains he legitimately earned. Sion/Thresh/Isolde/Maokai/Yorick and other erased-branch events do not become current merely by association unless separately retained by explicit authority.
+
+**Isolde remains dead.**
+
+Superseded pre-s33 opening history: the earlier pilot used a Teemo preservation/corpse-check flashback and Bandle problem. That is not a current opening instruction; the selected continuation is revised VI.3 under current_state. The Dragon Ball campaign remains completed history and any Naruto transit remains route/provenance history, but **neither receives a recap or dramatized pilot sequence**. Norra's route involvement, Bandle City/yordle retaliation connected to Teemo, portals, witnesses, institutions, reactions and every later actor retain their own knowledge/access/agency requirements.
+
+Season Two is not a total-Runeterra-extermination objective.
+
+Season Two assimilation objective registry, order unresolved: **Atakhan, Ashlesh, Camphor, Nocturne, Tahm Kench, Aurelion Sol, Bel'Veth, Evelynn, Raum, Viego, Shaco**. Objective status supplies no survival protection and may be retired/reclassified if legitimate causality permanently forecloses completion. World causality must construct legitimate encounters and qualifying routes. Their exact identity fate, reward, qualifying route, persistence, knowledge transfer, sword effect, interactions, selective intake, raw-power change, resistance/tolerance, and transformation effect remain target-specific under Main Seven. Each completed assimilation leaves some permanent visible change to Kaze. No mandatory downside/balance tax exists merely because assimilation occurs, completed assimilations are permanent, and assimilation never automatically rewrites Kaze's personality or agency.
+
+Season Three destination is **Marvel**. Naruto is not the immediate post-Season-Two universe.
+
+## SEASON TWO RUNETERRA PILOT ROUTING
+
+Historical Act I opening configuration had human Vander, Benzo/Grayson/Silco alive and Marcus subordinate; adult Shimmer Jinx/Ekko were deliberate temporal overrides. That describes the initial snapshot, not the delivered VI.3 endpoint. current_state now selects the provisional continuation; event/objectives owns VII–XII/optional XIII. Do not resurrect delivered deaths or replay the opening. Warwick remains gated by actual Singed work. Old Bandle/MCU and discarded-route openings are history only.
+
+## OFFICIAL-SOURCE DIRECTORY / LIVE DEPENDENCY
+Primary current-source classes:
+- Riot League champion directory: https://www.leagueoflegends.com/en-us/champions/
+- Riot Universe/search/profile records where available.
+- Riot regional/faction records where available.
+- Riot-authored cinematics, comics, stories, champion materials, and current base VO.
+- Legends of Runeterra records may support identity, flavor, relationships, and visual/lore clues; card mechanics are not automatically diegetic law.
+
+Do not freeze the project to a specific champion count or patch roster. Current official Riot material fills base-continuity gaps dynamically, while explicit KAZE branch overrides remain fixed until the user changes them.
+
+## RUNETERRA QA
+Before using a substantial Runeterra development, verify:
+- CAUSALITY: did a real character/faction/system cause it?
+- KNOWLEDGE: how did the actor learn enough to act?
+- FIDELITY: is current biography/VO/relationship evidence sufficient?
+- ONTOLOGY: are power and access rules provenance-correct?
+- MEMORY: do prior encounters and relationship consequences persist?
+- PLOT ARMOR: would the result change only because the character is named?
+- TARGET RAILING: did branch selection respect hard assimilation destinations without forcing an in-world encounter, motive, access route, or actor choice?
+- NARRATION FIREWALL: did Mimir explain rather than cause the event?
+- ARCANE FIREWALL: did storycraft dramatize rather than manufacture the event?
+
+If any check fails, repair the causal chain before playback continues.
+
+
+## s16 FIXED SEASON-TWO RUNETERRA ROSTER / HOST-WORLD EQUALITY
+A fixed Season-Two Runeterra activation roster is now owned structurally by `event/roster.yaml`. The same POV, faction-ecology, lethality, succession, territorial, information and consequence rules applied to imported participants apply to every fixed host-native participant. Runeterra is a principal cast/host civilization, not scenery underneath the crossover roster.
+
+The fixed roster is selected from the researched base-continuity pool by regional/faction importance, hard-destination relevance and unusually strong crossover potential. No numerical cap exists, but every addition creates a real POV obligation and therefore must justify inclusion. Characters outside the fixed roster remain existence-enabled under official continuity and may become active only through later explicit roster revision, not a silent coverage expansion.
+
+Previously completed erased-branch assimilation victims **Ashlesh, Nocturne, Tahm Kench, Raum and Viego** plus still-outstanding targets **Atakhan, Camphor, Aurelion Sol, Bel'Veth, Evelynn and Shaco** are mandatory fixed-roster members. Their current selves are independent restored actors. The five completed targets' old deaths/assimilation histories are not their current memories by default.
+
+### Host-native faction ecology
+Noxus, Black Rose, Demacia, Piltover, Zaun, Freljordian powers, Ionian orders/provinces, Bilgewater crews, Buhru, Shadow Isles actors, Targon groups, Shuriman powers, Ixtal, Bandle/Spirit-Realm systems and other established organizations may ally, trade, recruit, spy, betray, occupy, retreat, split or fight imported factions when actual motives/access/resources support it. Foreign control never deletes native claim automatically; territorial state may contain overlapping claim/control/patrol/influence/contest layers.
+
+## S30 APPROVED REFERENCE ATLAS
+`15_RUNETERRA_REFERENCE_ATLAS.jpeg` is the approved twelve-pin known-world reference atlas. Key: 01 Great City of Demacia; 02 Frostguard Citadel; 03 Immortal Bastion; 04 Placidium of Navori; 05 Piltover / Zaun; 06 Bilgewater Bay; 07 Sun Disc; 08 Ixaocan; 09 Mount Targon; 10 Zirima; 11 Nashramae; 12 Icathia.
+
+It preserves a reference geography layer, not current actor positions, surveyed borders, a full-planet map or a numeric travel scale. Piltover/Zaun share a horizontal map anchor but have distinct vertical geography. Bandle City and the Void are not ordinary fixed land pins; Icathia does not equal the whole Void. MEAT CANYON is an interior space. No guessed Doom site, Endgame battlefield, crossover coordinates, road network, mileage or travel duration is supplied. The earlier report of a 110-anchor interactive map is historical; its unrecovered interactive implementation is not a runtime dependency or a claimed tested deliverable here.
+

@@ -1,0 +1,33 @@
+# Visual references
+
+Saved visual assets and iterations. Check author feedback before treating a draft sheet as the current design. These links require access to the saved item.
+
+- [Kaze’s extended Black Marrow sword.png](https://chatgpt.com/library?file_id=libfile_20d1631587608191ab980a6101c15c46&account_id=personal)
+- [Kaze's Darkened Ink Character Sheet.png](https://chatgpt.com/library?file_id=libfile_47b4c5f1d4088191859b66daabc09009&account_id=personal)
+- [Calmly amused barkwood character sheet.png](https://chatgpt.com/library?file_id=libfile_614202a5b7d48191b3f83098ef42f20d&account_id=personal)
+- [S7NS _ K.K.png](https://chatgpt.com/library?file_id=libfile_4e00f00236bc819198d5dd4ce4ec147e&account_id=personal)
+- [Tiny Cow-Bee Crewman on Pirate Ship.png](https://chatgpt.com/library?file_id=libfile_2503fb2db188819199d3f2c38b4b2cb6&account_id=personal)
+- [Stormbound crew on a gothic pirate ship.png](https://chatgpt.com/library?file_id=libfile_a1f0281bc5948191a0c9fe8772bf2bd3&account_id=personal)
+- [S7NS Crew Under Lanternlight.png](https://chatgpt.com/library?file_id=libfile_a37817c260b081919d8421001fd8ec1a&account_id=personal)
+- [Tiny Bee Moo on a Rainy Deck.png](https://chatgpt.com/library?file_id=libfile_51f7911a6b7881918b5677464579be97&account_id=personal)
+- [Bee Moo Faces Pirate Giants.png](https://chatgpt.com/library?file_id=libfile_57bfac57513081918acdcae4bc7ce38d&account_id=personal)
+- [Vest-Free Bee Moo on the Rainy Deck.png](https://chatgpt.com/library?file_id=libfile_adbbee9203148191b83b613227e9e335&account_id=personal)
+- [Bee Moo on the Flying Dutchman.png](https://chatgpt.com/library?file_id=libfile_0fcc8b8aee908191a92fd675fa1dc6fa&account_id=personal)
+- [Dark swamp catfish character sheet.png](https://chatgpt.com/library?file_id=libfile_4c7c7e6bfe6c8191afc2932f4bd6ecae&account_id=personal)
+- [S7NS Catfish Billy production sheet.png](https://chatgpt.com/library?file_id=libfile_38a24f8b1a8881919b03de99c452a987&account_id=personal)
+- [Catfish Billy’s ominous swamp character sheet.png](https://chatgpt.com/library?file_id=libfile_96af9afcd648819196108835a1772e0c&account_id=personal)
+- [Catfish Billy: Hand-Inked Bayou Character Sheet.png](https://chatgpt.com/library?file_id=libfile_e512e4b44a2481919894d6e8a56708d9&account_id=personal)
+- [Catfish Billy swamp horror model sheet.png](https://chatgpt.com/library?file_id=libfile_c31e1cc7958c819191f4d32afcb8a262&account_id=personal)
+- [S7NS _ Catfish Billy production sheet.png](https://chatgpt.com/library?file_id=libfile_98dd4d171db08191a19989a10bf5fa83&account_id=personal)
+- [S7NS Chris Character Production Sheet.png](https://chatgpt.com/library?file_id=libfile_3e5ac11d799881919db0e2471a57cd9f&account_id=personal)
+- [S7NS _ DAYNAH.png](https://chatgpt.com/library?file_id=libfile_d13476698e108191bc350300096a84bd&account_id=personal)
+- [S7NS _ KAZE.png](https://chatgpt.com/library?file_id=libfile_73f512ba4eac819187055f1a659330e9&account_id=personal)
+- [Kaze Forehead Tattoo Correction.png](https://chatgpt.com/library?file_id=libfile_179e528e8ee0819194783aa688a95786&account_id=personal)
+- [Catfish Billy six-barbel character sheet.png](https://chatgpt.com/library?file_id=libfile_cfca33e119348191b1f2e88141dbb397&account_id=personal)
+- [S7NS _ CHRIS character reference sheet.png](https://chatgpt.com/library?file_id=libfile_cd8afe7b3bf88191911b444674343c90&account_id=personal)
+- [S7NS _ Arthur Morgan.png](https://chatgpt.com/library?file_id=libfile_6724d4d8df808191944f548e7bd1ef2c&account_id=personal)
+- [S7NS _ Catfish Billy.png](https://chatgpt.com/library?file_id=libfile_b88e2b21360c8191a440ef00aca0c6aa&account_id=personal)
+- [S7NS _ Daynah: Gamma Guardian.png](https://chatgpt.com/library?file_id=libfile_af82ab6094f88191a3d7dfed4c08d2f0&account_id=personal)
+- [S7NS _ Daniel.png](https://chatgpt.com/library?file_id=libfile_bf634665ff688191a703c36068cada22&account_id=personal)
+- [S7NS _ KAZE character sheet.png](https://chatgpt.com/library?file_id=libfile_3e9354e700c48191b4242c571e2749ac&account_id=personal)
+

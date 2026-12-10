@@ -1,0 +1,47 @@
+{
+  "status": "ACTIVE_INSTALLED_RESET_NO_PLAY",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "activation_permission": "ALREADY_GRANTED",
+  "author_choices_remaining": [],
+  "sequence_resolved": true,
+  "state_owner": "state/Post_Chris_Restart.json",
+  "plan_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+  "opening_detail_owner": "state/Post_Chris_Restart.json#/opening_detail_register",
+  "workflow_owner": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+  "installed_repair_retained": true,
+  "originals": {
+    "filename": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip",
+    "library_file_id": "libfile_ec3a97f73924819192192e004e51e39e",
+    "sha256": "2f9e7084a3833b8c419fd0223d53a675b1631bf99d973361d0250b162e17e3db",
+    "scope": "Inactive old Season 3 and exact pre-reset source/rollback snapshot. Not current continuity.",
+    "source_snapshot_directory": "preserved/source_snapshot/",
+    "old_manuscript_directory": "preserved/inactive_old_S3/",
+    "confirmed_specials_directory": "preserved/confirmed_specials/",
+    "index": "PRESERVATION_MANIFEST.json",
+    "readback": "ZIP CRC and exact checkpoint/source hashes verified before saving; Library create succeeded.",
+    "limits": "Recovered standalone E18–45 and versions are preserved. Missing standalone E1–17 are not reconstructed; supplied original history bundles remain intact."
+  },
+  "project_installation_verified": true,
+  "reason": "The prepared reset was installed through the Project web interface and its saved files and instructions were verified against exact prepared content.",
+  "exact_next_step": "Reset is active. Await explicit PLAY. On PLAY begin the new early Chris telling using the complete opening owners and reset scene-time rules; do not repeat installation, research or prior repair trials.",
+  "story_days_advanced": 0,
+  "new_canonical_events": [],
+  "episodes_generated": [],
+  "installation_evidence": {
+    "project_url": "https://chatgpt.com/g/g-p-6a9c53a105e48191bd3b152c60e5232f/project?tab=sources",
+    "date_utc": "2026-10-17",
+    "method": "Project Sources UI: replaced six bundles and manifest, reloaded page, downloaded each saved file, compared exact bytes; reopened saved Project Instructions and compared complete text.",
+    "verified_reset_payload_sha256": {
+      "01_BOOT_AUTHORITY.md": "68ee7cd882567a1289781dcf347de99c0da3ad89a0729d36a908b45a8d1daf44",
+      "02_CURRENT_STATE.md": "3341389ca970a9aa644bf1fe5dc14dc67ac47b9f52ca3b7cd9d67e0e57f261d4",
+      "03_INDEX_ROUTING.md": "e2ba2abfa12bc83fc630ba785159d2b533cffeb9b0c5421a36b8aaaf8a6a2af7",
+      "13_SEASON3_CURRENT.md": "a412b4c16ccef19f4b91b1e2b53f786ca386da7c288cfd6bde0fa8a9ce8835d4",
+      "15_SEASON3_PLOTS.md": "d31db4b5182442c14aa189a850728d9788abcc1c61a7161a6938f3ee1dcf39f8",
+      "16_ROSTER_DUELS_TRAVEL.md": "88428e663a45fe0b7628020de2593d3e45d19a815e4292f72010305c7e0dc8c1",
+      "MANIFEST.yaml": "b3a2a79445bcf06a5fde2299cae57996eb99447946210fdeb1f2d4c01b79d275"
+    },
+    "instructions_sha256": "c94d2525bea737f5c477604ecdc0b2bc687796a37d74d45f40c42b25cd9b4529",
+    "instructions_reopened_after_reload_exact_match": true,
+    "record_scope": "The first installed reset payload is verified. This narrow installation-status recording changes no narrative, source, outline, actor state or episode. Final recording-file hashes belong in the external installation receipt after their own readback."
+  }
+}

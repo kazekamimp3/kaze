@@ -1,0 +1,161 @@
+TASK: TTS TAG PASS ONLY for an S7NS audio script (Gemini 3.8 Flash TTS, single narrator voice: Wade Wilson / Deadpool, hard-R dark comedy, manic unhinged energy).
+
+The attached file Act30_fixed_ascii.txt is the script. It is already approved. DO NOT change, add, remove, reorder, censor or reword ANY spoken word. The script must stay intact, every profanity and slur included. Do not add or remove blocks.
+
+You may ONLY improve:
+1. The (style: "...") field on each block: 2 to 6 words describing tone, pace, pitch, emotion, or a regional/character accent shift (e.g. "thick Jersey-Cuban rasp", "syrupy Southern drawl", "wet mechanical wheeze"). Never character names, ages, genders, "doing X", or director's notes. Keep about 2/3 of plain Wade narration blocks as bare `Deadpool:` with no style field so his base voice stays anchored. Character-voice blocks get a style field. Fix any style field over 6 words.
+2. Expressions: point-in-time angle-bracket tags inside the spoken text, at most 1-2 per sentence, never stacked back to back, only from this list: <short pause> <medium pause> <long pause> <breath> <heavy breath> <exhales> <sigh> <sighs> <gasp> <cough> <throat-clearing> <laugh> <laughter> <chuckle> <chuckles> <giggle> <groan> <grunt> <growl> <grr> <hiss> <snort> <snicker> <pff> <phew> <tsk> <argh> <cry> <sob> <whimper> <pant> <moan> <sneeze> <shriek> <shout> <scream> <cheer> <cackle> <yawn> <whispers> <whispering>. Use them for comedic timing: give punchlines a beat before and after; never step on a punchline. Over-tagging is the failure mode.
+4. ENERGY: Kaze wants MANIC Deadpool energy throughout. Wade's tagged narration blocks should lean manic, hyper, gleeful, rapid-fire, unhinged, cackling, with sudden drops to deadpan for contrast.
+5. PACING must be versatile: vary pace block to block. Use rapid-fire, breathless sprints on rants and chaos, slow drawn-out crawls on gross reveals and menace, dead-stop beats before punchlines, quick clipped back-and-forths in arguments, and lingering trailing-off asides. Put the pace word in style tags (fast, rapid-fire, slow, drawn out, clipped, rushed, lingering) and use <short pause>/<medium pause>/<long pause> and -- / ... so no two neighboring tagged blocks have the same speed. Use <laugh>, <cackle>, <shout> and <scream> where Wade is losing it.
+3. Emphasis: you may put ONE stressed word per sentence in ALL CAPS, and you may change punctuation for delivery (-- for interruptions, ... for trailing off). Letters and words otherwise unchanged.
+
+Format: every block on one line, `Deadpool (style: "..."): text` or `Deadpool: text`. Output the COMPLETE revised script inside ONE ``` code fence and nothing else, with no commentary before or after. Use plain ASCII apostrophes, quotes and dashes.
+
+Reference, the series' TTS format rules:
+## SECTION 4: TTS SCRIPT FORMAT (GEMINI 3.8 FLASH — ONLY WHEN I SAY `PLAY`)
+
+1. **THE FENCE:** One ``` fence. Lines only inside it. Every block starts with `Deadpool (style: "..."):` or `Deadpool:` — NO outer quotation marks wrapping the block, NO prose outside Deadpool blocks, NO scene headers, NO spoken caption cards (`CAPTION: ONE...` = FAIL), NO character-name prefixes (`Kaze:`, `Chris:` = FAIL), NO `*asterisks*`, NO `[square brackets]`.
+2. **TRANSCRIPT RULE:** Everything inside a Deadpool block after the colon is read aloud verbatim except `<angle-bracket>` tags, `|pipe|` overlap, and `/IPA/` pronunciation slashes. Use inline quotes only when Wade quotes a brief phrase inside narration.
+3. **STYLE FIELD:** `Deadpool (style: "two to six words"): Spoken text.` Use for tone, pace, pitch, emotion, and mid-scene regional/character accent shifts (e.g., `"thick, rolling Scottish brogue"`, `"syrupy Southern bayou drawl"`, `"raspy Jersey-Cuban rant"`). Never a paragraph. Omit `(style: ...)` on ~2/3 of straight Wade narration (`Deadpool: Spoken text.`) so his base voice stays anchored. **NEVER** write `"doing X"`, character names, age, gender, or director's notes in `(style: "...")` — a name in a style tag is a failed block.
+4. **ATTRIBUTION & SPLITTING:** Never two speakers' quotes in one block. Never anonymous action: name who hits whom, with what, where it lands, and how it sounds. Attribute with a name and a body BEFORE every quote — no exceptions. When Wade shifts into performing another character's line, attribute them with name + body at the end of his block, then split to a new `Deadpool (style: "...")` block for their voice. Split the block the moment emotion, pace, or speaker impression shifts. Keep blocks short.
+5. **TAGS & PUNCTUATION:** Point-in-time momentary bursts and pauses ONLY, 1–2 per sentence max, never stacked back-to-back, never bracketed: `<short pause> <medium pause> <long pause> <breath> <heavy breath> <exhales> <sigh> <sighs> <gasp> <cough> <throat-clearing> <laugh> <laughter> <chuckle> <chuckles> <giggle> <groan> <grunt> <growl> <grr> <hiss> <snort> <snicker> <pff> <phew> <tsk> <argh> <cry> <sob> <whimper> <pant> <moan> <sneeze> <shriek> <shout> <scream> <cheer> <cackle> <yawn> <whispers> <whispering>`. Test first: `<sniff> <inhales>`. Sustained delivery belongs in `(style: "...")`, not `<tags>`. Over-tagging is the failure mode.
+4. ENERGY: Kaze wants MANIC Deadpool energy throughout. Wade's tagged narration blocks should lean manic, hyper, gleeful, rapid-fire, unhinged, cackling, with sudden drops to deadpan for contrast.
+5. PACING must be versatile: vary pace block to block. Use rapid-fire, breathless sprints on rants and chaos, slow drawn-out crawls on gross reveals and menace, dead-stop beats before punchlines, quick clipped back-and-forths in arguments, and lingering trailing-off asides. Put the pace word in style tags (fast, rapid-fire, slow, drawn out, clipped, rushed, lingering) and use <short pause>/<medium pause>/<long pause> and -- / ... so no two neighboring tagged blocks have the same speed. Use <laugh>, <cackle>, <shout> and <scream> where Wade is losing it. Use `|reaction|` inside a turn for 1–3 word simultaneous overlap. `--` interrupts/cuts off; `...` trails; `ALL CAPS` on one stressed word; `/IPA/` only when phonetic spelling isn't enough. Two fragments in a row maximum. No two blocks opening on `And`.
+6. **DEATH IN FIVE PARTS:** Every death names killer, victim, weapon, body part, sound. Never let a prop, injury, or corpse revert.
+7. **COMMERCIALS (IF USED):** Influenced by Interdimensional Cable from Rick and Morty ("McInmorty") to the fullest — random or loosely tied to the story, multiverse-breaking, heavy Justin Roiland voice-acting energy (stammering, improv energy, unhinged, breaking character reading the script, stuttering).
+8. **CHECKPOINT (AFTER THE CLOSING ``` FENCE, NEVER INSIDE IT — ONE LINE PER ITEM, VERDICT + EVIDENCE; "PASS" ALONE FAILS):**
+   - `CHAPTER CARD:` quote it.
+   - `BLADE DRAWN:` who, blade, where it lands, resheathed or not.
+   - `DEATH IN FIVE:` killer, victim, weapon, part, sound.
+   - `SPINE:` three blocks, numbered.
+   - `COMPOUND INSULT:` quote it.
+   - `KAH-ZAY EXCHANGE:` quote the lines.
+   - `NIHILISM:` quote it.
+   - `THREE CHARACTERS QUOTED:` name them.
+   - `TRICKS AND DEVICES:` name them, confirm not from the last two checkpoints.
+   - `EAR TEST:` quote the shortest exchange, could a shut-eye listener name every speaker.
+   - `KIT CHECK:` every Kaze item handled, shoes on what surface, the grills, shirt or no shirt, which tattoo shown.
+   - Then separately: `RULING NEEDED.` `OPEN.` `CORRECTIONS APPLIED.`
+
+---
+
+
+ADDITIONAL STANDING ORDERS (Kaze, 2026-12-05) - apply to every block:
+A. Never change, cut, soften or sanitize any dialogue or narration words. Only the style tags, the <tags>, ALL CAPS emphasis and delivery punctuation may change.
+B. Unpolished Justin Roiland feel in the delivery tags: stammering, rambling, improv-sounding restarts, self-interruptions, half-finished thoughts, talking over each other. NO burps ever (never use <burp> or burp-like tags). Still max-manic unhinged Deadpool.
+C. Impersonation fidelity: when Wade voices a character, that block's style tag must describe that character's real voice and delivery. Kah-zay: Chicago street-talk cadence. Arthur: dry, low, slow drawl. Billy: courteous Southern filth. Chris: blunt working-class gripe. Every crossover character (Davy Jones, Jessie, Bo Peep, Sharkboy, Bootstrap Bill, Barbossa, etc.) must match their real film/show voice. Never put a character's name inside a style tag; describe the voice instead.
+D. Pacing all over the place: no two neighboring tagged blocks at the same speed.
+E. Day-nah is a man. Bee Moo is a grown adult.
+
+
+=== ACT 31+ VOICE AND DELIVERY NOTES (Kaze, 2026-12-05) ===
+Apply these when writing Deadpool (style: "...") tags for blocks where Deadpool voices these characters. Still change ONLY style tags, expressions and ALL CAPS emphasis; never change dialogue or narration words.
+
+# Voice and delivery notes for the TTS style-tag pass
+
+General: style tags are 2-6 words, never hold names, age or gender, and carry an accent only if canon (Jones's Scottish-tinged lilt is canon; Mimir's Scottish is the other exception). Leave about two thirds of straight Wade narration untagged so his base voice stays anchored. Do not change dialogue or narration words in the tag pass.
+
+## Wade / Deadpool (Ryan Reynolds fidelity)
+
+Delivery: rapid-fire smug riffing; throwaway fourth-wall asides muttered sideways; a fake-sincere or mock-dramatic pause right before a gut-punch line; sudden manic spikes; tone flipping mid-sentence from tender to filthy. For tags: vary speed block to block ('fast, smug, rattling'; 'slow, mock-sincere, hushed'; 'low, muttered, sideways aside'; 'manic, climbing, shouting'; 'dead calm, flat'). Put the beat BEFORE the punchline (`<short pause>`), mutter the aside in a lower, quicker tag, and escalate manic lines with ALL CAPS stress. Structural tricks to tag distinctly: rewind ('Wait, back up' in a reset, crisp tone), freeze-frame (flat, hushed, close), countdown ('fast, building, clipped'), step-outs to the listener ('conspiratorial, low').
+
+## Profanity directive
+
+Deadpool cusses in nearly every sentence, in narration and in his own lines, with perverted asides and filthy commentary on everyone and everything, zero shame. This overrides the handoff line 'profanity has placement, not volume' for Wade only; place it for rhythm but keep it constant.
+
+## Kah-zay (Chiraq hoodrat, heavy 'nigga')
+
+Chicago street-talk cadence. Drill slang used naturally: on foenem, opps, tweakin', bro, type shit, no cap, slide, drill, thot, bop, foenem. Threatening, petty, reckless, deadpan and short; grills CLICK; Air Forces, never boots; shirtless. Tags: 'Chicago street-talk cadence, deadpan'; 'flat, short, threatening'; 'bored, petty, reckless'. No monologues; a clear win ends in four seconds. Sheet note: Kaze.txt says not to force Chicago coaching or stock gang slang; Kaze's later direct order wins here. Do not stack slang in every line.
+
+## Chris (Theo Von-style storyteller)
+
+Research summary (secondary articles and a podcast transcript snippet): Louisiana-inflected conversational storytelling; associative tangents; vivid, oddly precise, original similes; invented words; 'gang gang' as greeting and identity; a sleepy drawl that goes flat and quiet right before the dark turn. For tags: 'sleepy, rambling, drawling'; 'deadpan, folksy, wandering'; 'flat, quiet, suddenly dark'; fast and gross when he panics. Fidelity limits: use the style, not Theo's actual jokes or biography; Chris's sheet is Milwaukee (no stated Louisiana origin), so never state where he is from and keep hometown tangents unnamed.
+
+## Catfish Billy (Tahm Kench-flavored, banjo from BELLY)
+
+Research (League of Legends voice-line pages): a deep, slow, syrupy Southern baritone; genteel courtesy hiding gluttony; everything framed as a bargain, a meal, a 'little story'; relish in each word; devilish charm ('a bargain is due', 'take the bargain', appetite and river-king language). Tags: 'deep, slow, syrupy Southern'; 'courteous, relishing, predatory'; 'genteel, smiling, hungry'. Banjo-channel lines get a faint hollow quality in mixing. Clearly distinct from Chris's drawl: Billy is slow, rounded and formal; Chris is wandering and folksy.
+
+## Uncle Ruckus (Gary Anthony Williams' delivery; Boondocks fidelity)
+
+HARD RULE: Ruckus never says 'colored' in any new dialogue; use 'nigga', 'negro' or another unsanitized substitute. Only Kah-zay and Ruckus use 'nigga' in new dialogue.
+
+Research caveat: I could not retrieve full episode transcripts for 'The Story of Gangstalicious', 'Return of the King', 'Pause' or the other Ruckus episodes (the transcript and wiki sites blocked or returned nothing). What I did verify, from plot summaries and quote pages: (1) he is the self-hating Black man who insists he is a white man with 're-vitiligo', prays to 'the White Man', and wants to be white; (2) the Uncle Ruckus Reality Show DNA gag, where he tests as 102 percent African with a 2 percent margin of error, then recovers and claims he is half Caucasian; Kaze's '102% Irish-Scottish-Danish' line is the fantasy inversion of that gag, with the number drifting; (3) the 'rotate your racist slurs' sermon: he treats slurs like crop rotation and recites a list of fine substitutes in a preacher's rising cadence; (4) he calls himself 'negro' with his 'small Negro brain and big lips' when he cannot say a long word; (5) the quick politeness reset after an outburst ('I apologize for my outburst') and the deadpan reply 'I wouldn't exactly call 'em people but, yes'; (6) long tangent rants that wander from the subject into prison, college, fraternities and back; (7) folksy 'Wasn't nothin' wrong with slavery' style nostalgia; (8) a self-chosen 'Good evenin'' manners flavor (wording not verified in a transcript; used per Kaze's note).
+Voice rules for the writing: grandiose biblical phrasing ('the Good Lord', 'Heaven', sermon cadence), folksy self-hating sermons, polite 'Good evenin'' manners that curdle into insult, drifting percentage claims, tangent rants, glass eye out for inspection, grading whatever is in front of him, a deadpan polite apology after the worst line. Do not reuse show lines; invent new ones in the same mouth.
+Tag pass (GAW's delivery): raspy, nasal, cracking old Southern preacher. Tags: 'raspy nasal preacher crackle'; 'wheezy indignant shout'; 'polite deadpan, grave'; 'rising sermon, cracking'; 'whispering confessional'. His voice breaks high on peaks and drops to a flat, courteous murmur for the apology.
+
+## Old Man Greg (The Mighty Boosh's Old Gregg)
+
+Research (Boosh episode script excerpt and wiki snippets): 'The Legend of Old Gregg' (Series 2): scaly man-fish ('70-30 split'), repeats his own name ('I'm Old Gregg'), shows off his 'mangina' ('you seen my downstairs mix-up'), clings to Howard in a 'Love Games' duet, grotesque bravado and tangents (the funk story). Greg in this show: gravelly Irish growl, wet, slow, flirtatious old man, creepy in a slow-dance way, proud of his mangina; invent original lines and quote no lyrics. Tags: 'gravelly Irish growl, wet'; 'old, flirty, creepy'; 'proud, slow, wheezing'. Through Acts 31-32 he seemed to speak only to Bee Moo, and the crew only hushed Bee Moo; tag that way until the Act 33 reveal. At the reveal, Jones and the whole crew have seen him all along and chose not to interact because he is not worth the trouble; Jones may speak about him, and Bee Moo's shock is the payoff. After the reveal the crew still mostly ignores him -- do not turn it into a chat. Never tag or write anyone saying they cannot see him, or that they could not see him.
+
+## Davy Jones and the Dutchman crew
+
+Jones: 'slow, wet, menacing, theatrical, Scottish lilt'. Penrod: 'gruff, wet, chorusing' (lobster-claw hand, antennae mustache). Hadras: 'gruff, wet, slow' (hermit crab head in a conch shell; body not sure where it is). Bootstrap Bill: 'weary, gravelly, gentle mumble'. Koleniko (Act 33): 'wheezy, exact' (porcupinefish navigator). Maccus is dead; he speaks only in memory if at all. Only real film crew are used.
+
+## Bee Moo, Knuckles, toys, Denise
+
+Bee Moo: 'high, flat, fast, cocky, wheedling' (shift to 'high, cracking' when hurt). Knuckles: 'high, clicking, dead serious'. Woody: 'earnest, folksy, worried'. Jessie: 'fast, high, bouncy, fierce'. Buzz: 'booming, heroic, deadpan'. Bo Peep: 'warm, wry, composed'. Denise: 'wet, sleepy, smoker's rasp'. Arthur: 'dry, low, slow drawl'.
+
+
+## Act 33 additions (Lavagirl, The Rock pebble, Koleniko, village)
+
+Lavagirl (Sharkboy and Lavagirl): a child. Fiery, earnest, determined, not cutesy, short and blunt. Tags: 'fiery, earnest, blunt'; 'fiery, earnest, determined'. No flirting, no innuendo, no sexual tags, and no age or gender in the tag. Do not write or retag any sexual humor involving her.
+
+Dwayne 'The Rock' Johnson (literal pebble, micro-slot): deep, dry, raised-eyebrow, one short line at most. Tags: 'deep, dry, raised-eyebrow'; 'deep, dry, calm'. Invent original wording; do not quote 'can you smell what The Rock is cooking' or other catchphrases.
+
+Koleniko (already noted above): 'wheezy, exact, wet' (porcupinefish navigator, one huge fish eye, Pirates of the Caribbean). Retag by the eye or the spines after the first appearance.
+
+Village headman: almost no English in this act (he offers to trade in a language the Sins don't know, then is killed). If a spoken line is tagged, 'strained, pleading, polite'. Fishers / survivors: 'thin, frightened, plain'. Do not invent names.
+
+## Act 34 additions (SpongeBob and the Ghost Flying Dutchman)
+
+SpongeBob (SpongeBob SquarePants): a childlike adult. High, nasal, goofy, earnest, loud, not cutesy-sexy. Tags: 'high, nasal, goofy, earnest'; 'loud, nasal, eager'. No flirting, no innuendo, no sexual tags, and no age or gender in the tag. Do not write or retag any sexual humor involving him. Do not turn the role into a catchphrase reel.
+
+The Ghost Flying Dutchman (SpongeBob SquarePants): NOT Davy Jones. A different man, a different ship, a cartoon ghost with a flying boat -- green, flaming beard, tattered, vain, short-tempered, a little lecherous toward adults. Tags: 'booming, theatrical, vain'; 'booming, short-tempered, ghostly'. NEVER give him Jones's slow, wet, Scottish lilt. If Jones and the Ghost Flying Dutchman speak in the same scene, their style tags must make the two voices obviously different.
+
+Greg in this act is post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.
+
+## Act 35 additions (Captain Web Beard)
+
+Captain Web Beard (Marvel pirate Spider-Man variant; proposed version: Web-Beard the Sea Lord from Ultimate Spider-Man, not the preschool cartoon). Boastful, greedy, theatrical pirate affectation, stubborn. Tags: 'boastful, pirate, greedy'; 'cocky, theatrical, web-slinging'. Invent original wording in the tags' spirit; do not turn the role into a catchphrase reel, and do not quote 'with great power' or other Spider-Man slogans. He is an adult variant, not a child and not a preschool mascot. No Coco, no extra Marvel voices in this act.
+
+Greg in this act is still post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.
+
+## Act 36 additions (Captain Leatherwing and the Laughing Man)
+
+Captain Leatherwing (DC pirate Batman variant; proposed version: the Elseworlds story in Detective Comics Annual #7, 1994, Chuck Dixon and Enrique Alcatena, not a kids' cartoon Batman and not a Christian Bale growl reel). Grim, controlled, formal privateer English, clipped, a little theatrical. Tags: 'low, grim, formal'; 'controlled, clipped, privateer'. Invent original wording in the tags' spirit; do not turn the role into a catchphrase reel, and do not quote 'I'm Batman', 'I am vengeance', or other Batman slogans. He is an adult privateer, not a child-hero mascot. No Alfredo, no Robin Redblade, no Capitana Felina, no other extra DC voices in this act.
+
+The Laughing Man (the pirate Joker from that same Leatherwing Elseworlds; not the Ghost in the Shell hacker, not a modern-movie Joker impression). Deformed, insane, unhinged, giggling, cruel, theatrical, then sudden. Tags: 'unhinged, giggling, cruel'; 'high, manic, pirate'. Invent original wording; do not run a catchphrase reel, and do not quote 'why so serious' or other Joker slogans. He is an adult villain. No extra DC crew.
+
+Greg in this act is still post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.
+
+
+## Act 37 additions (Flapjack and Captain K'nuckles)
+
+Flapjack (The Marvelous Misadventures of Flapjack, Cartoon Network; returning from the Act 30 raft cutaway, first meeting with the Sins in this act). A child. High, wobbly, naive, wide-eyed, eager, rambling, earnest. Tags: 'high, wobbly, naive'; 'high, eager, wide-eyed'. Invent original wording in the tags' spirit; do not run a catchphrase reel. Do not put his name, age, or gender in the tag, and do not write or retag any sexual humor involving him. No flirting, no innuendo, no sexual tags.
+
+Captain K'nuckles (the adult washed-up pirate from that same show; not the Ugandan Knuckles from Act 28). Gruff, boastful, raspy, a little drunk, candy-obsessed, talks like a great adventurer and folds when the real thing shows up. Tags: 'gruff, boastful, raspy'; 'gruff, cowardly, loud'. Invent original wording; do not run a catchphrase reel, and do not quote 'da wae', 'I am the captain now', or other lines belonging to the Act 28 Knuckles. He is an adult. Filth on him is fine; never through or about Flapjack. No Peppermint Larry, Candy Wife, Dock Hag, Eight-Armed Willy, or other extra Stormalong voices in this act.
+
+Greg in this act is still post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.
+
+
+## Act 38 additions (Dopinder)
+
+Dopinder (Deadpool films, Karan Soni; the first of four spaced film-character arrivals). A warm, earnest, slightly formal cab driver who calls Wade 'Mr. Pool', wants to be useful, and is awkwardly curious about a life of crime. Tags: 'warm, earnest, formal'; 'eager, polite, hopeful'. Invent original wording in the tags' spirit; do not run a catchphrase reel, and do not quote 'I also have considered a life of crime' or other film lines. Do not put his name, age, or gender in the tag. He is an adult. Filth around him is fine; never through or about a child. No later film arrivals (Negasonic, Colossus, Gambit) in this act.
+
+Leatherwing in this act is returning and onstage (he boards). Reuse the Act 36 / v7 tags: 'low, grim, formal'; 'controlled, clipped, privateer'. Invent original wording; do not quote 'I'm Batman', 'I am vengeance', or other Batman slogans. The Laughing Man stays offstage.
+
+Flapjack and Captain K'nuckles may still appear at the edges at the top of the act. Reuse the Act 37 / v8 tags. Flapjack remains a child: no sexual tags, no innuendo. K'nuckles remains the washed-up adult from that show, not the Act 28 Ugandan Knuckles: no 'da wae', no 'I am the captain now.'
+
+Greg in this act is still post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.
+
+## Act 39 additions (Nick Heisler, Mickey Mouse, Nicky Mouse)
+
+Nick Heisler (S7NS-original, "The Bine of Hogwarts," from Oregon; the one main crossover of this act). Rock Lee energy only -- Leaf Village is out -- plus California-surfer obliviousness, excessive volume, and, until the locked turn, a "ho! ho!" laugh that goes until he gasps. He is an adult; do not call him a teen. Adult sexual humor involving him is fine, as with the other adult Sins. Wand: a real Hogwarts wand snapped at the lower third and re-tipped; do not invent wood, core, or length, and do not tag or write a held spell list. Tags before the turn: 'loud, bursting, oblivious'; 'booming, gleeful, gasping' on the ho-ho laugh. Invent original wording in the tags' spirit; do not run a catchphrase reel, and do not quote later-continuity lines ('Golly, swell spaceship', 'Haha! Oh boy'). Do not put his name, age, or gender in the tag. Do not give him Mickey's laugh before the ears hat is on.
+
+Mickey Mouse (necessary second figure, not a third franchise dump). Classic falsetto. He hunts Nick because he believes Nick stole his laugh. Tags: 'classic, high, falsetto'; 'bright, piping, accusing'. Invent original wording; do not run a catchphrase reel. He is the only Clubhouse figure with a voice. Adult situation, cartoon voice. No name, age, or gender in the tag.
+
+Nicky Mouse (Nick after the locked beat). Same loud oblivious body, Mickey Mouse ears HAT (not sewn on), and from that moment he laughs like Mickey Mouse; the "ho! ho!" gasp laugh is done. Tags should mark the laugh change without putting the new name in the tag: 'high, gleeful, cartoon-falsetto' for the new laugh, plus the old volume and obliviousness on other lines.
+
+Leatherwing is offstage this act (he boarded and left in Act 38; he will be back for the hull). If he is mentioned, reuse the Act 36 / v7 tags in narration only. The Laughing Man stays offstage. Dopinder does not return. Flapjack and K'nuckles stay off.
+
+Greg in this act is still post-reveal: visible, mostly ignored, not a re-reveal. Still never tag anyone as unable to see him.

@@ -1,0 +1,695 @@
+    "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season3_Current_Roster_Register_20261018.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "topic_sources/Season3_Current_Roster_Register_20261018.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "state/evidence/S3_Reset_Episode_20_20261018.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "state/evidence/S3_Reset_Episode_20_20261018.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+      "role": "superseded_episode_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+      "role": "superseded_episode_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json": {
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "logical_owner": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "role": "delivered_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Condensed_Outline.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Condensed_Outline.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Construction_Repertoire.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Construction_Repertoire.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Continuity_and_Crossover_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Core_Plots.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Core_Plots.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Darkin_Plots.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Darkin_Plots.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Feature_Coverage.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Feature_Coverage.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Individual_Plot_Coverage.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Individual_Plot_Coverage.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Full_Plot_Evidence_Limits_20261008.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "research_sources/Full_Plot_Evidence_Limits_20261008.json",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Season3_140_Technique_Catalog_20261010.csv": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "reference/research/Season3_140_Technique_Catalog_20261010.csv",
+      "role": "research_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Season3_Research_Open_Gates_20261010.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "reference/research/Season3_Research_Open_Gates_20261010.md",
+      "role": "research_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/pre_full_plot_20261008/Season_3_Condensed_Outline.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "archive/pre_full_plot_20261008/Season_3_Condensed_Outline.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/pre_full_plot_20261008/Season_3_Reblocked_21_Card_Master_Plan.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "archive/pre_full_plot_20261008/Season_3_Reblocked_21_Card_Master_Plan.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/SEASON3_ACTIVE_OUTLINE.json": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/SEASON3_NEXT.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/SEASON3_NEXT.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+      "role": "author_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md": {
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "logical_owner": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Arcane_Storytelling_Research_and_Application.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "reference/research/Arcane_Storytelling_Research_and_Application.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Crossover_Fidelity_Audit.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "reference/research/Crossover_Fidelity_Audit.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/League_Cinematic_Evidence_Ledger.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "reference/research/League_Cinematic_Evidence_Ledger.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Noxus_Cast_Fidelity_Research.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "reference/research/Noxus_Cast_Fidelity_Research.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/S39_Speech_Fidelity_Evidence.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "reference/research/S39_Speech_Fidelity_Evidence.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Billy_Music_and_Speech_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Billy_Music_and_Speech_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Daniel_Davidson_Cummins_Speech_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Daniel_Davidson_Cummins_Speech_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Daniel_Jo_Koy_Comedy_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Daniel_Jo_Koy_Comedy_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Ensemble_Instigation_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Ensemble_Instigation_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Expanded_Cast_Dependencies.json": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Expanded_Cast_Dependencies.json",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Expanded_Feature_Audit.json": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Expanded_Feature_Audit.json",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Expanded_Fidelity_Audit_Report.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Expanded_Fidelity_Audit_Report.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Frank_Speech_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Frank_Speech_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Heimdall_GOW_Combat_and_Fidelity_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Heimdall_GOW_Combat_and_Fidelity_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Heisenberg_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Heisenberg_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Jormungandr_and_Thor_Research.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Jormungandr_and_Thor_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Kaze_Removal_Evidence.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Kaze_Removal_Evidence.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Phish_Billy_Development_Options.txt": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research_sources/Phish_Billy_Development_Options.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research/GOW_Baldur_Kratos_Fidelity_20261018.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research/S7NS_E34_Comedy_Research_Routes_20261019.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "research/S7NS_E34_Comedy_Research_Routes_20261019.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json",
+      "role": "source_audit_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md",
+      "role": "source_audit_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md",
+      "role": "source_audit_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json",
+      "role": "source_audit_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json": {
+      "physical_source": "19_RESEARCH(1).md",
+      "logical_owner": "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json",
+      "role": "source_audit_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/characters/dana_mana.md": {
+      "physical_source": "dana_mana.md",
+      "logical_owner": "canon/characters/dana_mana.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/Dana_Character_Source.txt": {
+      "physical_source": "Dana_Character_Source 2.txt",
+      "logical_owner": "character_sources/Dana_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/Mana_Character_Source.txt": {
+      "physical_source": "Mana_Character_Source 2.txt",
+      "logical_owner": "character_sources/Mana_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    }
+  }
+}

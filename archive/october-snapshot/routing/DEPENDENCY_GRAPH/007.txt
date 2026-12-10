@@ -1,0 +1,2221 @@
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/champion_appendix.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "archive/full_history_and_provenance.part06.txt": [],
+    "reference/runeterra/champion_appendix.md": [
+      {
+        "target": "archive/full_history_and_provenance.md",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/core.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/key_profiles.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "reference/runeterra/core.md": [
+      {
+        "target": "15_RUNETERRA_REFERENCE_ATLAS.jpeg",
+        "kind": "excluded_legacy_visual_waiver",
+        "usage": "external_or_waived_reference",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "authority/RUNTIME.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/kaze_current.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/objectives.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/roster.yaml",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/champion_appendix.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/key_profiles.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "reference/runeterra/key_profiles.md": [
+      {
+        "target": "event/objectives.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Current_Continuity_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/unresolved.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/accepted_events.jsonl",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt": [
+      {
+        "target": "topic_sources/Billy_Expanded_Causal_Reblock_20261010.md",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Billy_Special_Episode_Cards.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+        "kind": "in_package",
+        "usage": "complete_route_full_owner",
+        "load_policy": "Read the full material owner; this pointer is not a substitute summary."
+      }
+    ],
+    "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt": [
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+        "kind": "in_package",
+        "usage": "complete_route_full_owner",
+        "load_policy": "Read the full material owner; this pointer is not a substitute summary."
+      }
+    ],
+    "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt": [
+      {
+        "target": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "complete_route_full_owner",
+        "load_policy": "Read the full material owner; this pointer is not a substitute summary."
+      }
+    ],
+    "topic_sources/Season_3_Billy_Special_Episode_Cards.json": [
+      {
+        "target": "topic_sources/Billy_Expanded_Causal_Reblock_20261010.md",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Billy_Special_Episode_Cards.json",
+        "kind": "in_package",
+        "usage": "complete_route_full_owner",
+        "load_policy": "Read the full material owner; this pointer is not a substitute summary."
+      }
+    ],
+    "BELLY_Map_Remaster_Specification.txt": [],
+    "KAZE_Current_Execution_Plan.txt": [
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Condensed_Outline.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "routing/MASTER_SOURCE_INDEX.json",
+        "kind": "in_package",
+        "usage": "navigation_or_derived_record",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "complete_sources/ACCESS_INDEX.json",
+        "kind": "in_package",
+        "usage": "navigation_or_derived_record",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "history/owners/KAZE_Current_Execution_Plan.txt",
+        "kind": "external_evidence_archive",
+        "usage": "historical_or_editorial_evidence_not_current_canon",
+        "archive_registry": "MANIFEST.yaml#/external_artifacts/recovery_and_test_evidence",
+        "load_policy": "Resolve exact archive/member hashes on demand; never recursively load superseded instructions or turn test facts into canon."
+      }
+    ],
+    "complete_sources/topics/Arcane_Alliance_and_Hexgate_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Capability_and_Speech_Overrides_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Capability_and_Speech_Overrides.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Character_Application_Routes_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Character_Application_Routes.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Chris_Post_Five_Duels_Charles_Hawking_Arc_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Chris_RDR2_Play_Behavior_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Combat_Geography_and_Fatal_Outcomes_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Continuity_Supersessions_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Continuity_Supersessions.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Crossover_Entry_and_Snapshot_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Crossover_Entry_and_Snapshot_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/near_term_readiness.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Death_Note_and_Heisenberg_Operations_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Heisenberg_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Ryuk_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Agent_47_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Heisenberg_Research.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Ensemble_Scene_Application_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Ensemble_Scene_Application.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/kaze_psychology.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Expanded_Cast_Fidelity_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Expanded_Cast_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Group_Relationships_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Group_Relationships.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Reputation_Propagation.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/global_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/other_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Kaze_Street_Politics_and_Retaliation_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Narration_and_Episode_Presentation_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Narration_and_Episode_Presentation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/PRESENTATION.md",
+        "kind": "in_package",
+        "usage": "inherited_detail_reference_excludes_old_workflow_and_cursors",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Black_Mimir_Narration_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Reputation_Propagation_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Reputation_Propagation.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/global_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/other_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Condensed_Outline_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Condensed_Outline.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Construction_Repertoire_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Construction_Repertoire.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Continuity_and_Crossover_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Core_Plots_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Core_Plots.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Darkin_Plots_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Darkin_Plots.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Duel_Ledger_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Duel_Ledger.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Episode_Cards_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Episode_Cards.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Feature_Coverage_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Feature_Coverage.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Full_46_Card_Master_Plan_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Full_46_Card_Master_Plan.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Duel_Ledger.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Travel_and_Information_Ledger.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Feature_Coverage.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Individual_Plot_Coverage_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Individual_Plot_Coverage.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Reblocked_21_Card_Master_Plan_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Season_3_Travel_and_Information_Ledger_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Season_3_Travel_and_Information_Ledger.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Shared_Combat_and_Power_Rules_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/global_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/s37_kit_application.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/daniel_repertoire.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Validation_and_Release_Checks_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Validation_and_Release_Checks.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Van_der_Linde_Group_Fidelity_Source_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Van_der_Linde_Group_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "complete_sources/topics/Vi_Jinx_Conflict_Proposal_COMPLETE.txt": [
+      {
+        "target": "topic_sources/Vi_Jinx_Conflict_Proposal.txt",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt": [
+      {
+        "target": "character_sources/Kaze_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Factions_and_Retaliation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Vi_Jinx_Conflict_Proposal.txt",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Capability_and_Speech_Overrides.txt": [
+      {
+        "target": "KAZE_Character_Research_and_Application.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/kaze_current.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Character_Application_Routes.txt": [
+      {
+        "target": "character_sources/Kaze_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Season_3_Roster_Fidelity_Audit.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Season_3_Roster_Fidelity_Matrix.json",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Expanded_Cast_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Ensemble_Instigation_Research.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Chris_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Arthur_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Billy_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Group_Relationships.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/Expanded_Fidelity_Roster.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": [
+      {
+        "target": "character_sources/Chris_Billy_BELLY_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Chris_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Frank_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Full_46_Card_Master_Plan.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Chris_RDR2_Play_Behavior_Source.txt": [
+      {
+        "target": "character_sources/Chris_Billy_BELLY_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Group_Relationships.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt": [
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Continuity_Supersessions.txt": [
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Condensed_Outline.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Crossover_Entry_and_Snapshot_Source.txt": [
+      {
+        "target": "character_sources/Heimdall_GOW_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Jormungandr_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/objectives.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/roster.yaml",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/imported_snapshot_fidelity.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/near_term_readiness.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Jormungandr_and_Thor_Research.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Current_Continuity_Source.txt": [
+      {
+        "target": "Chris_Billy_Speech_Research_and_Checkpoint.txt",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "KAZE_Act_XIV_Episode_2.txt",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "KAZE_Current_Execution_Plan.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Kaze_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/accepted_events.jsonl",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/unresolved.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "history/owners/topic_sources/Current_Continuity_Source.txt",
+        "kind": "external_evidence_archive",
+        "usage": "historical_or_editorial_evidence_not_current_canon",
+        "archive_registry": "MANIFEST.yaml#/external_artifacts/recovery_and_test_evidence",
+        "load_policy": "Resolve exact archive/member hashes on demand; never recursively load superseded instructions or turn test facts into canon."
+      }
+    ],
+    "topic_sources/Darkin_Continuity_and_Deployment_Source.txt": [
+      {
+        "target": "reference/runeterra/champion_appendix.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Darkin_Plots.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Expanded_Cast_Public_Evidence.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt": [
+      {
+        "target": "KAZE_Character_Research_and_Application.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "authority/ENGINE.md",
+        "kind": "in_package",
+        "usage": "inherited_detail_reference_excludes_old_workflow_and_cursors",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Agent_47_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Heisenberg_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Ryuk_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Heisenberg_Research.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Ensemble_Scene_Application.txt": [
+      {
+        "target": "KAZE_Character_Research_and_Application.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/kaze_psychology.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Kaze_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Group_Relationships.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "approved_rolloff/staged/RESUME_CHECKPOINT.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Expanded_Cast_Fidelity_Source.txt": [
+      {
+        "target": "event/Expanded_Fidelity_Roster.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/current_roster.json",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "research_sources/Expanded_Cast_Public_Evidence.json",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/current_state.yaml",
+        "kind": "in_package",
+        "usage": "dated_delivered_evidence_not_current_cursor",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/unresolved.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Darkin_Continuity_and_Deployment_Source.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Factions_and_Retaliation_Source.txt": [
+      {
+        "target": "authority/ENGINE.md",
+        "kind": "in_package",
+        "usage": "inherited_detail_reference_excludes_old_workflow_and_cursors",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/knockturnal.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/champion_appendix.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/core.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Vi_Jinx_Conflict_Proposal.txt",
+        "kind": "in_package",
+        "usage": "historical_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Group_Relationships.txt": [
+      {
+        "target": "canon/characters/global_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/other_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Ensemble_Scene_Application.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Reputation_Propagation.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Arthur_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Billy_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "approved_rolloff/staged/RESUME_CHECKPOINT.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "explicit_full_owner_reference",
+        "load_policy": "Read when materially relevant. A reference is navigation, not authority transfer; do not expand unrelated cast or plan dependencies."
+      }
+    ],
+    "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt": [
+      {
+        "target": "research_sources/Street_Politics_and_Street_Smarts_Research.txt",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Kaze_Character_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Narration_and_Episode_Presentation_Source.txt": [
+      {
+        "target": "canon/presentation/PRESENTATION.md",
+        "kind": "in_package",
+        "usage": "inherited_detail_reference_excludes_old_workflow_and_cursors",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Black_Mimir_Narration_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "kind": "in_package",
+        "usage": "sole_operating_procedure",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_Full_46_Card_Master_Plan.txt",
+        "kind": "in_package",
+        "usage": "conditional_future_plan",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Runeterra_World_and_Travel_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/research/Runeterra_Travel_and_Noxus_Geography_Audit.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/research/Noxus_Cast_Fidelity_Research.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "state/Post_Chris_Restart.json",
+        "kind": "in_package",
+        "usage": "current_evidence_router",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Reputation_Propagation.txt": [
+      {
+        "target": "KAZE_READ_FIRST.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/global_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "canon/characters/other_originals.md",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/objectives.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "topic_sources/Current_Continuity_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      }
+    ],
+    "topic_sources/Runeterra_World_and_Travel_Source.txt": [
+      {
+        "target": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "event/objectives.yaml",
+        "kind": "in_package",
+        "usage": "full_owner_with_dated_scope",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/research/Noxus_Cast_Fidelity_Research.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/research/Runeterra_Travel_and_Noxus_Geography_Audit.md",
+        "kind": "in_package",
+        "usage": "research_evidence",
+        "load_policy": "Read when material to selected actor/task; do not recursively deploy all linked cast or plans."
+      },
+      {
+        "target": "reference/runeterra/champion_appendix.md",

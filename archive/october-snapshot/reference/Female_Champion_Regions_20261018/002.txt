@@ -1,0 +1,19 @@
+  "sources": [
+    "reference/runeterra/champion_appendix.md",
+    "reference/runeterra/key_profiles.md",
+    "research/Noxus_Women_20261018.md"
+  ],
+  "public_crosschecks": {
+    "nami": "https://www.leagueoflegends.com/en-us/champions/nami/",
+    "poppy": "https://www.leagueoflegends.com/en-us/champions/poppy/",
+    "senna": "https://www.leagueoflegends.com/en-us/champions/senna/",
+    "mel": "https://www.leagueoflegends.com/en-us/champions/mel/",
+    "riven": "https://www.leagueoflegends.com/en-us/champions/riven/",
+    "samira": "https://www.leagueoflegends.com/en-us/champions/samira/",
+    "katarina": "https://www.leagueoflegends.com/en-us/champions/katarina/",
+    "cassiopeia": "https://www.leagueoflegends.com/en-us/champions/cassiopeia/",
+    "leblanc": "https://www.leagueoflegends.com/en-us/champions/leblanc/",
+    "elise": "https://www.leagueoflegends.com/en-us/champions/elise/",
+    "ambessa": "https://www.leagueoflegends.com/en-us/champions/ambessa/"
+  }
+}

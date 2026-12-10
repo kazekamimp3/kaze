@@ -1,0 +1,836 @@
+### PREDECESSOR OWNER: event/objectives.yaml
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: cd073eb7a56ad2ef25659080c87c1af0cf1209c9ca013a65edb94b6f2534ca14
+````text
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-03-GENII-s33-SEASON2-REBOOT
+module_id: objectives
+policy:
+  future_objectives_are_not_survival_armor: true
+  rule: Future objectives may guide planning only among causally supported outcomes. Legitimate combat/actor causality
+    may permanently foreclose them; do not suppress competence, lethal intent, damage or death to preserve a future
+    beat.
+active:
+- id: FIXED_ENSEMBLE_MEANINGFUL_POV
+  status: active_season_obligation_while_causally_available
+  rule: Fixed imported and fixed Season-Two Runeterra participants should receive meaningful viewpoint-bearing use
+    before season end while they remain causally available. Accepted death/destruction/permanent removal/blocking
+    may end the obligation before any POV; coverage never delays combat or grants survival.
+- id: BILLY_CLOSED_29
+  status: future_objective
+  recognition_rule: Once Billy legitimately knows and recognizes an exact listed target with real opportunity, he
+    attempts to swallow on sight; no auto-hit.
+  completion_rule: exact intended incarnation swallowed + Chris obtains target-specific value
+  egress_rule: Billy owns current BELLY OF THE BILLY egress; no independent prisoner escape
+  refusal_escalation: Chris may call Kaze; Kaze acts independently
+  no_survival_armor: If legitimate causality permanently removes a target before completion, preserve the result
+    and reclassify the objective unless an established return route reopens it.
+- id: BANDLE_DIRECT_TEEMO_REVEAL
+  status: later_causal_destination_not_Act_I_opening
+  rule: Bandle must directly encounter Catfish Billy as Teemo's killer and exterior Chris carrying THE CRITIC with
+    Teemo soul-consciousness, preserving distinct reactions and Teemo's reunion response.
+  no_survival_armor: This destination never grants Billy/Chris/Teemo/Bandle actors survival, access, hesitation
+    or immunity. If legitimate accepted causality permanently forecloses the exact route, preserve the result and
+    reclassify rather than rig causality.
+- id: CATFISH_PENITENTIARY_CUMULATIVE_GROWTH
+  status: active_season_causal_thread
+  rule: Legitimate Billy captures may cumulatively grow MEAT CANYON into CATFISH PENITENTIARY with persistent inmate
+    society/history and on-camera scenes when materially active; no prisoner quota, fabricated inmate or prestige-based
+    capture.
+  no_survival_armor: Prison growth never spares or captures someone merely because the thread needs inmates; population
+    follows actual Billy choices and causality.
+- id: KAZE_OUTSTANDING_RUNETERRA_ASSIMILATIONS
+  status: future_objective
+  targets:
+  - Atakhan
+  - Camphor
+  - Aurelion Sol
+  - Bel'Veth
+  - Evelynn
+  - Shaco
+  rule: legitimate encounter/access/target-specific qualifying route required; no in-world checklist, forced choreography
+    or target survival protection
+- id: THE_COUNT_MAIN_CHARACTER_TRYOUTS_AND_EMERGENCY_HANDOFFS
+  status: future_presentation_objective_while_causally_available
+  rule: Each returning main character should receive at least one meaningful Arthur-authorized THE COUNT tryout
+    when legitimate opportunity/operation exists; repeat use is allowed. If Arthur cannot use it, an already-authorized
+    character may take over. Kaze first authorized use is a major episode event.
+    route.
+  no_survival_armor: This objective never protects a character, forces access, teleports THE COUNT, suppresses combat,
+    or guarantees an opportunity; retire/reclassify if causality permanently forecloses a route.
+- id: CHRIS_VIOLET_ASCENDANCY_ONSCREEN
+  status: future_unearned
+  rule: Priority project, alongside the hidden blade, with no fixed order. Chris develops and earns successful serum
+    administration on screen with legitimately involved Singed, Walter White and Jesse Pinkman in their owner-defined
+    complementary roles. No retroactive meeting, captive, recipe or completion; independent Arthur and Critic/Teemo
+    history preserved.
+  no_survival_armor: No participant, material or desired outcome is protected from actual causality.
+- id: CHRIS_HIDDEN_BLADE_BUILD
+  status: future_unbuilt_priority
+  rule: Right underside forearm/wrist Hextech hidden blade. Chris independently fabricates through real access,
+    materials, tools, time, fit and testing; no current equipment from concept art. Same priority class as serum;
+    no fixed order.
+  no_survival_armor: No automatic parts, capture, construction success or donor cooperation.
+enabled_not_forced:
+- id: ARTHUR_STILL_1899_GANG_REUNION
+  gate: satisfied by completed RDR2 + RDR1
+  rule: Gate satisfaction permits normal-causality meeting; it does not teleport, force forgiveness, force reunion,
+    freeze faction agency or protect Arthur/other participants from combat consequences.
+fulfilled_before_second_relaunch:
+- id: ARTHUR_WRONG_COWBOY_BLAST
+  resolution: completed in erased pre-second-relaunch history as prerequisite to current carried Cyber-Arthur
+- id: ARTHUR_RESCUE_DEATH_VISION
+  resolution: completed in erased pre-second-relaunch history; required Dutch line -> WHITE -> wake sequence remains
+    historical canon
+- id: ARTHUR_POST_CRISIS_OFFSCREEN_PROGRESSION
+  resolution: completed; Cyber-Arthur + TB cure + permanent compatible BLACKLIGHT + red cyber-eye + AllSpark/IDC
+    Power Stone integration + UNSHAKEN + HIGH NOON/THE COUNT + established weapon architecture are current carried
+    state
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed in accepted pre-reset Paragon Canon; established charging-system presentation and Black
+    Mimir reaction already occurred
+- id: CHRIS_TEEMO_REVEAL_CRITIC_REVISION_SOUL_BIND
+  resolution: completed in accepted pre-reset Paragon Canon; reveal/Mimir reaction, Teemo-derived optic/toxic revisions
+    and permanent Teemo soul-consciousness bind to THE CRITIC are current carried history
+    before the second reset
+retired_by_s19_reset:
+- RELAUNCH_CHITAURI_TRANSPORT_PURSUIT
+- THANOS_FORCE_COMMAND_FRAGMENTATION
+- TEMPORAL_RELAUNCH_PART3_PROVISIONAL_BRANCH
+retired_by_s18:
+- Chris training as future objective
+- core THE CRITIC construction/first functional shot as future prerequisite
+- Kaze BLACKCURRENT acquisition as future objective
+- Kaze SHINIGAMI SHRINE acquisition as future objective
+- Kaze Naruto-derived ocular acquisition/destination
+retired_by_s30:
+- THE APRON
+- THE EXPEDITOR
+- MEAT THERMOMETER
+- SERVICE WINDOW
+- LAST CALL
+- FINAL DRAFT variants
+- detachable helper arm
+- Chris-made indestructible Daniel bottle commission
+regional_plan:
+  target_acts: 8
+  not_rigid_script: true
+  I_IV: strongly Piltover/Zaun-centered
+  V: Noxian pressure becomes substantial
+  VI_VIII: Piltover/Zaun climax or stabilization while Noxus grows into an equal/next dominant center
+  IX_onward: Noxus-primary only if earned
+  arcane_plot_gravity:
+  - political changes
+  - technological transformations
+  - criminal succession
+  - family losses
+  - relationship fractures
+  - institutional consequences
+  - Noxian interference
+  causality_rule: Arcane outcomes can be interrupted, bent, accelerated, delayed, complicated or occasionally prevented
+    through real agency/mechanics; no plot armor and no compulsory scene replay.
+act_I:
+  status: REQUIRED_PROSPECTIVE_SPINE_NOT_EXECUTED
+  causality: Plan all three episodes as one continuous causal unit before first output. Specific user outcomes are
+    destinations; do not falsify state or physical causality. Any genuinely foreclosed prerequisite is resolved
+    explicitly in WORK, never silently faked in PLAY.
+  episodes:
+  - episode: 1
+    opening: flashback
+    required_beats:
+    - Chris reveals preserved Teemo corpse after roughly nine months
+    - 'Historical corpse check: first kicks dislodge eyes; Chris reacts to irreplaceable material; Kaze returns
+      for final real-for-real neck/spinal check'
+    - Black Mimir genuinely loses normal narration composure/rhythm at historical knowledge boundary
+    - Kaze soul prank produces the Teemo consciousness bound inside THE CRITIC; briefly orient normal Teemo
+    - hard cut to present Chris holding THE CRITIC and bitching with Teemo
+    - exact Kaze line, then immediately the Zaun hoodrat night
+    - The Last Drop with human Vander alive operating it; Benzo alive
+- whole current group interacts naturally with Zaun
+    - theft contest
+    - Chris gets Charles, the large mechanical fish sign
+    - Kaze steals bronze bell and Piltover wayfinding sign
+    - Daniel gets vandalized portrait
+    - Arthur steals Kaze’s own sign and wins
+    exact_kaze_line: i just wanna do hoodrat shit with my friends
+    hoodrat_required_participants:
+    - Kaze
+    - Chris/Catfish Billy
+    - Daniel
+    - Arthur
+meaningful participation, no
+      sidelining into separate harbor work
+    evidence_use: Historical theft details provide objects and causal consequences, not exact replay. Property damage/ownership
+      and any later payments persist only if enacted; no compulsory comic formula.
+  - episode: 2
+    required_beats:
+    - compact earlier-history authentic 1987 Jungle Hunter encounter and legitimate kill; Kaze keeps authentic mask
+    - separate casual classic Savage Hulk encounter; ultimate separation
+    - no Avengers/Endgame, Dragon Ball or Naruto recap
+    - present Kaze naturally transfers authentic mask to Chris
+    - Arthur legitimate FULLY CHARGED THE COUNT firing opportunity in Piltover/Zaun
+    - charging sound and context-earned Mimir disruption
+    - weapon/charge/contact/environment -> destruction/injury -> function/shock -> persistent aftermath
+    count_consequences_if_caused:
+    - structural/blast damage
+    - debris/broken glass
+    - worker/civilian injuries
+    - infrastructure disruption
+    - Enforcer reports
+    - repair costs
+    - witnesses
+    - altered routes
+    - commercial impact
+    - reputation
+    - criminal opportunity
+    hulk_pin: 'Marvel Earth-616 classic Savage Hulk, Incredible Hulk (1962) #181 Wolverine/Wendigo era; never another
+      Hulk incarnation'
+  - episode: 3
+    required_beats:
+    - 'Chris primary engineering: inspection -> modification -> testing -> failure/success -> iteration'
+    - Kaze secretly links Teemo as the catch
+    - first proper full test reveals Teemo in mask
+    - unexpected irreversible Omega Squad transformation
+    - Kaze did not predict personality/history change
+    - Chris seriously demands a fix
+    - Kaze genuinely attempts reversal and fails
+    - one Teemo consciousness across THE CRITIC and mask; no physical Omega arsenal
+    orientation: Same Teemo; original life and Omega memories as lived history; war trauma, scouting/traps/survival/field
+      competence, darker gallows humor; no skin/cosmetic/AI/aimbot/drill-sergeant shorthand
+subplot_highways:
+  MURDER_INVESTIGATION:
+  - Kira
+  - Agent 47
+  - Jhin
+  - Bullseye
+  - Caitlyn
+  - Daredevil
+  - Arthur
+  - group
+  SHIMMER_CRIME:
+  - Silco
+  - Singed
+  - Jinx
+  - Sevika
+  - Firelights
+  - Walter/Jesse
+  - Renata
+  - Caitlyn
+  TECHNOLOGY:
+  - Chris
+  - Jayce
+  - Viktor
+  - Heimerdinger
+  - Ekko
+  - Jinx
+  - Ferros
+  - Predator mask
+  - THE COUNT
+  FAMILY_MONSTER:
+  - Vander
+  - Warwick
+  - Vi
+  - Jinx
+  - Silco
+  - Singed
+  - Sevika
+  - Ekko
+  CROSS_REGION:
+  - Sun Gates
+  - Shimmer freight
+  - Renata
+  - Ferros
+  - Ambessa
+  - Swain
+  - Black Rose
+  - Noxus
+causal_chain:
+- event
+- evidence
+- interpretation
+- decision
+- action
+- secondary consequence
+- collision with other systems
+early_loss_chain:
+  status: PREFERRED_EARLY_ACT_II_NOT_PRELOADED
+  act_I_establishes:
+  - Vander
+  - Benzo
+  - Grayson
+  - Marcus
+  - Silco
+  - Deckard
+  - Ekko
+  - The Last Drop
+  - Enforcer/Zaun equilibrium
+  cause: Silco operation with Shimmer-enhanced Deckard
+  preferred_results:
+  - Grayson death
+  - Benzo death
+  - Marcus survives
+  consequences:
+    Benzo: Ekko personal loss; mentor/community anchor removed; deeper anti-Silco motivation and Firelight philosophy/development
+    Grayson: pragmatic stabilizer removed; institutional vacuum
+    Marcus: rise toward Sheriff/Enforcer leadership; Silco leverage/corruption affects evidence, policing, Caitlyn
+      and policy
+  no_cramming: Do not put all early losses in Act I; real causality controls outcomes.
+silco_bounty:
+  status: FUTURE_AFTER_LEGITIMATE_GROUP_INTERFERENCE
+  targets:
+  - Kaze
+  - Chris/Catfish Billy shared exterior target
+  - Daniel
+  - Arthur
+  scale: approximately US$5-million-equivalent purchasing power as a large pool; plausible Runeterra value, not
+    literal unexplained USD; individual payouts may vary
+  open_market:
+  - local killers
+  - bounty hunters
+  - chem crews
+  - opportunists
+  - criminal organizations
+  agent_47_route: separate premium professional contract through intermediary / Diana-compatible route; usable target
+    intelligence, terms and payment; never random street poster
+silco_death:
+  status: USER_SELECTED_EVENTUAL_DESTINATION_NO_SURVIVAL_ARMOR
+  preferred_mechanism: Silco cannot sacrifice/trade Jinx even for Zaun; Jinx becomes cause of his death
+  exact_scene: not original tea-party shot-for-shot
+  required_causal_aftermath:
+  - chem-baron power vacuum
+  - Sevika decisions
+  - Shimmer/logistics disruption
+  - Jinx destabilization
+  - Firelight opportunity
+  - Renata opportunity
+  - Caitlyn evidence
+  - Bullseye losing patron
+  - bounty/contract instability
+  - Singed resource/protection change
+inventor_thread:
+  actors:
+  - Chris
+  - Jayce
+  - Viktor
+  status: REAL_RELATIONSHIP_AND_CONFLICT_SUBPLOT
+  basis: Chris tactile teardown/repurposing/aggressive testing and learning through failure; Jayce hands-on repeatability/deployment
+    responsibility/public accountability/Hextech rigor; Viktor boundary-pushing rigorous anti-waste concern for
+    preventable suffering; it worked is not sufficient explanation
+  range:
+  - respect
+  - competition
+  - annoyance
+  - professional insults
+  - real beef
+  automatic_friendship: false
+  later_consequence: earned workshop history makes Viktor transformation personally meaningful to Chris
+walter_jesse_thread:
+  snapshot: post-Face Off; before Jesse learns Walt poisoned Brock
+  causal_order:
+  - survive/local chemistry
+  - competence noticed
+  - network interest
+  - Singed notices/investigates
+  - Walter/Jesse meet Singed
+  - Silco learns value
+  no_instant_hiring: true
+  conflict: Silco ideological/revolutionary/father; Singed independent scientific agenda; Walter ego/control; Jesse
+    human-cost concern; never Gus Fring 2
+faceoff_lanes:
+  Kaze:
+    required_distinct_earlier: Daredevil; distinct cause from Daniel encounter; no physical parity fiction
+    later: Agent 47 assassination problem if real contract/access earned
+  Chris:
+    planned_major: Bullseye
+    later: Agent 47 counter-surveillance
+  Catfish Billy:
+    primary_local: Warwick after lifecycle gate; predator scent/blood/tracking/ambush/biting/dragging/grappling/hunting
+    optional:
+    - Zac
+    - Twitch
+    later:
+    - Tahm Kench mentor/rival; not first meeting
+    - Pyke in Bilgewater
+    planned:
+    - Urgot
+    - Dr. Mundo
+    - Sion at earned Noxus transition
+  Daniel:
+    required_distinct_earlier: Daredevil; separate encounter/cause from Kaze
+    conditional: Ekko through legitimate conflict
+    future: Runeterra Wukong in Ionia
+  Arthur:
+    primary: Jhin
+    later: Agent 47 cat-and-mouse
+    autonomy: practical outlaw, dirty tactics, Dead Eye/Cyber-eye, tracking, low-honor pragmatism; interrupts speeches;
+      Jhin uses staging/traps/precision/four motif and does not ignore a clean shot
+faceoff_policy: No guaranteed duration, fake parity, plot armor, withheld competence or immunity. Placement and
+  access must be earned.
+arcane_candidates:
+  VANDER_WARWICK:
+  - Vander loss
+  - Singed preservation and experimentation from independent research/daughter motive
+  - pre-Viktor Warwick
+  - later Noxian exploitation or Viktor alteration only if earned
+  VIKTOR:
+  - human ill co-inventor
+  - Hexcore research
+  - obsession/adaptation discovery
+  - desperation
+  - Singed contact
+  - bodily transformation
+  - Sky consequences if earned
+  - philosophy shift
+  - healing/commune
+  - connected followers
+  - disturbing implications
+  - glorious-evolution-scale threat if earned
+  JAYCE:
+  - inventor
+  - public Hextech success
+  - celebrity
+  - political pressure
+  - Council seat
+  - security/military responsibility
+  - moral compromise/consequences
+  HEIMERDINGER_EKKO:
+  - evidence/history-based scientific caution
+  - possible political removal
+  - Zaun engagement
+  - work WITH suffering people
+  - deeper partnership; exact alternate-reality sacrifice optional
+  AMBESSA:
+  - Hextech strategic potential
+  - family pressure and Black Rose threat
+  - Piltover instability
+  - Noxian strategic interest
+  - earned arrival/militarization; Rictus lieutenant/protector
+  JAYCE_FACTORY:
+  - Jayce/Vi Shimmer-factory-type escalation if earned
+  - combat-caused child/civilian death if physically caused
+  - Jayce moral recoil
+  - Renni grievance only if corresponding loss occurs
+  CASSANDRA_CAITLYN:
+  - possible Jinx Council attack
+  - possible Cassandra death; NOT guaranteed
+  - grief/security/political pressure
+  - Ambessa receptiveness
+  - earned later harder methods, never early dictator-Caitlyn
+  HEXGATE_HEXCORE:
+  - anomaly pressure
+  - Jayce/Viktor/Heimerdinger/Ekko
+  - infrastructure/Hextech establishment
+  - Noxian interest
+  - Z-Drive already current; no first invention replay
+  SEVIKA_SUCCESSION:
+  - independent pragmatic lieutenant
+  - surviving power broker/stabilizer
+  - possible representative
+  - political representation only if earned; no guaranteed Council seat
+  CHEM_BARONS:
+  - Smeech
+  - Renni
+  - Margot
+  - Chross; limited evidence bounds psychology; exact dialogue refreshed before major speaking roles
+  MARCUS:
+  - subordinate
+  - compromised succession
+  - possible later death with institutional consequences, not permanent Sheriff
+future_activation_gates:
+  Isha: causal introduction + dedicated fidelity pass
+  Jinxers: source-compatible movement development + just-in-time research
+  Mel awakened magic: earned magical awakening + deep Black Rose access
+  deep Black Rose plot: real information/access + just-in-time fidelity
+  final Jayce/Viktor reconciliation: earned philosophy/relationship progression
+  Heimerdinger alternate-reality sacrifice: only if actual anomaly causality recreates route
+  Zac/Twitch/Tahm/Pyke/Wukong: optional regional/access gates; deep voice/chronology refresh immediately before
+    consequential use
+  Smeech/Renni/Margot/Chross: succession eligibility; exact dialogue refresh before major speaking role; no invented
+    rich psychology for bounded actors
+  Rictus: deeper episode-specific refresh before independent recurring POV/major combat
+  Urgot: legitimate release/custody/access before encounter
+  Sion: actual Noxian deployment/handling/access
+death_note_payoff:
+  status: PRESERVED_FUTURE_SEQUENCE_NOT_COMPLETED_IN_REBOOT
+  requirements:
+  - Light detained through evidence, not instant source-knowledge proof
+  - Kaze interrogation retrieves full relevant current stack; each perception/illusion/soul/memory/absorption channel
+    separately bounded
+  - Kaze/Arthur/Daniel sight before contact does not imply hearing
+  - Caitlyn/Vi touch Death Note fragment before normal direct sight/hearing
+  - prescheduled bathhouse controlled death occurs while Light detained; does not exonerate him
+    causal setup earns them
+  knowledge: Ryuk can answer/refuse/joke; no intelligence-service obligation; supernatural testimony is evidence,
+    not automatic proof
+
+````
+
+### PREDECESSOR OWNER: state/unresolved.yaml
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: 8b9ffda55d651663f464f7203e39062b034a6e00ed7c671c2f8f1189368e7734
+````text
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-03-GENII-s33-SEASON2-REBOOT
+module_id: unresolved
+policy: Unknown stays unknown. Character/event owners may contain narrower protected unknowns; this ledger records
+  cross-cutting/current blockers and does not erase owner-local unknowns.
+current_blockers:
+- id: CATFISH_PENITENTIARY_EXACT_ROSTER_COUNT
+  known: No old-route inmate count/capture/release is selected. BELLY ecosystem persists within actual carried owner
+    state; exact reboot population is unprovided.
+  unknown: Unprovided later changes, complete individual inmate identities/social map and later containment-failure
+    details; do not invent from roster membership or future plans.
+- id: SECOND_RELAUNCH_INITIAL_POSITIONS
+  unknown: Exact returning-traveler micro-positions and transient manifestation/form state at the pre-Part-1 pilot
+    opening until playback instantiates them.
+- id: SECOND_RELAUNCH_TRANSIENT_CARRYOVER
+  known: Legitimately earned permanent progression, memories and owned signature equipment carry for Kaze, Chris/Catfish
+Billy, Arthur and Daniel.
+  unknown: Exact temporary injury/fatigue persistence, intoxication, temporary charge states and non-established
+    transient transformations. do not turn this blocker
+    into a reason to erase known form state.
+- id: SECOND_RELAUNCH_ERASED_BRANCH_INCIDENTAL_CUSTODY
+  known: BELLY OF THE BILLY and specifically established persistent pre-second-reset possessions such as Teemo's
+    preserved remains and the current THE CRITIC/Teemo bind remain available under their owners.
+  unknown: Whether any incidental pre-second-relaunch Paragon prisoners, debris, generic salvage or other temporary
+    custody/resources cross the reset; fail closed unless explicit persistent ownership/evidence establishes an
+    exception.
+- id: COUNT_FEEDSTOCK_AND_AMMO_INVENTORY
+  known: Arthur currently owns UNSHAKEN, HIGH NOON and THE COUNT with shared feedstock-bounded generated-ammunition
+    architecture.
+  unknown: Exact compatible feedstock/material/energy reserves carried at the second-relaunch opening; derive from
+    established carried custody or later fabrication.
+- id: KAZE_BLACK_CURRENT_OFFSCREEN_ACQUISITION
+  known: BLACKCURRENT is current/earned/carried.
+  unknown: Exact unshown qualifying route/timing/access and whether Cole died; do not invent.
+- id: KAZE_SHINIGAMI_SHRINE_OFFSCREEN_ACQUISITION
+  known: Complete Sukuna assimilation/SHINIGAMI SHRINE is current/earned/carried using selected ch238 full-reincarnation
+    package.
+  unknown: Exact unshown encounter/access/assimilation choreography; do not invent.
+- id: CHRIS_CRITIC_PROVENANCE_AND_FUTURE_SERUM
+  known: Core THE CRITIC, Teemo optic/toxic revision and soul bind remain current. VIOLET ASCENDANCY is future/unearned
+    by s29 correction.
+  unknown: Unshown Critic chronology remains unknown. Serum sourcing, recipe, tests and administration must occur
+    on screen with legitimate collaborators, never retroactively filled.
+- id: TEEMO_REVEAL_WITNESS_SET
+  known: The preservation reveal occurred in accepted Paragon history; Chris revealed the body, Billy was surprised,
+    Kaze participated in the corpse-check/bind sequence, and Black Mimir's audience reaction occurred.
+  unknown: Exact remaining actor witness/knowledge set beyond those established participants; do not grant knowledge
+    to everyone merely because the audience saw it.
+- id: ARTHUR_LATER_FEVER_VISION
+  known: First blast/death/vision sequence is fulfilled erased-history; later repeat matches the first vision through
+    WHITE.
+  unknown: What exists after WHITE.
+- id: ARTHUR_POST_REBUILD_DEATH_NOTE_INTERACTION
+  unknown: Death Note eligibility/effect after brief death + BLACKLIGHT/cyber reconstruction; no blanket immunity.
+- id: ACTIVATION_GATED_ROSTER_SNAPSHOTS
+  unknown: Any exact source snapshot still explicitly marked protected/activation-gated by roster; resolve before
+    consequential portrayal.
+- id: ROSTER_DEEP_PROFILE_SOURCE_GAPS
+  known: 5 inherited rows still have the original missing-deep-profile gates. S29 adds bounded profiles for its
+    selected rows; comic-panel/gear/audio limits remain explicit and are not full-fidelity PASS claims.
+  affected_entity_ids:
+  - obito_uchiha
+  - thor_gow_ragnarok
+  - jormungandr_gow_ragnarok
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  unknown: Missing deep fidelity source text and any still-unselected snapshot details.
+  resolution: Demand-load or recover material profile before dependent portrayal. Admission, current-world presence
+    and actor knowledge are not inferred from readiness.
+  known: Six form measurements approved; established gamma stages unlocked by s30 author correction; Ki removed;
+    ranged bite/acoustic kit current.
+  unknown: Ranged-bite/acoustic numeric ranges, unmapped gamma counterpart scales/labels and unshown historical
+    acquisition details. Unknown parameters do not relock approved availability.
+- id: S30_REMAINING_ART_DRAFTS
+  known: Eight approved images restored and packaged unchanged; obsolete tattoo references superseded by final Kaze
+    study.
+  unknown: Group scale remains unapproved. A future full Kaze turnaround and any unrecovered original Arthur body
+    image are not required runtime dependencies; current study/weapon companion and preserved text control.
+- id: S29_BOUNDED_FIDELITY
+  known: 63 MK + 7 targeted non-MK identities/source points committed with bounded profile evidence.
+  unknown: Consequential unsupported Kameo/brief-appearance detail, exact selected frame loadouts, original Venompool/Venom-Punisher
+    panels and full audio performance remain unaudited. Use available supported actions; gate only dependent unknowns.
+- id: S30_UNAPPROVED_BRAINSTORMING
+  known: The Unbound is a proposal; alignment table and group scale are drafts. Explicit later owner approvals are
+    integrated.
+    timing.
+- id: S30_RECOVERY_EVIDENCE_GAPS
+  known: 224 visible post-s29 messages preserved in cold archive; explicit final Kaze art and seven other approved
+    assets included.
+  unknown: Redacted popup wording/selections, exact unseen five-map-addition text and unrecovered 110-anchor interactive
+    implementation; do not reconstruct from hidden state.
+- id: DANIEL_MYTHIC_PARAMETERS
+  known: 'Four approved additions: magical lock opening, immobilization spell, spear-drawn protective circle, cloud
+    somersault; three-heads/six-arms excluded.'
+  unknown: Exact ranges/durations/costs/resistance/target compatibility/circle permeability/cloud distance and speed.
+- id: S31_KAZE_LUNG_SMOKE_PARAMETERS
+  known: Kaze can deliberately exhale a large dense physically dispersible smoke cloud; current utility and compatible
+    toolkit interactions are approved.
+  unknown: Exact maximum volume, duration, generation rate, particulate chemistry, visibility-distance curve and
+    unusual biological source details. Base smoke gains no toxicity/explosion/magic/anti-sense property from these
+    unknowns.
+- id: S31_DANIEL_LIQUOR_PARAMETERS
+  known: Daniel's Wukong-like refill produces his own exceptionally potent, very flammable magical alcohol; bottle
+    remains breakable.
+  unknown: Exact ABV/equivalent potency, chemistry, flash point, refill throughput and species-specific intoxication
+    curve; none may be invented as a numeric universal.
+- id: S31_ADULT_RELATIONSHIP_OUTCOMES
+  known: Kaze romance OFF at reboot opening. Possible later enabled adult relationships remain consent/agency-bound
+    and non-graphic; no old relationship restored.
+  unknown: Any specific future hookup, group-sex outcome, jealousy/fallout, negotiated openness or relationship
+    state until actually caused on-screen.
+protected_historical_unknowns:
+- id: ARTHUR_BLAST_IMPLEMENTATION
+  known: The wrong-cowboy blast/rescue/death/vision/rebuild chain is fulfilled before the second reset.
+  unknown: Exact attacker/operator, weapon/device, location/timing and evidence-chain details not already established;
+    do not fabricate them retroactively.
+- id: ARTHUR_EMERGENCY_INITIAL_POWER
+  unknown: Exact immediately available emergency power solution used during the historical life-saving rebuild before
+    later AllSpark/IDC Power Stone integration.
+resolved_or_retired_s19:
+- id: TEMPORAL_RELAUNCH_PART3
+  resolution: superseded by explicit Second Temporal Relaunch to pilot opening; old provisional Part 3 remains zero-authority.
+- id: CURRENT_GLOBAL_COORDINATES
+  resolution: old Part-2 pursuit coordinates no longer current; second-relaunch pilot positions are separately protected
+    above.
+- id: MCU_NANO_GAUNTLET_CUSTODY
+  resolution: old post-Snap custody question erased with first-relaunch world state; current pilot sequence restores
+    pre-Snap source custody when instantiated.
+- id: BLACK_ORDER_CURRENT_COMMAND
+  resolution: old post-Thanos/Ebony command-fragmentation question erased with first-relaunch world state.
+- id: ARTHUR_PRE_BLAST_GATE
+  resolution: superseded; Cyber-Arthur/THE COUNT are current carried earned state.
+- id: TEEMO_RIFLE_SOUL_BIND
+  resolution: completed before the second reset; Teemo soul-consciousness is permanently bound to THE CRITIC, while
+    exact metaphysical irreversibility mechanism remains owner-local protected detail.
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed before the second reset with Black Mimir reaction; no first-showcase obligation remains.
+resolution: earned before the second reset
+resolved_or_retired_s18:
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  resolution: Old Kamui/Kokugan retired; explicit s29 right Eternal Mangekyō/left Six-Tomoe replacement current.
+- id: UNCLE_RUCKUS_NARRATION
+  resolution: removed; Black Mimir sole narrator
+- id: CHRIS_MINI_BILLY_STABLE_COEXISTENCE
+  resolution: No mini-Billy in any current transition or stable state; s29 inside-out jaw switch replaces the old
+    sequence.
+resolved_or_retired_s20:
+- id: DEAD_MANS_HAND_AMMUNITION
+  resolution: deleted entirely from active/current/future/latent Arthur weapon canon; old historical mentions are
+    superseded and cannot supply rounds/mechanics
+- id: PRETTY_TAHITI_NAME_AND_HYBRID_FORM
+  resolution: superseded; current dedicated shotgun is HIGH NOON, which shares one transforming primary platform
+    with THE COUNT
+resolved_or_retired_s30:
+- id: DANIEL_FORM_ACCESS
+  resolution: All eleven existing listed forms unlocked by explicit correction; mechanics/parameters remain bounded.
+  resolution: Established gamma stages unlocked; no new acquisition scene or Ki.
+- id: DANIEL_BOTTLE_FABRICATION
+  resolution: Retired future Chris project; current breakable refill/chill bottle preserved.
+historical_protected_gap_route: archive/full_history_and_provenance.md; old dialogue/order/micropositions never
+  block the new root or become invented facts
+s33_protected_unknowns:
+- Exact reboot current micropositions, unprovided dialogue, elapsed durations and total independent chronology remain
+  uninstantiated.
+- Opening transient injuries/fatigue/form activations and exact ammunition/feedstock/salvage/prison census remain
+  unknown except explicit carried owner state.
+- Orianna exact current location/custody and detailed Arcane/clockwork-origin synthesis; no automatic old imprisonment/release/reunion
+  or cure known to Singed.
+- How restored human Vander relates moment-to-moment to adult Jinx/Ekko; no invented reconciliation conversation
+  or private shared history.
+- Exact Runeterra bounty denominations/exchange rate, future contract terms and target intelligence remain unearned.
+- Future regional travel/access, institutional knowledge, transformation timing and battle outcomes remain causal
+  and unplayed.
+- Unresolved unrelated roster identities/ontologies remain bounded in existing owners.
+- Spruce voice-specific realized duration and future generated narration require actual later PLAY; no empirical
+  audition during WORK.
+resolved_by_s33:
+- reboot numbering begins Act I Episode 1/3
+- eight-Act regional target
+- human Vander opening; Warwick future
+- human pre-transformation Viktor
+- adult post-Shimmer Jinx with living Silco
+- pre-magic Mel; living pre-arrival Ambessa
+- 'classic Savage Hulk #181 earlier encounter'
+- current Ekko Z-Drive up to 4-second actual local-world safe rewind
+- Daniel 5 foot 5, age 38; Chris 41; Billy circa1200; Arthur circa36
+- old active provisional frontier discarded
+- Kaze romance OFF
+
+````
+
+### PREDECESSOR OWNER: visuals/visual_manifest.yaml
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: 9d494ea7996dc5957b8894ef45e242806a9444183510536e379ce4ddebedce57
+````text
+schema_version: 4
+cutover: KAZE-CUTOVER-2026-10-03-GENII-s33-SEASON2-REBOOT
+source_scope: appearance_and_reference_geography_only
+mechanics_from_images: false
+visuals:
+- visual_id: billy_baseline
+  path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Current closed-mouth swamp-horror design; compass Scout badge. Text mechanics and measurements control.
+  approved_source_filename: 9440C854-6634-4C9F-8F36-EB1647F4FA97.jpeg
+  byte_length: 723022
+  sha256: 8bda731f301989a9e660469af306af19cb7dbc5e25a800d2bbb3269ba7ba3da6
+- visual_id: kaze_reference
+  path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/kaze_future_progression.md
+  scope: Final explicit user lock; supersedes all earlier Kaze sheets, neck and arm references. Current owner locks
+    RIGHT red Eternal Mangekyo / LEFT purple Six-Tomoe eyes with no white-eye fallback, exposed KAZE abdomen/DNR
+    forehead identification cues and living right-side BLACKLIGHT; assets unchanged.
+  approved_source_filename: 50067575-3869-4C6A-A2C9-40A6B6CEB219.jpeg
+  byte_length: 801443
+  sha256: 72a7674cc8b2f4904d6a7988618f2feee1d089c8a97502efdcdeeb7656f4d4dc
+- visual_id: chris_current
+  path: 10_CHRIS_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Hidden-blade panel is FUTURE concept, not current equipment; CHOW MAIN spelling controls over inset typo.
+  approved_source_filename: EF51F8FD-6737-4759-BD61-6EBB1C630CC2.jpeg
+  byte_length: 861095
+  sha256: b78081aa07c4cfcc53ba1679e021c5223e5e8d4735395e16e6067fede1a7019e
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Gamma FUTURE/NOT YET EARNED captions superseded by later explicit unlock; no Ki restored; heights at shoulder;
+    panels not to scale.
+  approved_source_filename: 3E0D87D3-EE54-49AD-BB20-FBDEB15EDFFE.jpeg
+  byte_length: 716456
+  sha256: 55b042b8f1514d7cd2152939d10c51b7bfd1a63e2d5ae0013297c8502b6215a4
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Earned six states through Sovereign; post-Sovereign tree remains future. Charge illustration does not create
+    current charge.
+  approved_source_filename: DF128FB7-B71D-40A8-A14E-30FFAB970E41.jpeg
+  byte_length: 882466
+  sha256: 3006499782c2d0a0451740949e738ca2954f564102e8f7a5893476f417fffa5a
+- visual_id: daniel_current
+  path: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/daniel.md
+  scope: UNLOCKS STORY-GATED caption superseded; eleven listed forms current. Literal ice hands/forearms in combat;
+    not all design illustrations instantiate current form.
+  approved_source_filename: 9F5DFD7E-5836-458D-BA24-C1A01261D47A.jpeg
+  byte_length: 983730
+  sha256: 841763b5828725399196c6c1baa6044281731539007c5f9570e2ebdc10daa0f6
+- visual_id: arthur_weapon_companion
+  path: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_future.md
+  scope: Weapon appearance companion; preserved body text remains authoritative. UNSHAKEN pair and HIGH NOON/THE
+    COUNT one transforming platform.
+  approved_source_filename: 289DC421-0FCC-4E34-AC9E-02B3BC8804F2.jpeg
+  byte_length: 1029681
+  sha256: 423b507227e86a99e1f44df74c28ba690dc85f135efc5a8dd734e7a059fc10f4
+- visual_id: runeterra_atlas
+  path: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+  authority: reference_geography_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: reference/runeterra/core.md
+  scope: Reference geography only; no actor positions, numeric scale, travel times or full-planet claim.
+  approved_source_filename: 99B52966-C229-47DB-B0EE-6AB6BF8328C1.jpeg
+  byte_length: 346219
+  sha256: 1358b31001963bfc52c19632c881e047c37ddcbc94c2728d06cf71e35772e40d
+authority_policy: Newest explicit correction > current written owner scope > selected approved reference > older
+  art. Printed stale gates cannot relock approved forms or build future equipment. Never infer a power from an illustration.
+superseded_visuals:
+- old Billy reference
+- earlier Kaze references
+- 10_KAZE_NECK_TATTOO_REFERENCE.jpeg
+- 11_KAZE_LEFT_ARM_TATTOO_REFERENCE.jpeg
+pending_artwork:
+- Group scale lineup remains UNAPPROVED DRAFT, excluded from controlling package
+- Future full Kaze turnaround if requested; final locked correction study is current foundation
+no_external_image_dependency: true
+s32_visual_overrides:
+  Kaze:
+    baseline: Asymmetrical RIGHT-side living BLACKLIGHT; Black Marrow not visible/carried at baseline
+    variation: Kaze may consciously suppress all visible BLACKLIGHT or expand to full-body armor + full mask
+    sword: Official reference sword depiction is manifested-state only; text owner controls summon/reintegration
+  Chris:
+    baseline: Current scavenger-gunslinger headlamp appearance while Predator mask build remains incomplete
+    predator_mask: Authentic 1987 Jungle Hunter shell/finish is text-owned active build; completed transforming-mask
+      visual is not yet an approved replacement image and must not be preloaded before build/test state.
+s33_text_overrides:
+  Daniel: 5 foot 5, age 38; old printed height superseded
+  Chris: '41'
+  Billy: approximately1200; bayou region later known as Louisiana
+  Kaze: RIGHT biomass/EMS; LEFT Six-Tomoe; Black Marrow manifested only
+  Chris_mask: authentic mask starts with Kaze; build/appearance gated by actual transfer and engineering
+
+````
+
+### PREDECESSOR OWNER: canon/characters/kaze_current.md
+Status: SUPERSEDED_HISTORY_ONLY
+SHA256: d9b400ed9afd8b61484ae45bb2f0721eb2ae045b3aadc8b1458e0d7dd85988d6
+````text
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+### KAZE — CURRENT MORAL CLASSIFICATION
+
+Kaze is a **villain protagonist** under a self-sovereign morality.
+
+He is selectively loyal, attachment-driven, autonomy-obsessed, intensity-seeking, predatory, and selectively sadistic. He is also capable of genuine love, humor, introspection, restraint, generosity, and mercy without those traits making him secretly heroic.
+
+Moral permission is not compulsion. Kaze deciding someone "deserves it" is Kaze's appraisal, not objective narration. Mercy does not prove hidden heroism. Cruelty does not prove a single universal motive. Attachment influences Kaze but does not command him.
+
+
+### 2026-09-19 CONTROLLING KAZE LETHAL-CHOICE / COMBAT-PACING PATCH
+
+This section is the newest controlling Kaze morality/brutality and combat-resolution patch inside `SRC-01`. It supersedes older conflicting anti-hero, innocence-protection, surrender-protection, mandatory-escalation, mercy-by-category, or rival-cultivation implications. Non-conflicting older character canon remains valid.
+
+#### SELF-SOVEREIGN VALUE OF LIFE
+
+Kaze assigns no inherent sacred value to life merely because a being is alive, innocent, civilian, helpless, young, weak, surrendered, frightened, useful, or socially protected. Value is personal and context-dependent. Different humans, animals, monsters, gods, demons, constructs, and other beings may register differently according to what they are, what they mean to Kaze, and what Kaze wants.
+
+Innocence is not a shield. Children receive no universal categorical protection; specific attachment can create extreme protection. Surrender, begging, crying, fear, helplessness, and inability to fight do not create immunity.
+
+Kaze does not need a moral justification to kill. Wanting someone dead can be sufficient. He can kill a completely random uninvolved person simply because he wants to, although random killing is within his behavioral range rather than an automatic baseline. He may ignore an irrelevant stranger because he does not care enough to act.
+
+Kaze can feel genuine mercy, but mercy is his choice rather than a right granted by innocence, surrender, weakness, or social morality. Practical mercy, genuine personal mercy, and deliberately cruel mercy may all occur when supported by context.
+
+#### KILLING CHOICE AND ESCALATION
+
+Kaze has no mandatory escalation ladder. He is not required to warn, negotiate, threaten, injure nonlethally, exhaust alternatives, allow an opponent to attack first, or prove moral guilt before choosing death. Depending on context he may ignore, speak, threaten, humiliate, injure, incapacitate, kill, or do something messier because he wants to.
+
+Killing is frequently available to Kaze as the cleanest solution when it solves a problem faster and no consequence he values outweighs it. Efficiency influences him but does not command him; he may knowingly choose a slower, crueler, less efficient, or more theatrical option because the emotional, experimental, humiliating, or destructive payoff matters more to him.
+
+Kaze is comfortable with preemptive killing when he has legitimate information giving him reason to believe someone is about to attack, betray, hunt, obstruct, or become a serious problem. He cannot act on knowledge he does not possess.
+
+Annoyance can eventually be sufficient reason for murder. Minor irritation may be ignored, mocked, or otherwise handled, but repeated aggravation can accumulate until Kaze decides someone is done. His current state can sharply lower or raise that threshold; a final trigger may look small from outside because the pressure was already built.
+
+Kaze can kill an innocent person for strategic utility, including removing a witness or simplifying an objective, when he decides their death materially helps him. Witness killing is not automatic cleanup; it is available when secrecy or information risk actually matters. Utility protects a person only while Kaze values that utility, and he can knowingly sacrifice still-useful people when another motive outweighs the benefit. Repeated interaction can turn utility into attachment, but this must be earned on screen.
+
+#### ENJOYMENT, CRUELTY, SCALE, AND REMORSE
+
+Kaze enjoys specific kills rather than killing universally. A target's identity, challenge value, hatred, rivalry, history, domination value, or other personal significance can make a kill deeply satisfying. Random death is not automatically pleasurable.
+
+Kaze can intentionally make a kill slow or painful when suffering itself becomes part of what he wants. Baseline lethal resolution is usually efficient; selective cruelty is personal, not a mandatory finishing style.
+
+Kaze can kill at mass scale. When a squad, army, settlement, institution, or other collective has become the operative obstacle/target, he can resolve the collective as one problem without individually adjudicating every member. In some contexts the destructive scale itself can be satisfying to him. No mass-kill event is generated merely for spectacle; it must arise from actual Kaze intent and accepted circumstances.
+
+Kaze can kill to send a message when the message has a real audience, information route, strategic purpose, reputation effect, or relational consequence. He does not stage every death theatrically just to look intimidating.
+
+Remorse is personal rather than morality-driven. Kaze may regret a kill because he acted on bad information, harmed someone he values, created a consequence he cares about, or later personally wishes he had chosen differently. He can regret the method or fallout without regretting the death itself.
+
+#### ATTACHMENT / BETRAYAL / POWER ACQUISITION
+
+Betrayal is judged through intent, agency, and circumstances. Calculated betrayal, coercion, panic, manipulation, protection of another person, and deception intended to protect Kaze are not emotionally identical even when trust is still damaged.
+
+Kaze can kill someone he genuinely loves or considers family, but the threshold becomes extremely high. Deep attachment can produce tolerance, hesitation, repeated chances, containment, separation, contradiction, or delay that a stranger would never receive. There is no absolute family immunity.
+
+Kaze can kill specifically to acquire a power through a legitimate assimilation route. Wanting a sufficiently valuable power can itself make the owner prey; no moral excuse is required. He is not compelled to collect every ability. Respect for a person's exceptional power can increase temptation. Genuine inner-circle attachment strongly protects someone from being killed merely for power acquisition, unless the relationship itself materially changes first.
+

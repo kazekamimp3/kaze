@@ -1,0 +1,84 @@
+{
+  "status": "AUTHOR_CONFIGURATION_APPLIED_TO_SAVED_REPLACEMENT_SET_NOT_PROJECT_INSTALLED",
+  "date_honolulu": "2026-10-18",
+  "mode": "WORK_NO_PLAY",
+  "story_days_advanced": 0,
+  "new_story_events": [],
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "latest_delivered_episode": 20,
+  "next_episode": 21,
+  "episode20": {
+    "owner": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+    "evidence": "state/evidence/S3_Reset_Episode_20_20261018.txt",
+    "sha256": "12c91032405edf9c8aae912d55f52d66481d6e4ecdf151e02f8727ce27905d58",
+    "archive_library_id": "libfile_a4939b5aa8d081918d5299f5a794e769"
+  },
+  "focus": "Kaze solo, meeting Briar first in Noxus; she accompanies him through subsequent chosen developments.",
+  "KAZE_ROMANCE_ENABLED": true,
+  "romance_owner": "canon/relationships/Kaze_Adult_Romance_20261018.md",
+  "Briar_history": {
+    "met": false,
+    "hookups_completed": 0,
+    "shared_memories": [],
+    "exclusive": false,
+    "companion_already_joined": false
+  },
+  "pending_author_choice": {
+    "question": "Restore the old automatic-attraction/perfect-recognition/guaranteed-success package too, or keep character-led responses while restoring the fuller relationship mechanic?",
+    "current_default": "Character-led responses; romance ON and persistent relationship continuity already restored.",
+    "blocking": false
+  },
+  "historical_recovery": {
+    "file": "01_MAIN_SEVEN_CURRENT_CANON_v2.11.1.txt",
+    "library_id": "libfile_f9e48f0a231c8191b75182b9f66696e2",
+    "read_lines": [
+      704,
+      808
+    ],
+    "section": "KAZE ROMANCE MECHANIC — COMMITTED SIDE-SYSTEM",
+    "first_commit_file": "KAZE_ANIME_MAIN_SEVEN_CANON_v2.8.0(1).txt",
+    "first_commit_library_id": "libfile_f33c6f946100819187b2e63f271ad50d"
+  },
+  "not_restored": [
+    "Old branch partner ledger, relationships and pregnancies",
+    "Removed Kaze powers and anatomy",
+    "Automatic attraction/success and perfect attraction sensing pending choice",
+    "Isolde’s erased romance/pregnancy and superseded partner histories; her living return is now authorized separately"
+  ],
+  "preservation": "Original attached physical sources and manifest in rollback. Exact E20 manuscript/checkpoint unchanged. Existing complete character owners remain except scoped current behavior/routing edits.",
+  "installation": "No live Project source/instruction mutation performed by this task.",
+  "latest_roster_romance_update": "state/work/Female_Roster_Restoration_20261018.json",
+  "female_roster_audit": "reference/Female_Roster_Audit_20261018.json",
+  "review_owner": "research/Female_Roster_Romance_Review_20261018.md",
+  "latest_author_instruction": "NO PLAY. Solo begins in Noxus; loose world/character-driven route; whole-gang consequences persist; Grayson, Sky and Cassandra remain dead; Runeterra women list means champions only. Latest correction: Kaze/Briar never met; she is first woman encountered in Noxus solo, with early mutual hookup planned.",
+  "permanent_character_pins": {
+    "Tristana": "18, explicit author setting recovered Sep10; no prior romance/death imported",
+    "Gwen": "Previously selected adult romantic portrayal; no invented numerical age or old partner event"
+  },
+  "opening": {
+    "planned_region": "Noxus",
+    "episode": 21,
+    "opening_status": "PLANNED_NOT_PLAYED",
+    "exact_E20_endpoint": "Kaze/Briar inside BELLY; Billy on Zaun service road after Rivermark. E20 remains unchanged.",
+    "transition": "Kaze travels from E20 Zaun/BELLY to Noxus; briefly account for egress, transport, elapsed time and his actual gear. Briar enters through a first meeting in Noxus, not a shared departure.",
+    "locale": "Choose a causally supported Noxian locale at PLAY; region choice does not establish capital, lodging, invitation or encounter.",
+    "route": "Other regions remain available through geography, choices and consequences; no compulsory regional tour.",
+    "first_female_encounter": "Briar; no prior relationship",
+    "briar_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+  },
+  "ensemble_hold": {
+    "checkpoint": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+    "mode": "Narrative focus pause only; world time and consequences continue.",
+    "rules": [
+      "Follow Kaze and Briar without routine ensemble/TPP cutaways. Do not fabricate convenient offscreen Sins missions, sales, upgrades, romances or resolved debts.",
+      "Track elapsed time for the whole world. Witnesses, travel, reports, contracts, enemies and institutions can continue acting causally; Kaze can face consequences of his own and the other Sins actions.",
+      "Keep last witnessed party positions/resources as last-confirmed evidence, not a time-stopped world. When offscreen developments become relevant, establish actual cause, timing, knowledge and means; no retrospective invented proof.",
+      "Do not freeze or rewind deadlines to protect the gang. TPP rent and other obligations remain live clocks; no default payment, eviction or rescue is established by this WORK update.",
+      "Recognizable association can attract scrutiny or mistaken accusations, with a credible evidence chain. No universal omniscience, obligatory revenge parade or automatic collective guilt.",
+      "On reunion reconcile the single elapsed timeline and unresolved property/debts. Other Sins keep their own selected confrontations and agency."
+    ]
+  },
+  "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+  "noxus_research_owner": "research/Noxus_Women_20261018.md",
+  "latest_briar_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+}

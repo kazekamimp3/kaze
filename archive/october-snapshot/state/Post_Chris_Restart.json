@@ -1,0 +1,915 @@
+{
+  "schema_version": "S3_RESET_20261017_V2",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "status": "RESET_OPENING_HISTORY_WITH_E17_CURRENT_OVERLAY",
+  "authorization": {
+    "activation_already_authorized": true,
+    "latest_resolution": "campfire events already happened. and i want chris’s 1v1s to happen again, but retold in this newer updated project",
+    "resolved_conflict": "Confirmed Specials including campfire remain established. Chris arc returns to the listening order as newly authored retellings of its earlier events, not a second in-world set of fights.",
+    "additional_author_choice_required": false,
+    "latest_sequence_instruction": "chris one v ones happen, then charles happens, and then meatwad. shortly after TPP gets formed. dont fuck up the sequence of the 1v1, stephen hawking needs to shit out busta rhymes, billy needs to recognize hawking, dutch is bob ross’s twin brother, clifford marston",
+    "latest_detail_instruction": "the unfinished painting of tahiti. remember alll that shit. dont leave a single detail out or itll ruin the delivery"
+  },
+  "installation": {
+    "project_sources_replaced": true,
+    "installed_readback_verified": true,
+    "method": "Authorized browser replacement in THE SINS; actual saved-source downloads and reopened Project Instructions verified after reload.",
+    "evidence": {
+      "project_url": "https://chatgpt.com/g/g-p-6a9c53a105e48191bd3b152c60e5232f/project?tab=sources",
+      "date_utc": "2026-10-17",
+      "method": "Project Sources UI: replaced six bundles and manifest, reloaded page, downloaded each saved file, compared exact bytes; reopened saved Project Instructions and compared complete text.",
+      "verified_reset_payload_sha256": {
+        "01_BOOT_AUTHORITY.md": "68ee7cd882567a1289781dcf347de99c0da3ad89a0729d36a908b45a8d1daf44",
+        "02_CURRENT_STATE.md": "3341389ca970a9aa644bf1fe5dc14dc67ac47b9f52ca3b7cd9d67e0e57f261d4",
+        "03_INDEX_ROUTING.md": "e2ba2abfa12bc83fc630ba785159d2b533cffeb9b0c5421a36b8aaaf8a6a2af7",
+        "13_SEASON3_CURRENT.md": "a412b4c16ccef19f4b91b1e2b53f786ca386da7c288cfd6bde0fa8a9ce8835d4",
+        "15_SEASON3_PLOTS.md": "d31db4b5182442c14aa189a850728d9788abcc1c61a7161a6938f3ee1dcf39f8",
+        "16_ROSTER_DUELS_TRAVEL.md": "88428e663a45fe0b7628020de2593d3e45d19a815e4292f72010305c7e0dc8c1",
+        "MANIFEST.yaml": "b3a2a79445bcf06a5fde2299cae57996eb99447946210fdeb1f2d4c01b79d275"
+      },
+      "instructions_sha256": "c94d2525bea737f5c477604ecdc0b2bc687796a37d74d45f40c42b25cd9b4529",
+      "instructions_reopened_after_reload_exact_match": true,
+      "record_scope": "The first installed reset payload is verified. This narrow installation-status recording changes no narrative, source, outline, actor state or episode. Final recording-file hashes belong in the external installation receipt after their own readback."
+    },
+    "next_action": "Wait for explicit PLAY; do not generate an episode or advance story from WORK."
+  },
+  "workflow": {
+    "owner": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+    "installed_repair": "RETAINED_AS_CONFIRMED_BY_AUTHOR",
+    "doctrine_bytes_unchanged": true,
+    "no_repeat_trial": true
+  },
+  "current_branch_after_replacement": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "old_branch": "INACTIVE_OLD_SEASON3_MANUSCRIPTS",
+  "old_branch_archive": {
+    "filename": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip",
+    "library_file_id": "libfile_ec3a97f73924819192192e004e51e39e",
+    "sha256": "2f9e7084a3833b8c419fd0223d53a675b1631bf99d973361d0250b162e17e3db",
+    "scope": "Inactive old Season 3 and exact pre-reset source/rollback snapshot. Not current continuity.",
+    "source_snapshot_directory": "preserved/source_snapshot/",
+    "old_manuscript_directory": "preserved/inactive_old_S3/",
+    "confirmed_specials_directory": "preserved/confirmed_specials/",
+    "index": "PRESERVATION_MANIFEST.json",
+    "readback": "ZIP CRC and exact checkpoint/source hashes verified before saving; Library create succeeded.",
+    "limits": "Recovered standalone E18–45 and versions are preserved. Missing standalone E1–17 are not reconstructed; supplied original history bundles remain intact."
+  },
+  "chronology_contract": {
+    "continuity_anchor": "Immediately after confirmed Billy Special 5 at the existing Noxian campfire.",
+    "next_listening_cursor": "New main Season 3 Episode 1: newly written early Chris arc before that retained campfire.",
+    "why_two_positions": "An already-established later campfire and a requested fresh telling of earlier duels are separate narrative positions. Earlier scenes use earlier actor knowledge, membership, inventory and injuries. The Specials are not moved backward or replayed.",
+    "retelling_rule": "Retell the five selected encounters with the complete updated character, mechanics, psychology, voice and storytelling owners. Old prose is archived evidence, never a script to replay. Retain author-locked outcomes/quotes and only the causal endpoints needed for the retained campfire/selected identity history. New scene construction must preserve choices, valid mechanics and consequences.",
+    "no_duplicate_effects": "One identity, one event, one resulting body/item/transfer. No rematch, mass resurrection, duplicate rewards, double ability gain, in-world reset memory or additional past encounter is created.",
+    "other_old_S3": "All unretained Season 3 events, including events earlier than the campfire in abandoned versions, are excluded. The campfire exception does not preserve a whole old chronological prefix.",
+    "fresh_continuation": "After the requested early retellings and their necessary transition, continue from the retained campfire with all other selected S3 developments prospective. No automatic replay of the Specials or old main episodes.",
+    "dates": {
+      "retained_S2_finale_D": 120,
+      "retained_ordinary_Noxus_passage_days": 28,
+      "historical_Noxus_arrival_D": 148,
+      "campfire_absolute_D": null,
+      "campfire_R": null,
+      "rule": "Do not print old D215/R67 or later D293/R145 as a verified reset clock. Retelling scene dates require causal reconciliation; reset WORK advances zero story days."
+    }
+  },
+  "retelling_entry": {
+    "location": "Noxus, at the beginning of Chris’s selected five-encounter opening. Coastal access must be established for Eyehole/Nimbus; never move the inland capital to the sea.",
+    "members": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Arthur",
+      "Daniel",
+      "Frank Castle"
+    ],
+    "exact_micro_positions": "Not instantiated; no new opening scene written.",
+    "Frank": "Voluntary S2 member. His selected earlier departure is reached through the retold transition; do not start him already conjoined or recoverable.",
+    "Zid": "Same original Zion/Sid identity retained; Special 4 reinstatement has not yet happened from the earlier scene viewpoint.",
+    "Charles": "Use the pre-morph single mechanical fish sign before the selected transformation; no duplicate living Manson or sign.",
+    "Meatwad": "Entry is now explicitly queued after Charles in the new telling; no earlier arrival, duplicate or premature household memory. The living-household configuration at the retained anchor remains.",
+    "actor_knowledge": "S1–2 knowledge plus information actually available by the early scene. No campfire revelations, disguise spoilers, Bob discovery, later alliances, future enemy outcomes or modern outline knowledge.",
+    "wants": "Chris’s selected opening begins from his own interest in accessible loot. The family travels and pursues its own interests and freedom; no imposed mission commander, compulsory involvement or forced spectator role."
+  },
+  "campfire_anchor": {
+    "location": "Noxus, existing campfire immediately after confirmed Special 5; no unsupported named city, new house or Zaun relocation.",
+    "members": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Arthur",
+      "Daniel",
+      "Zid"
+    ],
+    "residents_not_members": [
+      "Charles Manson",
+      "Meatwad"
+    ],
+    "physical_state": "Billy exterior with his banjo; full-sized Chris inside BOYS CLUB/workshop with the gifted Godzilla spine. Others retain their confirmed camp presence; no episode action added.",
+    "relationships": {
+      "Zid": "Reinstated in confirmed Special 4; same Zion genuinely fused with Sid, not a duplicate or new recruit.",
+      "Chris_Billy": "Two independent persons, one exterior body, real bond and shared history; Billy owns custody/routing.",
+      "Frank": "Has left after the Chris arc. Later author-approved return remains available; the superseded never-return ban is not restored. No current conjoining/separation at this anchor.",
+      "Briar": "Independent; first interaction and voluntary unanimous admission pending.",
+      "Rick_Morty": "Neither admitted yet; separate future decisions, not automatic package membership.",
+      "Charles_Meatwad_Chris": "Preserve approved Shake/Meatwad/Frylock relationship dynamics without replacing identities/voices; full BOYS CLUB access and Charles dedicated banjo station.",
+      "Brusta": "Full adult Busta plus miniature adult Brian, separate minds, conjoined from retained Hawking dependency. Confirmed Special 2 visit and permanent Brusta Thymes name remain; uncalled social favor to Chris. No command token.",
+      "Sins": "Chosen family of independent outlaws; refusal and unanimity matter. No obligatory Kaze command structure.",
+      "Dutch_Bob": "Bob Ross is Dutch’s twin brother. Retain the source-approved shared Micah body and actual death/grief dependency; no unrelated cameo or random bereavement."
+    },
+    "custody_and_possessions": {
+      "Chris": [
+        "Gifted Godzilla spine",
+        "Gifted crucifix and crown",
+        "Existing home/workshop/gaming equipment with pre-S3 salvage and source-valid access",
+        "Author-approved Subaru 22B/X-wing single-vehicle configuration and independent R2"
+      ],
+      "Billy": [
+        "Mother’s banjo",
+        "Black-scaled trophy cowboy hat",
+        "Retained nails and spoon",
+        "Existing secure BELLY storage and prison under Billy control"
+      ],
+      "single_corpses_and_intake": [
+        "Retained adult Jack/Clifford identity: one corpse following the selected Chris fatal encounter; no current revived second body.",
+        "Hawking and same chair consumed in the retained transition; Brusta was not swallowed with them.",
+        "Special 4 Scrat/acorn intake retained; no unsupported digestion/death assertion."
+      ],
+      "Brusta": [
+        "Brian’s real unfired ray gun",
+        "Phone with Brusta Thymes name; no invented stock or new powers"
+      ],
+      "excluded": "No old S3 cash balances, later houses, museum collections, boat/cargo prizes, Draven/Olaf weapons, new notebook custody, later vehicle damage/fuel totals or Rick-made anatomy carried by outline wording.",
+      "unknown_quantities": "Keep finite resources and prior holdings; do not invent exact ammo, fuel, cash, food, inventory quantities or recovery percentages."
+    },
+    "knowledge": {
+      "camp_listeners": "Only what each actually witnessed/heard in the confirmed Specials and retained transition. Billy’s private prehistory is not universal knowledge.",
+      "Chris": "Retained Special gifts and conversations are known at this anchor; the spine is a trophy/workpiece, not an already completed weapon.",
+      "Brusta": "Knows actual prior interactions and the uncalled favor; no knowledge of future Sins scores or Briar/Rick membership.",
+      "remote_actors": "No shared campfire knowledge, fresh reports, telepathy or universal news. Mimir narration does not inform characters.",
+      "superseded_S3": "No memories or inferences derived solely from inactive manuscripts."
+    },
+    "Charles_warden": "Not appointed; volunteering/title, actual signatures by Chris and Billy, resources and construction remain future. Monitor/access configuration is not prison control.",
+    "next_action": "Unwritten; no episode or new physical act generated."
+  },
+  "availability": {
+    "Kaze": "Full psychology/voice retained. Darkin, CASA, BLACKLIGHT/Black Marrow, Warwick-derived senses/recovery, complete Sukuna/Shrine, independent Soul Architecture, right Sharingan/Black Fire, Nightmare and nonconflicting earned physical/energy/adaptation functions remain under full owners. Saiyan/Majin ancestry, Buu package, BLACKCURRENT/all electrical derivatives, Rinnegan/all dependent functions including Swap, and Kaze League demon packages except Nightmare are removed. Earlier Soul Harvest, portals, generic Ki projectiles and extra BLACKLIGHT weapon/elastic combat removals remain. Blood is thick, black and oozing. Matching left Eternal Mangekyo remains proposed; no Susanoo or replacement birth race granted. No story event or clock changed.",
+    "Chris": "Earlier earned serum healing retained; human running and full firearms/DeadEye/Teemo/chef/engineering owners remain. Updated one Subaru/X-wing/R2 configuration is permanent, not a new acquisition quest. No future first-drive memories or duplicate vehicle.",
+    "Billy": "Earlier evolved 10ft6in/1700lb baseline and green blood. Full established immortality, no unconsciousness, size-independent BELLY, real intake/contact, one exterior, secure storage and CLEAR MEAT protections. Rick’s 12ft6in/3000lb biomechanical body and 20m tongue remain selected future, not available at either opening position.",
+    "Arthur_Daniel": "Preserve full pre-S3 earned builds, identity, psychology, speech and relationships. No new S3-only form/item/technique inferred from a late current-status sentence. forms follow actual active-state voice rules.",
+    "permanent_update_rule": "Later author-approved abilities/removals, voices, dynamics and vehicle/access configurations survive by their explicit source scope. Descriptions of earned episode results do not become permanent updates merely because copied into a character owner.",
+    "owner_requirement": "This availability reconciliation is not a replacement for full mechanic, psychology or voice owners. Resolve complete relevant owners before PLAY; read every material dependency without repeating unrelated research."
+  },
+  "retained_world": {
+    "S1_S2": "Unchanged, with actual injuries, deaths, relationships, property and institutional consequences.",
+    "deaths": [
+      "Vi",
+      "Jinx",
+      "Caitlyn",
+      "Ekko",
+      "Warwick/Vander",
+      "Viktor destroyed",
+      "Ambessa"
+    ],
+    "White": "Alive; real cure, dominant Zaun business and initial Bilgewater foothold retained from S2. No resurrection scene; his superseded S3 death is simply not this branch’s history.",
+    "Death_Note": "Last retained S2 actual main book/fragment custody with White; watch separately evidenced and not given to Sins by reset. Later notebook ownership/contact/Ryuk visibility changes reset.",
+    "independent_actors": "Jesse remains free, 47 paid and independent, Ryuk source-bound. No automatic loyalty or information transfer.",
+    "Thor_serpent": "One closed shared D120 arrival retained. Later S3 bargains, map/letter acquisitions, fights and positions reset; no duplicated crossing or guaranteed return portal.",
+    "S3_only_deaths": "Draven, Olaf, Vecna, White and other unretained S3 deaths not established. Consequences require new causes. Older S2 death facts are not undone."
+  },
+  "completed_new_main_episodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "pending_Chris_retellings": [],
+  "selected_direction_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+  "old_outcome_reconciliation": "All nonretained S3 completion markers are ignored as branch history and become prospective selected developments or retired selections. No automatic identical outcome, survival, encounter, acquisition or grief. Retelling constraints are limited to explicit author locks and retained transition endpoints.",
+  "unresolved_author_choices": [],
+  "uninstantiated_facts": [
+    "Exact next opening micro-location and participant positions",
+    "Exact campfire absolute calendar date",
+    "Future source access, meeting, custody, travel and ability gates",
+    "Fine inventory/condition quantities not in retained evidence"
+  ],
+  "story_days_advanced_by_work": 0,
+  "new_canonical_story_events": [],
+  "episode_generated": false,
+  "source_evidence": {
+    "S2_transition": {
+      "owner": "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+      "section": "REVISED DRAFT INHERITANCE; TEMPORAL CONSEQUENCES",
+      "source_sha256": "6c473987e20f1a3207806a97a2bedde9bb73b86a3bb97b8bea544c3dd4b4c0ca"
+    },
+    "Chris_order_and_endpoints": {
+      "owner": "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+      "section": "ORDER AND HARD GATE; five encounter owners; aftermath",
+      "source_sha256": "338a16363af93406f95984c183c0758f2181ffebf0dd963f670471855eb22ba1"
+    },
+    "Specials": [
+      {
+        "number": 1,
+        "id": "1w9KkLfGX-WKKOe2VIUbZ5IyP8e8Gae0P",
+        "title": "THE_SINS_BILLY_SPECIAL_01_EULALIE_DEVADANDER_ABERCROMBIE_APPROVED_CONFIRMED.md",
+        "url": "https://drive.google.com/file/d/1w9KkLfGX-WKKOe2VIUbZ5IyP8e8Gae0P/view",
+        "status": "APPROVED_CONFIRMED_DRIVE_SOURCE",
+        "correction": null
+      },
+      {
+        "number": 2,
+        "id": "1WR5o11Q0TOnz14SRK5FKY2Ytr7uJOpDv",
+        "title": "THE_SINS_BILLY_SPECIAL_02_A_GENTLEMANS_FINAL_FITTING_APPROVED_CONFIRMED.md",
+        "url": "https://drive.google.com/file/d/1WR5o11Q0TOnz14SRK5FKY2Ytr7uJOpDv/view",
+        "status": "APPROVED_CONFIRMED_DRIVE_SOURCE",
+        "correction": "BRUSTA_THYMES_PERMANENT_VERIFIED_IN_PLACE"
+      },
+      {
+        "number": 3,
+        "id": "1BtAOYtAzvgX8WPdmEvxLapQRY22J8mCw",
+        "title": "THE_SINS_BILLY_SPECIAL_03_THE_KING_OF_MONSTERS_APPROVED_CONFIRMED.md",
+        "url": "https://drive.google.com/file/d/1BtAOYtAzvgX8WPdmEvxLapQRY22J8mCw/view",
+        "status": "APPROVED_CONFIRMED_DRIVE_SOURCE",
+        "correction": null
+      },
+      {
+        "number": 4,
+        "id": "1lHJg1LXt-z2TI4s2BLuLOoHQzWSfBb7r",
+        "title": "THE_SINS_BILLY_SPECIAL_04_OLD_FRIENDS_BAD_APPETITES_APPROVED_CONFIRMED.md",
+        "url": "https://drive.google.com/file/d/1lHJg1LXt-z2TI4s2BLuLOoHQzWSfBb7r/view",
+        "status": "APPROVED_CONFIRMED_DRIVE_SOURCE",
+        "correction": null
+      },
+      {
+        "number": 5,
+        "id": "18Q3serbgvsKztqCCd5EY_cGSH8mW31_f",
+        "title": "THE_SINS_BILLY_SPECIAL_05_THE_SKY_DONT_GIVE_A_FUCK_APPROVED_CONFIRMED.md",
+        "url": "https://drive.google.com/file/d/18Q3serbgvsKztqCCd5EY_cGSH8mW31_f/view",
+        "status": "APPROVED_CONFIRMED_DRIVE_SOURCE",
+        "correction": null
+      }
+    ],
+    "current_selected_outline": {
+      "owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "section": "Complete prior JSON; selected thread payloads retained and rebased",
+      "source_sha256": "676ba590118ce47d5cadac79f8a3c996c43f33dea1d391ec5c039543e84cf636"
+    },
+    "availability": {
+      "owner": "authority/Resolution_Register.json",
+      "section": "resolved_availability together with full character and progression owners",
+      "source_sha256": "0faa877970f7483f3046c0056320d5039a0aed4fb984e61016ff99f2a3448bf6"
+    },
+    "prior_anchor": "Recovered full historical_restart_baseline in the preserved recovery archive corroborates camp, roster and custody; latest author instruction, not its old selective-restart scope, authorizes this reset.",
+    "Dutch_Bob_Clifford": {
+      "owner": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "section": "Embedded exact factual chain and latest author corrections",
+      "source_sha256": "f8b19c966779593037c51c633600af9bdd8ed2bd756112aea2d1c65098326b7d"
+    },
+    "Meatwad": {
+      "owner": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "section": "Survival, Charles-before-Meatwad escalation, screen reveal and exact line; newer explicit retelling supersedes old no-replay scheduling",
+      "source_sha256": "8f9c1e0c63bbaa16655f32b88265c7de31e7a1e7ba4e25810bfd67e455091b41"
+    }
+  },
+  "latest_sequence_lock": {
+    "authority": "Latest author instruction in this session, 2026-10-16 Honolulu",
+    "order": [
+      "Eyehole Man",
+      "Mr. Nimbus",
+      "Micah Bell / Bob Ross",
+      "adult Jack / Clifford Marston",
+      "apparent Colm / Stephen Hawking",
+      "Charles Manson transformation and ensuing household fallout",
+      "Meatwad arrival",
+      "T.P.P. formation shortly afterward"
+    ],
+    "Eyehole_Nimbus": "Consecutive. Chris’s actual near-fatal Eyehole injury and gear consequences carry into Nimbus’s immediate presence. Real coastal water and actual local police-control adaptation; do not nerf Chris, Teemo or serum.",
+    "Bob_Dutch": "Dutch is Bob Ross’s TWIN BROTHER. Bob’s consciousness shares Micah’s one body after the source-approved voodoo history. Chris hears/recognizes Bob before the fatal final shot; Micah draws and Chris chooses to shoot. He did not seek Bob as his target, but do not falsely make Bob’s presence a discovery only after firing. Bob’s locked betrayed dying words, Dutch’s genuine grief, mangoes and unfinished Tahiti painting remain.",
+    "Clifford": "Clifford Marston is the SAME adult 19-year-old Jack Marston, post-Remember My Family 1914. Keep his actual prior player/Arthur trauma and the permanent Chris-no-remorse characterization. Chris’s deliberate cliff shove is not an accidental fall; one corpse/identity only. Later revival/reconstruction must be actual authorized developments, not a second Jack.",
+    "Hawking": "Chris first genuinely hesitates over apparent Colm without knowing the disguise. Only after the fatal wound does the disguise drop: dying Hawking, actual chair, synthesized voice, failed apocalyptic boast. Hawking physically shits out ONE full-sized Busta Rhymes with miniature adult Brian conjoined to his shoulder. Two independent minds, not a portal substitution, arrival beside the chair, detached Brian or duplication. Hawking dies from the original injury. Billy actually recognizes his prehistoric friend through a valid witnessed/audio route as soon as available; no artificial delay to the Specials. Keep real grief, corpse/chair custody, Busta’s uncalled favor, Brian’s roast/locked exit and their departure before the memorial intake.",
+    "Charles": "Only AFTER all five encounters: Chris tries to unwind with RDR2, and the one existing mechanical fish sign transforms into Charles Manson. Preserve the exact line, receipt, source-limited psychology and actual BOYS CLUB presence. No duplicate sign, premature wardenship or new prisoner authority.",
+    "Meatwad": "AFTER Charles: Billy’s bought meat-containing food, whole swallow, the moving portion, a legitimate Billy-controlled internal route, Chris’s supported game-screen cliff beat and exact SEE YA CLIFFORD BOY! followed by Meatwad’s how far are you into the game?",
+    "TPP": "Forms shortly after Meatwad in the early Noxian movement, not after a long regional tour. Preserve selected actual revival/conjoining, access, separation/reconstruction and communication prerequisites where needed; stage them efficiently rather than asserting them completed or inventing a free mechanism. T.P.P. is Brusta Thymes, the same adult Clifford, and Dutch; Frank remains his own person and is not automatically enlisted. Later rented-HQ/tattoos/rival scores remain future developments.",
+    "Specials": "The five confirmed campfire Specials remain already-established canon and unchanged originals. They are not replayed or reset to unoccurred. Earlier retelling scenes still cannot know later campfire disclosures. No newly retold manuscript is created by WORK."
+  },
+  "pending_retelling_and_early_development_order": [
+    "Eyehole Man",
+    "Mr. Nimbus",
+    "Micah Bell / Bob Ross",
+    "adult Jack / Clifford Marston",
+    "apparent Colm / Stephen Hawking",
+    "Charles Manson transformation and ensuing household fallout",
+    "Meatwad arrival",
+    "T.P.P. formation shortly afterward"
+  ],
+  "opening_detail_register": {
+    "status": "SOURCE_BACKED_RETRIEVAL_AND_CONTINUITY_GUARD_NOT_A_SCRIPT",
+    "full_read_rule": "The concise outline and this detail index do not replace the complete owner payloads. Read complete consequential owners and resolve newer scoped corrections before PLAY; explicitly verify retained beats in the reviewed manuscript.",
+    "full_owners": [
+      {
+        "owner": "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "338a16363af93406f95984c183c0758f2181ffebf0dd963f670471855eb22ba1"
+      },
+      {
+        "owner": "character_sources/Chris_Character_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "ec76fc7b5862e34351d04d88d809c4a74c9179524d0aee149227ce1ff90b3162"
+      },
+      {
+        "owner": "character_sources/Billy_Character_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "a3d0b790f61ddc1445dbc62ba3a724c97a66424e70de2d33b98409773e78fb9a"
+      },
+      {
+        "owner": "character_sources/Chris_Billy_BELLY_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "1c53ea1f9fb9162addf329524bbb02990c0d5b70d25546de0295c08ba58dc26a"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "ccfe54f4e4c11c6878966e637ae7185c0043e6e31eb547e319c53104f3d24031"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "86a374d77255c9bbf2cbafd3193ddb286c1e6a85ae8e8e5a9aa9c8e7268d470c"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "9c2941faa601701379d196d792e3e9a8094f9ea6d0f89243f5972a88af8bcdbc"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "b10e26d54ced68ab7e7e77086e393ec55bead94d639f133af785a6639fd62f4f"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "3d2508483bfededd2d7fb3933477e8dfbc6e160b0d21b55ef44012389298b8cc"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "c67cc8ded66c2a66c6e2fbf791f0887cdfb16bf67217e107a0e7dbc5ab051393"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "351660b45316959f039b7ce0f5a8e4e1665dbaf1ae82bd3e4b9b269aa491c60d"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "746593020982f0283992f2cce573816c2bfc14f34290d2401f0337259f78bbdb"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "25b3d563ef393e5a7bf8f672f3a95926856cef7b1a37890b8739dbe7a16e8449"
+      },
+      {
+        "owner": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "f8b19c966779593037c51c633600af9bdd8ed2bd756112aea2d1c65098326b7d"
+      },
+      {
+        "owner": "character_sources/Arthur_Character_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "d2c540fb0c199d74a303c1c619db6770d9a5956ab34600e64838fd8ad12d2b5c"
+      },
+      {
+        "owner": "character_sources/Frank_Character_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "fee736c4ffba5e3c85d54cfbda70fa4f2de8c73cdc93f333f81bd5593c06dcfc"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "bdb918a1ae776b577db3be1bc21c64142e1debdf1484d547e262b40099e13398"
+      },
+      {
+        "owner": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "8f9c1e0c63bbaa16655f32b88265c7de31e7a1e7ba4e25810bfd67e455091b41"
+      },
+      {
+        "owner": "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "0ebda6aeb10f11df0d3dbccd5448f4758da821c9eda5163b9227ec2852557c7e"
+      },
+      {
+        "owner": "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "9b2eb41eeebe95255323d5831ebb3a6cf093a7a5996c7bc6ea3d324a51465207"
+      },
+      {
+        "owner": "approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "7897c731d0c5239971ba5523514838c049d4a796d398186fe136f68cde4e1138"
+      },
+      {
+        "owner": "topic_sources/Group_Relationships.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "2fc713b0486cb40becc0d091ba93ef0dfa03104c68caa2bd9956c1ebdfe3fdef"
+      },
+      {
+        "owner": "topic_sources/Capability_and_Speech_Overrides.txt",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "1b691a8bea4371b6b9b460477185764d2525f259a5eedb23961118a1990d5514"
+      },
+      {
+        "owner": "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json",
+        "section": "Complete relevant owner; newer reset scopes old temporal/status wording only",
+        "source_sha256": "ef86f10c895db868de4a25f89ad832a5d60fac547daabfe1540e8fade64d97db"
+      }
+    ],
+    "details": [
+      {
+        "id": "EYE-01",
+        "requirement": "Accessible actual cereal box; Chris opens and tastes; helicopter rotors then physically arriving Eyehole Man. No omniscient cereal detection.",
+        "owner_basename": "Eyehole_Man_Fidelity_Source.txt"
+      },
+      {
+        "id": "EYE-02",
+        "requirement": "Near-fatal actual damage despite Chris’s intelligent resistance, full earned kit and family agency; never automatic gun failure, blind Teemo, deleted serum or watching family barred by a duel label.",
+        "owner_basename": "Eyehole_Man_Fidelity_Source.txt"
+      },
+      {
+        "id": "NIM-01",
+        "requirement": "Nimbus physically present immediately afterward; real water access, hip-led theatrical performance and actually effective local harbor-police command within its supported scope. Not universal military control.",
+        "owner_basename": "Mr_Nimbus_Fidelity_Source.txt"
+      },
+      {
+        "id": "BOB-01",
+        "requirement": "Dutch and Bob are twins. Bob’s prior death and voodoo-restored consciousness in Micah are the author’s story premise; one shared body, independent minds, no impression or extra painter body.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "BOB-02",
+        "requirement": "Dutch knew and tolerated the shared-body arrangement to keep his twin. His mangoes are brought as painting reference, and Bob’s unfinished painting is of TAHITI. Keep those physical objects and their provenance distinct; no unearned Sins ownership.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "BOB-03",
+        "requirement": "Chris hears Bob, recognizes he is present and lowers his weapon before Micah reaches for a second gun. Chris chooses the final shot with that knowledge; he did not seek Bob as target. Do not make Bob’s identity a post-shot-only discovery.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "BOB-04",
+        "requirement": "Bob’s emotionally betrayed final words are exact, audible while dying; no comforting replacement, added last speech, posthumous voice or revival. Dutch’s grief, unfinished Tahiti painting and mangoes persist after the absurd later events.",
+        "owner_basename": "Micah_Bell_Individual_Duel_Source.txt"
+      },
+      {
+        "id": "CLIFF-01",
+        "requirement": "Same 19-year-old post-1914 adult Jack, called Clifford Marston. Distinct from the little game-screen Jack; no second body or extra identity.",
+        "owner_basename": "Jack_Marston_RDR1_Adult_1914_Duel_Source.txt"
+      },
+      {
+        "id": "CLIFF-02",
+        "requirement": "Prior childhood/player/Arthur harm matters: Clifford lettering/tattoos/scars, loved red dog killed, repeated cliff incidents, fishing hopes denied and Chris switching off when control passed to young Jack. Keep Jack’s valid grievance and agency.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "CLIFF-03",
+        "requirement": "Selected fatal act is Chris’s deliberate shove from the limestone cliff, with real alternatives and responsibility. Not an accidental fall. Chris has no imposed sincere remorse for Clifford; Jack and Dutch’s suffering remains real.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "CLIFF-04",
+        "requirement": "One corpse recovered through Billy’s actual non-digestive routing and existing preservation vat. Trace possessions/horse separately; wages, workers and Frank’s independent response cannot become an unlimited windfall. These effects enter only at the proper retelling point.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "HAWK-01",
+        "requirement": "Genuine initial hesitation about apparent Colm based on actual available evidence. Hawking identity cannot be revealed early by narrator, impossible perception or future knowledge.",
+        "owner_basename": "Colm_ODriscoll_Individual_Duel_Source.txt"
+      },
+      {
+        "id": "HAWK-02",
+        "requirement": "Fatal wound first; disguise drops while Hawking is briefly dying; same physical wheelchair and synthesized robot voice. His astronomical black-hole boast fails. No real world-ending explosion or new generalized black-hole ability.",
+        "owner_basename": "Stephen_Hawking_Fictional_Disguise_Source.txt"
+      },
+      {
+        "id": "HAWK-03",
+        "requirement": "Physical bowel expulsion: full-sized adult Busta Rhymes with miniature adult Brian conjoined to his shoulder, two minds. Not a convenient portal, two separate walking people, infant, tumor or duplicate.",
+        "owner_basename": "Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt"
+      },
+      {
+        "id": "HAWK-04",
+        "requirement": "Billy recognizes his prehistoric friend/classmate through a real observation/audio route. Sincere grief and the remembered wheelchair jumps with exactly THREE FEET OF AIR; Chris’s bafflement and their bond persist.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "BRUSTA-01",
+        "requirement": "Busta’s genuine thanks and uncalled solid to Chris; independent choice, not obedience, magic summon or guaranteed rescue.",
+        "owner_basename": "Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt"
+      },
+      {
+        "id": "BRUSTA-02",
+        "requirement": "Brian boasts of his return after Kaze killed him and of later DJ/training plans. Narrow authorized fourth-wall line creates no knowledge of unwritten scenes, completed training, sonic power or new album.",
+        "owner_basename": "Brian_Fictional_Conjoined_Character_Source.txt"
+      },
+      {
+        "id": "BRUSTA-03",
+        "requirement": "Frank’s optional dry jab is before his separate one-line farewell. Brian’s exact offended exit; Busta voluntarily leaves, both alive and joined, before domestic fallout.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "BRUSTA-04",
+        "requirement": "Confirmed Special 2 name is Brusta Thymes, permanent typo; real ray gun unfired there; Chris favor uncalled. Later two-host organic parasite, same-fire return, water-pistol joke and capture remain future source-gated developments, not cybernetics or past facts.",
+        "owner_basename": "Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt"
+      },
+      {
+        "id": "CHARLES-01",
+        "requirement": "After all five duels, full-sized Chris plays existing RDR2 save inside BOYS CLUB while Billy is exterior. Monitor1 game, Monitor2 actual exterior audio/video; attention imperfect, healing needs actual time.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "CHARLES-02",
+        "requirement": "One beloved stolen mechanical fish sign morphs into one physical Charles Manson; no leftover duplicate sign. Piltover sign and bronze bell remain separate objects. Preserve exact initial thanks and actual recovered receipt fine print.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "CHARLES-03",
+        "requirement": "Ownership/PETA claims are Charles’s self-serving assertions, not law or magical obedience. Severe limited literacy replaces total illiteracy. Actual finite plastic Pepsi bottles/peanut butter; no blanket acid immunity.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "AFTER-01",
+        "requirement": "Billy’s memorial uses genuinely dead Hawking and same chair via real recovery/intake; Brusta is not swallowed with them. No corporeal Hawking revival or corpse in the living room.",
+        "owner_basename": "Chris_Post_Five_Duels_Charles_Hawking_Arc.txt"
+      },
+      {
+        "id": "AFTER-02",
+        "requirement": "Frank’s independent threshold, one exact farewell line, legitimate exterior presence, absence discovered next morning. No letter, shown stealth departure or loss of his earned abilities. Latest later-return approval supersedes old permanent-no-return restriction; retired duels remain retired.",
+        "owner_basename": "Frank_Character_Source.txt"
+      },
+      {
+        "id": "AFTER-03",
+        "requirement": "BONELESS LASAGNA is a real waking overlap; deleted RDR2/PSN and dream-only Kancho do not delete Chris’s actual save or happen physically merely because a dream says so.",
+        "owner_basename": "Van_der_Linde_Dutch_Source.txt"
+      },
+      {
+        "id": "MEAT-01",
+        "requirement": "After Charles: Billy buys real meat-containing market food and swallows it whole; a portion moves, then reaches Chris through legitimate Billy-controlled routing. No narrator/name spoiler, automatic sealed-barrier crossing, new prisoner access or general acid immunity."
+      },
+      {
+        "id": "MEAT-02",
+        "requirement": "Chris’s selected project-continuity game-screen little-Jack cliff moment, SEE YA CLIFFORD BOY!, then Meatwad’s exact first question. Keep actual adult Jack separate. Establish a supported bounded game method; never claim unverified vanilla-RDR2 mechanics or create an unapproved mod."
+      },
+      {
+        "id": "MEAT-03",
+        "requirement": "Meatwad’s sincere curiosity creates Chris’s delayed surprise; not deliberate sadism or Clifford remorse. Living autonomous unwanted roommate"
+      },
+      {
+        "id": "TPP-01",
+        "requirement": "Formation shortly afterward in early Noxus. Dutch’s twin grief, Clifford’s valid revenge/dignity motives and Brusta/Brian’s separate ambitions carry into actual cooperation. Necessary body/access events must occur, not be asserted by plan.",
+        "owner_basename": "Season_3_Post_Chris_Rebuilt_Outline.json"
+      },
+      {
+        "id": "TPP-02",
+        "requirement": "Preserve selected Frank separation alive, Clifford reconstruction and exact I CAN’T BREATH IN THIS THING line; tattoo TP/ink/artist-murder sequence, Dutch’s shown tattoo additions, rented HQ/landlord/rent-money conflict, independent evil scores and roasts remain future developments. No old cash, wounds, alliances or performances auto-complete.",
+        "owner_basename": "Season_3_Post_Chris_Rebuilt_Outline.json"
+      },
+      {
+        "id": "GLOBAL-01",
+        "requirement": "All full characters retain psychology, warmth, ugliness, humor, motives, actual strength and independent decisions. Exact locked beats constrain retelling but do not replace causal staging with forced incompetence or old manuscript choreography.",
+        "owner_basename": "Season3_Scene_Decision_Doctrine_20261010.md"
+      }
+    ],
+    "exact_lines": {
+      "Bob_final": "aint no fucken happy accident, it was never a fucken happy accident, i was wrong",
+      "Brian_exit": "alrightt babe lets get outta here. time to spin some fucken drum and bass.",
+      "Charles_first": "from the day you stole me i knew damn well, that chris was my nigga from another mista",
+      "receipt": "Terms & conditions: Charles the mechanical fish may transform into a alleged cult leader.",
+      "Frank_farewell": "jesus christ, this gang is fucked, i got ptsd but this shit is where i draw the line",
+      "Chris_game": "SEE YA CLIFFORD BOY!",
+      "Meatwad_first": "how far are you into the game?",
+      "Clifford_reconstruction": "I CAN’T BREATH IN THIS THING"
+    },
+    "no_prose_guarantee": "These requirements are preserved and routed. No episode has been drafted or reviewed, and no future prose quality is claimed by this file check."
+  },
+  "reset_opening_snapshot_historical": true,
+  "current_reconciliation_20261018": {
+    "status": "E20_DELIVERED_LATEST_AUTHOR_SOLO_ROMANCE_CONFIGURATION",
+    "episode": 20,
+    "next_episode": 21,
+    "checkpoint_owner": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+    "manuscript_owner": "state/evidence/S3_Reset_Episode_20_20261018.txt",
+    "current_positions": {
+      "Billy": "Sole exterior, walking service road away from Rivermark, Zaun. The rest of the main party voluntarily admitted under abandoned loading ramp.",
+      "Chris": "Inside BELLY at workbench, laughing during Daniel interview; one examined Purple Pain case closed; headlamp and banjo outlet returned with his exterior-to-interior transition.",
+      "Daniel": "Inside BELLY interview chair, bottle on knee then in use, spear retained, 110 silver. No new injury.",
+      "Kaze": "Inside BELLY at platform edge; no new injury, sword not drawn this episode. E19 wound remains closed; no new combat adaptation.",
+      "Arthur": "Inside BELLY after counting/dividing money; revolver drawn for cover but no shot. No new injury. First automobile/flight experience now actually performed.",
+      "Briar": "No active shared BELLY/travel placement under latest correction; first meeting with Kaze planned in Noxus. Read state/work/Briar_First_Meeting_Author_Override_20261018.json",
+      "Charles_Manson": "Inside BELLY beside Daniel, reaching toward camera; no exterior appearance or warden authority.",
+      "Meatwad": "Inside BELLY, currently holding/operating camera; backed away from Charles while filming Daniel.",
+      "Harl_and_Pell": "Departed encounter aboard Narrow Mercy. Harl, original crew and all four fitters continue ordinary ship route with contracted machinery. Actual current nautical position not shown.",
+      "Dessa": "Rivermark yard beside injured sword guard at last sight; alive, uninjured, angry; has face/name Daniel and witnessed other raiders.",
+      "maul_guard": "Dead in broken warehouse doorway from Daniel physical palm strike crushing chest; no revival or identity assigned.",
+      "sword_guard": "Alive with serious chest injury at departure, Dessa assisting; eventual survival not established.",
+      "pistol_guard": "Alive, surrendered pistol on ground in yard, last covered by Arthur; neither weapon nor guard acquired.",
+      "R2_D2": "Location unresolved in retained evidence; not staged, stored in ball, killed, duplicated or relocated. Relationship remains established; ordinary controlled flight needs no invented presence.",
+      "Deadpool": "Independent E19 endpoint at Noxian loading stage with paid recovery job completed; no new scene/travel/membership.",
+      "TPP": "Last witnessed E17 walking toward HQ. No new intervening actions established."
+    },
+    "current_resources": {
+      "cash_taken_silver": 270,
+      "reimbursement": {
+        "Daniel": 20,
+        "voyage_reimbursement_unpaid": 0
+      },
+      "remaining_cash_split": {
+        "Arthur": 150,
+        "Kaze": 20,
+        "Daniel": 20,
+        "Chris": 20,
+        "Billy": 20
+      },
+      "known_balances": {
+        "Daniel_silver": 110
+      },
+      "other_balances": "Apply increments to retained balances; no invented whole treasury. E14 remaining cash/valuables unaffected.",
+      "Chris_E19_share": "Billy-to-Chris 12-silver transfer now explicitly completed before shore departure.",
+      "Billy_E20_share": "20 silver earmarked separately inside BELLY; actual physical handoff not performed.",
+      "stock": "Exactly SIX cases of genuine Purple Pain from Heisenberg's Rivermark works; Dessa named product/employer and said already sold. One of these six was inspected, not an extra seventh. All physically swallowed intact into BELLY protected storage; Chris reclosed inspected case. No vials removed/consumed/sold. Unit counts/value/buyer unknown.",
+      "cashbox": "Stolen ordinary metal cashbox, Daniel magically opened; 270 silver removed and allocated; empty box remains by workshop bench.",
+      "vehicle": "One blue/gold Subaru/X-wing deployed twice and recalled empty twice. Ground demonstration, ordinary controlled flight, one overnight rest; no weapon fire, overdrive or damage. Fuel used and not restored by recall; quantities/range/refuel method unspecified. Currently in Chris's ball.",
+      "Harl_directions": "Shipping-paper coastal sketch in Daniel custody; practical landmarks, not exact survey or omniscient navigation.",
+      "ship_cargo": "Heisenberg-contracted replacement pumps remain aboard Narrow Mercy with fitters, not Sins-owned or delivered.",
+      "portrait": "Kaze/Briar portrait-dependent history superseded; no current gift/custody grant. Unrelated painting continuity preserved.",
+      "shots_fired": 0,
+      "new_Sins_injuries": [],
+      "retained_equipment": "E18 repaired Critic sight, mask cheek/cowl/headlamp remain repaired. Hawking projector still separately cracked/unrepaired. Existing revolvers, rifle, artifacts and collectibles unchanged; no future tech gain.",
+      "TPP": "2 silver 10 copper last known; 4 silver rent due this evening, 3 silver loan. Unfinished Tahiti painting and four mangoes at HQ. Existing tattoos/artist consequences unchanged.",
+      "unassigned_common_cash_silver": 20
+    },
+    "author_configuration_after_delivery": {
+      "KAZE_ROMANCE_ENABLED": true,
+      "focus": "KAZE_SOLO_WITH_BRIAR",
+      "romance_owner": "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "work_owner": "state/work/Kaze_Solo_Romance_20261018.json",
+      "female_life_owner": "state/work/Female_Roster_Restoration_20261018.json",
+      "solo_opening": {
+        "planned_region": "Noxus",
+        "episode": 21,
+        "opening_status": "PLANNED_NOT_PLAYED",
+        "exact_E20_endpoint": "Kaze/Briar inside BELLY; Billy on Zaun service road after Rivermark. E20 remains unchanged.",
+        "transition": "Kaze travels from E20 Zaun/BELLY to Noxus; briefly account for egress, transport, elapsed time and his actual gear. Briar enters through a first meeting in Noxus, not a shared departure.",
+        "locale": "Choose a causally supported Noxian locale at PLAY; region choice does not establish capital, lodging, invitation or encounter.",
+        "route": "Other regions remain available through geography, choices and consequences; no compulsory regional tour.",
+        "first_female_encounter": "Briar; no prior relationship",
+        "briar_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+      },
+      "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+      "briar_first_meeting_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+    },
+    "prior_episode_scope": "E20 immutable checkpoint records its then-current OFF setting. New author ON controls prospectively; no rewriting the delivered scene.",
+    "ensemble_hold": {
+      "checkpoint": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+      "mode": "Narrative focus pause only; world time and consequences continue.",
+      "rules": [
+        "Follow Kaze and Briar without routine ensemble/TPP cutaways. Do not fabricate convenient offscreen Sins missions, sales, upgrades, romances or resolved debts.",
+        "Track elapsed time for the whole world. Witnesses, travel, reports, contracts, enemies and institutions can continue acting causally; Kaze can face consequences of his own and the other Sins actions.",
+        "Keep last witnessed party positions/resources as last-confirmed evidence, not a time-stopped world. When offscreen developments become relevant, establish actual cause, timing, knowledge and means; no retrospective invented proof.",
+        "Do not freeze or rewind deadlines to protect the gang. TPP rent and other obligations remain live clocks; no default payment, eviction or rescue is established by this WORK update.",
+        "Recognizable association can attract scrutiny or mistaken accusations, with a credible evidence chain. No universal omniscience, obligatory revenge parade or automatic collective guilt.",
+        "On reunion reconcile the single elapsed timeline and unresolved property/debts. Other Sins keep their own selected confrontations and agency."
+      ]
+    },
+    "acceptance": "Delivered in this conversation; author asks to continue with solo focus. No claim of separate blanket factual acceptance.",
+    "briar_limited_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+  },
+  "current_state_precedence": "Latest explicit author WORK: state/work/Female_Roster_Restoration_20261018.json controls female life status, state/work/Kaze_Solo_Romance_20261018.json controls focus/romance; delivered E20 owns actual positions/resources/events. Earlier deaths remain historical, not current living-status locks.",
+  "author_kit_revision_20261018": {
+    "scope": "Current character configuration and retrieval only; episode/cursor/resources/events unchanged",
+    "owner": "authority/Resolution_Register.json#/sins_kit_revision_20261018",
+    "historical_mechanics": "Old delivered use is preserved as history; no current BLACKCURRENT/Rinnegan/removed-demon grant follows."
+  },
+  "current_reconciliation_before_solo_20261018": {
+    "status": "E19_REPORTED_DELIVERED_PROVISIONAL_AUTHOR_REMOVAL_NO_PLAY",
+    "next_episode": 20,
+    "episode_acceptance": "Newer project history reports E19 delivered; exact archived manuscript is available, but exact final-chat equality and author acceptance are not independently certified. E16 Revised retains its precedence.",
+    "active_Sins": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Arthur",
+      "Daniel"
+    ],
+    "Briar": "Independent companion at latest delivered endpoint; voluntary unanimous admission required for membership. Kaze romance remains OFF.",
+    "Frank": "Independent, departed E12; no automatic return.",
+    "Rick_Morty": "Never join; possible independent story participation.",
+    "Charles": "Resident; not yet appointed warden.",
+    "cursor": "Newer project history reports E19 A Modest Recovery Fee delivered; supported next E20. Use the sanitized E19 checkpoint for exact affected state. No story advanced by this WORK.",
+    "TPP": "Four minds, three bodies. Dutch/Busta/Brian TPP marks; Clifford TP only, artist dead by Clifford’s deliberate act E17. Witness/watch consequences persist. Two silver ten copper; four silver rent tomorrow evening. Clifford support/chair/helmet/cape do not cure paralysis. HQ contains unfinished Tahiti painting and four mangoes. No silent tattoo completion.",
+    "source_checkpoint": "output/THE_SINS_S3_EP17_20261017/Season_3_Episode_17_Checkpoint.json",
+    "source_checkpoint_sha256": "ea91be047c35bbf1d38aa7c72d7377ce9f8b065838756fe98ddd7caa93aa408f",
+    "boundary": "Reconciles delivered evidence and author configuration; no unseen healing, repairs, new knowledge, arrival or future outcome.",
+    "KAZE_ROMANCE_ENABLED": false,
+    "character_removal_owner": "authority/Character_Removal_20261018.json",
+    "latest_checkpoint": "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+    "latest_available_manuscript": "state/evidence/S3_Reset_Episode_19_20261018.txt",
+    "final_positions": {
+      "Billy": "Sole exterior aboard Narrow Mercy beyond harbor mouth. Banjo outside for Chris speech; Chris/Charles/Meatwad inside persistent BELLY. Bronze horse released/sold;12silver own plus12silver held for Chris pending actual transfer. No inversion or upgrade.",
+      "Chris": "Full-size inside BELLY, ongoing live Monitor2/banjo conversation with Pell about replacement pump. All E18 repairs persist. Mask/cowl near monitor, headlamp set down; ordinary scissors returned at bench after trimming Wade sleeve. Camera stays residents.12silver belongs to Chris but latest explicit physical custody Billy outside for transfer.",
+      "Arthur": "Aboard Narrow Mercy after sale/division;72silver incremental horse proceeds. Main White score still prospective; listens to Pell report but plant not scouted. No shot or reload.",
+      "R2_D2": "Unchanged independent companion; not on-page, no new location or custody asserted; vehicle unused.",
+      "Nimbus": "Last known alive/wounded after E2 departure along harbor wall. Not seen again in E3; mutual noninterference agreement unchanged.",
+      "Eyehole_Man": "Same definitively dead body still on upper salvage platform, now being examined by young constable; no looting, swallowing, revival, sale or alternate body.",
+      "pilot_helicopter": "Last seen retreating over harbor in Episode 1; no new sighting, damage, capture or ownership in Episode 2.",
+      "Vessa": "Last established at salvage shed; no E3 movement or report enacted.",
+      "fishmonger": "Last established at relocated stall up slope; no E3 movement enacted.",
+      "constables": "Last established examining Eyehole aftermath at salvage shed; names and proposed customs meeting known from E2. No automatic response to new terrace gunshot or instant information transfer.",
+      "Dutch": "WithTPP takinglongerroute towardHQ afterartistkilling, notshownarrived. NewblackTPPmarkonexposedarm, preciseleft/right notspecified; noadditionaldesign. Blisteredpalmscontinue. ActualBobspeechquietgrief, assertsvictimwasnotlaughing. SawCliffordshoot, checkeddeadartist, liftscapeandwalkswithothers. No newgun/extra crew/omniscientSinsknowledge. Painting4mangoesinclbluethumbprint/moneyboxleftHQ; horsecheckedthenleftsharedyard.",
+      "Micah_Bob": "OnegenuinecorpseactuallyburiedbyDutch/Arthur inpermittedroughgroundforunclaimedsailorsbeyondport. Bob-onlywoodmarker, noMicahname, nophysicaldivision/revival/gravedisturbance. Paintingand4mangoes NOTburied; nowTPPHQ withDutch. SameMicahrevolversstayVennpayment.",
+      "terrace_public": "E3 road hearing remains; terrace vacated by shown actors. Tipped brush-cleaning jar stays by bench, no automatic official arrival or general dissemination. E4 shot audible locally; named public knowledge limited to scene witnesses.",
+      "Frank": "SameFrankaliveafterVennactualsurgeryfollowingovernightstabilization. Bodiesseparate, ownflankwoundedgeshealingbeneathdressingviaestablishedkit, carefulturningbutstands/walksindependently. ShakesDutchhand, affirmsJackbook/moneyautonomy, exitsclinicintoactualharbortraffic. No furtherdestination/acceptedshipcontract specified. RemainsnonmemberSins/TPP, no newupgrade/copiedJackpowers, no obligationtofutureappear or forceddisablement.",
+      "Jack_Clifford": "Same19-yearoldJack voluntarilyClifford, withTPPtakinglongerrouteHQ. Manualhand-rimchair, legsstillparalyzed, support/dressingunchanged; capehemtearunrepaired; helmetfacepieceup. NewTPonlyforearm, nofinalP. SpecificpriorincompleteCliffordtattooabuse triggersdeliberate onegunshot intoartistchest; victimdead, no automaticabsolution. Sameactualgunreturnedbesidethigh, oneadditionalroundexpended,no reload/newammo. No Force/spinalrepair/newbody. Own2copper, owesBusta3silver; Vennchecknextmorningpending.",
+      "Jack_horse": "Samebrownsaddledhorse actuallytakenbyDutch fromcooper toclinic, wateredfollowingmorning, ledwithpaintingtowardHQ, nowtiedsharedyardwithlandlordpermission. Dutchcaretaker, Jackownershipunreassigned; bagsremainunsearched, no newcontents/ride/injury.",
+      "cooper_Sella_workers": "Sella checks remaining wage purses against names; cooper accepts purses and locked reserve satchel to keep in strongbox and carries them toward office, Sella follows with ledger. Frank sees actual handoff then leaves. No new payout, amounts, profit, theft or offpage wage resolution asserted.",
+      "Stephen_Hawking": "Same one dead man, still waist-strapped in same chair, deliberately swallowed by exterior Billy and routed into actual surrounding acid beyond protected rooms. Acid begins working clothing/seat/exposed flesh, chair settles lower, metal frame remains visible. No revive, extra corpse, perfect disappearance or corpse inside living quarters.",
+      "Busta_Rhymes": "SamefullsizeadultcarryingBrian onshoulder, bothindependent. WithTPPdetouringHQ. ActualnewTPP onownchosenupperarm, exactsideunspecified; retainedstolencoat. Controlsownseating/facing, refusesBrianarmplacementcommand, choosesactualtattoo. Retrieves2silverpaidcoinsfromtable afterCliffordmurder, handsbacktoBrian. Threatenssailrepairerverbally, witnesswithdraws/shouts; no attack/chase. No power/equipmentupgrade. OwesChrisuncalledsolid, owns4copperand3silverJackreceivable unchanged.",
+      "Brian": "Same miniatureadult independentmind joinedBusta shoulder, withTPPdetouringHQ. ActualnewsmallTPPmarkoutsideownupperarm, exactsideunspecified; paysown2silver, recoveredbyBustaandreturned. Currentown2silver4copper, original4silvertomorrowrentpromise unfulfilled. Branding/cost/pain bluster, actualchoice/disagreement; no compelledBusta motion, newgear/raygun/phone/parasite/secondbody. Angryartistdead becauseonlyaffordableone; nofinalPcompletion.",
+      "customs_public": "Existing cart driver still waiting after memorial; stains and torn material remain at canopy. Passing sailors seen at steps before reunion. No named enforcement response, automatic public knowledge, arrest or broadcast.",
+      "Kaze": "Aboard Narrow Mercy at rail with others after voluntary brief shore fight. Black Marrow reintegrated. Side cut closes through own regeneration; fresh black blood plus previous soiling remains. Black Air Force Ones, no boots.12silver received. Romance OFF, no pursuit enacted.",
+      "Daniel": "Aboard Narrow Mercy, bottle in hand, spear remains against rail. Purse70silver after12share;20silver voyage reimbursement still future/unpaid. Lip closed and shoulder moves easily; intoxication persists. No new injury.",
+      "quarry": "Newly encountered visible three roofless limekilns/shallow quarry by upper road. Broken wall/floor/steps, displaced slabs, blood, fractured ice. TWANG redirected one bark-pressure attack into bare face. Bayou dismissal does not repair stone or erase blood. No named outsider witness, kill, official report or bounty automatically created.",
+      "Charles": "Inside BELLY workshop after interviewing Wade; resident nonmember, no warden authority. Takes camera from Meatwad then gives it back to become on-camera interviewer.",
+      "lounge": "Vat and Jack possessions no longer inside; ordinary rooms, separate Charles station, sealed prison and salvage gate unchanged. Empty fish mount, Piltover sign/bell, damaged rifle/lamp/recorder persist. Game paused E9 wagon throughout, no new save/deletion.",
+      "Meatwad": "Inside BELLY workshop holding ordinary camera after Wade visit; sincere offer of chair/temporary company, no membership authority or permanent Wade resident grant.",
+      "Jack_belongings": "Samegunretrievedfromunderclinicbench, unwrapped/table/handedtoJackinchair, carriedinclothbesidehip, finallyunwrappedacrosslap atHQ. No newholster/shot/reload/ammunitioncount. Cartridgebeltfastenedclearofwound, knife/pursekeptJack, bookunopenedonHQdryreachableshelf. Samehat/damagedclothesphysicallybroughtbyDutchinbundle, no discard/duplicates. Purse2copperremaining, own7silverspentvoluntarily.",
+      "cooper_shop": "Bodydeadlinefulfilled: BobMicahremovedandburied; Jackalreadyaliveelsewhere. Borrowedcart/shovelreturned; flooractuallyscrubbedArthur. ChrisvatactuallyreintakenbyBilly, no body/property leftbyaccident. No transferofcooperpropertytitle.",
+      "clothing_merchant": "E10victim alivebroken-nose atlastactualscene, robberyunchanged. No newreport/pursuit/healing/restitution invented.",
+      "market_witnesses": "Only previously audible shout/witness circumstances; no new officially established pursuit or omniscient identity report.",
+      "Letha_Venn": "Atownlowerquayclinic. Afteractualovernightcare/tests performs selectedpaidliveFrankseparation. Sameclasp remains exhausted. Fitted/soldactualchairandsupportfor10silveradditional (separatefromE11fee). RetainsE11Micahguns+13silver4copper plusE12received10silver, no statedothercashflows. ChecksJackbeforedeparture, asksdrydressing/nextmorningreturn. No promiseoflegrepair/freeextras or infiniteclinicalpowers.",
+      "Venn_clinic": "Jack/Franknolongerjoined orresidentthereafteractualexits. ChairandsupportsoldtoJack. Spentclaspresidue/handle remains, nocharge. Priorpaint/mangoes/Jackbelongingsactuallymovedout. No newstoredcorpse/hiddeninmate orsecondartifact.",
+      "TPP_headquarters": "Retained rentedlowerunit2streetsinlandofVenn, landlordupstairs;10of14silverpaid,4duefollowingdayevening. TPPleftthisafternoonfor tattoo expedition and are returningbylongerroute, NOTshownback. UnfinishedTahiti,4mangoes(blueBobthumbprint),moneybox remaininside. Brown saddledhorse remains sharedyard. No newrentpayment/eviction/breakin/propertyrepair or exposureofHQreported.",
+      "TPP_landlord": "Ordinaryadultupstairsresident, owns/rentslowerunit. Receives10silver,opensdoor,grantsyardhorsepermission,states4silverdeadline/noiselimit. No magicalauthority/immunity/knowledgeofallcrimes orSinsidentity.",
+      "outfitter": "Ordinarysecondhandmerchantbesidecartlane,actuallysellsblackhelmet+cape for11silvertoBrianviaBusta-carriedbox, no hiddenevil/power/membership.",
+      "Tai_Lung": "NewlyencounteredatVarekexercise-yardNoxianport. SameKFP2008postprison/preValleyretainedsnapshot, no newportalmechanism/exactextractionpoint asserted. VoluntarilyfightsDanielafterVarekpatronpromiseexposed, losesbyincapacitation. Rightforearmbroken; bodyshot causedblood/rib-area pain, jawblow knockedout; alivebreathingobservedArthur. Attendantsbegincloth/splintcare andstretcherhandling; laterone reportsawake/askingwheregroupwent. No specifiedfullrecovery, death, redemption, captivity, newScroll/chi/SpiritRealm ability or guaranteedrematch. Lastknowninsideyard.",
+      "Varek": "Newordinarylocalpromoterinburgundycoat. Ownlocalexhibitionyard,purse80actuallypaidDaniel; hadpromisedTaiLungpatronintroductionwithoutsecuredagreement. Patronidentity/actualinfluenceunknown; noautomaticfactionbinding. StandingDanielshareofferrefused. Startsreworkingsign, returnsinside; no completedDanielbillboardadvertisement shown. Alive, physicallygrabbed/shovedTaiLung, noexplicitlastinginjury.",
+      "fight_yard": "Noxianportlocalstoneexerciseyard, galleriesandwaisthighrails, lowplatform/gong/prizetable. ActualDanielTaiLungduelcompletedunderagreedterms; gongtornfromstandandthrownthenlands, frostmelts. Audienceobservationslimited. Noownershiptransfer, indefinitearenaemployment orempirewidefame.",
+      "prior_unnamed_fighter": "Carriedfromyardgroaningwithloosearm, conscious; exactinjury/identity/futureunknown. No assumeddeath or newrequiredduel.",
+      "pork_vendor": "Ordinarylocalvendor soldwholepigwithbread/woodplatterfor4silver actuallypaidDaniel. No debt,theft orsecretfaction.",
+      "yard_attendant": "Oneofordinaryattendants reportsTaiLungawake/askedwhereSinswent; hadsaidunknown. Meetsgroupatmeal; Danielrequestsrelayofownname/expensivepackagejoke. Actualfurtherdeliverynotshown; goespublicwell.",
+      "Samira": "Still dead from E14. New clerk account says unnamed people carried body off terrace after Sins left; destination/current custody unspecified. No resurrection or performed return duel. Her weapons remain protected Sins loot, not part of horse sale.",
+      "Master_Hadran": "At hired port loading stage with two porters and handcart, sees recovered bronze horse and pays Wade remaining30silver. Knows clerk paid120silver and sees injured/torn-sleeved Wade; no automatic full fight/eye/BELLY/private interview knowledge. Says no future employment. Other E14 goods still lost.",
+      "Hadran_spearman": "Alivebroken/missingteeth,bleedingmouthfromKazecaughtshaft/elbow. Spearleftalongsideinteriorwall, no newKazeownership. Laterhelpedsituprightbyotherguard; no repair/death asserted.",
+      "Hadran_sword_guard": "Aliveunhurt, setsownswordgroundinfaceofKazeBlackMarrow afterseeingcompanionhurt. AfterSinsroundcornerretrievesswordandhelpscompanion. No pursuitperformed.",
+      "Hadran_clerk": "At hired loading stage with Hadran/Wade/boatmen/horse. Actual eyewitness from E14 followed Billy along waterfront, commissioned recovery with employer money, paid10advance and120repurchase. Negotiation purse empty. Saw local fight/intake/release, not BELLY interior. Reports Samira body moved off terrace after robbery; destination not supplied.",
+      "Hadran_servant_messenger": "Existingservantpresentatsaleroom; Hadrancallstoterracedoors,pointscorpse,providesSamiraname,sendstowatch. Actuallyrunsdownhillwithrobberdescriptions/nameofvictim, no witnessedArthurregeneration orprivateinteriorknowledge. Hasnotreachedwatchonpage.",
+      "Hadran_buyers": "Livingrobberyvictims,leaveactualmoney/jewelryonseatswhilethreatened, noexactcountinvented. No additionaloffscreenfiring/death or instantsharedcountermeasure. They retainindividualpossessionsnotactuallytaken.",
+      "Hadran_house": "Still Hadran estate, E14 damage/lost remaining goods persist. Horse restored to his custody at port stage, not yet shown reinstalled on courtyard base. Samira removal known only through new clerk account.",
+      "Heimdall": "Genuinely dead E15, intact pre-Vanaheim snapshot at arrival with no mount/replacement arm/later knowledge. Anticipated and intercepted Kaze initial instrument grab, dodged first punch, used sword/Bifrost and Realm Shift effectively. Forewarning enabled departure before bridge strike but physical landing denied by pursuit and ocular pull. Palm-cut/knee counter land, electrical grip forces sword drop; fatal hand/skull crush against cliff ends him. Body falls to ledge then buried under rock collapse, unrecovered. No resurrection, spared rivalry, soul claim or power consumption.",
+      "Orven": "New ordinary Noxian cargo/transit broker, green waistcoat, near-bank office. Sincerely misreads salvaged drawing/instrument as world route; Heimdall bargain grants limited protection for access/test/find seller, payment conditional. Instrument crushed; matching bridge layout and mundane gears exposed, no portal demonstrated. Alive with cut above eyebrow after window debris/collapse, emerges and calls across broken bridge to partner without answer. No confirmed faction/patron or prior Sins debt.",
+      "Orven_partner": "Mentioned actual prospective bronze buyer with yard across bridge. Yard ruined by collapse; partner not physically located or confirmed dead. No commission or agreement actually completed.",
+      "bridge_cart_driver_and_mule": "Approach from far bank late in demonstration, turn away from drawn sword, nearly reach far bend; driver/cart/mule buried under collapsing road, voice stops. Catastrophic civilian loss, no magical evacuation or later rescue invented. No inspected bodies or exact broader death census.",
+      "plank_laborers": "Two original ordinary workers unloading tied boat onto lower towpath; drop planks and flee, one helps other around bend before first spray/rockfall. Last seen escaping that initial zone; no blanket safety claim for later water.",
+      "bridge_woman_and_boy": "Crossing from far bank at opening, pass office before fight, woman pulls boy close on seeing drawn sword. Not identified as later freight-yard messenger; no subsequent location or harm invented.",
+      "freight_yard_woman_messenger": "Separate local witness sees Kaze leap from falling bank, encounters bloody Kaze/group at safe arch and runs downhill shouting about bridge. Does not know his history or automatically know Heimdall identity or cause of every failure. No watch arrival established.",
+      "upstream_storehouse_man": "Observes rising water reach lowest loading step; drops one sack, drags others toward stairs. No completed evacuation or later flood outcome established.",
+      "bridge_site": "Three-arch crossing over narrow limestone river cut, road about forty feet above river; near office/weighing platform, far ledge/abutment and broad escarpment carrying road/warehouses/trees. Middle span and adjacent arch collapse, broad far shoulder falls into river, channel partially dammed. Near office windows broken and yard cracks; safe lower arch intact at exit.",
+      "Briar": "Aboard Narrow Mercy sheltered side with retrieved same wood-backed portrait;14silver unchanged, pillory/notice/purse retained. Independent companion, no admission or romance development.",
+      "Halven": "Original local former Briar handler/reclaiming participant in transport yard3streets below opening. Named by her before approach. Tried chain/cage recapture, ordered crossbow alive if possible, knife out/lunged; Briar killed by throat bite and fed. Corpse left below carriage step, knife not taken. Purse30silver and hamper stolen. No automatic named superior/global faction report.",
+      "Halven_crossbowman": "Dead from Arthur one right UNSHAKEN chest shot after firing one bolt into Briar arm. Body/crossbow left by wagon wheel; no loot or revival.",
+      "Halven_chain_escort": "Alive bleeding/breathing beneath broken packing table at group departure; struck by Briar pillory then Kaze wrist break/face slam. Sword never fully drawn; not taken. Briar began approach but stopped before feeding/attacking him. No later diagnosis/death/rescue assumed.",
+      "transport_yard_workers": "Six ordinary laborers flee rear arch into dock lane. One shouts for help, another keeps running. No death/armed counterattack or completed authority notification shown.",
+      "transport_yard": "Streetgate/rearloadingarch/crates/twoemptycages/coveredwagon/smallcarriage. Broken table/window and displaced crate, horses reared but not killed/freed/stolen. Two corpses/one wounded escort left; other freight untouched.",
+      "loading_recess": "Temporary roofed loading recess/timber stack/rubbish barrel used for meal. Wooden stair to shuttered sailcloth loft, actual entry checked empty. No ownership/paid rental/new base. Spoiled pie stays barrel; all carried gear left with actors. Kaze/Briar used loft then left; no other items taken or new observed witness.",
+      "blue_pump": "Agreed rendezvous one corner down from recess. Arthur/Daniel/Billy actually waited while Kaze/Briar upstairs; five now departed harborward. Bare ham bone in gutter, no personal gear left. No water use/cleanup performed merely because pump exists.",
+      "portrait_artist": "New adultmale ordinary charcoalportraitseller at waterfrontstall, aliveuninjured. Acceptedactual1silverfromBriar. Sawwantednotice, bloodstainedcompanions, two-wayChris/Billyinversion, heardnames/partialHalvenaccount andquestionsaboutrestraint. No automatic informant/report, knowledgeofTPP/White/privateintimacy or portraitcopydistributed.",
+      "tattoo_artist": "Newordinarymale thirdshopartistbehind sailrepairer. Actualaffordable2silverplaininitialsafterotherquotes6and5; didTPPforDutch/Busta/BrianthenTPforCliffordwheninkranout. Offeredfinishfreefollowingday. Clifforddeliberatelyshotchest; fellagainst shelf,powerboxfell, stoppedbreathing, definitivelydead. Body/cup/tattoogun/wires/boxstay shop. Two paidcoins takenbackbyBusta; no otherloot/newpremisedvillainidentity.",
+      "sail_repairer": "Livingordinaryneighborheardgunshot, stoppedhammering, approachedshopwithhammer. SawBustaandDutchrisingbesidebody; backedtoowndoorunderverbalintimidation. TPPpassedanddeparted, thenheactuallyshoutedforwatch. No death, arrest, chase, dispatchednamedauthority or townwideknowledgeestablished.",
+      "Narrow_Mercy": "Beyond harbor mouth after temporary mooring at maintenance landing and actual cast-off. Southward coastal voyage begins; original crew/fourfitters/pump freight retained and protected, not seized by Sins. No Zaun arrival.",
+      "Harl": "Commands own departing ship; allowed brief commercial pause with temporary shore line then resumed under improved wind. No crew/ship struck during shore fight; captain terms retained.",
+      "Pell": "Aboard, explaining actual hired pump connection to Chris through Billy view/banjo. Reports recruiter described replacement pumps for a stopping line, openly has never seen plant; not recruited into Sins.",
+      "departed_fitters": "Older grey-bearded fitter and one younger fitter voluntarily left before sailing; exact onward destinations unknown. Original six now four aboard.",
+      "supplier_agent_and_guards": "Agent in red waistcoat left pier with both guards and his own contract copy. Bloody nose, one guard cradles wrist, all alive. Threatens to tell Heisenberg; actual transmission/receipt not shown.",
+      "crane_operator": "Confirmed dead after Kaze two mast impacts, body on quay where dropped, not taken into BELLY or harvested. No identity/faction beyond ordinary operator established.",
+      "loading_pier": "Severed empty-hook chain; hook embedded in paving beside intact gangplank route, blood/bone on central mast, torn cab rail on pier. Twin-arm crane damaged, not entire port destroyed. Witnesses heard crash/some running; no watch arrival or global report.",
+      "Heisenberg": "Offpage retained Season 2 dominant Zaun operation and first Bilgewater foothold. Contract/captain substantiate named Rivermark receiving works; exact plant interiors, stock, defenses and report propagation unknown. Has not yet learned E18 dock events at episode close.",
+      "Deadpool": "Alive at hired port loading stage with Hadran/clerk,40silver total fee now received, two purchased local swords recovered, torn red suit/right sleeve cut away and Chris cloth. Painful injuries materially healing; functional right-hand grip returns by close, no complete all-injury/reset assertion. Independent, not Sin or permanent BELLY resident.",
+      "bronze_horse": "Actual E14 sculpture physically released by Billy into padded broad hired lighter, inspected and bought back for120silver. Reached hired loading stage; being brought ashore by Hadran people. Green bridle stones/gilding intact. No longer Sins inventory.",
+      "cargo_lighter_and_boatmen": "Original local hired broad cargo lighter with two boatmen, loading pads/ropes, reached hired stage with horse/clerk/Wade. Hadran funded hire, exact fee unquantified. Boat/crew unharmed.",
+      "breakwater_landing": "Two corner blocks broken off by Kaze slamming Wade, fallen into water; blood and new gap persist. Separate from E18 damaged crane/operator corpse. No entire port closure or remote institutional response granted."
+    },
+    "current_resources_E19": {
+      "scope": "Latest affected resource state afterexactdelivery; priorE18andearlierblocksarehistorical.",
+      "Daniel_silver": 70,
+      "Daniel_voyage_reimbursement_unpaid": 20,
+      "Briar_silver": 14,
+      "incremental_horse_proceeds": {
+        "Arthur": 72,
+        "Kaze": 12,
+        "Daniel": 12,
+        "Chris": 12,
+        "Billy": 12
+      },
+      "Chris_share_custody": "Billyoutsideholding12earmarkedforChris; physicaltransferintoBELLYnotexplicitlycompleted.",
+      "other_balances": "Prior individualamountsremainaspreviouslyevidenced; remainingE14cash/valuablesundivided. Do nottreat120horsesaleaswholegangtreasury.",
+      "Deadpool_fee": {
+        "advance": 10,
+        "final_payment": 30,
+        "received_total": 40,
+        "spent_on_page": 0
+      },
+      "Hadran_expense": "120silverrepurchase+40Wadefee; additionalblade/hirecostsunspecified. No inventedremainingHadranbalance.",
+      "horse_custody": "Hadranpeopleatportloadingstage, beingbroughtashore; removedfromSinsinventory.",
+      "deaths_this_episode": [],
+      "shots": 0,
+      "injuries": "Kazeactualsidecutcloses,bloodpersists; Wadepainfulrightwrist/forearm/chest/shoulderinjuriesvisiblyhealwithoutuniformfull-resetclaim;Danielpriorlip/shoulderimproved.",
+      "TPP": "UnchangedlastE17:2silver10copper,4renttomorrowevening,3loan,TPPtattoos/CliffordTP,artistdeath/witness,longrouteHQ. No E19 TPP action shown.",
+      "cargo": "WhitecontractedpumpsonNarrowMercy, fourfitters/originalcrew, notSinsowned. Recruiterreportofreplacementpurposeislimitedevidence.",
+      "camera": "MeatwadholdingChrisordinarycamera insideBELLY; Wadeinterviewactual, nooutsidefootage."
+    }
+  },
+  "female_life_override_after_E20": {
+    "status": "AUTHOR_APPROVED_CURRENT_LIFE_OVERRIDE_SAVED_NOT_PROJECT_INSTALLED",
+    "mode": "WORK_NO_PLAY",
+    "effective_boundary": "After delivered S3 E20; no elapsed story time or new scene",
+    "instruction": "Restore deceased female roster characters except Grayson, Sky Young and Cassandra Kiramman, who remain dead by latest explicit author instruction.",
+    "scope": "Named/individually identified women in the retained project rosters and living-world reference catalog. Broad rule also covers a later-verified female roster death; it does not invent missing people, unrecorded deaths, unnamed family membership, extra imports or an inactive actor’s S3 selection.",
+    "confirmed_current_branch_dead_now_living": [
+      "Samira",
+      "Vi",
+      "Jinx",
+      "Caitlyn Kiramman",
+      "Ambessa Medarda"
+    ],
+    "additional_explicit_living_pins": [
+      "Isolde",
+      "Norra",
+      "Tristana"
+    ],
+    "additional_pin_explanation": "Isolde’s standing dead lock is superseded. Norra/Tristana have conflicting historical-branch death material: set living now without asserting those obsolete deaths occurred in this reset. Tristana’s age18 is retained separately.",
+    "source_historical_or_phase_dependent_returns": [
+      "Felicia",
+      "Quilletta Varn",
+      "Catherine",
+      "Grena",
+      "Kalkia",
+      "Avarosa",
+      "Serylda",
+      "Setaka",
+      "Shadya",
+      "Kassadin’s wife",
+      "Renni",
+      "Maddie Nolen",
+      "Amara",
+      "Elora"
+    ],
+    "conditional_rule": "These source-history/phase-dependent women are available living under the author override if a death would otherwise remove them. This does not falsely certify every source death as a played event in the branch. Disappearance/uncertain fate is not rewritten into a confirmed death.",
+    "mechanism": "Author-level continuity amendment, not a power performed by Kaze or another actor. No resurrection scene, ritual, new ability, source-world history rewrite or secret mastermind is established.",
+    "presentation": "Living return approved, offstage placement unassigned. PLAY remains forbidden until requested. Before staging any return, use the individual source and select a physically coherent point of entry; do not materialize a crowd in BELLY.",
+    "memory": "Returnees retain memories actually acquired before their last confirmed consciousness in this branch. No old S3 outcomes, superseded romances, death-gap surveillance or E20 knowledge granted.",
+    "relationships": "Preserve confirmed retained S1-S2 and current S3 relationships. Do not restore an erased partner ledger or pregnancy. No default forgiveness, attraction, allegiance, membership or consensual intimacy is granted by revival.",
+    "property": "Keep actual custody and consequences. In particular Samira returns without duplicating guns or sword held as Sins loot. No second copy of any unique item, new money, healing technique or earned upgrade.",
+    "body": "A return removes fatal incapacitation sufficiently to be alive, not all lasting scars, disabilities or source body traits. Already-active undead/spirits/Darkin are not automatically humanized, unbound or replaced.",
+    "world": "Past deaths and surviving witnesses’ grief, fear, anger, institutions and crimes remain historical. Knowledge of return requires actual contact or credible transmission; no automatic office restoration. No source mother’s return erases her child’s upbringing.",
+    "pregnancy": "Isolde’s erased pregnancy and old Kaze relationship remain absent. No restoration creates pregnancy.",
+    "male_and_erased_characters": "No male death/identity removal superseded; latest character-removal owner remains controlling outside this female-life override.",
+    "future": "One current restoration instruction, not permanent immortality or an automatic future respawn rule.",
+    "evidence": {
+      "Vi_Jinx_Caitlyn_Ambessa": "state/Post_Chris_Restart.json retained_world.deaths; topic_sources/Season_3_Continuity_and_Crossover_Source.txt retained XV.3 accounting",
+      "Samira": "E14 death; E19 matching clerk report body moved, destination unknown",
+      "Grayson_Sky_Cassandra": "state/evidence/pre_update_selected_state.yaml native_actors records; state/evidence/s37_delivered_continuation.md; retained II.1/II.2 and repaired VII.2 / later Council amendment",
+      "Isolde": "reference/runeterra/core.md explicit dead lock; champion_appendix isolde record",
+      "Norra_Tristana": "Older archive deaths are provenance; no forced import of obsolete branch killings"
+    },
+    "explicit_exceptions_remain_dead": [
+      "Grayson",
+      "Sky Young",
+      "Cassandra Kiramman"
+    ],
+    "exception_precedence": "The three named exceptions override the earlier blanket restoration everywhere. They are not candidates for a living return, clone or replacement body."
+  },
+  "latest_QAPX_after_E32_current": {
+    "scope": "OVERRIDE_OLDER_E20_HISTORICAL_FIELDS_WITHOUT_ERASING_THEIR_EVIDENCE",
+    "author_owner": "authority/QAPX_After_E32_Author_Override_20261019.md",
+    "state_owner": "state/E32_Current_QAPX_20261019.json",
+    "github_cursor": "E32 DELIVERED_PROVISIONAL, E33 NEXT UNWRITTEN",
+    "KAZE_ROMANCE_ENABLED": false,
+    "narrator": "Deadpool only from E33, prior Black Mimir now physical Kratos head",
+    "Teemo": "fully excluded current",
+    "Dana_Mana": "loyal reactivated, no betrayal, micro-locations unresolved",
+    "Zid": "Sin, future betrayal pending",
+    "ensemble_focus": "resumed",
+    "QAPX_work_story_time": 0
+  }
+}

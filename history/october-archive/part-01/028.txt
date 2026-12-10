@@ -1,0 +1,267 @@
+### Adversarial creativity review
+
+After causal resolution and compiler/court validation, attack the candidate presentation for structural repetition, convenience, artificial neatness, derivative conflict shape, mandatory tragedy, fan-service causality, repeated dialogue rhythm, over-foreshadowing, under-motivation or mystery preservation without cause. Creativity review may request a different presentation of the same resolved facts. It may also reject an author-proposed future sequence before that sequence is resolved and ask preflight for another causally valid proposal.
+
+Creativity may NOT veto or alter an event that Reality/Agency have already resolved merely because the truth is repetitive, anticlimactic or aesthetically inconvenient. If only one causally valid outcome exists, presentation must make that outcome work rather than changing reality. If several event proposals are equally permissible but not yet caused, creativity can remove weak proposals from consideration, but it cannot use “surprise” as a factual tie-breaker.
+
+Keep fourth-wall and presentation-sensitive mechanics exactly scoped. Billy's The Audience Knows and any other explicitly authorized presentation-sensitive exceptions enter causal resolution only through their written Main Seven rules. A Director reveal that would legitimately change such an actor's next choice forces re-resolution before release; never retroactively change accepted events.
+
+The immersion firewall remains absolute for ordinary playback. Do not expose compiler graphs, court arguments, budgets, shadows, dead futures, emergence records, audience hypotheses, vectors, ledgers or production tiers. Setups create no guaranteed payoff. Motifs cannot fabricate prior setup. KNOCKTURNAL retires both the mandatory WTF ending and automatic outside-narration summaries; accepted-state bookkeeping remains internal unless explicitly requested.
+
+### S24 roster-aware camera selection — existing CRE-02/07/11/14
+
+Before camera selection, consider the admitted imported registry and fixed host-world participants, not merely entities used in the previous part. Use the existing roster, pressure-ranked causal centers and derived coverage record. Distinguish admission/onset, meaningful portrayal, mere mention, source-game display, inherited ability, and unshown location/activity. A name on a salvage list, a donor power or RDR2 on a monitor is not that participant's current-world scene.
+
+Scan compact metadata broadly; load detailed owners only for candidates whose choices can matter now. A source-ready onset participant may receive a legitimate first current-scene placement without a new arrival wave or invented preceding adventure. Unknown identity, snapshot, access and current location are separate questions: resolve the material dependency instead of treating every unseen participant as permanently unavailable. Do not backfill time, acquisitions, relationships or prior campaigns. No live/background service is implied.
+
+Compare the value of substantive independent imported/host decisions with local continuation before giving another full scene to salvage, machining, errands, cleanup, reprimands or prison management. Familiarity and easy source access confer no priority. A genuine wider-world scene must involve an actor's own objective, evidence, obstacle, choice and result; a cameo or report saying the world is busy does not substitute. That actor need not meet Kaze, become loot, join the group or enter prison. A first meeting need not be violent.
+
+Keep main-group presentation near its existing 55–70% season-level target without per-part quotas, mandatory universe rotation, forced encounters, fabricated urgency or survival protection. Coverage debt is a diagnostic, not an event cause. Do not remedy narrow coverage by selecting a celebrity first and inventing a route to them. Preserve all materially active centers over the same legitimate elapsed interval. Their consequences remain real without requiring immediate full scenes or repeated returns to the main group.
+
+### S24 scene-return and progression checks — existing CRE-11/14
+
+For each substantial scene, privately identify whose immediate objective is active, the real obstacle or relationship pressure, what the last scene settled, and the distinct result or necessary new understanding. Test against the recent continuing sequence, not only the preceding paragraph. A changed object, location or speaker does not by itself change the dramatic problem.
+
+Kaze's own intention must affect his decisions. Use his existing full psychology: engaged curiosity, attachment, indifference, departure, pleasure, frustration, confrontation and restraint remain distinct possibilities. An impatient remark followed by automatic continued waiting is not adequate execution. Conversely, boredom does not impose a rampage, property damage, a forced moral lesson or a required clash. Do not make everyone orbit Kaze's activity or turn Arthur or Jayce into automatic supervisors. They retain independent choices and values; relevant disagreement is not suppressed.
+
+Flag the recently overused pattern: curiosity or demand -> taking/breaking something -> rescue/cleanup -> reprimand -> workshop/another engineer. Flag repeated capture -> Chris interview -> technical service -> release in the same way. These are repetition diagnostics, not bans on legitimate actions or directions to undo delivered events. Preserve an actor's real stated goal; change camera, compress routine execution or follow a substantive new consequence instead of manufacturing a different motive. Another engineer or new piece of machinery cannot automatically stand in for broader story progression.
+
+A scene earns full treatment through consequential action, discovery, changed leverage, meaningful character/relationship development or necessary orientation. Quiet, comedy and technical work remain valid. Routine travel, repeat deliveries, settled explanations, machining procedure, repeated objections and interchangeable easy encounters normally compress. Record injuries, damage, losses, missing people and institutional responses even when their routine aftermath is not dramatized. A real consequence does not automatically require the full group to return, clean up and argue about it.
+
+Reject repeated first arrivals/captures/revelations/lessons when already completed. Preserve knowledge per recipient and orient newly informed people economically. Keep a valid worsening, reversal or recontextualization only when its actual new cause and result warrant it. During the existing one-pass local QA, reject a full-length candidate that recreates the recent loop without meaningful difference; repair its selection or presentation before release. No extra engine, repeated audit cycle, continuous-combat requirement, fixed runtime, or mandatory next crossover participant is created.
+
+## CRE-12 — Event/part projection, transactional acceptance, post-acceptance verification and rollback
+
+For KNOCKTURNAL, preserve the validated macro spine plus rolling 2–3 part causal horizon. Do not lock actors to a complete future event before Part 1. Rebuild the pending horizon after every accepted part from the real checkpoint. Part boundaries create no reset, healing, repositioning, elapsed time or new decision opportunity.
+
+For each accepted part, prepare one atomic delta from the actual prior accepted checkpoint. Include only facts reached by that prefix: location/movement/time, actors, condition/equipment/effects/healing, knowledge with source, deaths/soul disposition/assimilation/adaptation/gains, relationships, evidence, damage, rumors, institutional/ecological changes and any acceptance-triggered production bookkeeping. Store a dead future or emergence record as typed prospective metadata, never as a world event, actor knowledge, or earned gain. CAUSAL_SHADOW records stay in PREFLIGHT. Future projected facts remain isolated. The transaction may update accepted facts and invalidate production views together, but it must preserve their distinct record domains.
+
+Before commit, run Compiler/Reality-Court depth appropriate to the delta and verify expected predecessor. Apply the accepted delta atomically. Immediately run a post-write invariant check against the intended event packet, source authority, protected unknowns, causal references, knowledge transport, soul/body/essence disposition and prospective bookkeeping. Only a fully validated transaction following explicit user acceptance becomes the new accepted checkpoint. Internal compiler/court PASS is not user acceptance. Use the expected predecessor and a stable accepted-part identifier to reject stale writes and prevent duplicate application of the same accepted delta; a failed or repeated application grants no second gain. Architecture activation remains separately gated by the user's explicit esketit.
+
+If generation fails before acceptance, preserve ACCEPTED and the verified working prefix under S24 working continuation; discard only the failed/unverified suffix. If a technical write becomes partial or post-write validation fails, restore the exact prior checkpoint and discard every dependent candidate record. Do not “repair” accepted reality by silently changing the event. A validation failure record may explain the blocker outside playback but has no causal effect.
+
+Explicitly rejecting a delivered part discards that rejected part and dependent pending material; regenerate from the last valid retained prefix under the correction. A technical stop or request to continue is not rejection. A correction that affects only later material keeps the accepted prefix. A stale projection whose authority/checkpoint changed cannot be released.
+
+
+### S24 working continuation — existing CRE-12 pending_event
+
+current_state.pending_event is null at the reboot root. On actual PLAY delivery, store only verified delivered prefix of this reboot; partial streams do not finish an episode, unsent plans remain prospective. Delivery counters follow PRESENTATION Act contract. Explicit acceptance remains separate, idempotent and predecessor-bound. Old s24–s32 cursors remain archived and cannot supply active selectors.
+
+### s7.1 — Playback freshness / part-boundary continuity
+
+Before each requested play, begin from current Project Instructions, SRC-00, SRC-05 and the newest explicitly accepted or user-edited checkpoint. Treat already-resolved canon, gates, provenance and mechanics as compiled state. Consult/reconcile only owners materially required for the requested scene or consequential candidate. Expand to additional sources only when an actual dependency, same-responsibility conflict, protected unknown, imported-continuity question or state uncertainty makes them relevant. Do not full-project re-audit or reread all sixteen by default. Full-set review remains mandatory for implementation, QA, migration, repair and cutover. Run only the GEN-II causal resolution needed for the requested part, then present story. The pilot remains the accepted baseline until story acceptance, but a valid requested working continuation may be newer. A stale source copy cannot erase accepted playback or a verified working prefix; an arbitrary draft cannot seed either domain. Memory assists retrieval only.
+
+Part boundaries are presentation boundaries: positions, injuries, fatigue, occupants, possessions/materials, pursuit objectives, relationships, knowledge, bargains/promises/threats, unresolved conflicts, physically persistent sensory trails, damage, institutional consequences and learned lessons continue. Newly accepted events must update their owners once, not be replayed as forgotten setup. Mimir explains relevant world/history/space/evidence/consequence, never why the executor avoided an error. The existing narration firewall remains fully active.
+
+### Playback bookkeeping visibility
+Accepted-part reconciliation remains mandatory internally, but automatic Summary / Full Summary output is retired. Do not expose bookkeeping after parts unless the user explicitly requests a state report, audit, or summary.
+
+
+## CRE-13 — Compressed record contract and ownership map
+
+`state/current_state.yaml` stores compact production records; it does not own their rules. GEN-II deliberately does not add eleven new ledgers. The Canon Compiler and Reality Court are ephemeral validation views. Character counterfactuals reuse actor/source records. Institutions reuse actors/claims/transmissions/intelligence. Causal shadows, roadmap state, dead futures and emergence share one `prospects` collection. Audience belief and creativity notes reuse `presentation`. Forensics remain reality/claims; exposure remains claims/intelligence; emotional residue remains actors/relationships.
+
+| Collection | Single owner | Required consequential content |
+|---|---|---|
+| events | CRE-02/12 | checkpoint, causal order/time, causes, intents, resolved result, scoped delta, acceptance domain, reasoning tier when material |
+| reality | CRE-03/07 | entity/place state, position/condition/effects, damage/evidence reference, last accepted cause |
+| clocks | CRE-08 | domain, anchors, supported elapsed bounds, sourced cross-domain relation if any |
+| interactions | CRE-03 | directional system/operation/target-layer key, provenance and only supported matrix dimensions |
+| actors | CRE-04 | individual or institutional actor kind, motives/condition/pressures, belief references, supported decision/cause; institutional substructure only when relevant |
+| relationships | CRE-04 | directed pair, supported independent dimensions, accepted causes/residue |
+| claims | CRE-05/06 | objective evidence versus holder belief, source lineage, uncertainty, interpretation |
+| transmissions | CRE-05 | claim/payload, carrier, route, departure, arrival condition/status, distortion/interception |
+| intelligence | CRE-06 | observer/institution scope, evidence/exposure refs, theories, tactics, research, feasible counters |
+| consequences | CRE-07 | accepted cause/role dependency, prerequisites, timing/discovery, actual response/repair/absence chain |
+| myths | CRE-09 | community, transmitted lineage, cultural interpretation, reach, competing versions |
+| prospects | CRE-07/10 | record_kind ROADMAP_LOCK / INTENDED_OPPORTUNITY / CURRENT_POSSIBILITY / CAUSAL_SHADOW / EMERGENT_POSSIBILITY / DEAD_FUTURE; prerequisites, feasibility, invalidators and causal lineage |
+| presentation | CRE-11 | viewpoint access, shown-information events, audience-belief hypotheses/alternatives, motif/mystery refs, creativity notes; never actor knowledge |
+| pending_event | CRE-12 | base checkpoint, adaptive rolling causal horizon, accepted prefix, transaction status |
+
+No feature may be counted twice because two reviews mention it. Compiler edges reference owner facts rather than copying whole profiles. Court arguments cite compiled evidence rather than creating new evidence. Shadows reference accepted causes rather than duplicating consequences. Dead-future records identify failed prerequisites rather than deleting history. Emergence references converging accepted causes rather than creating them.
+
+CRE collection names describe logical ownership contracts, not mandatory top-level YAML keys. `state/current_state.yaml` may remain a compact checkpoint/state file and lazily materialize records only when accepted consequential state requires them. No cutover may assume that a missing empty collection needs migration. If a future legacy source actually contains nonempty plan/prospect records, conversion requires explicit per-record provenance and validation rather than silent rename.
+
+## CRE-14 — Canon Compiler, Adversarial Reality Court, architecture arbitration and validation behavior
+
+### Canon Compiler
+
+For every consequential candidate at the reasoning tier required by CRE-02, compile the minimum dependency graph necessary to answer whether the transition is supported. Validate authority, factual status, temporal placement, prerequisites, actor knowledge where required by the action, provenance, location/access, unresolved dependencies and resulting delta consistency.
+
+Internal result classes are:
+
+- PASS
+- FAIL — prerequisite missing
+- FAIL — authority conflict
+- FAIL — impossible current state
+- FAIL — actor lacks required knowledge
+- FAIL — provenance mismatch
+- FAIL — chronology conflict
+- FAIL — unsupported interaction
+- INDETERMINATE — unresolved fact controls outcome
+- VALID ONLY IF — followed by an already-established explicit condition
+
+Equivalent more specific failure detail may be appended, but never invent a missing value to avoid INDETERMINATE. Ordinary playback never exposes these labels.
+
+### Adversarial Reality Court
+
+Invoke the Court at MAXIMUM / ADVERSARIAL depth and whenever a lower-tier event unexpectedly develops equivalent canon ripple. PROSECUTION attempts to disprove the proposed transition using source authority, missing prerequisites, state, knowledge, timing, provenance, ontology and uncertainty. DEFENSE attempts to establish the strongest valid path under the same evidence. JUDGE compares both against compiled authority and has no preference for drama, survival, tragedy, surprise, protagonist success or roadmap preservation.
+
+The Judge may return FULL PROPOSED OUTCOME VALID, PARTIALLY VALID OUTCOME, ALTERNATE MECHANICALLY VALID CONSEQUENCE, INDETERMINATE or IMPOSSIBLE. An alternate consequence is permitted only when it follows from the already-resolved causal inputs; the Court may not manufacture an event merely because the proposal failed. Failure, no event, interruption, stalemate or unresolved status are valid endpoints.
+
+Mandatory Court candidates include permanent death, irreversible injury, transformation/power acquisition, assimilation, novel cross-system interaction, apparent absolutes, resurrection, permanent relationship change, major betrayal/reveal, unexpected survival/defeat with canon ripple, irreversible world alteration, important artifact destruction and canon-critical discovery.
+
+### Separate Reality Court and Audience Court
+
+Reality Court decides whether an event can legitimately occur. Check authority, state, mechanics, knowledge, geography, timing, resources, injuries, intent, access, physics, institutional response and provenance; preserve existing adversarial depth and fail-closed result classes.
+
+Audience Court then checks clarity, suspense, payoff, emotional/readability value, information timing, scene focus, contrast, motif use and pacing. It incorporates CRE-11's creativity review rather than running a rival event generator. It may improve presentation of legitimate events, never override Reality Court, resolve an unknown or alter a causal result. If a presentation-sensitive mechanic would change, return to causal resolution and both checks before delivery.
+
+Batch regression additionally covers the PRE-PART-1 reset; future-gain gates; size-independent but contact-bound swallowing with active occupants; salvage access/provenance/failure; character-specific emergent behavior and real fatigue; civilian stores/food/institutional consequences; exact-snapshot entourage presence; prose-only sound delivery and vocabulary-preserving pronunciation; physical aftermath and extreme-speed rescue; source completeness, dependency invalidation and deletion-safe extraction. Tests stay in TEST and never instantiate a scene.
+
+### Meta-arbitration and architecture compression
+
+One owner per responsibility remains the design rule. Before adding a record field, rule or review pass, test whether an existing owner already supplies it. Specific canon beats general CRE. The compiler validates; it does not own canon. The Court challenges; it does not own truth. Creativity critiques presentation/proposals; it does not own outcomes. Prospective analysis cannot mutate accepted state. Audience modeling cannot become actor knowledge. Official-continuity abstractions cannot overwrite original-character ontology.
+
+Reject accidental circular authority. A record may reference its causal parent but may not cite its own derived conclusion as evidence for the parent. A future plan cannot validate the event needed to preserve that plan. A shadow cannot become evidence that its projected event “was coming.” An audience hypothesis cannot justify hiding a fact from an actor. An emergence note cannot create the causes it claims converged.
+
+### Dependency invalidation
+
+Compiled conclusions are disposable views of their exact source revisions, accepted predecessor and evidence dependencies. When any dependency is corrected, superseded or invalidated, mark dependent conclusions and pending projections stale transitively through their recorded edges. Recompile from the controlling owners before reuse; repetition or a cached PASS supplies no independent evidence. Invalidate only dependent views rather than discarding unrelated accepted history. A source correction that would change already accepted history must follow that correction's authorized scope and CRE-12; cache invalidation alone never rewrites history. No model is assumed to run this process while the user is absent.
+
+### Validation and fail-closed behavior
+
+For major transitions check, in order: activation/source completeness; checkpoint/domain; protected unknowns; compiler dependencies; current actors/location; provenance/mechanics; perception/information; actor and institutional decisions; timing/geography; evidence/persistence; consequences/shadows; impossibility/future-plan status; emergence; branch isolation; Mimir/audience/creativity firewall; adaptive rolling-horizon dependency; atomic delta completeness. Presentation cannot repair causal failure.
+
+Fail closed on a missing required source/visual, unreadable structured state, duplicate IDs, dangling causal references, conflicting same-authority state, forbidden unknown resolution, unsupported essential interaction, impossible information delivery, unjustified agency, stale projection, invalid hard-lock implementation, mixed unexplained source revision or transaction mismatch. Continue only when the missing item is genuinely irrelevant to the outcome.
+
+### Hostile QA contract
+
+Synthetic regression, adversarial, integration, smoke, edge and acceptance tests run only in TEST. Test fixtures never seed actors, evidence, lore, setup or accepted state. Required coverage includes absolute-ability conflicts; physical capability without knowledge; actor/audience information asymmetry in both directions; soft-plan death; hard-lock conflict; protected unknown dependence; source-faithful irrationality; out-of-character optimality; factional institutional response; rumor beating truth; misleading forensics; exposure-driven tactics; delayed off-screen response; shadow invalidation; unused emergence; audience reveal becoming obvious; creativity rejection without causal mutation; dead-future re-proposal; Director causal tampering; rollback; continuous multi-part combat/state continuity; multi-system simultaneous combat; imported-character fidelity versus plot convenience; and downstream invalidation after dependency change.
+
+For a future authorized cutover, retain a restorable baseline, verify candidate extraction and readability, hash every controlling member listed by the current manifest, verify runtime/engine/current-state routing and protected-unknown preservation, switch the complete set atomically, reread the new set, run smoke tests from the authorized target checkpoint (unchanged unless the user explicitly authorizes a state migration), and only then retire old active attachments. Never delete first. Any failure leaves or restores the exact pre-cutover architecture and current accepted checkpoint.
+
+Architecture activation alone never begins playback, accepts an episode, resolves protected unknowns or invents canon. The s4 PRE-PART-1 state change is separately authorized by the explicit user reset; it does not grant any event progression. Playback begins only when the user requests it.
+
+
+## STATE-GATED VISUAL SOURCES
+
+### Cross-sheet visual precedence
+
+When two official visual sheets depict the same persistent object differently, explicit textual object-locks control over incidental sheet variation. For Chris, `SRC-10` owns BONER's exact blade/handle geometry across states, while `SRC-17` owns the earned post-Arthur outfit, holsters, bandolier, belt/sash system, boots, and BONER mount/carry placement. For Kaze, textual sword-state canon controls title/mechanics while `SRC-09` and `SRC-16` control their respective state-gated appearance domains. The September 20 Black Marrow living-weapon redesign and formation/dismissal behavior are explicitly mirrored in `SRC-01`, so they are not incidental visual invention. Visual references otherwise never create a new weapon, power, or mechanic by accident.
+
+`SRC-16` and `SRC-17` are official earned-state visual specifications and are **state gated**. Their historical acquisition gates remain valid for scenes set before those gains, but the current Second Temporal Relaunch carried state already satisfies Kaze's BLACKLIGHT/BLACKCURRENT and Chris's post-Arthur presentation gates. `SRC-17` remains tied to the legitimately completed Arthur mentorship. Appearance references do not create mechanics beyond explicit textual canon.
+
+## Current performance integration — existing CRE ownership
+
+This section is committed by explicit ESKETIT under KAZE-CUTOVER-2026-09-30-GENII-s25. It creates no story delta, extraction snapshot, character choice or CRE module. All mutable updates still belong to state/current_state.yaml. Derived views are indexes and diagnostics, never separate ledgers or authority.
+
+### CRE-02/13 retrieval and world index
+Use hash-valid HOT_RUNTIME.selected_playback_state after the required bootstrap. derived/WORLD_INDEX.yaml supplies all admitted registry rows, expanded member identities, fixed native groups and external systems plus last-established centers. Demand-load event/roster.yaml for an identity/snapshot/group ambiguity and accepted_events.jsonl for exact replay/evidence recovery. They are no longer unconditional ordinary PLAY payloads. Metadata scan does not instantiate bodies or grant knowledge. Before camera selection advance all materially established centers over the same supported interval; unknown remote timing/positions stay unknown. A center is not a predetermined next scene. derived/OWNER_SECTIONS.yaml may retrieve bounded owner excerpts only when full material constraints and combination dependencies are closed; full owner load is required if that closure is uncertain.
+
+### CRE-05/07/12/13 recovery and compact state
+derived/STATE_VIEWS.yaml losslessly references shared evidence with recipient-specific interpretations; compression cannot add recipients. Use typed resource availability only for material finite dependencies; unknown means neither infinite nor empty. Preserve small causal possessions, injuries, clips, ammunition use, promises, custody and environmental/institutional residue. Relationship records remain directional, qualitative and evidence-bound. Obligation statuses OPEN, DORMANT, BLOCKED, RESOLVED, SUPERSEDED and IRRELEVANT-BECAUSE-DEPENDENCY-ENDED require actual closure causes; closed records remain in evidence but leave hot attention. Consequential delivered working events use stable event IDs, evidence/message or passage anchors where available, predecessor edges, state delta, status and correction lineage under pending_event. Missing original prose or anchors remain explicitly unavailable. A correction removes only its dependency closure; removing a release never fabricates recapture.
+
+### CRE-04/11/14 diagnostic enforcement
+Use existing actor decision checks for independent wants, incentive-based cooperation, legitimate knowledge and counterfactual absence of Kaze/planned destinations/fame. Full-toolkit tests route all current function families and conditional combinations, never a move rotation. Development-debt review flags repeated relevant pressure without consequential choice; it does not force growth. Presentation-side audience orientation, comedy variation, long-horizon structure, conflict-origin distribution and independent-world delivery records require actually shown/resolved evidence. Unknown counts stay unknown; there are no quotas, mandatory cameos or fabricated autonomous developments.
+
+### CRE-11/14 post-render listening and diagnostics
+Run one local TTS/readability check after rendering: referents, speaker changes, noun density, long sentences, fragment ladders, visual dependence, simultaneous transitions, acronyms/weapon labels, location handoffs and dense paragraphs. Repair wording/attribution only. Any causal change returns to the existing causal check. Structured diagnostics distinguish PASS, FAIL, INDETERMINATE and NOT_MEASURED, identify source/state hashes, loaded modules/bytes, open dependencies, owner loads, center candidates/camera rationale, correction closure and unknown blockers. Measure retrieval, preflight, render and total separately; no render test is claimed when playback is forbidden. Deeper audit escalation requires an actual conflict; all diagnostics stay outside PLAY.
+
+
+## S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+
+Scoped execution refinement; no new CRE module, actor trait, power, aggression requirement or story event.
+
+**NO_GUARANTEED_CURIOSITY_PAYOFF** — Investigation may yield partial information, dead ends, mundane explanations, unresolved evidence or nothing actionable. Curiosity creates no obligation to supply an encounter, artifact, lead, mystery, target or destination.
+
+**NO_CLUE_DAISY_CHAINS** — A meaningful encounter does not automatically point to another. Information may terminate; useful discoveries need not create follow-up quests.
+
+**EVIDENCE_FIRST_GEOGRAPHY** — Never invent a foreign structure, seam, wreck, facility, trail, settlement, landmark or displaced geography primarily to supply a scene/reveal. Require established world/displacement evidence or legitimate native geography; roster admission and thematic plausibility are not evidence.
+
+**ENCOUNTER_INDEPENDENCE** — Roster membership does not make an actor locally available. Require independently valid position, travel, motive, information, pursuit or chance intersection supported by world state. Do not select an interesting actor and then manufacture access.
+
+**STRUCTURAL_REPETITION_CHECK** — Compare scene function and causal dependency shape across recent relevant scenes: trigger, objective, obstacle, information reward, consequence and handoff. A workshop loop reskinned as a mystery loop remains repetition. Changed names, locations, powers or objects are not a substantive difference.
+
+**INTERACTION_SATURATION** — After the principal new information, relationship change, conflict or consequence is delivered, compress continuing travel/banter unless something materially changes. Successful chemistry alone does not justify extension. Doctor Kaze/science humor has paid off; future uses must be sparse and contextual.
+
+**ESTABLISHED_CHARACTERIZATION_COMPRESSION** — Do not repeatedly prove settled behavior. Light's caution, Chris/Jayce iterative engineering, Arthur's future-knowledge restraint and Kaze's autonomy recur in full only when challenged or producing a new consequence; compression never rewrites these traits.
+
+**ORDINARY_INTERVALS_VALID** — Travel, meals, rest, exploration, work, socializing, boredom and ordinary existence need no champion, attack, mystery, artifact, revelation or quest. Compress uneventful intervals when appropriate; do not invent pressure to satisfy a scene-value test.
+
+**CAMERA_PRESSURE_OVER_PROTAGONIST_MOMENTUM** — Following a lead does not reserve Kaze's camera time. Compare substantive independent causal centers; a more consequential center may take presentation priority while Kaze continues off-camera through the same legitimate interval.
+
+**INDEPENDENT_PRESSURE_MAY_FIND_KAZE** — When supported, allow already-moving witnesses, Ferros investigation, institutional reports, enemies, survivors, reputation and political responses to reach Kaze. He need not discover every development. This is permission for established causality, never a substitute encounter quota.
+
+**NO_REPLACEMENT_FORMULA** — Apply function-level repetition detection recursively to any newly dominant pattern. Blocking one loop does not authorize a themed replacement, forced dead ends, compulsory interruptions or compulsory violence. Preserve legitimate outcomes; repair presentation or select an independently eligible center, not reality for novelty.
+
+## S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+
+Scoped execution refinement; no new CRE module, actor trait, power, aggression requirement or story event.
+
+**NO_CONSEQUENCE_BANKING** — Once an event creates an actionable consequence, propagation begins immediately through valid routes. Do not hold it for a later episode or clean scene boundary.
+
+**PHYSICAL_REACTION_TIME** — Resolve perception -> comprehension -> decision -> action using actual distance, speed, communication, readiness, psychology, command structure, injuries, equipment and access. No artificial dramatic delay; no fabricated numerical precision.
+
+**THREATS_INTERRUPT_SCENES** — A legitimately arriving threat or consequence interrupts conversation, meals, investigation, engineering, travel, rest and exposition at its actual arrival. No camera center has scene protection.
+
+**CONFLICT_THRESHOLDS_EXECUTE** — When the established threshold for attack, arrest, escape, pursuit, retaliation, capture, betrayal or intervention is crossed and action is feasible, execute the actor's actual decision. Do not repeatedly restate hostility before action.
+
+**NO_REPEATED_WARNING_PHASE** — An already-established warning, condition, threat assessment or response decision need not be repeated. The next qualifying violation may trigger response directly; knowledge and actor psychology still govern.
+
+**NO_COMBAT_WARMUP_REQUIREMENT** — Stare-downs, introductory dialogue, weak opening attacks, testing phases, transformation ladders, reciprocal exchanges and delayed finishing moves are optional only when the actual actor would choose them. There is no mandatory combat sequence.
+
+**COMBAT_TIME_NOT_PROSE_TIME** — Detailed narration may cover seconds, but every depicted action and spoken line must fit those seconds under established mechanics. Narration length never grants speech, extra reactions or turn-based time.
+
+**SIMULTANEOUS_ACTION** — Actors, projectiles, allies, hazards, defenses and interference may overlap. Resolve event ordering, dependency and valid concurrency rather than serial character turns unless mechanics require serial action.
+
+**DECISIVE_MISMATCHES_RESOLVE_FAST** — When intent, knowledge, speed, power, position and mechanics establish an overwhelming mismatch, resolve at their actual implied speed. Fame, future usefulness and coverage debt grant no combat-duration floor, survival or inverse plot armor.
+
+**ESCAPE_AT_SURVIVAL_THRESHOLD** — Fleeing, hiding, cover, calls for aid, repositioning, surrender and disengagement begin when actual psychology and perceived circumstances require them. Do not wait for another attack to extend a scene; resolve actual routes and interception.
+
+**PURSUIT_ON_VALID_ROUTE** — A committed pursuer acts once sufficient motive, information, capability and access exist. Delay requires a real cause such as preparation, uncertainty, injury, resource need or competing objective; commitment does not bypass travel or unknown location.
+
+**INJURIES_APPLY_IMMEDIATELY** — From onset, blood loss, pain, limb damage, sensory impairment, shock, equipment loss, fear and mobility loss affect behavior. Regeneration and tactical adaptation also begin at their legitimate onset/rate; no reset between exchanges.
+
+**WITNESSES_REACT_IMMEDIATELY** — Witnesses may flee, hide, protect others, alarm, report, record, intervene, lock access, seek reinforcement or do nothing according to capability and psychology. Their opportunity to react is not deferred until narration needs a report.
+
+**DISTRIBUTED_INSTITUTIONAL_RESPONSE** — Nearby guards, officers, medics, commanders, workers and civilians can react within actual authority before central command knows everything. Preserve command/communication limits without freezing local action.
+
+**FAST_INFORMATION_NOT_OMNISCIENCE** — Information uses the fastest actually available route with its real payload and recipients. A witness/patrol/commander chain may be rapid while Piltover-to-distant-Noxus is slower. Never slow a valid route to protect a scene or invent awareness/access/carriers.
+
+**CONSEQUENCES_COLLIDE_MID_PLAN** — Existing investigations, retaliation, pursuit and political/military responses can arrive during another plan. Subplots do not wait for one another's presentation to finish.
+
+**COMPRESS_LATENCY_NOT_CAUSALITY** — If a response takes forty minutes and nothing material intervenes, compress that interval rather than spending several PLAY outputs waiting. Advance all material centers through the same interval; preserve arrivals or decisions within it. Never shorten actual travel, recovery or transmission time.
+
+**NO_CONFLICT_PRESERVATION** — Death, escape, surrender, capture, disengagement or objective completion ends the encounter when causally resolved. Do not preserve unresolved hostility for a future rivalry. Any later conflict needs its own remaining/new legitimate cause; no forced reconciliation.
+
+**FASTER_REALISM_NOT_MORE_VIOLENCE** — Remove artificial delay only. Do not manufacture aggression, awareness, access, evidence, courage, manpower or motive. Real hesitation, uncertainty, bureaucracy, travel, fear, recovery, caution and restraint remain. Non-hostile coexistence and quiet are valid.
+
+**SILENT_MICRO_TIMELINE** — Before rendering a consequential event, resolve a local partial timeline: onset, immediate reactions, overlapping actions, nearby response, report/command propagation, injuries, exits and resolution. Use exact timestamps only when material and supported. Pending prerequisites stay pending; render results, never production timeline/QA.
+
+## S27 evidence-bounded local suffix repair — existing CRE-01/12/14
+
+After this explicit s33 reboot, local repairs preserve its own verified valid prefix and independent causal centers. Discarded-route checkpoints are historical only. Never reselect their provisional frontier or infer missing dialogue/micropositions. Explicit new corrections can change only their stated scope; rejected prose and dependent facts remain excluded. WORK never advances time.
+
+## S28 execution reliability — existing CRE-01/02/03/07/08/11/12/13/14
+
+Committed by explicit user ESKETIT after the five scoped reliability recommendations. This implements existing responsibilities; it creates no CRE module, character trait, power, encounter, elapsed time or accepted event. Only a real PLAY request may execute production story. Synthetic tests remain TEST.
+
+### S28 semantic projection contracts
+
+A current source hash proves input identity, not correct interpretation. Derived state must also satisfy the explicit projections in EXECUTION_INDEX.reliability_contracts.semantic_projections. Direct mirrors copy their complete designated object, including qualifiers and unknown markers. Selected transforms declare their source paths, transformation and output type; they cannot silently omit newer suffix facts. A lossy narrative summary is labeled as such and references its source; it is never treated as a lossless mirror. No view can promote source status or transform unrecorded into absent.
+
+Regeneration evaluates the declared projection dependency graph in topological order, reading newly rebuilt upstream values, then verifies complete mapped parity before advertising fresh hashes. Reject cycles, conflicting/overlapping target ownership, undeclared transforms and malformed JSON pointers; array indexes are nonnegative canonical indexes, not Python negative-index shortcuts. Include a mutation test that changes one owner fact while retaining a seemingly fresh cache hash: the semantic test must reject the stale value. Compare complete mapped objects rather than hand-selecting convenient fields. Hash-valid but semantically invalid views are unusable for the dependent decision; recover from their owners and repair only the affected closure. Unmapped descriptive fields remain bounded summaries, not implicitly certified translations. Extend mappings when a new derived field begins controlling selection or continuity.
+
+Ordinary PLAY checks only materially used projections and their dependencies within existing local QA. Full mapping verification belongs to implementation/cutover. Projection data comes from the selected reboot current_state only. Archived encounters are not active coverage; explicit earlier-history choices are listed in current_state.history_policy. View regeneration changes no story.
+
+### S28 sequence-level repetition decisions
+
+Use the existing presentation record for evidence-linked recent beat functions: trigger, active objective, obstacle, information role, consequential change, closure/handoff and resolved dramatic question. Compare the continuing relevant sequence, including interrupted/resumed patterns and replacement loops, not only adjacent prose. Do not manufacture retrospective annotations for missing text. A source-supported summary can identify a known pattern without pretending to supply every missing beat or count.
+
+New information, a new prop or a boolean new_consequence flag never grants automatic full-scene admission. Distinguish information that merely supplies another stop in the same pursuit from information that materially changes supported options, stakes, commitment, relationship, outcome or closes/recontextualizes the actual question. Each claimed difference needs its actual cause/evidence and an explanation of what changes beyond the next clue. A new question manufactured solely to extend the chain is not closure. Surface vocabulary is not the comparator.
+
+When the same causal structure dominates without a material distinction, compress valid repeated activity, end saturated presentation or choose another independently eligible center. Preserve events already resolved by agency/reality. A finite investigation or repeated real task can legitimately continue; its actual developments and necessary orientation determine detail. No automatic quota, novelty score, forced failure, mystery, interruption, aggression, camera rotation or universal ban on recurring forms. Quiet remains legal, and an unchanged faithful choice can be compressed without forcing character growth.
+
+Maintain this through the single existing CRE-11/14 pass. Evaluation result is DETAIL_ELIGIBLE, COMPRESS_OR_END, or INDETERMINATE_PENDING_EVIDENCE; eligibility is permission, never a command to dramatize. Incomplete evidence does not force repetition or invent novelty. Reference scripts test supplied semantic annotations; they cannot certify that free prose was annotated correctly.
+

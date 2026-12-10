@@ -1,0 +1,905 @@
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: As the embodiment of mischief, imagination, and change, Zoe acts as the cosmic messenger of Targon, heralding major events that reshape worlds. Her mere presence…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/zoe/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: More Sparkles!, Paddle Star!, Spell Thief, Sleepy Trouble Bubble, Portal Jump.
+INFERENCE — ESTIMATED HEIGHT: 4’9" / 1.44m.
+INFERENCE — ESTIMATED WEIGHT: 85 lbs / 38 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+PROFILE 172 / 172
+ZYRA
+
+1. CORE ENTITY & ONTOLOGY
+CONFIRMED — NAME: Zyra.
+CONFIRMED — IDENTITY/TITLE: Rise of the Thorns. Full name: UNKNOWN.
+CONFIRMED — REGION(S)/FACTION ASSOCIATION: ixtal.
+Shared profile rule RP01.
+CONFIRMED — PROVENANCE: Riot base Runeterra continuity.
+Shared profile rule RP02.
+Shared profile rule RP03.
+
+2. CANON & LORE
+CONFIRMED CANON SYNOPSIS: Born in an ancient, sorcerous catastrophe, Zyra is the wrath of nature given form—an alluring hybrid of plant and human, kindling new life with every…
+CONFIRMED SOURCE: https://www.leagueoflegends.com/en-us/champions/zyra/
+Shared profile rule RP04.
+
+3. PSYCHOLOGY & BEHAVIOR
+Shared profile rule RP05.
+Shared profile rule RP06.
+Shared profile rule RP07.
+
+4. VOICE & SPEECH
+Shared profile rule RP08.
+Shared profile rule RP09.
+
+5. VISUAL & AESTHETIC
+Shared profile rule RP10.
+CONFIRMED ABILITY-NAME PROVENANCE: Garden of Thorns, Deadly Spines, Rampant Growth, Grasping Roots, Stranglethorns.
+INFERENCE — ESTIMATED HEIGHT: 5’11" / 1.80m.
+INFERENCE — ESTIMATED WEIGHT: 145 lbs / 65 kg.
+Shared profile rule RP11.
+
+6. GENERATION RULES
+Shared profile rule RP12.
+Shared profile rule RP13.
+Shared profile rule RP14.
+Shared profile rule RP15.
+
+==============================================================================
+SOURCES
+- Riot Games, League of Legends Champion Directory: https://www.leagueoflegends.com/en-us/champions/
+- Riot Games, Data Dragon 16.18.1: https://ddragon.leagueoflegends.com/cdn/16.18.1/data/en_US/champion.json
+- Riot Games, Universe: https://universe.leagueoflegends.com/
+- Riot Games, current base champion voice-over and champion-authored media, verified per activation.
+- Meraki Analytics structured champion dataset, used as a discovery/index aid and checked against Riot roster data: https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json
+- Esports Tales height/weight comparison, used only for explicitly labeled estimates: https://www.esportstales.com/league-of-legends/champions-heights-and-weights
+
+
+</details>
+
+
+<a id="s30-newest-user-addendum"></a>
+## S30 newest user addendum — correction and preservation evidence
+
+Newest user PRE-LIVING-RUNETERRA PATCH NOTES, sections 0–33, received 2026-10-01. This receipt records explicit user statements, not reconstructed original prose. Portrayal/configuration authority: permanent grills, prominent forehead tattoo and neck-down coverage, approximately 99% long-run adult chemistry tendency subject to real agency, rare named Sun Tzu references, current Chris visual, Mimir production firewall and compressed prison updates. Sexual presentation remains non-graphic with fade to black. Architecture work must profile, benchmark, preserve authority/state, prove local benefit and retain exact rollback. Prior completed Living World research is reused, not restarted.
+
+Section 32 recovered fact records:
+```json
+[
+  {
+    "event_id": "W-KAZE-DOOM-VOLUNTARY-SEPARATION",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Kaze",
+      "Doctor Doom"
+    ],
+    "result": "Kaze and Doom already separated voluntarily. No hostility or alliance inferred.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-KAZE-RETURN-PILTOVER",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Kaze"
+    ],
+    "result": "Kaze returned to Piltover; exact street and elapsed travel time were not supplied.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-CAMILLE-PERSONAL-CONFRONTATION",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Kaze",
+      "Camille"
+    ],
+    "result": "Camille personally confronted Kaze about her stolen assembly. Kaze knows Camille Ferros by name, refused its return, and retains it. His persistent flirting met resistance and limited involuntary amusement.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-MAREK-VENN-DEATH-NOTE",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Light Yagami",
+      "Marek Venn"
+    ],
+    "result": "Light Yagami killed Marek Venn using the Death Note and confirmed that it works in Runeterra. This private cause is not investigator knowledge.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-MAREK-VENN-INVESTIGATION",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Caitlyn",
+      "Kaze"
+    ],
+    "result": "Caitlyn investigated Marek Venn’s unexplained death. Kaze voluntarily accompanied her and assisted with reasoning. Persistent flirting produced increasing amusement/chemistry while Caitlyn maintained boundaries.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-CAITLYN-UNIDENTIFIED-VISITOR-CLUE",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Caitlyn",
+      "unidentified young man"
+    ],
+    "result": "Caitlyn learned that an unidentified young man asked for Venn under his alias before the death. She has no confirmed identity, Death Note explanation or omniscient culprit knowledge from this correction.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-ARTHUR-RETURN-FROM-VAN-DER-LINDE",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Arthur"
+    ],
+    "result": "Arthur returned to the group after his Van der Linde visit and remains Cyber-Arthur. Visit details and exact return route remain unprovided.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-CHRIS-JAYCE-MECHANICALLY-FUNCTIONAL",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Chris",
+      "Jayce Talis"
+    ],
+    "result": "Their revolver modification reached mechanically functional status in delivered PLAY. Exact test results, performance, modified revolver identity and new specifications are not supplied.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-THREE-PROMISED-CHITAURI-RELEASED",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Chris",
+      "Catfish Billy",
+      "three promised Chitauri"
+    ],
+    "result": "The three promised Chitauri have been released and remain free. Exact released location, carried equipment and current route are not supplied.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-MCU-CHITAURI-REGROUPING",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "surviving Chitauri"
+    ],
+    "result": "Surviving Chitauri forces are attempting to regroup. No completed reorganization or new commander/location is inferred.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  },
+  {
+    "event_id": "W-MCU-ALLIED-CAPTURES-COMMS",
+    "status": "USER_CONFIRMED_PROVISIONAL_COMPLETED",
+    "kind": "recovered_delivered_fact",
+    "entities": [
+      "Avengers",
+      "captured Chitauri"
+    ],
+    "result": "Avengers have captured Chitauri personnel and are listening to military communications. Exact captors, prisoners, equipment, heard payloads and reception timing remain unknown.",
+    "evidence": "archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32",
+    "original_transcript_available": false
+  }
+]
+```
+
+Other explicitly preserved facts: Caitlyn/Vi remain partners; Kaze retains Camille’s mechanism; Ferros observation remains active; Light/Ryuk remain independent; Daniel are around the Piltover group; Billy is not automatically exterior; THE CRITIC retains its custody; MEAT CANYON total is 10000 = 9996 Chitauri + 3 yordles + Orianna; MCU 2014 Thanos remains dead; Nano Gauntlet remains Tony/allied custody with six Stones; Sanctuary II remains in BIG NIGGA SHIT. No retroactive scene appearances and no story acceptance.
+
+Exact predecessor pending_event (historical, not selected):
+```json
+{
+  "record_kind": "PROVISIONAL_CONTINUATION",
+  "status": "RESUMABLE_BOUNDED_FACTS_MATERIAL_DETAILS_GATED_NOT_ACCEPTED",
+  "owner": "state/current_state.yaml#pending_event",
+  "configuration_cutover": "KAZE-CUTOVER-2026-10-01-GENII-s30",
+  "base_accepted_checkpoint_id": "KNOCKTURNAL-SECOND-TEMPORAL-RELAUNCH-PRE-P01-S19",
+  "accepted_parent_source_at_recovery_sha256": "c674a86751d5847b595876538abfa55a5baf12d7a623af72eb803962a222a0cd",
+  "revision": 5,
+  "checkpoint_id": "S27-WORKING-KAZE-DOOM-LOCAL-REPAIR",
+  "recorded_on": "2026-09-30",
+  "recording_time_is_story_time": false,
+  "story_acceptance": false,
+  "story_advance_by_recovery": false,
+  "last_completed_event_id": "W-KAZE-DOOM-INITIAL-EXCHANGE",
+  "last_completed_anchor": null,
+  "unfinished_step": "Continue from the retained Kaze/Doom initial exchange and non-hostile coexistence, excluding the unsupported structure and its dependent research progression. Do not replay the meeting, return to the workshop cursor or instantiate a replacement site. Exact last valid physical point, ongoing travel and next physical action are unrecovered; resolve only material missing details from later delivered evidence before using them. Independent supported centers remain eligible.",
+  "recovery_basis": [
+    "Newest explicit occupied-object, prisoner species/count, and yordle-retention corrections.",
+    "Latest delivered prose and later user-requested continuation; repeated scenes collapsed once.",
+    "Existing S23 standalone checkpoint used only for earlier facts, never as newest cursor.",
+    "Current visible conversation: five delivered continuations through \"This time, he took the street.\" Newest user corrections address portrayal, prison presentation and local-loop execution; no story acceptance or blanket rollback requested.",
+    "Newest user SCOPED EXECUTION PATCH REQUEST, sections 3–4: authoritative bounded retention and local invalidation. Exact later PLAY prose not supplied or recovered."
+  ],
+  "superseded_checkpoint": {
+    "name": "KAZE_PLAYBACK_CHECKPOINT_S23_MEAT_CANYON.json",
+    "status": "STALE_CURSOR_ONLY; retain as earlier evidence, not current resume point",
+    "sha256": "2520398b577004c28fc88503fe03ef89d9664927e4af0a015c9a63ba90bea493"
+  },
+  "clock": {
+    "elapsed_seconds": null,
+    "relative_anchor": "After the user-confirmed later provisional encounters through the valid Kaze/Doom exchange; exact elapsed interval and simultaneous independent-center endpoints are unrecovered. Local invalidation does not rewind unrelated branches. WORK time delta is zero.",
+    "user_waiting_or_TTS_time_advances_world": false
+  },
+  "completed_events": [
+    {
+      "event_id": "W-NORRA-DEATH",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "death",
+      "entities": [
+        "Kaze",
+        "Norra"
+      ],
+      "result": "Norra killed once; body remains covered at guarded Bandle gateway.",
+      "evidence": "Delivered pilot continuation: Norra confrontation; later Arthur visit."
+    },
+    {
+      "event_id": "W-MCU-THANOS-DEATH",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "death",
+      "entities": [
+        "Kaze",
+        "MCU 2014 Thanos"
+      ],
+      "result": "MCU 2014 Thanos killed once by Black Marrow; no transfer to Earth-616 Thanos.",
+      "evidence": "Preserved S23 checkpoint plus delivered battlefield continuation."
+    },
+    {
+      "event_id": "W-SANCTUARY-CAPTURE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "capture_object",
+      "entities": [
+        "Catfish Billy",
+        "Sanctuary II"
+      ],
+      "result": "Ship stored in BIG NIGGA SHIT; living passengers filtered at intake into MEAT CANYON.",
+      "evidence": "Delivered ship swallow + explicit occupied-object correction."
+    },
+    {
+      "event_id": "W-PRISON-COUNT-10003",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "user_count_correction",
+      "entities": [
+        "Chitauri",
+        "Bandle yordles"
+      ],
+      "result": "10,000 Chitauri inclusive of earlier alien captures + 3 Bandle yordles.",
+      "evidence": "User: okay. then ten thousand it is inside meat canyon, plus three yordles; later 10,000 chitauris correct? and confirmation."
+    },
+    {
+      "event_id": "W-NANO-TO-TONY",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "custody_transfer",
+      "entities": [
+        "Peter Parker",
+        "Tony Stark",
+        "Nano Gauntlet"
+      ],
+      "result": "Tony receives Nano Gauntlet with all six Stones; remains last established holder.",
+      "evidence": "Delivered continuation: Peter reaches trench; Tony takes armored cuff."
+    },
+    {
+      "event_id": "W-ARTHUR-HYPERCHARGE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "ability_reveal",
+      "entities": [
+        "Arthur",
+        "Black Mimir"
+      ],
+      "result": "Hypercharge used on-screen; Mimir now remembers it. No new weapon or above-apex gain.",
+      "evidence": "Delivered two-craft encounter with uninterrupted charge and two shots."
+    },
+    {
+      "event_id": "W-TONY-ARTHUR-REBUILD-DISCLOSURE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "knowledge_transfer",
+      "entities": [
+        "Arthur",
+        "Tony Stark"
+      ],
+      "result": "Tony has heard Arthur remembers Tony helping his erased-branch rebuild; Tony does not gain lived memory of it.",
+      "evidence": "First delivered Arthur/Tony disclosure; later retellings deduplicated."
+    },
+    {
+      "event_id": "W-LEAVE-BATTLEFIELD",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "travel",
+      "entities": [
+        "Kaze",
+        "Chris/Catfish Billy",
+        "Arthur",
+        "Daniel"
+      ],
+      "result": "Main group left battlefield once for Zaun. Tony remains with battlefield duties and Gauntlet.",
+      "evidence": "First completed departure toward Zaun; repeated departures are duplicate tellings."
+    },
+    {
+      "event_id": "W-ARRIVE-ZAUN",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "arrival",
+      "entities": [
+        "Kaze",
+        "Chris/Catfish Billy",
+        "Arthur",
+        "Daniel"
+      ],
+      "result": "Group reached Zaun once.",
+      "evidence": "First delivered lift/stair arrival; later arrivals are duplicate tellings."
+    },
+    {
+      "event_id": "W-CAPTURE-JAYCE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "capture_actor",
+      "entities": [
+        "Catfish Billy",
+        "Jayce Talis"
+      ],
+      "result": "Jayce captured once in Zaun with Mercury Hammer; alive in MEAT CANYON.",
+      "evidence": "First delivered freight-yard capture; repeated captures are not new events."
+    },
+    {
+      "event_id": "W-CAPTURE-CAITLYN",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "capture_actor",
+      "entities": [
+        "Catfish Billy",
+        "Kaze",
+        "Caitlyn Kiramman"
+      ],
+      "result": "Caitlyn captured once with rifle after Kaze restrained/redirected her weapon; alive in MEAT CANYON.",
+      "evidence": "First delivered freight-yard capture; repeated captures are not new events."
+    },
+    {
+      "event_id": "W-ZAUN-EYEWITNESS-REPORT",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "information_carrier",
+      "entities": [
+        "Zaun witnesses",
+        "Enforcers"
+      ],
+      "result": "Local witnesses know the abduction; at least one Enforcer began reporting upward. No automatic world-wide knowledge.",
+      "evidence": "Delivered eyewitness departure and report; latest external local guide/Enforcer presence retained where not conflicting."
+    },
+    {
+      "event_id": "W-TRACKER-PATROL-RESOLVED",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "local_conflict",
+      "entities": [
+        "Kaze",
+        "Arthur",
+        "Daniel",
+        "local guide"
+      ],
+      "result": "Immediate lower-market patrol cleared; flashing target destroyed; tracker returned to local guide. Do not replay as another identical encounter.",
+      "evidence": "Latest completed lower-market passage continuation after capture; earlier interchangeable variants are not additional required patrols."
+    },
+    {
+      "event_id": "W-CAITLYN-BRIEFING-START",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "conversation_cursor",
+      "entities": [
+        "Chris",
+        "Caitlyn Kiramman",
+        "Teemo"
+      ],
+      "result": "Chris returned inside Billy and is listening to Caitlyn explain the external emergency; briefing content and outcome remain unfinished.",
+      "evidence": "Latest completed prose ends: Caitlyn began with the people still exposed in the city. Chris listened."
+    },
+    {
+      "event_id": "W-RELEASE-CAITLYN-JAYCE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "custody",
+      "entities": [
+        "Caitlyn Kiramman",
+        "Jayce Talis",
+        "Catfish Billy"
+      ],
+      "result": "Both released with their weapons. Jayce subsequently returned voluntarily for the agreed inspection and left again; neither remains a prisoner.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c1"
+    },
+    {
+      "event_id": "W-SANCTUARY-INSPECTION-RECORDS",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "knowledge_possession",
+      "entities": [
+        "Chris",
+        "Jayce Talis",
+        "Chitauri technician"
+      ],
+      "result": "A bounded ship-service inspection identified records and unsafe connected assemblies. Chris received a demonstrated copy of the selected maintenance records; no ship command, flight mastery or completed advanced project.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c1"
+    },
+    {
+      "event_id": "W-RELEASE-CHITAURI-TECHNICIAN",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "custody",
+      "entities": [
+        "Catfish Billy",
+        "Chitauri technician"
+      ],
+      "result": "One existing Chitauri technician released alive into the city with equipment; walked away. Its later location is unestablished.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c1"
+    },
+    {
+      "event_id": "W-THREE-CHITAURI-RELEASE-AGREEMENT",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "agreement_knowledge",
+      "entities": [
+        "Chris",
+        "Catfish Billy",
+        "Chitauri transport pilot",
+        "Chitauri launch-recovery worker",
+        "their third companion"
+      ],
+      "result": "Bounded transport/launch information supplied. All three remain prisoners awaiting agreed release on open ground away from inhabitants with equipment. No new three prisoners are added to the count.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c2"
+    },
+    {
+      "event_id": "W-UPPER-ROUTE-AND-TREATMENT-HANDOFF",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "travel_consequence",
+      "entities": [
+        "Kaze",
+        "Arthur",
+        "Daniel",
+        "Jayce Talis",
+        "Caitlyn Kiramman"
+      ],
+      "result": "Kaze made a short spatial bypass, the group brought injured people uphill, and treatment was handed over. That temporary lower-market/landing scar was explicitly closed. Jayce agreed to show Kaze his work; Caitlyn stayed with Enforcers.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c2"
+    },
+    {
+      "event_id": "W-TEEMO-PLACED-AT-BOUNDARY",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "possession_perception",
+      "entities": [
+        "Chris",
+        "Teemo",
+        "three Bandle yordles"
+      ],
+      "result": "THE CRITIC was deliberately placed securely on Chris side of the CLEAR MEAT boundary with Teemo able to see/talk to the three yordles. No later retrieval is narrated. Soul remains permanently bound; no Bandle release.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c2"
+    },
+    {
+      "event_id": "W-ORIANNA-CAPTURE",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "custody",
+      "entities": [
+        "Catfish Billy",
+        "Orianna"
+      ],
+      "result": "Billy swallowed Orianna and her ball during the move toward Jayce workshop. Both entered MEAT CANYON. Chris did not witness that capture; no automatic knowledge given to him.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c3"
+    },
+    {
+      "event_id": "W-MEAT-CANYON-BOTTLENECK-CONFLICT",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "inmate_consequence",
+      "entities": [
+        "Orianna",
+        "three Bandle yordles",
+        "wounded Chitauri survivor",
+        "three release-pending Chitauri",
+        "opposing Chitauri cluster"
+      ],
+      "result": "A dispute over the release-pending group equipment became a fight. Orianna intervened. Split mouth, a leg unable to bear weight, scorched living ceiling and separated armed groups persist. No inmate death was narrated. An informal protection group formed near Orianna/yordles/wounded survivor; the opposing cluster posted two lookouts at the bottleneck. No named gang or total affected count invented.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c3"
+    },
+    {
+      "event_id": "W-WORKSHOP-HAND-EXAMINATION",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "local_examination",
+      "entities": [
+        "Kaze",
+        "Jayce Talis",
+        "Chris"
+      ],
+      "result": "Kaze supplied a maintained detached hand for measuring; Jayce began examining it and Chris pursued a separate mechanical revolver design. No new power or finished device resulted.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c3"
+    },
+    {
+      "event_id": "W-CAMILLE-CABLE-THEFT",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "conflict_possession",
+      "entities": [
+        "Kaze",
+        "Camille"
+      ],
+      "result": "Kaze pursued Camille on rooftops, stopped her attempted strike and tore away one hip cable assembly. Camille withdrew alive with the damaged side disabled; no lost leg or new completed repair. Kaze retained the damaged assembly and later broke a further internal part while inspecting it.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c4"
+    },
+    {
+      "event_id": "W-CAMILLE-FERROS-REPORT",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "information_order",
+      "entities": [
+        "Camille",
+        "Ferros personnel"
+      ],
+      "result": "Camille personally reported Kaze name/appearance/electrical display/physical mismatch and the stolen assembly. She ordered tracing of the assembly and handlers rather than another direct recovery attempt; later harbor information was added. No tracker discovery or new confrontation has occurred.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c5"
+    },
+    {
+      "event_id": "W-SUN-GATES-DAMAGE-AND-EXTRACTION",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "damage_consequence",
+      "entities": [
+        "Kaze",
+        "Jayce Talis",
+        "Arthur",
+        "Chris",
+        "workers",
+        "vessel crew"
+      ],
+      "result": "Kaze held and pushed a moving Sun Gate, damaging gate and operating machinery, a vessel and walkway and injuring workers. Group members came through a Kaze scar. Kaze lifted the trapped edge to free the vessel and moved the ruined gate onto a stone apron through another cut. Obstruction cleared; machinery, vessel and stone damage remain unrepaired. No death was established.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c5"
+    },
+    {
+      "event_id": "W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "relationship_work",
+      "entities": [
+        "Kaze",
+        "Jayce Talis",
+        "Chris"
+      ],
+      "result": "Jayce declined Kaze power-through-machinery proposal while agreeing to continue Chris independent mechanical firearm project. Kaze reabsorbed the detached hand. Chris has a drawing/measurements and resumed work, not a completed or tested upgrade.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c5"
+    },
+    {
+      "event_id": "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "status": "PROVISIONAL_COMPLETED",
+      "kind": "conversation_cursor",
+      "entities": [
+        "Kaze",
+      ],
+No destination, willing engineer or source lead is yet established.",
+      "evidence": "archive/full_history_and_provenance.md#s26-c5"
+    },
+    {
+      "event_id": "W-JUNGLE-HUNTER-1987-KILLED-MASK-RETAINED",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "death_custody",
+      "entities": [
+        "Kaze",
+        "Jungle Hunter (1987)"
+      ],
+      "result": "Kaze killed the 1987 Jungle Hunter and retains the mask. No other salvage, assimilation, mask functionality or exact combat sequence inferred.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    },
+    {
+      "event_id": "W-KAZE-HULK-ENCOUNTER",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "encounter",
+      "entities": [
+        "Kaze",
+        "Hulk"
+      ],
+      "result": "Kaze/Hulk encounter occurred. Exact Hulk incarnation, exchange, outcome beyond the encounter and later whereabouts are not supplied.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    },
+    {
+      "event_id": "W-KAZE-NOXIAN-INFORMATION-ACCESS",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "information_access",
+      "entities": [
+        "Kaze"
+      ],
+      "result": "Kaze reached Noxian information routes; exact route, carriers, travel times and coordinates are not supplied.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    },
+    {
+      "event_id": "W-KAZE-SWAIN-EXCHANGE",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "information_exchange",
+      "entities": [
+        "Kaze",
+        "Swain"
+      ],
+      "result": "Kaze and Swain interacted and exchanged information. Exact payload/terms are not supplied; do not broaden either actor knowledge.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    },
+    {
+      "event_id": "W-KAZE-LEARNS-DOOM-ROUTE",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "knowledge",
+      "entities": [
+        "Kaze",
+        "Doctor Doom"
+      ],
+      "result": "Kaze legitimately learned Doctor Doom name/location route. Route existed and led to meeting; exact directions and later continued usefulness are not supplied.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    },
+    {
+      "event_id": "W-KAZE-DOOM-INITIAL-EXCHANGE",
+      "status": "PROVISIONAL_COMPLETED_USER_CONFIRMED",
+      "kind": "encounter_relationship",
+      "entities": [
+        "Kaze",
+        "Doctor Doom"
+      ],
+      "result": "Kaze met Doctor Doom. Their established initial dialogue, personality clash, limited information exchange and non-hostile coexistence remain; exact lines/payload and physical endpoint are unrecovered.",
+      "evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+      "original_rendered_passage_available": false,
+      "evidence_level": "EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE"
+    }
+  ],
+  "reality": {
+    "location": "Split independent centers. Kaze and Doom have met; exact retained encounter location and later movement are unrecovered. Other supplied positions remain last observations at the s26 cursor, not a synchronized current-world freeze.",
+    "exterior_group": [
+      "Kaze",
+      "Chris",
+      "Arthur",
+      "Daniel"
+    ],
+    "chris": {
+      "location": "Jayce workshop",
+      "state": "EXTERIOR",
+      "carried": "Current post-Arthur outfit and revolvers; one revolver is on the workbench. THE CRITIC was last left securely at the interior boundary, not currently carried.",
+      "task": "Working with Jayce on a mechanical revolver modification after obtaining drawing/measurements. No finished modification or live-fire test.",
+      "prison_role": "Not managing inmates; no knowledge of Orianna capture or subsequent fight automatically inferred."
+    },
+    "billy": {
+      "state": "NOT_EXTERIOR",
+      "location": "Same shared-bond continuity as Chris at Jayce workshop; no separate body",
+      "custody": "Prisoners, equipment and storage persist through switches. Activity-specific Billy-active requirements remain unchanged."
+    },
+    "kaze": {
+      "location": "Last retained Kaze/Doom interaction; exact native coordinates and current travel status UNKNOWN. Unsupported industrial structure is not a valid location.",
+      "motive": "Existing source psychology unchanged. Meeting with Doom is completed; continued travel or separation remains voluntary and not executed by this repair. No mandatory next mystery or engineer.",
+      "carried": "Camille damaged cable/reel assembly and broken internal fragment, secured by living body fibers",
+      "detached_hand": "Reabsorbed; no hand or free specimen left in Jayce workshop",
+      "no_invented_quest": true,
+      "retained_jungle_hunter_mask": {
+        "owner": "Kaze",
+        "origin": "Jungle Hunter (1987)",
+        "status": "USER_CONFIRMED_RETAINED",
+        "functional_condition": "UNKNOWN",
+        "equipped_state": "UNKNOWN"
+      }
+    },
+    "arthur": {
+      "location": "Harbor; last helping crew secure the damaged vessel. No return to workshop yet narrated.",
+      "hypercharge_first_reveal_completed": true,
+      "Tony_disclosure_completed": true,
+      "field_active": true
+    },
+"location": "Outside Jayce workshop after speaking with Kaze
+      "new_form_or_injury_from_recovery": false
+    },
+    "daniel": {
+      "location": "Last explicitly shown at Jayce workshop. Subsequent transient actions unrecorded; not absent or inactive by inference.",
+      "unknown_transient_state_preserved": true
+    },
+    "prison": {
+      "zone": "MEAT CANYON",
+      "chitauri": 9999,
+      "bandle_yordles": 3,
+      "later_named_captives": [
+        "Orianna"
+      ],
+      "known_current_total": 10003,
+      "scope_of_10003": "Historical first 10003 was 10000 Chitauri + 3 Bandle yordles before Jayce/Caitlyn intake. Current 10003 is 9999 Chitauri + 3 retained Bandle yordles + Orianna after the recorded releases/intake; see count_reconciliation.",
+      "bandle_yordles_must_remain_imprisoned": true,
+      "actor_complete_count_known": false,
+      "armed_captives_remain": true,
+      "injuries_relationships": "Earlier wounded transport survivor and supplies/yordle assistance persist. Later fight adds the recovery worker split mouth, an opposing Chitauri leg injury, scorched ceiling and armed separation; no new healing or death inferred.",
+      "named_equipment": {
+        "Orianna": "Her ball remains with her"
+      },
+      "cell_micro_layout": "Earlier shared-versus-adjacent Caitlyn/Jayce cell ambiguity remains historical unknown. Orianna entered the later-described occupied holding area with an established bottleneck. No complete floor plan inferred.",
+      "count_reconciliation": "10005 at briefing - Caitlyn - Jayce - one Chitauri technician + Orianna = 10003. Three release-pending Chitauri were already included. No narrated inmate deaths.",
+      "released_in_this_suffix": [
+        "Caitlyn Kiramman",
+        "Jayce Talis",
+        "one Chitauri technician"
+      ],
+      "release_pending": [
+        "Chitauri transport pilot",
+        "Chitauri launch-recovery worker",
+        "their third companion"
+      ],
+      "informal_groups": "Orianna with three yordles, wounded survivor and release-pending Chitauri; opposing armed Chitauri cluster at bottleneck. These are observed groupings, not named formal gangs.",
+      "highlight_presentation": "Brief material updates by default; independent of Chris. No mandatory update each PLAY."
+    },
+    "sanctuary_ii": {
+      "location": "BIG NIGGA SHIT",
+      "living_occupants_remaining": 0,
+      "status": "Captured; neither automatically deactivated nor repaired; no crew aboard requiring clearance."
+    },
+    "teemo": {
+      "location": "Permanently bound to THE CRITIC, last secured on residential side of CLEAR MEAT boundary facing the three yordles; no later retrieval narrated.",
+      "state": "Post-ASU Scout identity; Bandle captivity/Norra grief and resentment persist; no release or separation."
+    },
+    "nano_gauntlet": {
+      "holder": "Tony Stark / Iron Man",
+      "contains_all_six_stones": true,
+      "location": "Last established with Tony at battlefield",
+      "knowledge_only_last_observed_not_paused": true
+    },
+    "norra": {
+      "status": "Dead in this provisional branch; covered at guarded Bandle gateway"
+    },
+    "local_tracker": {
+      "holder": "Local guide after Chris returned it",
+      "location": "Lower market; borrowed inspection did not transfer permanent ownership"
+    },
+    "alien_component": {
+      "blue_lens": "Stored with Chris supplies; required matching controls/cannon housing already identified, not a new mystery",
+      "parent_cannon": "Captured in oversized storage",
+      "advanced_project_completion": false,
+      "maintenance_records": "Selected copied Sanctuary II service records obtained and demonstrated during inspection; actual understanding is bounded. No command access or flight mastery."
+    },
+    "workstation": {
+      "available": "Current s23 dual monitors and foot-controlled silent replay while Billy active",
+      "saved_clip": "One short view of Arthur/destroyed craft was manually saved in delivered prose; does not prove a full firing recording or audio.",
+      "inventory": "No other old clips inferred."
+    },
+    "event": {
+      "global_onset_status": "Established in the delivered provisional run; current population is not waiting for a new onset.",
+      "later_knockturnal_displacement_waves_allowed": false,
+      "reconciliation_aftereffects_new_remaps_allowed": false,
+      "geography": "Previously established Zaun/Piltover travel persists. Later Noxian information access and Doom meeting are user-confirmed; exact route/coordinates unrecovered. Anonymous industrial structure and solely dependent geography are rejected; no replacement site."
+    },
+    "mcu_endgame": {
+      "banner_snap_completed_in_current_working_branch": true,
+      "returned_population_restored_in_current_working_branch": true,
+      "banner_snap_injury": "Previously depicted right-arm injury; no new healing or condition update inferred.",
+      "thanos_mcu_2014": "Dead in working branch; Earth-616 identity unaffected.",
+      "ebony_maw": "Current working status not established; do not import erased-branch death.",
+      "tony_stark": "Last established alive at battlefield with Nano Gauntlet; no fatal snap.",
+      "thanos_force": "Surviving forces not automatically disabled; some withdrew, others remained active at last observation.",
+      "allied_response": "Wounded evacuation and residual combat were ongoing at last established observation; no offscreen resolution invented."
+    },
+    "native_threads": {
+      "Bandle": "Norra covered at guarded gateway; witnesses testing paths; Arthur already delivered their message to Teemo. No Bandle-captive release.",
+      "Noxus": "Checkpoint suffered casualties and withdrew; a rider carried observations of alien weapon/armor performance. Swain had reports and issued observation/adaptation orders. Later carrier/Zaun events are not automatically known there. Later user-confirmed Kaze/Swain interaction and exchange supersede any inference that they have not met; precise exchanged payload and institutional dissemination remain unknown.",
+      "Piltover": "Earlier projector guard/report process preserved. Caitlyn correction was dispatched; latest Sun Gates damage and Ferros orders as separately recorded. No automatic citywide/foreign knowledge.",
+      "Zaun": "Initial abduction and lower-market obstruction are completed history. Captives released, injured handed to care uphill. Guide retains tracker; no further guide itinerary established.",
+      "Singed": "Earlier residue-sample observation/containment shown; no current reunion, new bargain or knowledge of this group assumed.",
+      "other_regions": "Earlier bounded observations/concerns remain as depicted. They do not establish detailed unshown campaigns, counts, positions, alliances or universal awareness."
+    },
+    "group_is_split": true,
+    "caitlyn": {
+      "custody": "FREE",
+      "location": "Last shown with Enforcers/treatment handoff",
+      "equipment": "Her rifle retained",
+      "knowledge": "Corrected abduction/release report through Enforcers. Later Orianna and Kaze harbor facts not automatically known."
+    },
+    "jayce": {
+      "custody": "FREE",
+      "location": "His workshop with Chris",
+      "equipment": "Mercury Hammer retained",
+      "task": "Chris separate mechanical work continues. Kaze proposal declined; no new implant fabricated."
+    },
+    "camille": {
+      "custody": "FREE",
+      "location": "Last shown with Ferros personnel",
+      "condition": "One cable assembly removed; damaged side disabled pending repair. Intact side remains. No repair completion or new injury invented.",
+      "knowledge": "Direct Kaze encounter and subsequently received harbor report; does not know all powers, all associates or full prison roster.",
+      "orders": "Trace missing mechanism and anyone examining/accepting it; avoid direct recovery from Kaze."
+    },
+    "sun_gates": {
+      "status": "One gate removed from shipping obstruction to stone apron; operating machinery, vessel, walkway and landing/apron damage remain",
+      "injuries": "Workers/crew injured as narrated; no fatality or total recovery established",
+      "ongoing": "Vessel securing/rescue and local response proceed from real resources and information; not a mandatory next-camera scene."
+    },
+    "spatial_routes": {
+      "lower_market_landing": "Explicitly closed after crossing",
+      "workshop_harbor": "Established during rescue and used for return; final closure was not narrated. Do not infer closed or limitless future availability.",
+      "gate_to_apron": "Closed after moving the gate",
+      "workshop_rooftop_slit": "Closed after brief discussion/assembly retrieval"
+    },
+    "doctor_doom": {
+      "last_supported_interaction": "Initial dialogue, personality clash, limited exchange and non-hostile coexistence with Kaze",
+      "location": "Exact valid physical endpoint UNKNOWN; rejected structure excluded",
+      "objectives": "Independent source-defined objectives preserved; no new particular objective supplied",
+      "travel_with_kaze": "Permitted by user, not guaranteed or newly enacted",
+      "allegiance": "No alliance inferred"
+    },
+    "jungle_hunter_1987": {
+      "status": "Dead; killed by Kaze in user-confirmed provisional history",
+      "mask_holder": "Kaze",
+      "other_custody_or_rewards": "UNKNOWN_NOT_CREATED"
+    }
+  },
+  "knowledge": {
+    "returning_travelers": "Retain legitimate pre-reset memories; do not stage amnesia/first discovery of things they already experienced. Old-world locations or decisions are not guaranteed current-world facts.",
+    "Tony": "Heard Arthur explanation once; no retroactive personal memory or established intimate trust.",
+    "Caitlyn_Jayce": "Both know their confinement and release, Chitauri/Bandle prisoners and rifle Teemo. Jayce additionally witnessed ship inspection and subsequent workshop/harbor events. Neither knows Orianna intake merely from source/state access.",
+    "Chris": "Has copied maintenance records, bounded transport information and mechanical measurements/drawing. Knows Kaze took cable assembly from a gray-haired woman with blade legs and damaged Sun Gates. No automatic identity of Camille/Ferros or inmate fight knowledge.",
+    "Mimir": "First-person sole narration; remembers completed Hypercharge and delivered events. No narrator-script/source access, telepathy or actor knowledge transfer.",
+    "Kaze": "Prior valid direct experience/cable-theft knowledge remains, including no automatic Camille/Ferros identity. Later Jungle Hunter/Hulk encounters, Noxian information access, Swain exchange, legitimate Doom name/location route and Doom meeting are confirmed by user. Exact exchange payloads UNKNOWN. No unsupported structure-derived evidence, missing-half trail or second-boundary progression.",
+    "Doctor_Doom": "Participated in the preserved initial Kaze exchange. Exact acquired information UNKNOWN; no source/narrator knowledge, structure-derived displacement proof or alliance inferred.",
+    "Swain": "Participated in user-confirmed Kaze exchange; exact payload/terms and onward dissemination UNKNOWN. No universal knowledge of Kaze or his group."
+  },
+  "open_threads": [
+    {
+      "thread": "Kaze / Doctor Doom independent continuation",
+      "actors": [
+        "Kaze",
+        "Doctor Doom"
+      ],
+      "want": "Source-faithful independent interests; no guaranteed travel partnership or new mystery",
+      "obstacle": "Exact valid location and unrecovered exchange payload may block dependent actions; rejected industrial evidence cannot supply a route",
+      "next_result": "Unresolved; valid coexistence preserved, ordinary travel/quiet/separation possible only when causally executed during PLAY, not during this repair."
+    },
+    {
+      "thread": "Chris independent mechanical project",
+      "actors": [
+        "Chris",
+        "Jayce Talis"
+      ],
+      "want": "Improve mechanical fit using the measured design",
+      "obstacle": "Actual fabrication, compatible materials and testing still needed",
+      "next_result": "Work underway; routine machining compresses. No unlocked new weapon until genuinely completed."
+    },
+    {
+      "thread": "Harbor consequences",
+      "actors": [
+        "Arthur",
+        "workers",
+        "vessel crew",
+        "local authorities"
+      ],
+      "want": "Secure damaged vessel, tend injuries and handle lost infrastructure",
+      "obstacle": "Damage/resources/access remain real",
+      "next_result": "Ongoing; no automatic repair, new casualty or compulsory main-group return."
+    },
+    {
+      "thread": "Ferros response",
+      "actors": [
+        "Camille",
+        "Ferros personnel"
+      ],
+      "want": "Trace stolen mechanism and handlers",

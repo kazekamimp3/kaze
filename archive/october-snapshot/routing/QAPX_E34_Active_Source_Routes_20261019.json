@@ -1,0 +1,51 @@
+{
+  "schema": "S7NS_QAPX_E34_SCOPED_ROUTES_V1",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "source_precedence": [
+    "latest_direct_author_in_chat",
+    "authority/QAPX_E34_Current_Author_20261019.md",
+    "continuity/CURRENT.json",
+    "continuity/DELIVERY_LEDGER.json",
+    "continuity/episodes/E34/S3_Episode_34_Checkpoint.json",
+    "current_complete_character_and_mechanics_owners",
+    "dated_routes_plans_historical_only"
+  ],
+  "current_evidence_owner": "state/E34_Current_QAPX_20261019.json",
+  "current_author_owner": "authority/QAPX_E34_Current_Author_20261019.md",
+  "project_scoped_owners": {
+    "scene_application": "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md",
+    "narrator": "canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md",
+    "belly": "canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md",
+    "tpp": "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md",
+    "keke": "canon/characters/K_K_E34_Application_State_20261019.md",
+    "research": "research/S7NS_E34_Comedy_Research_Routes_20261019.md"
+  },
+  "connected_complete_owner_routes": {
+    "keke": "character_sources/KK_Keke_Complete_Character_Source_20261019.md",
+    "zid": "continuity/author/KK_Keke_and_Zid_Scoped_Esketit_20261019.json",
+    "deadpool": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+    "deadpool_deep": "research/Deadpool_Three_Film_Transcripts_Fourth_Wall_DeepPass_20261019.md",
+    "rick_athf_trover_tpp_deep": "research/Rick_ATHF_Trover_TPP_Comedy_Dialogue_DeepPass_20261019.md",
+    "tpp_audit": "continuity/editorial/S7NS_Projectwide_Story_Comedy_Routing_Audit_After_E34_20261019.md",
+    "user_editorial": "continuity/author/Deadpool_Deep_Fidelity_E34_Quality_Direction_20261019.json"
+  },
+  "legacy_indexes": [
+    "routing/MASTER_SOURCE_INDEX.json",
+    "complete_sources/ACCESS_INDEX.json",
+    "authority/Resolution_Register.json"
+  ],
+  "indexes_only_not_complete_owner": true,
+  "sole_procedure": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+  "character_effects_not_replayed": [
+    "K.K. E33 birth",
+    "Shake/Frylock E33 ingress",
+    "TPP three child E33 recruitment",
+    "Clifford E33 surgery",
+    "Mimir E33 fall",
+    "E34 Dana and Mana egress",
+    "E34 K.K. killing and Pell ledger sale"
+  ],
+  "no_automatic_project_ui_install": true,
+  "no_play": true,
+  "no_auto_acceptance": true
+}

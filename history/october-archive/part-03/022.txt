@@ -1,0 +1,1090 @@
+### Superseded s34 owner: state/unresolved.yaml
+PREDECESSOR_SHA256: 17baf25366b71e52546aaf8eaef0289d7ebcb7a056b818c9c0de0fe422181f9a
+PREDECESSOR_BYTE_LENGTH: 12668
+<predecessor_payload>
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-04-GENII-s34-ARCANE-SPINE
+module_id: unresolved
+policy: Unknown stays unknown. Character/event owners may contain narrower protected unknowns; this ledger records
+  cross-cutting/current blockers and does not erase owner-local unknowns.
+current_blockers:
+- id: CATFISH_PENITENTIARY_EXACT_ROSTER_COUNT
+  known: Selected delivered evidence establishes two captured exchange guards and VI.3 attempted restraint loosening;
+    full roster remains unknown. No older discarded-route population imported.
+  unknown: Unprovided later changes, complete individual inmate identities/social map and later containment-failure
+    details; do not invent from roster membership or future plans.
+- id: SECOND_RELAUNCH_TRANSIENT_CARRYOVER
+  known: Legitimately earned permanent progression, memories and owned signature equipment carry for Kaze, Chris/Catfish
+Billy, Arthur and Daniel.
+  unknown: Exact temporary injury/fatigue persistence, intoxication, temporary charge states and non-established transient
+    transformations. do not turn this blocker into a
+    reason to erase known form state.
+- id: SECOND_RELAUNCH_ERASED_BRANCH_INCIDENTAL_CUSTODY
+  known: BELLY OF THE BILLY and specifically established persistent pre-second-reset possessions such as Teemo's preserved
+    remains and the current THE CRITIC/Teemo bind remain available under their owners.
+  unknown: Whether any incidental pre-second-relaunch Paragon prisoners, debris, generic salvage or other temporary
+    custody/resources cross the reset; fail closed unless explicit persistent ownership/evidence establishes an exception.
+- id: COUNT_FEEDSTOCK_AND_AMMO_INVENTORY
+  known: Arthur currently owns UNSHAKEN, HIGH NOON and THE COUNT with shared feedstock-bounded generated-ammunition
+    architecture.
+  unknown: Exact compatible feedstock/material/energy reserves carried at the second-relaunch opening; derive from
+    established carried custody or later fabrication.
+- id: KAZE_BLACK_CURRENT_OFFSCREEN_ACQUISITION
+  known: BLACKCURRENT is current/earned/carried.
+  unknown: Exact unshown qualifying route/timing/access and whether Cole died; do not invent.
+- id: KAZE_SHINIGAMI_SHRINE_OFFSCREEN_ACQUISITION
+  known: Complete Sukuna assimilation/SHINIGAMI SHRINE is current/earned/carried using selected ch238 full-reincarnation
+    package.
+  unknown: Exact unshown encounter/access/assimilation choreography; do not invent.
+- id: CHRIS_CRITIC_PROVENANCE_AND_FUTURE_SERUM
+  known: Core THE CRITIC, Teemo optic/toxic revision and soul bind remain current. VIOLET ASCENDANCY is future/unearned
+    by s29 correction.
+  unknown: Unshown Critic chronology remains unknown. Serum sourcing, recipe, tests and administration must occur
+    on screen with legitimate collaborators, never retroactively filled.
+- id: TEEMO_REVEAL_WITNESS_SET
+  known: The preservation reveal occurred in accepted Paragon history; Chris revealed the body, Billy was surprised,
+    Kaze participated in the corpse-check/bind sequence, and Black Mimir's audience reaction occurred.
+  unknown: Exact remaining actor witness/knowledge set beyond those established participants; do not grant knowledge
+    to everyone merely because the audience saw it.
+- id: ARTHUR_LATER_FEVER_VISION
+  known: First blast/death/vision sequence is fulfilled erased-history; later repeat matches the first vision through
+    WHITE.
+  unknown: What exists after WHITE.
+- id: ARTHUR_POST_REBUILD_DEATH_NOTE_INTERACTION
+  unknown: Death Note eligibility/effect after brief death + BLACKLIGHT/cyber reconstruction; no blanket immunity.
+- id: ACTIVATION_GATED_ROSTER_SNAPSHOTS
+  unknown: Any exact source snapshot still explicitly marked protected/activation-gated by roster; resolve before
+    consequential portrayal.
+- id: ROSTER_DEEP_PROFILE_SOURCE_GAPS
+  known: 5 inherited rows still have the original missing-deep-profile gates. S29 adds bounded profiles for its selected
+    rows; comic-panel/gear/audio limits remain explicit and are not full-fidelity PASS claims.
+  affected_entity_ids:
+  - obito_uchiha
+  - thor_gow_ragnarok
+  - jormungandr_gow_ragnarok
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  unknown: Missing deep fidelity source text and any still-unselected snapshot details.
+  resolution: Demand-load or recover material profile before dependent portrayal. Admission, current-world presence
+    and actor knowledge are not inferred from readiness.
+  known: Six form measurements approved; established gamma stages unlocked by s30 author correction; Ki removed; ranged
+    bite/acoustic kit current.
+  unknown: Ranged-bite/acoustic numeric ranges, unmapped gamma counterpart scales/labels and unshown historical acquisition
+    details. Unknown parameters do not relock approved availability.
+- id: S30_REMAINING_ART_DRAFTS
+  known: Eight approved images restored and packaged unchanged; obsolete tattoo references superseded by final Kaze
+    study.
+  unknown: Group scale remains unapproved. A future full Kaze turnaround and any unrecovered original Arthur body
+    image are not required runtime dependencies; current study/weapon companion and preserved text control.
+- id: S29_BOUNDED_FIDELITY
+  known: 63 MK + 7 targeted non-MK identities/source points committed with bounded profile evidence.
+  unknown: Consequential unsupported Kameo/brief-appearance detail, exact selected frame loadouts, original Venompool/Venom-Punisher
+    panels and full audio performance remain unaudited. Use available supported actions; gate only dependent unknowns.
+- id: S30_UNAPPROVED_BRAINSTORMING
+  known: The Unbound is a proposal; alignment table and group scale are drafts. Explicit later owner approvals are
+    integrated.
+    timing.
+- id: S30_RECOVERY_EVIDENCE_GAPS
+  known: 224 visible post-s29 messages preserved in cold archive; explicit final Kaze art and seven other approved
+    assets included.
+  unknown: Redacted popup wording/selections, exact unseen five-map-addition text and unrecovered 110-anchor interactive
+    implementation; do not reconstruct from hidden state.
+- id: DANIEL_MYTHIC_PARAMETERS
+  known: 'Four approved additions: magical lock opening, immobilization spell, spear-drawn protective circle, cloud
+    somersault; three-heads/six-arms excluded.'
+  unknown: Exact ranges/durations/costs/resistance/target compatibility/circle permeability/cloud distance and speed.
+- id: S31_KAZE_LUNG_SMOKE_PARAMETERS
+  known: Kaze can deliberately exhale a large dense physically dispersible smoke cloud; current utility and compatible
+    toolkit interactions are approved.
+  unknown: Exact maximum volume, duration, generation rate, particulate chemistry, visibility-distance curve and unusual
+    biological source details. Base smoke gains no toxicity/explosion/magic/anti-sense property from these unknowns.
+- id: S31_DANIEL_LIQUOR_PARAMETERS
+  known: Daniel's Wukong-like refill produces his own exceptionally potent, very flammable magical alcohol; bottle
+    remains breakable.
+  unknown: Exact ABV/equivalent potency, chemistry, flash point, refill throughput and species-specific intoxication
+    curve; none may be invented as a numeric universal.
+- id: S31_ADULT_RELATIONSHIP_OUTCOMES
+  known: Kaze romance OFF at reboot opening. Possible later enabled adult relationships remain consent/agency-bound
+    and non-graphic; no old relationship restored.
+  unknown: Any specific future hookup, group-sex outcome, jealousy/fallout, negotiated openness or relationship state
+    until actually caused on-screen.
+protected_historical_unknowns:
+- id: ARTHUR_BLAST_IMPLEMENTATION
+  known: The wrong-cowboy blast/rescue/death/vision/rebuild chain is fulfilled before the second reset.
+  unknown: Exact attacker/operator, weapon/device, location/timing and evidence-chain details not already established;
+    do not fabricate them retroactively.
+- id: ARTHUR_EMERGENCY_INITIAL_POWER
+  unknown: Exact immediately available emergency power solution used during the historical life-saving rebuild before
+    later AllSpark/IDC Power Stone integration.
+resolved_or_retired_s19:
+- id: TEMPORAL_RELAUNCH_PART3
+  resolution: superseded by explicit Second Temporal Relaunch to pilot opening; old provisional Part 3 remains zero-authority.
+- id: CURRENT_GLOBAL_COORDINATES
+  resolution: old Part-2 pursuit coordinates no longer current; second-relaunch pilot positions are separately protected
+    above.
+- id: MCU_NANO_GAUNTLET_CUSTODY
+  resolution: old post-Snap custody question erased with first-relaunch world state; current pilot sequence restores
+    pre-Snap source custody when instantiated.
+- id: BLACK_ORDER_CURRENT_COMMAND
+  resolution: old post-Thanos/Ebony command-fragmentation question erased with first-relaunch world state.
+- id: ARTHUR_PRE_BLAST_GATE
+  resolution: superseded; Cyber-Arthur/THE COUNT are current carried earned state.
+- id: TEEMO_RIFLE_SOUL_BIND
+  resolution: completed before the second reset; Teemo soul-consciousness is permanently bound to THE CRITIC, while
+    exact metaphysical irreversibility mechanism remains owner-local protected detail.
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed before the second reset with Black Mimir reaction; no first-showcase obligation remains.
+resolution: earned before the second reset
+resolved_or_retired_s18:
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  resolution: Old Kamui/Kokugan retired; explicit s29 right Eternal Mangekyō/left Six-Tomoe replacement current.
+- id: UNCLE_RUCKUS_NARRATION
+  resolution: removed; Black Mimir sole narrator
+- id: CHRIS_MINI_BILLY_STABLE_COEXISTENCE
+  resolution: No mini-Billy in any current transition or stable state; s29 inside-out jaw switch replaces the old
+    sequence.
+resolved_or_retired_s20:
+- id: DEAD_MANS_HAND_AMMUNITION
+  resolution: deleted entirely from active/current/future/latent Arthur weapon canon; old historical mentions are
+    superseded and cannot supply rounds/mechanics
+- id: PRETTY_TAHITI_NAME_AND_HYBRID_FORM
+  resolution: superseded; current dedicated shotgun is HIGH NOON, which shares one transforming primary platform with
+    THE COUNT
+resolved_or_retired_s30:
+- id: DANIEL_FORM_ACCESS
+  resolution: All eleven existing listed forms unlocked by explicit correction; mechanics/parameters remain bounded.
+  resolution: Established gamma stages unlocked; no new acquisition scene or Ki.
+- id: DANIEL_BOTTLE_FABRICATION
+  resolution: Retired future Chris project; current breakable refill/chill bottle preserved.
+historical_protected_gap_route: archive/full_history_and_provenance.md; old dialogue/order/micropositions never block
+  the new root or become invented facts
+s33_protected_unknowns:
+- Exact reboot current micropositions, unprovided dialogue, elapsed durations and total independent chronology remain
+  uninstantiated.
+- Opening transient injuries/fatigue/form activations and exact ammunition/feedstock/salvage/prison census remain
+  unknown except explicit carried owner state.
+- Orianna exact current location/custody and detailed Arcane/clockwork-origin synthesis; no automatic old imprisonment/release/reunion
+  or cure known to Singed.
+- How restored human Vander relates moment-to-moment to adult Jinx/Ekko; no invented reconciliation conversation or
+  private shared history.
+- Exact Runeterra bounty denominations/exchange rate, future contract terms and target intelligence remain unearned.
+- Future regional travel/access, institutional knowledge, transformation timing and battle outcomes remain causal
+  and unplayed.
+- Unresolved unrelated roster identities/ontologies remain bounded in existing owners.
+- Spruce voice-specific realized duration and future generated narration require actual later PLAY; no empirical audition
+  during WORK.
+resolved_by_s33:
+- reboot numbering begins Act I Episode 1/3
+- VII–XII regional spine with conditional XIII aftermath
+- human Vander opening; Warwick future
+- human pre-transformation Viktor
+- adult post-Shimmer Jinx with living Silco
+- pre-magic Mel; living pre-arrival Ambessa
+- 'classic Savage Hulk #181 earlier encounter'
+- current Ekko Z-Drive up to 4-second actual local-world safe rewind
+- Daniel 5 foot 5, age 38; Chris 41; Billy circa1200; Arthur circa36
+- old active provisional frontier discarded
+- Kaze romance OFF
+
+</predecessor_payload>
+
+### Superseded s34 owner: visuals/visual_manifest.yaml
+PREDECESSOR_SHA256: 31a5b07bc0614631dde4dc3bee1d22ffde321a6af9191338304f3dac1d0a5569
+PREDECESSOR_BYTE_LENGTH: 6254
+<predecessor_payload>
+schema_version: 4
+cutover: KAZE-CUTOVER-2026-10-04-GENII-s34-ARCANE-SPINE
+source_scope: appearance_and_reference_geography_only
+mechanics_from_images: false
+visuals:
+- visual_id: billy_baseline
+  path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Current closed-mouth swamp-horror design; compass Scout badge. Text mechanics and measurements control.
+  approved_source_filename: 9440C854-6634-4C9F-8F36-EB1647F4FA97.jpeg
+  byte_length: 723022
+  sha256: 8bda731f301989a9e660469af306af19cb7dbc5e25a800d2bbb3269ba7ba3da6
+- visual_id: kaze_reference
+  path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/kaze_future_progression.md
+  scope: Final explicit user lock; supersedes all earlier Kaze sheets, neck and arm references. Current owner locks
+    RIGHT red Eternal Mangekyo / LEFT purple Six-Tomoe eyes with no white-eye fallback, exposed KAZE abdomen/DNR forehead
+    identification cues and living right-side BLACKLIGHT; assets unchanged.
+  approved_source_filename: 50067575-3869-4C6A-A2C9-40A6B6CEB219.jpeg
+  byte_length: 801443
+  sha256: 72a7674cc8b2f4904d6a7988618f2feee1d089c8a97502efdcdeeb7656f4d4dc
+- visual_id: chris_current
+  path: 10_CHRIS_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_current.md
+  scope: Hidden-blade panel is FUTURE concept, not current equipment; CHOW MAIN spelling controls over inset typo.
+  approved_source_filename: EF51F8FD-6737-4759-BD61-6EBB1C630CC2.jpeg
+  byte_length: 861095
+  sha256: b78081aa07c4cfcc53ba1679e021c5223e5e8d4735395e16e6067fede1a7019e
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Gamma FUTURE/NOT YET EARNED captions superseded by later explicit unlock; no Ki restored; heights at shoulder;
+    panels not to scale.
+  approved_source_filename: 3E0D87D3-EE54-49AD-BB20-FBDEB15EDFFE.jpeg
+  byte_length: 716456
+  sha256: 55b042b8f1514d7cd2152939d10c51b7bfd1a63e2d5ae0013297c8502b6215a4
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  scope: Earned six states through Sovereign; post-Sovereign tree remains future. Charge illustration does not create
+    current charge.
+  approved_source_filename: DF128FB7-B71D-40A8-A14E-30FFAB970E41.jpeg
+  byte_length: 882466
+  sha256: 3006499782c2d0a0451740949e738ca2954f564102e8f7a5893476f417fffa5a
+- visual_id: daniel_current
+  path: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/daniel.md
+  scope: UNLOCKS STORY-GATED caption superseded; eleven listed forms current. Literal ice hands/forearms in combat;
+    not all design illustrations instantiate current form.
+  approved_source_filename: 9F5DFD7E-5836-458D-BA24-C1A01261D47A.jpeg
+  byte_length: 983730
+  sha256: 841763b5828725399196c6c1baa6044281731539007c5f9570e2ebdc10daa0f6
+- visual_id: arthur_weapon_companion
+  path: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+  authority: appearance_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: canon/characters/chris_catfish_billy_future.md
+  scope: Weapon appearance companion; preserved body text remains authoritative. UNSHAKEN pair and HIGH NOON/THE COUNT
+    one transforming platform.
+  approved_source_filename: 289DC421-0FCC-4E34-AC9E-02B3BC8804F2.jpeg
+  byte_length: 1029681
+  sha256: 423b507227e86a99e1f44df74c28ba690dc85f135efc5a8dd734e7a059fc10f4
+- visual_id: runeterra_atlas
+  path: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+  authority: reference_geography_only
+  state_gate: TEXT_CURRENT_STATE_AND_EXPLICIT_CORRECTIONS_CONTROL
+  logical_owner: reference/runeterra/core.md
+  scope: Reference geography only; no actor positions, numeric scale, travel times or full-planet claim.
+  approved_source_filename: 99B52966-C229-47DB-B0EE-6AB6BF8328C1.jpeg
+  byte_length: 346219
+  sha256: 1358b31001963bfc52c19632c881e047c37ddcbc94c2728d06cf71e35772e40d
+authority_policy: Newest explicit correction > current written owner scope > selected approved reference > older art.
+  Printed stale gates cannot relock approved forms or build future equipment. Never infer a power from an illustration.
+superseded_visuals:
+- old Billy reference
+- earlier Kaze references
+- 10_KAZE_NECK_TATTOO_REFERENCE.jpeg
+- 11_KAZE_LEFT_ARM_TATTOO_REFERENCE.jpeg
+pending_artwork:
+- Group scale lineup remains UNAPPROVED DRAFT, excluded from controlling package
+- Future full Kaze turnaround if requested; final locked correction study is current foundation
+no_external_image_dependency: true
+s32_visual_overrides:
+  Kaze:
+    baseline: Asymmetrical RIGHT-side living BLACKLIGHT; Black Marrow not visible/carried at baseline
+    variation: Kaze may consciously suppress all visible BLACKLIGHT or expand to full-body armor + full mask
+    sword: Official reference sword depiction is manifested-state only; text owner controls summon/reintegration
+  Chris:
+    baseline: Current scavenger-gunslinger headlamp appearance while Predator mask build remains incomplete
+    predator_mask: Authentic 1987 Jungle Hunter shell/finish is text-owned active build; completed transforming-mask
+      visual is not yet an approved replacement image and must not be preloaded before build/test state.
+s33_text_overrides:
+  Daniel: 5 foot 5, age 38; old printed height superseded
+  Chris: '41'
+  Billy: approximately1200; bayou region later known as Louisiana
+  Kaze: RIGHT biomass/EMS; LEFT Six-Tomoe; Black Marrow manifested only
+  Chris_mask: authentic mask starts with Kaze; build/appearance gated by actual transfer and engineering
+
+</predecessor_payload>
+
+### Superseded s34 owner: event/roster.yaml
+PREDECESSOR_SHA256: 753c74d17542fc4b01a6d58d4275c4da13f24a3c12e3f4dab7ab1c776d6cef33
+PREDECESSOR_BYTE_LENGTH: 350742
+<predecessor_payload>
+schema_version: 2
+cutover: KAZE-CUTOVER-2026-10-04-GENII-s34-ARCANE-SPINE
+logical_owner: SRC-15 roster registry
+historical_slot_constraint: 124
+historical_slot_map: unresolved; do not reconstruct
+baseline_s9_rows: 185
+new_s10_rows: 39
+global_onset_rule: Second Temporal Relaunch current branch preserves the no-later-KNOCKTURNAL-wave rule. Ordinary
+  accepted imported participants with onset_presence present_at_global_onset/present_by_post_p3_heartbeat belong to
+  the existing global onset population; future_causal_entry is a narrow source-caused exception and is NOT a later
+  Knockturnal wave. Protected/externally anchored rows require their own legitimate route.
+meaningful_use_rule: Main group retains roughly 55–70% Season-Two presentation overall. Fixed imported roster participants
+  and fixed Season-Two Runeterra roster participants carry a meaningful-viewpoint obligation while causally available;
+  accepted death, destruction, permanent removal or blocking may end that obligation before any POV. No equal-time
+  quota, forced rotation, cameo dump, teleportation, forced alliance, stupidity, fight delay or survival protection.
+explicit_nonroster_choice:
+- Spider-Man 2099 / Miguel O’Hara — do not add or recommend unless the user explicitly asks later
+external_system_actors:
+- entity_id: uatu_watcher_what_if
+  display_name: Uatu / The Watcher — Marvel Studios What If...?
+  entity_class: external_observer
+  status: accepted_system_actor
+  activation: Evidence/domain-dependent notice and noninterference decision; no scheduled staircase or guaranteed
+    delay
+  physical_onset: false
+  notes: Not an ordinary Runeterra-map roster body unless later causally enters.
+  snapshot_status: activation_gated
+  snapshot: Exact animated What If...? Uatu snapshot unresolved; do not combine Season 1 and later knowledge/powers.
+- entity_id: loki_mcu_tva_variant
+  display_name: Loki — MCU TVA Variant
+  entity_class: external_anchored_participant
+  status: accepted_system_participant
+  activation: Post-Loki Season 2 temporal-nexus participant; KNOCKTURNAL relevance is evidence/domain dependent.
+  physical_onset: false
+  anchored_location: Temporal nexus sustaining branching timelines (post-Loki Season 2 finale state)
+  later_physical_entry: Requires a legitimate source-faithful intervention/manifestation route; never a new displacement
+    wave.
+  notes: Distinct from Earth-616 Loki; no omniscience, unrestricted remote action or automatic TVA solution.
+  snapshot_status: placement_resolved_fidelity_activation_gated
+- entity_id: tva_post_loki_s2
+  display_name: Time Variance Authority — post-Loki Season 2
+  entity_class: institution
+  status: accepted_system_actor
+  activation: timeline/multiversal anomaly investigation; no automatic pruning
+  physical_onset: false
+  personnel_candidates:
+  - Hunter B-15
+  - O.B.
+  - Casey
+  - Mobius subject to exact post-finale location
+  - source-faithful analysts/hunters as bounded support
+- entity_id: marvel_abstract_thresholds
+  display_name: Marvel abstract-cosmic threshold layer
+  entity_class: cosmic_system
+  status: accepted_system_actor
+  activation: domain-threshold only
+  members:
+  - Eternity
+  - Infinity
+  - Death
+  - Oblivion
+  - Living Tribunal
+  - Celestials as applicable
+  physical_onset: false
+host_native_response_systems:
+- entity_id: runeterra_cosmic_response
+  display_name: Runeterra cosmological response layer
+  entity_class: host_native_system
+  members:
+  - Aurelion Sol
+  - Bard
+  - Zoe / Aspect of Twilight
+  - Soraka
+  - Celestial Realm / Aspects
+  rule: independent domain-bounded detection/response; no automatic root-cause knowledge
+- entity_id: runeterra_void_response
+  display_name: Runeterra Void response layer
+  entity_class: host_native_system
+  members:
+  - Watchers
+  - Lissandra
+  - Bel'Veth
+  - Kai'Sa when causally relevant
+  rule: Watchers and Bel'Veth remain distinct agendas; prison integrity tested rather than auto-failing
+- entity_id: runeterra_death_response
+  display_name: Runeterra death/spirit response layer
+  entity_class: host_native_system
+  members:
+  - Kindred
+  - Mask Mother/deeper death spirits when threshold reached
+  - Viego
+  - Thresh
+  - Shadow Isles/Black Mist
+  rule: foreign death does not auto-enter any native death jurisdiction
+- entity_id: runeterra_divine_response
+  display_name: Runeterra spirit-god / Buhru response layer
+  entity_class: host_native_system
+  members:
+  - Nagakabouros / Illaoi
+  - Ornn
+  - Volibear
+  - Anivia
+  rule: respond through actual domain, perception, geography and motive
+- entity_id: runeterra_temporal_spirit_institutional
+  display_name: Runeterra temporal/spirit/institutional response layer
+  entity_class: host_native_system
+  members:
+  - Zilean
+  - Ryze
+  - Shen / Kinkou
+  - Karma
+  - Swain / Noxus
+  - LeBlanc / Black Rose
+  - Targon / Solari / Lunari
+  rule: independent institutional/realm responses; no universal Runeterra government
+entourage_policy:
+  group_onset_clusters:
+  - Avengers / MCU Endgame Battle-of-Earth contingent
+  - Furious Five
+  - Parr family block
+  - Ed Edd &, Eddy
+  - Mickey Mouse Clubhouse
+  - Telatubbies
+  - Elmo's world
+  - Fantastic 4
+  - Inhumans
+  - Rick & Morty
+  - Light Yagami + Ryuk
+  - Phish (original four band members)
+  - Chris / Catfish Billy
+  explicit_detached_at_onset:
+  - Arthur Morgan — detached from Entire Van Der Linde Gang
+  snapshot_support_candidates:
+    Doctor Doom: bounded Doombots / Latverian security if snapshot/geography supports
+    Darkseid: Parademon detachment if snapshot supports
+    Emperor Palpatine: appropriate Sith Eternal / Final Order security/cult support; not whole Final Order by default
+    Sauron: bounded Orc/Uruk command force if selected snapshot/geography supports
+    Voldemort: Death Eater cell when exact snapshot supports
+    Skelator: core Evil Warriors if selected continuity supports
+    Ultron: source-faithful drone bodies where selected snapshot/deployable resources support
+    Sung Jinwoo: Shadow Army if selected snapshot already possesses it
+    Dormammu: bounded Dark Dimension servants if snapshot/realm-interface supports
+    Trigon: bounded demonic servants if snapshot supports
+    God Emperor Doom: bounded Battleworld/Thor-Corps support only after exact dependency research
+    Maestro: regime guards/followers if selected rule-state supports
+    Genghis Khan: documented military retinue, not entire empire
+    King Kamehameha: documented warrior/royal retinue, not entire historical force
+  already_rostered_faction_clusters:
+    Bayverse Decepticons:
+    - Megatron
+    - Starscream
+    - Shockwave
+    - Soundwave
+    - Barricade
+    Bayverse Autobots:
+    - Optimus Prime
+    - Bumblebee
+    - Ironhide
+    - Drift
+    - Ratchet
+    - Grimlock
+  post_onset_faction_builders:
+  - Joker
+  - Batman Who Laughs
+  - Magneto
+  - Makima
+  - Emperor Palpatine
+  - Doctor Doom
+  - Nick Fury
+  - Optimus Prime
+  - Megatron
+  - Ultron
+  - Voldemort
+  - Loki
+  mass_force_cap: No blanket numerical cap. Do not import a whole empire without authorization; retain an intrinsic
+    deployable force actually possessed by the selected snapshot.
+  independent_contract_actor: Lockdown retains his own source-supported contracts/objectives; no automatic Megatron
+    subordination.
+total_registry_rows: 296
+counting_rule: Registry rows are admission records, not a count of imported bodies. Original participants, paired/group
+  slots and the EXTERNAL-ANCHORED TVA-Loki row are included. Expanded members and accepted-scene support are not new
+  admission rows.
+state_owner: 'state/current_state.yaml: presentation.roster_coverage and accepted entity state; no mutable coverage
+  duplicated here'
+registry_rows:
+- entity_id: kaze
+  display_name: Kaze
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: KAZE ANIME current KNOCKTURNAL entry state
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: kaze
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: kaze_current
+    selectors:
+    - Kaze
+    verification: project_owned_canon_with_current_state
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: chris_catfish_billy
+  display_name: Chris / Catfish Billy
+  entity_class: original_participant
+  status: accepted
+  onset_presence: host_participant
+  snapshot_status: inherited_profile
+  legacy_detail: paired_slot; Separate consciousnesses/entities sharing one accepted roster unit; not aliases.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: paired_slot
+  identity_key: chris_catfish_billy
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: chris_catfish_billy_current
+    selectors:
+    - Chris / Catfish Billy
+    verification: project_owned_canon_with_current_state
+  member_refs:
+  - chris
+  - catfish_billy
+  group_scope_status: specified_members
+- entity_id: jason_voorhees
+  display_name: Jason Voorhees
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jason_voorhees
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Jason Voorhees
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: freddy_krueger
+  display_name: Freddy Krueger
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: freddy_krueger
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Freddy Krueger
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: michael_myers
+  display_name: Michael Myers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: michael_myers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Michael Myers
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: chucky
+  display_name: Chucky
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: chucky
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Chucky
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: joker
+  display_name: Joker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: joker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Joker
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: batman_who_laughs
+  display_name: Batman Who Laughs
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: batman_who_laughs
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Batman Who Laughs
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: spawn
+  display_name: Spawn
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: spawn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Spawn
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: voldemort
+  display_name: Voldemort
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Harry Potter; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: voldemort
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Voldemort
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: alucard
+  display_name: Alucard
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Hellsing Ultimate
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: alucard
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Alucard
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mahito
+  display_name: Mahito
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Jujutsu Kaisen; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mahito
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mahito
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sukuna
+  display_name: Sukuna
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Jujutsu Kaisen manga; **chapter 238, immediately after full reincarnation into his true four-arm/two-mouth
+    form and before launching the World-Cutting Slash at Hajime Kashimo**. World-Cutting Slash is already learned
+    from Mahoraga's model; the Gojo-killing emergency binding vow has already imposed the later hand-sign + chant
+    + directed-palm conditions. Mahoraga is destroyed and Ten Shadows is no longer usable. Gojo-inflicted brain damage
+    still blocks normal Domain Expansion at this pin, and reverse-cursed-technique output remains impaired relative
+    to Sukuna's healthy peak. Kamutoke is present; Hiten is not assumed present. This exact condition is the donor/portrayal
+    snapshot; it does not reduce the committed SHINIGAMI SHRINE package, which assimilates Sukuna's completed natural
+    + learned architecture rather than copying temporary battle damage.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sukuna
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Sukuna
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: makima
+  display_name: Makima
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Chainsaw Man; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: makima
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Makima
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: woody
+  display_name: Woody
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Toy Story; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: woody
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Woody
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: buzz_lightyear
+  display_name: Buzz Lightyear
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Toy Story; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: buzz_lightyear
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Buzz Lightyear
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: master_shifu
+  display_name: Master Shifu
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: master_shifu
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Master Shifu
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: tai_lung
+  display_name: Tai Lung
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: tai_lung
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tai Lung
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: po_kung_fu_panda
+  display_name: Po (Kung Fu Panda)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Kung Fu Panda; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: po_kung_fu_panda
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: furious_five
+  display_name: Furious Five
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot; Kung Fu Panda; member snapshots unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: furious_five
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Furious Five
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - furious_five__tigress
+  - furious_five__monkey
+  - furious_five__crane
+  - furious_five__viper
+  - furious_five__mantis
+  group_scope_status: specified_members
+- entity_id: sergio
+  display_name: Sergio
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Chronicles of Lānaʻi; exact accepted source identity preserved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sergio
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: saitama
+  display_name: Saitama
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: One-Punch Man; exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: saitama
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Saitama
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: denji_chainsaw_man
+  display_name: Denji / Chainsaw Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: alias_state; Chainsaw Man standard Denji hybrid; not automatically Black Chainsaw Man / Hero of Hell
+  variant_family: null
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: denji_chainsaw_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Denji / Chainsaw Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: courage_the_cowardly_dog
+  display_name: Courage the Cowardly Dog
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Courage the Cowardly Dog; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: courage_the_cowardly_dog
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Courage
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: king
+  display_name: King
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Source identity not re-proven in recovery
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mike_wazowski
+  display_name: Mike Wazowski
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Monsters, Inc. franchise; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mike_wazowski
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mike Wazowski
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: tow_mater
+  display_name: Tow Mater
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Cars; recovered from user label 'Tow Mator'; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: tow_mater
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Tow Mater
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: nemo
+  display_name: Nemo
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Finding Nemo; recovered as 'Nemo the Clown Fish'; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: nemo
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Nemo
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: puss_in_boots
+  display_name: Puss in Boots
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact film/franchise snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: puss_in_boots

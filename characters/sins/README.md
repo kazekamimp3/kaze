@@ -1,0 +1,15 @@
+# The Sins
+
+- [Arthur Morgan](Arthur_Morgan.txt)
+- [Catfish Billy](Catfish_Billy.txt)
+- [Chris](Chris.txt)
+- [Daniel](Daniel.txt)
+- [Daynah](Daynah.txt)
+- [Deadpool](Deadpool.txt)
+- [KK Keke](KK_Keke.txt)
+- [Kaze](Kaze.txt)
+- [Kratos](Kratos.txt)
+- [Mahnah](Mahnah.txt)
+- [S7NS Catfish Billy Complete Venice Handoff](S7NS_Catfish_Billy_Complete_Venice_Handoff.txt)
+- [S7NS Chris Complete Fidelity Bible Venice](S7NS_Chris_Complete_Fidelity_Bible_Venice.txt)
+- [S7NS Kaze Complete Fidelity Bible Venice](S7NS_Kaze_Complete_Fidelity_Bible_Venice.txt)

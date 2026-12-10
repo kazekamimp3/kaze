@@ -1,0 +1,419 @@
+    limits: Recovered standalone E18–45 and versions are preserved. Missing standalone
+      E1–17 are not reconstructed; supplied original history bundles remain intact.
+  prepared_daniel_visual:
+    filename: exec-f713f675-e2b5-42d5-8881-56c3a4a46ae8.png
+    package_path: visual_assets/exec-f713f675-e2b5-42d5-8881-56c3a4a46ae8.png
+    sha256: a1134bd53aa8f93ac8630d791a24e501fe5cc3a7767264e2b8de08390354ce1a
+    byte_length: 3117783
+    scope: Exact author-approved current Daniel visual, packaged as part of the requested
+      cumulative update. No new image or changed pixels.
+    installation_status: PREPARED_NOT_PROJECT_INSTALLED
+transfer_test_status: READY
+transfer_test_evidence: transfer/final_checkpoint.json
+installed_storytelling_repair: RETAINED_BY_AUTHOR_CONFIRMATION; doctrine payload unchanged
+reset_branch: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+installation_evidence:
+  status: NOT_INSTALLED_THIS_TASK
+next_unwritten_main_episode: 51
+prior_installation_evidence:
+  project_url: https://chatgpt.com/g/g-p-6a9c53a105e48191bd3b152c60e5232f/project?tab=sources
+  date_utc: '2026-10-17'
+  method: 'Project Sources UI: replaced six bundles and manifest, reloaded page, downloaded
+    each saved file, compared exact bytes; reopened saved Project Instructions and
+    compared complete text.'
+  verified_reset_payload_sha256:
+    01_BOOT_AUTHORITY.md: 68ee7cd882567a1289781dcf347de99c0da3ad89a0729d36a908b45a8d1daf44
+    02_CURRENT_STATE.md: 3341389ca970a9aa644bf1fe5dc14dc67ac47b9f52ca3b7cd9d67e0e57f261d4
+    03_INDEX_ROUTING.md: e2ba2abfa12bc83fc630ba785159d2b533cffeb9b0c5421a36b8aaaf8a6a2af7
+    13_SEASON3_CURRENT.md: a412b4c16ccef19f4b91b1e2b53f786ca386da7c288cfd6bde0fa8a9ce8835d4
+    15_SEASON3_PLOTS.md: d31db4b5182442c14aa189a850728d9788abcc1c61a7161a6938f3ee1dcf39f8
+    16_ROSTER_DUELS_TRAVEL.md: 88428e663a45fe0b7628020de2593d3e45d19a815e4292f72010305c7e0dc8c1
+    MANIFEST.yaml: b3a2a79445bcf06a5fde2299cae57996eb99447946210fdeb1f2d4c01b79d275
+  instructions_sha256: c94d2525bea737f5c477604ecdc0b2bc687796a37d74d45f40c42b25cd9b4529
+  instructions_reopened_after_reload_exact_match: true
+  record_scope: The first installed reset payload is verified. This narrow installation-status
+    recording changes no narrative, source, outline, actor state or episode. Final
+    recording-file hashes belong in the external installation receipt after their
+    own readback.
+current_reconciliation:
+  status: E20_DELIVERED_LATEST_AUTHOR_SOLO_ROMANCE_CONFIGURATION
+  episode: 20
+  next_episode: 21
+  checkpoint_owner: state/episodes/Season_3_Episode_20_Checkpoint_Current.json
+  manuscript_owner: state/evidence/S3_Reset_Episode_20_20261018.txt
+  current_positions:
+    Billy: Sole exterior, walking service road away from Rivermark, Zaun. The rest
+      of the main party voluntarily admitted under abandoned loading ramp.
+    Chris: Inside BELLY at workbench, laughing during Daniel interview; one examined
+      Purple Pain case closed; headlamp and banjo outlet returned with his exterior-to-interior
+      transition.
+    Daniel: Inside BELLY interview chair, bottle on knee then in use, spear retained,
+      110 silver. No new injury.
+    Kaze: Inside BELLY at platform edge; no new injury, sword not drawn this episode.
+      E19 wound remains closed; no new combat adaptation.
+    Arthur: Inside BELLY after counting/dividing money; revolver drawn for cover but
+      no shot. No new injury. First automobile/flight experience now actually performed.
+    Briar: No active shared BELLY/travel placement under latest correction; first
+      meeting with Kaze planned in Noxus. Read state/work/Briar_First_Meeting_Author_Override_20261018.json
+    Charles_Manson: Inside BELLY beside Daniel, reaching toward camera; no exterior
+      appearance or warden authority.
+    Meatwad: Inside BELLY, currently holding/operating camera; backed away from Charles
+      while filming Daniel.
+    Harl_and_Pell: Departed encounter aboard Narrow Mercy. Harl, original crew and
+      all four fitters continue ordinary ship route with contracted machinery. Actual
+      current nautical position not shown.
+    Dessa: Rivermark yard beside injured sword guard at last sight; alive, uninjured,
+      angry; has face/name Daniel and witnessed other raiders.
+    maul_guard: Dead in broken warehouse doorway from Daniel physical palm strike
+      crushing chest; no revival or identity assigned.
+    sword_guard: Alive with serious chest injury at departure, Dessa assisting; eventual
+      survival not established.
+    pistol_guard: Alive, surrendered pistol on ground in yard, last covered by Arthur;
+      neither weapon nor guard acquired.
+    R2_D2: Location unresolved in retained evidence; not staged, stored in ball, killed,
+      duplicated or relocated. Relationship remains established; ordinary controlled
+      flight needs no invented presence.
+    Deadpool: Independent E19 endpoint at Noxian loading stage with paid recovery
+      job completed; no new scene/travel/membership.
+    TPP: Last witnessed E17 walking toward HQ. No new intervening actions established.
+  current_resources:
+    cash_taken_silver: 270
+    reimbursement:
+      Daniel: 20
+      voyage_reimbursement_unpaid: 0
+    remaining_cash_split:
+      Arthur: 150
+      Kaze: 20
+      Daniel: 20
+      Chris: 20
+      Billy: 20
+    known_balances:
+      Daniel_silver: 110
+    other_balances: Apply increments to retained balances; no invented whole treasury.
+      E14 remaining cash/valuables unaffected.
+    Chris_E19_share: Billy-to-Chris 12-silver transfer now explicitly completed before
+      shore departure.
+    Billy_E20_share: 20 silver earmarked separately inside BELLY; actual physical
+      handoff not performed.
+    stock: Exactly SIX cases of genuine Purple Pain from Heisenberg's Rivermark works;
+      Dessa named product/employer and said already sold. One of these six was inspected,
+      not an extra seventh. All physically swallowed intact into BELLY protected storage;
+      Chris reclosed inspected case. No vials removed/consumed/sold. Unit counts/value/buyer
+      unknown.
+    cashbox: Stolen ordinary metal cashbox, Daniel magically opened; 270 silver removed
+      and allocated; empty box remains by workshop bench.
+    vehicle: One blue/gold Subaru/X-wing deployed twice and recalled empty twice.
+      Ground demonstration, ordinary controlled flight, one overnight rest; no weapon
+      fire, overdrive or damage. Fuel used and not restored by recall; quantities/range/refuel
+      method unspecified. Currently in Chris's ball.
+    Harl_directions: Shipping-paper coastal sketch in Daniel custody; practical landmarks,
+      not exact survey or omniscient navigation.
+    ship_cargo: Heisenberg-contracted replacement pumps remain aboard Narrow Mercy
+      with fitters, not Sins-owned or delivered.
+    portrait: Kaze/Briar portrait-dependent history superseded; no current gift/custody
+      grant. Unrelated painting continuity preserved.
+    shots_fired: 0
+    new_Sins_injuries: []
+    retained_equipment: E18 repaired Critic sight, mask cheek/cowl/headlamp remain
+      repaired. Hawking projector still separately cracked/unrepaired. Existing revolvers,
+      rifle, artifacts and collectibles unchanged; no future tech gain.
+    TPP: 2 silver 10 copper last known; 4 silver rent due this evening, 3 silver loan.
+      Unfinished Tahiti painting and four mangoes at HQ. Existing tattoos/artist consequences
+      unchanged.
+    unassigned_common_cash_silver: 20
+  author_configuration_after_delivery:
+    KAZE_ROMANCE_ENABLED: true
+    focus: KAZE_SOLO_WITH_BRIAR
+    romance_owner: canon/relationships/Kaze_Adult_Romance_20261018.md
+    work_owner: state/work/Kaze_Solo_Romance_20261018.json
+    female_life_owner: state/work/Female_Roster_Restoration_20261018.json
+    solo_opening:
+      planned_region: Noxus
+      episode: 21
+      opening_status: PLANNED_NOT_PLAYED
+      exact_E20_endpoint: Kaze/Briar inside BELLY; Billy on Zaun service road after
+        Rivermark. E20 remains unchanged.
+      transition: Kaze travels from E20 Zaun/BELLY to Noxus; briefly account for egress,
+        transport, elapsed time and his actual gear. Briar enters through a first
+        meeting in Noxus, not a shared departure.
+      locale: Choose a causally supported Noxian locale at PLAY; region choice does
+        not establish capital, lodging, invitation or encounter.
+      route: Other regions remain available through geography, choices and consequences;
+        no compulsory regional tour.
+      first_female_encounter: Briar; no prior relationship
+      briar_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+    champion_region_owner: reference/Female_Champion_Regions_20261018.json
+    briar_first_meeting_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+  prior_episode_scope: E20 immutable checkpoint records its then-current OFF setting.
+    New author ON controls prospectively; no rewriting the delivered scene.
+  ensemble_hold:
+    checkpoint: state/episodes/Season_3_Episode_20_Checkpoint_Current.json
+    mode: Narrative focus pause only; world time and consequences continue.
+    rules:
+    - Follow Kaze and Briar without routine ensemble/TPP cutaways. Do not fabricate
+      convenient offscreen Sins missions, sales, upgrades, romances or resolved debts.
+    - Track elapsed time for the whole world. Witnesses, travel, reports, contracts,
+      enemies and institutions can continue acting causally; Kaze can face consequences
+      of his own and the other Sins actions.
+    - Keep last witnessed party positions/resources as last-confirmed evidence, not
+      a time-stopped world. When offscreen developments become relevant, establish
+      actual cause, timing, knowledge and means; no retrospective invented proof.
+    - Do not freeze or rewind deadlines to protect the gang. TPP rent and other obligations
+      remain live clocks; no default payment, eviction or rescue is established by
+      this WORK update.
+    - Recognizable association can attract scrutiny or mistaken accusations, with
+      a credible evidence chain. No universal omniscience, obligatory revenge parade
+      or automatic collective guilt.
+    - On reunion reconcile the single elapsed timeline and unresolved property/debts.
+      Other Sins keep their own selected confrontations and agency.
+  acceptance: Delivered in this conversation; author asks to continue with solo focus.
+    No claim of separate blanket factual acceptance.
+  briar_limited_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+author_removal_owner: Latest cumulative roster scope; Daynah/Mahnah loyal; Teemo erased;
+  actual deaths in current state
+previous_release_overlay:
+  scope: Only affected continuity, outline, roster/travel and routing; full character/research/doctrine
+    payloads preserved.
+  changed_logical_modules:
+  - KAZE_READ_FIRST.txt
+  - authority/RUNTIME.md
+  - authority/Resolution_Register.json
+  - approved_rolloff/FINAL_CONSOLIDATED_HANDOFF.md
+  - THE_SINS_PROJECT_INSTRUCTIONS.txt
+  - state/HOT_RUNTIME.yaml
+  - state/current_state.yaml
+  - state/unresolved.yaml
+  - topic_sources/Current_Continuity_Source.txt
+  - approved_rolloff/staged/RESUME_CHECKPOINT.json
+  - state/Post_Chris_Restart.json
+  - EXECUTION_INDEX.yaml
+  - KAZE_SOURCE_INDEX.json
+  - derived/OWNER_SECTIONS.yaml
+  - derived/PRESENTATION_MEMORY.yaml
+  - derived/STATE_VIEWS.yaml
+  - derived/WORLD_INDEX.yaml
+  - routing/ACTIVE_GATES.yaml
+  - routing/DEPENDENCY_GRAPH.json
+  - routing/MASTER_SOURCE_INDEX.json
+  - complete_sources/ACCESS_INDEX.json
+  - complete_sources/START_HERE.txt
+  - topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json
+  - topic_sources/Season_3_Condensed_Outline.txt
+  - topic_sources/Season_3_Darkin_Plots.json
+  - topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt
+  - event/current_roster.json
+  - topic_sources/Season_3_Duel_Ledger.json
+  - topic_sources/Season_3_Travel_and_Information_Ledger.json
+  changed_physical_sources:
+  - 01_BOOT_AUTHORITY.md
+  - 02_CURRENT_STATE.md
+  - 03_INDEX_ROUTING.md
+  - 13_SEASON3_CURRENT.md
+  - 15_SEASON3_PLOTS.md
+  - 16_ROSTER_DUELS_TRAVEL.md
+  authorization: User authorized activation; campfire retained, Chris retold; exact
+    sequence and Tahiti detail corrections incorporated.
+  no_play: true
+previous_release_distribution:
+  changed_files_only: true
+  replace:
+  - 01_BOOT_AUTHORITY.md
+  - 02_CURRENT_STATE.md
+  - 03_INDEX_ROUTING.md
+  - 13_SEASON3_CURRENT.md
+  - 15_SEASON3_PLOTS.md
+  - 16_ROSTER_DUELS_TRAVEL.md
+  - MANIFEST.yaml
+  instruction_file: THE_SINS_PROJECT_INSTRUCTIONS.txt
+  keep_other_source_bundles: 21
+  readme: REPLACEMENT_AND_ROLLBACK.md
+  actual_installation_verified: true
+current_work_owner: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+current_romance_owner: continuity/CURRENT.json (romance OFF actual50)
+current_female_life_owner: Historical E20 life restoration owner; later E32 actor-status
+  decisions take precedence
+current_female_roster_audit: reference/Female_Roster_Audit_20261018.json
+current_champion_region_owner: reference/Female_Champion_Regions_20261018.json
+noxus_research_owner: research/Noxus_Women_20261018.md
+current_briar_first_meeting_owner: Historical E20 first-meeting proposal; actual E21-E32
+  delivery and E32 afterstate supersede
+current_QAPX_owner: canon/presentation/S7NS_Four_Connector_Integrated_Brainstorm_PLAY_Workflow_20261019.md
+current_QAPX_state: state/E34_Current_QAPX_20261019.json
+current_Teemo_erasure: authority/Character_Removal_Teemo_20261019.json
+current_Dana_Mana_reinstatement: authority/Dana_Mana_Reinstated_20261019.json
+current_narrator_owner: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md#FOURTH_WALL
+current_project_instructions_status: STAGED_NEW_TEXT_PENDING_DIRECT_UI_REPLACEMENT_AND_LIVE_READBACK
+current_noxus_solo_status: ENSEMBLE_ACTUAL50; selected Kaze solo Starkiller inquiry
+  is future
+qapx_compatibility_source: GitHub latest direct full-owner files retained; unbundled
+  Dana/Mana full owners require a live connected read or explicit file import
+user_authorized_cutover_preparation: true
+project_ui_installed_verified: false
+packaging_selected_changed_bundles:
+- 01_BOOT_AUTHORITY.md
+- 02_CURRENT_STATE.md
+- 03_INDEX_ROUTING.md
+- 05_CHRIS_BILLY.md
+- 06_OTHER_MAIN_CAST.md
+- 08_CROSSOVER_EXTENDED(4).md
+- 15_SEASON3_PLOTS.md
+- 18_WORLD_PRESENTATION.md
+- 19_RESEARCH.md
+qapx_verification_note_20261019:
+  original_physical_sources_verified: 28
+  original_module_offsets_and_hashes_preserved: 462
+  new_scoped_modules: 9
+  current_project_ui_not_installed: true
+  full_github_owner_fidelity: Full current owner must still be fetched from connected
+    GitHub where specified; scoped modules never replace them
+  delivered: E34 provisional E35 next not played; no old manuscript changed
+  previous_QAPX_install_state: Historical 28 physical bundle baseline readback verified,
+    new delta not read back from Project UI
+previous_E32_project_bundle_readback_verified: true
+new_E34_project_bundle_installed_verified: false
+cross_plugin_synced_views: Airtable/Notion readbacks E34 verified; Drive handoff pending
+  later, GitHub source authoritative
+e34_qapx_changed_files:
+- 01_BOOT_AUTHORITY.md
+- 02_CURRENT_STATE.md
+- 03_INDEX_ROUTING.md
+- 05_CHRIS_BILLY.md
+- 06_OTHER_MAIN_CAST.md
+- 08_CROSSOVER_EXTENDED(4).md
+- 15_SEASON3_PLOTS.md
+- 18_WORLD_PRESENTATION.md
+- 19_RESEARCH.md
+e34_qapx_unmodified_bundle_count: 19
+e34_qapx_original_manifest_sha256: 3d82b56fd854e4ad6a9647dcbd1f25891574606517b93c497438bf424ecc6512
+e34_qapx_author_approval: EXPLICIT_ESKETIT_QAPX_WORK_NO_PLAY_20261019
+e34_qapx_delivery_status: E34_DELIVERED_PROVISIONAL_NOT_ACCEPTED_E35_UNWRITTEN
+e34_qapx_full_owner_route: routing/QAPX_E34_Active_Source_Routes_20261019.json
+e34_qapx_source_application: canon/presentation/S3_E34_Comedy_Source_Application_20261019.md
+e34_qapx_verified_cross_plugin_controlling_caveat: Notion/Airtable/Drive do not supersede
+  connected GitHub delivery, mechanics or later direct author decisions
+e34_qapx_not_a_complete_462_owner_semantic_audit: true
+previous_E34_release_metadata:
+  release: S7NS_AFTER_E34_CROSS_PLUGIN_COMEDY_CUTOVER_STAGED_20261019
+  status: S7NS_QAPX_E34_CHANGED_ONLY_VERIFIED_STAGED_PROJECT_INSTALL_PENDING
+  distribution:
+    changed_files_only: true
+    replace:
+    - 01_BOOT_AUTHORITY.md
+    - 02_CURRENT_STATE.md
+    - 03_INDEX_ROUTING.md
+    - 04_KAZE_SINS.md
+    - 07_CROSSOVER_CAST(3).md
+    - 13_SEASON3_CURRENT.md
+    - 15_SEASON3_PLOTS.md
+    - 16_ROSTER_DUELS_TRAVEL.md
+    - ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt
+    - MANIFEST.yaml
+    instruction_file: THE_SINS_PROJECT_INSTRUCTIONS.txt
+    guide: REPLACEMENT_AND_ROLLBACK.md
+    live_project_installed: false
+  current_endpoint: S3 E34 A Bad Influence DELIVERED_PROVISIONAL; E35 NEXT UNWRITTEN/NOT
+    PLAY AUTHORIZED
+  installation_status: CHANGED_ONLY_E34_PACKAGE_STAGED; USER_PROJECT_ATTACHMENT_INSTRUCTIONS_LIVE_INSTALL_UNVERIFIED
+  bootstrap:
+  - authority/QAPX_E34_Current_Author_20261019.md
+  - state/E34_Current_QAPX_20261019.json
+  - routing/QAPX_E34_Active_Source_Routes_20261019.json
+  - continuity/CURRENT.json
+  - continuity/DELIVERY_LEDGER.json
+  - canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md
+  - canon/presentation/S3_E34_Comedy_Source_Application_20261019.md
+  - canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md
+  - canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md
+  - canon/characters/K_K_E34_Application_State_20261019.md
+  - research/S7NS_E34_Comedy_Research_Routes_20261019.md
+  - authority/Character_Removal_Teemo_20261019.json
+  - authority/Dana_Mana_Reinstated_20261019.json
+  - authority/Resolution_Register.json
+  - canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+  - routing/MASTER_SOURCE_INDEX.json
+  - complete_sources/ACCESS_INDEX.json
+  - KAZE_READ_FIRST.txt
+  - state/work/Briar_First_Meeting_Author_Override_20261018.json
+  - reference/Female_Champion_Regions_20261018.json
+  - research/Noxus_Women_20261018.md
+  - state/work/Female_Roster_Restoration_20261018.json
+  - reference/Female_Roster_Audit_20261018.json
+  - state/work/Kaze_Solo_Romance_20261018.json
+  - canon/relationships/Kaze_Adult_Romance_20261018.md
+  - authority/Character_Removal_20261018.json
+  - state/Post_Chris_Restart.json
+  - approved_rolloff/staged/RESUME_CHECKPOINT.json
+cross_plugin_sync_contract: canon/presentation/S7NS_Four_Connector_Integrated_Brainstorm_PLAY_Workflow_20261019.md
+newer_Chris_scope:
+- continuity/author/Chris_Theo_Fidelity_R3_20261019.txt
+- canon/presentation/Chris_CORE_TheoVon_Surreal_Speech_Fidelity_20261019.md
+authorial_fidelity_owner: canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md
+authorial_fidelity_change_id: S7NS_AUTHORIAL_FIDELITY_ACTIVE_COMEDY_V11_20261020
+authorial_fidelity_scope: EDITORIAL_ONLY_NO_PLAY
+local_project_install_status: PREPARED_ONLY
+plain_language_owner: canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md
+current_start_owner: KAZE_READ_FIRST.txt
+complete_locator_owner: routing/S7NS_Complete_Source_Locators_20261021.json
+historical_navigation_notice: Earlier E20/E32/E34/E35 snapshot fields and historical
+  installation receipts are preserved evidence, not live state. Live CURRENT and scoped
+  author sources control.
+mana_shoplifting_outline_integration:
+  owner: continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md
+  changed_bundles:
+  - 01_BOOT_AUTHORITY.md
+  - 03_INDEX_ROUTING.md
+  - 15_SEASON3_PLOTS.md
+  unchanged_bundles: 25
+  exact_final_theft_and_ending: OPEN
+  episode_drafted: false
+  standalone_preview: ARCHIVED_NOT_SEASON_CANON
+  checkpoint: continuity/work/S7NS_Mana_Shoplifting_Outline_Resume_20261021.json
+historical_release_metadata:
+  current_endpoint: Read live CURRENT/LEDGER. Packaging snapshot E40 delivered provisionally;
+    E41 prepared. Mana preview is not a numbered season event.
+  installation_status: WORKFLOW_ONLY_LOCAL_VALIDATION; LIVE_PROJECT_INSTALLATION_PENDING
+  project_ui_installed_verified: false
+  current_narrator_owner: canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md
+  next_unwritten_main_episode: 36
+physical_upload_aliases:
+  11_RUNETERRA_A_M.md: 11_RUNETERRA_A_M.md
+  12_RUNETERRA_N_Z.md: 12_RUNETERRA_N_Z.md
+  20_RESEARCH_SUPPORT.md: 20_RESEARCH_SUPPORT.md
+  10_RUNETERRA_CORE.md: 10_RUNETERRA_CORE.md
+  24_HISTORY_ARCHIVE_PART_03.md: 24_HISTORY_ARCHIVE_PART_03.md
+  09_RUNETERRA_APPENDIX.md: 09_RUNETERRA_APPENDIX.md
+  26_HISTORY_ARCHIVE_PART_05.md: 26_HISTORY_ARCHIVE_PART_05.md
+  21_HISTORICAL_STATE.md: 21_HISTORICAL_STATE.md
+  22_HISTORY_ARCHIVE_PART_01.md: 22_HISTORY_ARCHIVE_PART_01.md
+  27_HISTORY_ARCHIVE_PART_06.md: 27_HISTORY_ARCHIVE_PART_06.md
+  23_HISTORY_ARCHIVE_PART_02.md: 23_HISTORY_ARCHIVE_PART_02.md
+  25_HISTORY_ARCHIVE_PART_04.md: 25_HISTORY_ARCHIVE_PART_04.md
+  14_BILLY_SPECIALS(3).md: 14_BILLY_SPECIALS(3).md
+  07_CROSSOVER_CAST(3).md: 07_CROSSOVER_CAST(3).md
+  08_CROSSOVER_EXTENDED(4).md: 08_CROSSOVER_EXTENDED(4)(1).md
+  17_BELLY_COMBAT.md: 17_BELLY_COMBAT.md
+  18_WORLD_PRESENTATION.md: 18_WORLD_PRESENTATION(1).md
+  ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt: ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt
+  16_ROSTER_DUELS_TRAVEL.md: 16_ROSTER_DUELS_TRAVEL.md
+  01_BOOT_AUTHORITY.md: 01_BOOT_AUTHORITY.md
+  02_CURRENT_STATE.md: 02_CURRENT_STATE(1).md
+  03_INDEX_ROUTING.md: 03_INDEX_ROUTING.md
+  04_KAZE_SINS.md: 04_KAZE_SINS.md
+  05_CHRIS_BILLY.md: 05_CHRIS_BILLY(1).md
+  06_OTHER_MAIN_CAST.md: 06_OTHER_MAIN_CAST(1).md
+  13_SEASON3_CURRENT.md: 13_SEASON3_CURRENT.md
+  15_SEASON3_PLOTS.md: 15_SEASON3_PLOTS.md
+  19_RESEARCH.md: 19_RESEARCH(1).md
+cumulative_patch:
+  owner: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+  resume_checkpoint: continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json
+  prior_verified_checkpoint: continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json
+  changed_files: REPLACE_THESE_FILES.txt
+  coverage: PATCH_COVERAGE.json
+  validation: VALIDATION.json
+  original_E50_unchanged: true
+  original_source_inputs_untouched: true
+  latest_motives:
+    DrEvil: SOLE_MOTIVE_CALCULATED_LONG_CON
+    Dutch: DUTCH_UNINTENTIONAL_ENABLEMENT
+    slipper: TRISTAN_LEFT_SLIPPER_EYES_CLOSED

@@ -1,0 +1,138 @@
+        "state/work/Female_Roster_Restoration_20261018.json"
+      ]
+    },
+    {
+      "label": "LATEST Briar first meeting override",
+      "owner": "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+      "path": "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+      "category": "current_author_configuration",
+      "full_owner_routes": [
+        "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+        "state/work/Kaze_Solo_Romance_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    {
+      "label": "S7NS Current QAPX author",
+      "owner": "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "path": "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "category": "authority",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "authority/QAPX_After_E32_Author_Override_20261019.md"
+      ],
+      "external_required_full_owner_urls": []
+    },
+    {
+      "label": "S7NS E32 checkpoint overlay",
+      "owner": "state/E32_Current_QAPX_20261019.json",
+      "path": "state/E32_Current_QAPX_20261019.json",
+      "category": "state",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "state/E32_Current_QAPX_20261019.json"
+      ],
+      "external_required_full_owner_urls": []
+    },
+    {
+      "label": "Teemo out-of-world exclusion",
+      "owner": "authority/Character_Removal_Teemo_20261019.json",
+      "path": "authority/Character_Removal_Teemo_20261019.json",
+      "category": "authority",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "authority/Character_Removal_Teemo_20261019.json"
+      ],
+      "external_required_full_owner_urls": []
+    },
+    {
+      "label": "Dana and Mana loyalty restoration",
+      "owner": "authority/Dana_Mana_Reinstated_20261019.json",
+      "path": "authority/Dana_Mana_Reinstated_20261019.json",
+      "category": "characters",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "authority/Dana_Mana_Reinstated_20261019.json"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/dana_mana.md",
+        "https://github.com/kazekamimp3/kaze808/blob/main/character_sources/Dana_Character_Source.txt",
+        "https://github.com/kazekamimp3/kaze808/blob/main/character_sources/Mana_Character_Source.txt"
+      ]
+    },
+    {
+      "label": "Dana and Mana full GitHub original owners",
+      "owner": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "path": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "category": "characters",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/dana_mana.md",
+        "https://github.com/kazekamimp3/kaze808/blob/main/character_sources/Dana_Character_Source.txt",
+        "https://github.com/kazekamimp3/kaze808/blob/main/character_sources/Mana_Character_Source.txt"
+      ]
+    },
+    {
+      "label": "Deadpool narrator only after E32",
+      "owner": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "path": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "category": "presentation",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md"
+      ]
+    },
+    {
+      "label": "Kratos with same Mimir head",
+      "owner": "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+      "path": "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+      "category": "characters",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md"
+      ]
+    },
+    {
+      "label": "Chris private BELLY stash",
+      "owner": "canon/characters/Chris_Food_Stash_20261019.md",
+      "path": "canon/characters/Chris_Food_Stash_20261019.md",
+      "category": "characters",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "canon/characters/Chris_Food_Stash_20261019.md"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/Chris_Food_Stash_20261019.md"
+      ]
+    },
+    {
+      "label": "Clifford current bent neck/tattoos",
+      "owner": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "path": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "category": "characters",
+      "locator_contract": "Read MANIFEST exact bytes. This scoped local owner supplements, never falsely replaces long direct GH full owner",
+      "full_owner_routes": [
+        "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md"
+      ],
+      "external_required_full_owner_urls": [
+        "https://github.com/kazekamimp3/kaze808/blob/main/character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md"
+      ]
+    }
+  ],
+  "current_branch": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "opening_detail_owner": "state/Post_Chris_Restart.json#/opening_detail_register",
+  "current_state": "continuity/CURRENT.json",
+  "latest_author_owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+  "cumulative_scope": "R21 scoped current author and outline; other complete owners retain their scope",
+  "current_endpoint": "Actual65 DELIVERED_PROVISIONAL; nextNEW66; acceptance NOT_ASSERTED",
+  "exact_locator_owner": "MANIFEST_R21_20261024.yaml"
+}

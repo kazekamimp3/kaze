@@ -1,0 +1,2211 @@
+      relative_byte_offset: 143587
+    - heading: S39-K18 — SUDDEN SINCERITY / REAL OR MOCK TENDERNESS
+      relative_byte_offset: 144059
+    - heading: S39-K19 — FALSE EMOTIONAL EXITS
+      relative_byte_offset: 144531
+    - heading: S39-K20 — MUNDANE DERAILMENT / EMOTIONAL DISCONTINUITY
+      relative_byte_offset: 145005
+    - heading: S39-K21 — ORDINARY OBJECTS / THREAT-SEMANTIC DISRUPTION
+      relative_byte_offset: 145457
+    - heading: S39-K22 — PRIVATE AMUSEMENT / UNFINISHED THREATS
+      relative_byte_offset: 145914
+    - heading: S39-K23 — PERFORMING ANOTHER VOICE / RECONSTRUCTED ARGUMENT
+      relative_byte_offset: 146362
+    - heading: S39-K24 — DISAPPOINTMENT AS MENACE
+      relative_byte_offset: 146814
+    - heading: S39-K25 — OUT-LOUD SELF-REGULATION
+      relative_byte_offset: 147228
+    - heading: S39-K26 — PHYSICAL ACTION INTERRUPTING SPEECH
+      relative_byte_offset: 147608
+    - heading: S39-K27 — CHILDLIKE DANGEROUS PLAY / PLAY-STATE VIOLENCE
+      relative_byte_offset: 148035
+    - heading: S39-K28 — IMPROVISED GAMES / CHANGING INTERACTION STRUCTURE
+      relative_byte_offset: 148485
+    - heading: S39-K29 — FREEDOM AS A PRESSURE POINT
+      relative_byte_offset: 148996
+    - heading: S39-K30 — SELF-AWARE BAD FAITH / SELF-MYTHOLOGY
+      relative_byte_offset: 149430
+    - heading: S39-K31 — CHOSEN CHAOS
+      relative_byte_offset: 149954
+    - heading: S39-K32 — CONTROLLED CHAOS / CONTROL NEED NOT LOOK CONTROLLED
+      relative_byte_offset: 150379
+    - heading: S39-K33 — RECKLESS INTIMACY WITH DANGER / VULNERABILITY INVERSION
+      relative_byte_offset: 150880
+    - heading: S39-K34 — FOLLOW-THROUGH CHALLENGES
+      relative_byte_offset: 151481
+    - heading: S39-K35 — REAL-RISK ACCEPTANCE / AFTER THE HIT
+      relative_byte_offset: 151976
+    - heading: S39-K36 — RELATIONAL RISK BOUNDARY / FRANK FIREWALL
+      relative_byte_offset: 152626
+    - heading: S39-K37 — RARE AUDIENCE ACKNOWLEDGMENT
+      relative_byte_offset: 153130
+    - heading: S39-K38 — APPEARANCE IN CONVERSATION / STRENGTH-BUILD CONTRADICTION
+      relative_byte_offset: 153595
+    - heading: S39-K39 — SMALL-DETAIL MEMORY / FAMILY TELLS
+      relative_byte_offset: 154346
+    - heading: S39-K40 — UNANNOUNCED SCENE ENTRY / PERMISSION, OFFENSE AND EXPOSED
+        IMPULSES
+      relative_byte_offset: 154864
+    - heading: S39 Kaze execution rule
+      relative_byte_offset: 155483
+    - heading: Daniel–Kaze relationship application — current
+      relative_byte_offset: 156088
+  character_sources/Kaze_Character_Source.txt:
+    physical_source: 04_KAZE_SINS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 345
+    - heading: RESTAURANT
+      relative_byte_offset: 1459
+    - heading: FOURTH_WALL
+      relative_byte_offset: 2623
+    - heading: Current romance authority — 18 October 2026, after Episode 20
+      relative_byte_offset: 4205
+  character_sources/Sins_Group_and_Reputation_Source.txt:
+    physical_source: 04_KAZE_SINS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  canon/relationships/Kaze_Adult_Romance_20261018.md:
+    physical_source: 04_KAZE_SINS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Kaze adult romance — current governing behavior
+      relative_byte_offset: 338
+    - heading: Recovered source and scope
+      relative_byte_offset: 716
+    - heading: Initiative and scene behavior
+      relative_byte_offset: 1766
+    - heading: Actual intimacy and continuity
+      relative_byte_offset: 3050
+    - heading: Local story consequences
+      relative_byte_offset: 5070
+    - heading: Briar first meeting — latest author correction
+      relative_byte_offset: 5549
+    - heading: One unresolved legacy switch
+      relative_byte_offset: 6143
+    - heading: Gwen, Tristana and Camille recovery — latest author direction
+      relative_byte_offset: 7041
+    - heading: 'Latest clarification: dialogue and world continuity'
+      relative_byte_offset: 9947
+  canon/characters/chris_catfish_billy_current.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 345
+    - heading: RESTAURANT
+      relative_byte_offset: 1735
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 2899
+    - heading: REQUIRED_CHRIS_CONTRIBUTION
+      relative_byte_offset: 4013
+    - heading: Chris / Billy — current availability and full-owner access
+      relative_byte_offset: 5490
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 17478
+    - heading: CHRIS — NO KI / NO MAGIC
+      relative_byte_offset: 17649
+    - heading: BELLY OF THE BILLY — EARNED KNOCKTURNAL EVOLUTION
+      relative_byte_offset: 17822
+    - heading: BELLY OF THE BILLY DELAYED-RECOGNITION ROUTINE
+      relative_byte_offset: 22934
+    - heading: BELLY OF THE BILLY CONTAINMENT ZONES
+      relative_byte_offset: 23309
+    - heading: OCCUPIED LARGE OBJECTS — AUTOMATIC INTAKE SEPARATION
+      relative_byte_offset: 24374
+    - heading: BILLY — DANGEROUS / EXPLOSIVE / ABSURD-SCALE SWALLOWING
+      relative_byte_offset: 26159
+    - heading: MEAT CANYON -> CATFISH PENITENTIARY — LIVING CUMULATIVE PRISON
+      relative_byte_offset: 27692
+    - heading: THE FLESHLIGHT — EXTERIOR OBSERVATION / BANJO AUDIO
+      relative_byte_offset: 33218
+    - heading: CHRIS — DUAL-MONITOR RDR2 / THE FLESHLIGHT STATION — COMMITTED s23
+      relative_byte_offset: 35076
+    - heading: CHRIS FANDOM / ANTI-WEEB REACTIONS
+      relative_byte_offset: 46444
+    - heading: 2. CHRIS / CATFISH BILLY
+      relative_byte_offset: 47153
+    - heading: IDENTITY SPLIT — CONTROLLING RETCON
+      relative_byte_offset: 47262
+    - heading: CHRIS OFFICIAL VISUAL REFERENCE — CONTROLLING
+      relative_byte_offset: 48046
+    - heading: CATFISH BILLY — BIOLOGY / AQUATIC OVERHAUL — COMMITTED s5
+      relative_byte_offset: 52586
+    - heading: Barbels / sensory biology
+      relative_byte_offset: 52652
+    - heading: Aquatic biology
+      relative_byte_offset: 53606
+    - heading: CHRIS / CATFISH BILLY — FUNCTIONAL CAPABILITY ROUTING
+      relative_byte_offset: 56030
+    - heading: CHRIS / CATFISH BILLY DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 59204
+    - heading: CHRIS — CATFISH’S MEOW / FABRICATION / POSSESSIONS
+      relative_byte_offset: 65363
+    - heading: CHRIS — CHEF / FIREARM / RDR2 LANGUAGE
+      relative_byte_offset: 73544
+    - heading: CHRIS — COMPULSIVE LOOTING
+      relative_byte_offset: 75945
+    - heading: CHRIS FOURTH-WALL TRAINING — CURRENT
+      relative_byte_offset: 76808
+    - heading: ORIGIN OF THE BOND
+      relative_byte_offset: 77650
+    - heading: TRANSFORMATION / RAPID BOND SWITCH
+      relative_byte_offset: 78344
+    - heading: LEGACY STOMACH LOUNGE / DIGESTIVE ECOLOGY — BASELINE THAT EVOLVES INTO
+        BELLY OF THE BILLY
+      relative_byte_offset: 80951
+    - heading: CHRIS BASE-FORM COMBAT
+      relative_byte_offset: 85513
+    - heading: GREET → GREET → ANTAGONIZE / DEFUSE
+      relative_byte_offset: 86115
+    - heading: CHRIS CLOSE-QUARTERS COMBAT ARCHITECTURE — GREET GREET ANTAGONIZE FIGHTING
+      relative_byte_offset: 87469
+    - heading: FUTURE'S HOMEBOY — CHRIS-ONLY METAFICTIONAL SUMMON
+      relative_byte_offset: 89652
+    - heading: MOOSE KNUCKLE MENACE MAN
+      relative_byte_offset: 90645
+    - heading: CATFISH BILLY FINAL / "CATFISH-BELLY" FORM
+      relative_byte_offset: 92185
+    - heading: EXTREME SWALLOW ANATOMY — CONTROLLING
+      relative_byte_offset: 95479
+    - heading: BANJO — INDESTRUCTIBILITY / STORAGE
+      relative_byte_offset: 96127
+    - heading: MARSUPIAL COMBAT POUCH — PARTIALLY RESOLVED
+      relative_byte_offset: 96515
+    - heading: MUDCAT WRESTLING — BILLY'S PHYSICAL FIGHTING FOUNDATION
+      relative_byte_offset: 97127
+    - heading: FOUR LEGACY STANDARD FINAL-FORM MOVES
+      relative_byte_offset: 99450
+    - heading: THE SHIT NEEDLE — FULL-POWER KANCHO VARIANT
+      relative_byte_offset: 101529
+    - heading: BILLY VERBAL-ANNOUNCEMENT RULE
+      relative_byte_offset: 103010
+    - heading: POCKET SAND
+      relative_byte_offset: 103746
+    - heading: TWANG
+      relative_byte_offset: 104044
+    - heading: MY NAME IS MUD
+      relative_byte_offset: 104778
+    - heading: MR. KRINKLE'S PARADE
+      relative_byte_offset: 105839
+    - heading: COWBOY HAT — RELIC RULE
+      relative_byte_offset: 106594
+    - heading: METAFICTION / FOURTH WALL
+      relative_byte_offset: 107395
+    - heading: YELAWOLF EMERGENCY EVENT — TRAILER PARK
+      relative_byte_offset: 107975
+    - heading: CATFISH BILLY — FOUNDATIONAL AND SPECIALIST MENTOR LINEAGE
+      relative_byte_offset: 113283
+    - heading: Tahm Kench
+      relative_byte_offset: 113771
+    - heading: Teemo
+      relative_byte_offset: 114737
+    - heading: TEEMO-IN-THE-CRITIC — SPEECH / RESENTMENT / CHRIS RELATIONSHIP
+      relative_byte_offset: 117344
+    - heading: Fizz
+      relative_byte_offset: 120556
+    - heading: Post-mentor synthesis
+      relative_byte_offset: 121390
+    - heading: CATFISH BILLY — NINE MODERN MECHANICS
+      relative_byte_offset: 121970
+    - heading: THE SHIT NEEDLE PROTOCOL
+      relative_byte_offset: 124851
+    - heading: COMPLETED SPECIALIST HUNTING SYNTHESIS
+      relative_byte_offset: 125859
+    - heading: CATFISH BILLY HYBRID DEVOUR / STOMACH-SPACE
+      relative_byte_offset: 126735
+    - heading: CHRIS PLAYING RED DEAD REDEMPTION 2 INSIDE BILLY
+      relative_byte_offset: 134316
+    - heading: BILLY / CHRIS SCREEN-TIME AND CONCURRENT-PRESENCE RULE
+      relative_byte_offset: 138326
+    - heading: POST-ARTHUR ACTIVE-STATE ROUTING / ZERO-INCUMBENCY SWITCHING
+      relative_byte_offset: 139641
+    - heading: CHRIS / CATFISH BILLY RELATIONSHIP AND BOND SURVIVAL
+      relative_byte_offset: 142415
+    - heading: SEASON TWO — TRAVELING-ROLE DEPARTURE DESTINATION
+      relative_byte_offset: 144591
+    - heading: POWER LEVEL
+      relative_byte_offset: 145212
+    - heading: BELLY OF THE BILLY — cumulative prison expansion / s11
+      relative_byte_offset: 145549
+    - heading: S12 FOOD / HUNTING RESOURCE PERSISTENCE
+      relative_byte_offset: 148011
+    - heading: s16 SALVAGE-LIST PURSUIT / BELLY OF THE BILLY EGRESS / PRISON ECOLOGY
+      relative_byte_offset: 148608
+    - heading: S29 CHRIS / BILLY APPEARANCE AND COMBAT EXECUTION
+      relative_byte_offset: 151326
+    - heading: S30 CHRIS AND BILLY VISUAL / BEHAVIOR LOCKS
+      relative_byte_offset: 155244
+    - heading: S31 BILLY BLOOD COLOR
+      relative_byte_offset: 157202
+    - heading: S32 CURRENT CHRIS KIT / JUNGLE HUNTER MASK BUILD
+      relative_byte_offset: 157643
+    - heading: S32 FUTURE FIRST-TEST TEEMO PRANK / OMEGA TRANSITION
+      relative_byte_offset: 161037
+    - heading: S32 CHRIS/TEEMO ↔ CYBER-ARTHUR UNIQUE LINK
+      relative_byte_offset: 165624
+    - heading: Reboot identity and engineering relationship
+      relative_byte_offset: 167698
+    - heading: S34 forward behavior and earned-state routing
+      relative_byte_offset: 168619
+    - heading: S35 existing nature, hospitality and musicianship
+      relative_byte_offset: 170274
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 174166
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 175753
+    - heading: S38 PREHISTORIC BILLY — AUTHOR-LOCKED BIOGRAPHY
+      relative_byte_offset: 176502
+    - heading: Jesus-era inside joke
+      relative_byte_offset: 178487
+    - heading: S38 CONTEXTUAL PREDATOR FREESTYLE — BILLY VOICE FIRST
+      relative_byte_offset: 179341
+    - heading: The hunt changes the song
+      relative_byte_offset: 182201
+    - heading: Chris always catches a stray
+      relative_byte_offset: 183390
+    - heading: S38 SLAP BANJO — PERCUSSIVE MUSIC, NOT A NEW POWER
+      relative_byte_offset: 184921
+    - heading: S38 RAPID BOND SWITCH — EXPLICIT TWO-WAY VISUAL GRAMMAR
+      relative_byte_offset: 186267
+    - heading: S39 BILLY — OLDER PREHISTORIC ORIGIN AND GIGANOTOSAURUS HAT
+      relative_byte_offset: 188607
+    - heading: S39 BILLY — TAHM FOUNDATION, SOUTHERN SPEECH AND PREHISTORIC GLORY
+        DAYS
+      relative_byte_offset: 190555
+    - heading: Southern grammar, idiom and hospitality
+      relative_byte_offset: 191329
+    - heading: Prehistoric glory-days engine
+      relative_byte_offset: 192524
+    - heading: Memory, music and continuity
+      relative_byte_offset: 197330
+    - heading: S39 CHRIS — HEAVY BIZARRE ASSOCIATION WITH THE EXISTING FILTHY CORE
+      relative_byte_offset: 198181
+    - heading: 'R9 RC: EMBEDDED APPROVED AUTHOR-SOURCE DETAILS / FUTURE ONLY'
+      relative_byte_offset: 203461
+    - heading: 'Embedded author approval: KAZE_BOYS_CLUB_UNIVERSAL_PRISONER_EFFECT_FIREWALL_20261010.md'
+      relative_byte_offset: 203931
+    - heading: KAZE VS. MULTIVERSE — BOYS CLUB Universal Protection from CATFISH PENITENTIARY
+        Inmates
+      relative_byte_offset: 204023
+    - heading: Governing scope
+      relative_byte_offset: 204568
+    - heading: Quick integration checks (rule-level only, not played tests)
+      relative_byte_offset: 207629
+    - heading: 'Embedded author approval: KAZE_VECNA_CATFISH_PENITENTIARY_TARGET_RULE_20261010_V2.md'
+      relative_byte_offset: 209344
+    - heading: Kaze vs. Multiverse — Vecna Targeting Boundaries in CATFISH PENITENTIARY
+      relative_byte_offset: 209433
+    - heading: 'Positive permission: CATFISH PENITENTIARY prisoners'
+      relative_byte_offset: 209958
+    - heading: 'Negative boundaries: Chris and BELLY infrastructure'
+      relative_byte_offset: 211347
+    - heading: Continuity and authority
+      relative_byte_offset: 212867
+    - heading: NEWEST AUTHOR CLARIFICATION — CLEAR MEAT IS THE CHRIS FIREWALL; STOMACH
+        CONTACT IS NOT BILLY HOSTING
+      relative_byte_offset: 214356
+  canon/characters/chris_catfish_billy_future.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Chris / Billy — current availability and full-owner access
+      relative_byte_offset: 568
+    - heading: GEN-II s20 CURRENT GATE OVERLAY — SECOND TEMPORAL RELAUNCH PILOT OPENING
+      relative_byte_offset: 6053
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 7676
+    - heading: CHRIS / BILLY FUTURE PROGRESSION / PROJECTS
+      relative_byte_offset: 7846
+    - heading: ARTHUR MORGAN — DESTINATION-LOCKED BELLY OF THE BILLY RELATIONSHIP
+      relative_byte_offset: 7893
+    - heading: ARTHUR PLAYS RDR2 / PERSISTENT FUTURE KNOWLEDGE
+      relative_byte_offset: 10119
+    - heading: ARTHUR -> CHRIS FIREARMS MENTORSHIP / DEAD EYE
+      relative_byte_offset: 14198
+    - heading: CHRIS — POST-ARTHUR TWO-REVOLVER LOADOUT / VISUAL STATE
+      relative_byte_offset: 15454
+    - heading: CHRIS SALVAGE LIST / KNOWLEDGE / PURSUIT
+      relative_byte_offset: 16354
+    - heading: CHRIS — THE CRITIC CURRENT / FUTURE PROJECT ROUTING
+      relative_byte_offset: 18949
+    - heading: CHRIS / WEAPONS — MATERIAL MECHANICS — COMMITTED s5
+      relative_byte_offset: 21770
+    - heading: Chris firearm biomechanics
+      relative_byte_offset: 22210
+    - heading: Two-revolver system
+      relative_byte_offset: 22498
+    - heading: Dead Eye — newest reload correction
+      relative_byte_offset: 22846
+    - heading: THE CRITIC
+      relative_byte_offset: 23888
+    - heading: Hextech hidden blade
+      relative_byte_offset: 25456
+    - heading: BONER
+      relative_byte_offset: 26350
+    - heading: Retired future ammunition project
+      relative_byte_offset: 26908
+    - heading: THE CRITIC — EXTERNAL RECOIL SUPPORT AFTER GLORY-HOLE RETIREMENT
+      relative_byte_offset: 27212
+    - heading: CHRIS — TWO PRIORITY PROJECTS
+      relative_byte_offset: 28113
+    - heading: CHRIS — VIOLET ASCENDANCY SERUM — FUTURE / UNEARNED
+      relative_byte_offset: 29949
+    - heading: KAZE / SINGED FUTURE COLLABORATION AND BLOOD SAMPLE
+      relative_byte_offset: 36773
+    - heading: TEEMO CORPSE REVEAL / THE CRITIC LATE REVISION — COMPLETED CARRIED
+        HISTORY
+      relative_byte_offset: 39244
+    - heading: ARTHUR / SALVAGE / THE CRITIC — COMPLETED OFF-SCREEN PROGRESSION /
+        s18
+      relative_byte_offset: 44853
+    - heading: DANIEL'S BOTTLE — CURRENT OWNER
+      relative_byte_offset: 47206
+    - heading: ARTHUR — FULL MECHANICS RELOCATED TO HIS OWN SOURCE
+      relative_byte_offset: 47531
+    - heading: S35 Billy — permanent serum evolution (committed design; future/unearned)
+      relative_byte_offset: 48070
+    - heading: Physical and sensory results
+      relative_byte_offset: 48896
+    - heading: Catfish, alligator and megalodon-influenced anatomy
+      relative_byte_offset: 51134
+    - heading: Controlled hunting and grotesque presentation
+      relative_byte_offset: 52682
+    - heading: Exterior swimmable bayou overlay — future serum ability
+      relative_byte_offset: 55474
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 60422
+    - heading: S38 current evolved appearance and historical design gates
+      relative_byte_offset: 61184
+    - heading: S39 retained full-kit / integrated core speech route
+      relative_byte_offset: 62074
+    - heading: 'R9 RC: EMBEDDED APPROVED AUTHOR-SOURCE DETAILS / FUTURE ONLY'
+      relative_byte_offset: 63593
+    - heading: 'Embedded author approval: KAZE_CHRIS_PEPSI_BOTTLE_PACKAGING_CORRECTION_20261010.md'
+      relative_byte_offset: 64063
+    - heading: KAZE — CHRIS PEPSI PACKAGING CORRECTION
+      relative_byte_offset: 64150
+    - heading: Author lock
+      relative_byte_offset: 64367
+    - heading: 'Embedded author approval: KAZE_CHRIS_PEPSI_AND_CHARLES_WARDEN_12_BEHAVIOR_APPROVAL_20261010.md'
+      relative_byte_offset: 65303
+    - heading: 'THE SINS — CHRIS''S PEPSI / CHARLES''S WARDEN PAY: ALL 12 BEHAVIOR
+        IDEAS APPROVED'
+      relative_byte_offset: 65402
+    - heading: Source constraints preserved
+      relative_byte_offset: 65799
+    - heading: Author-approved 12 behavior seeds
+      relative_byte_offset: 67049
+    - heading: Chris's own ordinary Pepsi habits
+      relative_byte_offset: 67087
+    - heading: Charles's compensation antics
+      relative_byte_offset: 67991
+    - heading: Others noticing the farce
+      relative_byte_offset: 68923
+    - heading: Comedic deployment guidance
+      relative_byte_offset: 69133
+    - heading: Migration / QA
+      relative_byte_offset: 70251
+  character_sources/Billy_Character_Source.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: BILLY_CLIFFORD_HOUSEHOLD
+      relative_byte_offset: 345
+    - heading: JESUS
+      relative_byte_offset: 1489
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 2198
+    - heading: FOURTH_WALL
+      relative_byte_offset: 3588
+    - heading: Chris / Billy — current availability and full-owner access
+      relative_byte_offset: 5218
+  character_sources/Chris_Billy_BELLY_Source.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 345
+    - heading: BILLY_CLIFFORD_HOUSEHOLD
+      relative_byte_offset: 1735
+    - heading: Chris / Billy — current availability and full-owner access
+      relative_byte_offset: 2953
+  character_sources/Chris_Character_Source.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 345
+    - heading: RESTAURANT
+      relative_byte_offset: 1735
+    - heading: REQUIRED_CHRIS_CONTRIBUTION
+      relative_byte_offset: 2899
+    - heading: Chris / Billy — current availability and full-owner access
+      relative_byte_offset: 4534
+    - heading: CHRIS — IDC LEGACY TO KAZE VS. MULTIVERSE ANIME ADAPTATION
+      relative_byte_offset: 13227
+    - heading: ANIME IDENTITY — CONTROLLING
+      relative_byte_offset: 14154
+    - heading: COMPATIBLE IDC / CHRONICLES TRAITS, RECONTEXTUALIZED
+      relative_byte_offset: 15557
+    - heading: BILLY SPECIAL — INTERRUPTION RULE
+      relative_byte_offset: 17214
+    - heading: SPECIFIC LIMITS / UNKNOWNS
+      relative_byte_offset: 18511
+  character_sources/crossover_extended/Christopher_Reeve_South_Park_Fidelity_Source.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  Chris_Billy_Speech_Research_and_Checkpoint.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Chris_RDR2_Play_Behavior_Source.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 345
+  research_sources/Chris_Speech_Research.txt:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Chris, Charles and Meatwad — locked domestic development
+      relative_byte_offset: 898
+  approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: BOYS CLUB — latest author access and communication correction
+      relative_byte_offset: 0
+  canon/characters/Chris_Food_Stash_20261019.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: CHRIS — CONFIRMED PRIVATE FOOD STASH / ONE PERSISTENT BELLY
+      relative_byte_offset: 0
+  canon/household/BELLY_ATHF_Dysfunction_After_E34_20261019.md:
+    physical_source: 05_CHRIS_BILLY(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: BELLY OF THE BILLY — committed future comedic characterization AFTER
+        E34
+      relative_byte_offset: 0
+  canon/characters/daniel.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DANIEL — CHARACTER / COMBAT / PROGRESSION OWNER
+      relative_byte_offset: 336
+    - heading: Identity and supersession
+      relative_byte_offset: 744
+    - heading: Lin Kuei training / current kit direction
+      relative_byte_offset: 2115
+    - heading: Season Two entrance / current-state boundary
+      relative_byte_offset: 3611
+    - heading: Personality / social behavior
+      relative_byte_offset: 4759
+    - heading: Core speech fidelity — Pete Davidson, Dan Cummins and Jo Koy
+      relative_byte_offset: 6713
+    - heading: 'Alcohol: all combat is actually drunk'
+      relative_byte_offset: 7738
+    - heading: Unified combat architecture
+      relative_byte_offset: 9683
+    - heading: Simian biology / Raiden-style foot-weapon lane
+      relative_byte_offset: 12672
+    - heading: Byakugan and approved precision arts
+      relative_byte_offset: 13849
+    - heading: Cryomancy / literal ice anatomy
+      relative_byte_offset: 15723
+    - heading: Ice Clones / transfer
+      relative_byte_offset: 18185
+    - heading: Liquor bottle — unbreakable current vessel / retired upgrade project
+      relative_byte_offset: 19551
+    - heading: MONKEY SEE, MONKEY DO / DRUNKEN SYNTHESIS / PROOF
+      relative_byte_offset: 21480
+    - heading: Transformations — Base and Beast only
+      relative_byte_offset: 23024
+    - heading: Visual lock / evidence routing — approved 18 October 2026 UTC
+      relative_byte_offset: 25339
+    - heading: Approved working kit — subsequent 18 October 2026 approvals
+      relative_byte_offset: 28981
+    - heading: Five foundations / one transformation
+      relative_byte_offset: 29757
+    - heading: Accepted Gohan Beast adaptation
+      relative_byte_offset: 31967
+    - heading: Cloud Step — approved Daniel adaptation
+      relative_byte_offset: 33820
+    - heading: Rock Solid — approved ice-forearm deflection
+      relative_byte_offset: 34919
+    - heading: Counterflow / See Through — integrated interception
+      relative_byte_offset: 35633
+    - heading: Immobilize — refined existing spell
+      relative_byte_offset: 36273
+    - heading: A Pluck of Many — approved fighting hair duplicates
+      relative_byte_offset: 36843
+    - heading: Remaining owner-routed unknowns
+      relative_byte_offset: 38263
+    - heading: S25 source-recovery provenance — no new canon or events
+      relative_byte_offset: 38972
+    - heading: S29 MYTHIC INSIGHT / MONKEY ANATOMY / COMBAT USE
+      relative_byte_offset: 39638
+    - heading: S30 DANIEL DECEPTION AND GROUP STRATEGY
+      relative_byte_offset: 42084
+    - heading: S30 DANIEL MYTHIC ADDITIONS
+      relative_byte_offset: 43515
+    - heading: S30 DANIEL VISUAL CLARIFICATION
+      relative_byte_offset: 44478
+    - heading: S31 UNIQUE REPLENISHING LIQUOR
+      relative_byte_offset: 45092
+    - heading: S32 DANIEL FULL-TOOLKIT PORTRAYAL CORRECTION
+      relative_byte_offset: 45848
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 46523
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 47758
+    - heading: S39 DANIEL — SOCIAL MISCHIEF WITHOUT PERSONALITY REPLACEMENT
+      relative_byte_offset: 48511
+    - heading: Daniel–Kaze relationship application — current
+      relative_byte_offset: 51033
+  canon/characters/daniel_humor.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DANIEL — JOKE-SPECIAL DELIVERY / BEHAVIOR OWNER
+      relative_byte_offset: 336
+    - heading: Unconditional situational humor — current user correction
+      relative_byte_offset: 718
+    - heading: Core speech application — Davidson / Cummins / Jo Koy
+      relative_byte_offset: 1497
+    - heading: Mandatory joke-special rule
+      relative_byte_offset: 2689
+    - heading: SEE FOOD — exact anchor
+      relative_byte_offset: 4208
+    - heading: Current frozen-puke family
+      relative_byte_offset: 4768
+    - heading: Approved joke bank — keep the relationship between setup and actual
+        action
+      relative_byte_offset: 5881
+    - heading: Delivery and reciprocal behavior
+      relative_byte_offset: 12953
+  canon/characters/daniel_repertoire.yaml:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  canon/characters/global_originals.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DAYNAH
+      relative_byte_offset: 345
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 1284
+    - heading: FOURTH_WALL
+      relative_byte_offset: 2398
+    - heading: APPROVED_RELATIONSHIP_MENU
+      relative_byte_offset: 3462
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 5586
+    - heading: PURPOSE AND AUTHORITY
+      relative_byte_offset: 5757
+    - heading: GLOBAL MAIN-SEVEN RULES
+      relative_byte_offset: 7861
+    - heading: KNOCKTURNAL ACTIVE ORIGINAL-CHARACTER SET
+      relative_byte_offset: 9838
+    - heading: CURRENT SIZE-SCALE OWNER ROUTES
+      relative_byte_offset: 10827
+    - heading: ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+      relative_byte_offset: 11511
+    - heading: CURRENT PLAYBACK ROUTE
+      relative_byte_offset: 13747
+    - heading: Source relationships and current adult-romance scope
+      relative_byte_offset: 17604
+    - heading: S30 GROUP RECOVERY BOUNDARIES
+      relative_byte_offset: 18075
+    - heading: Reboot roster recognition
+      relative_byte_offset: 18976
+    - heading: S36 THE SEVEN SINS — GROUP OPERATING CONTRACT
+      relative_byte_offset: 19467
+    - heading: S36 EVOLVING GANG NAME AND REPUTATION
+      relative_byte_offset: 22680
+    - heading: S36 EVOLVING INTIMIDATION
+      relative_byte_offset: 24631
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 25947
+    - heading: S38 Billy / Chris current-authority routing
+      relative_byte_offset: 26660
+    - heading: S39 CORE FIDELITY — ADDITIVE IDENTITY AND RESPONSIBILITY
+      relative_byte_offset: 27373
+    - heading: S39 SEVEN SINS — COLLISION FIDELITY AND SOCIAL CONTINUITY
+      relative_byte_offset: 29355
+    - heading: Previously selected pairwise and ensemble applications
+      relative_byte_offset: 30277
+    - heading: S39-G01 — Earned micro-language
+      relative_byte_offset: 32663
+    - heading: S39-G02 — Different readers of Kaze
+      relative_byte_offset: 33176
+    - heading: S39-G03 — Kaze learning the others' tells
+      relative_byte_offset: 33442
+    - heading: S39-G04 — Informal response to Kaze's dangerous curiosity
+      relative_byte_offset: 33894
+    - heading: S39-G05 — Veteran calm versus actual changed danger
+      relative_byte_offset: 34408
+    - heading: S39-G06 — Speech-generated rumor and false lore
+      relative_byte_offset: 34855
+    - heading: S39-G07 — Differently unreliable historians
+      relative_byte_offset: 35352
+    - heading: S39-G08 — Paleontology as personal argument
+      relative_byte_offset: 35864
+    - heading: S39-G09 — Mundane dinosaur names
+      relative_byte_offset: 36343
+    - heading: S39-G11 — Thought larger than expression
+      relative_byte_offset: 36830
+    - heading: S39-G12 — Reliable and fraudulent translation
+      relative_byte_offset: 36878
+    - heading: S39-G14 — Nonverbal suspicion, not lie detection
+      relative_byte_offset: 37201
+    - heading: S39-G15 — Daniel's conversation chain reactions
+      relative_byte_offset: 37512
+    - heading: S39-G16 — Arthur's specific group fatigue
+      relative_byte_offset: 38027
+    - heading: S39-G17 — Tactical use of natural conversation
+      relative_byte_offset: 38495
+    - heading: S39-G18 — Argument inheritance
+      relative_byte_offset: 38977
+    - heading: S39-G19 — Embarrassment and social memory
+      relative_byte_offset: 39424
+    - heading: S39-G20 — Voice as one impersonation clue
+      relative_byte_offset: 39900
+    - heading: S39-G21 — Distinct silences
+      relative_byte_offset: 40447
+    - heading: S39-G22 — Humor as fallible emotional information
+      relative_byte_offset: 40695
+    - heading: S39-G23 — Gradual return of ordinary banter after harm
+      relative_byte_offset: 41144
+    - heading: S39-G24 — Kaze's questioning can fail with family
+      relative_byte_offset: 41593
+    - heading: S39-G25 — Answers can hurt Kaze
+      relative_byte_offset: 41650
+    - heading: S39-G26 — Body-language consensus and disputed counts
+      relative_byte_offset: 42072
+    - heading: S39-G27 — Outsiders misreading hierarchy
+      relative_byte_offset: 42547
+    - heading: S39-G28 — Enemies misreading disagreements
+      relative_byte_offset: 43010
+    - heading: S39-G29 — Contradictory eyewitness reputation
+      relative_byte_offset: 43454
+    - heading: S39-G30 — Distinct relationships with bullshit
+      relative_byte_offset: 43784
+    - heading: State, knowledge and continuity application
+      relative_byte_offset: 44269
+  canon/characters/other_originals.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: BRIAN_BODY_AND_SLEEP
+      relative_byte_offset: 345
+    - heading: BILLY_CLIFFORD_HOUSEHOLD
+      relative_byte_offset: 2125
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 4760
+    - heading: 4. BRIAN
+      relative_byte_offset: 4931
+    - heading: SMARTEST-MAN EXPOSITION FUNCTION
+      relative_byte_offset: 6066
+    - heading: SEVERED-HEAD TRANSITION — COMMITTED CAUSAL MECHANICS
+      relative_byte_offset: 6836
+    - heading: BRIAN DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 9827
+    - heading: SLEEP-GYRATION RECURRING BEHAVIOR
+      relative_byte_offset: 12269
+    - heading: 5. ZION
+      relative_byte_offset: 12885
+    - heading: 6. DANIEL — s11 OWNER ROUTE
+      relative_byte_offset: 14963
+    - heading: KRATOS — OFFICIAL ADDITIONAL SQUAD MEMBER / POST-CAMPAIGN DEPARTED
+      relative_byte_offset: 15870
+    - heading: IDENTITY / PROVENANCE / BRANCH
+      relative_byte_offset: 16023
+    - heading: DIVINE / PHYSICAL STATE
+      relative_byte_offset: 17025
+    - heading: CURRENT VISUAL IDENTITY
+      relative_byte_offset: 18724
+    - heading: LEGITIMATELY RETAINED ARSENAL
+      relative_byte_offset: 19659
+    - heading: SPARTAN RAGE / VALHALLA LEGACY
+      relative_byte_offset: 20961
+    - heading: MAGIC / RUNICS / RELICS
+      relative_byte_offset: 22063
+    - heading: POST-VALHALLA MENTALITY / WORLDVIEW
+      relative_byte_offset: 22793
+    - heading: SQUAD RELATIONSHIPS / AUTONOMY
+      relative_byte_offset: 24991
+    - heading: DRAGON BALL CAMPAIGN ROLE — CORRECTED POST-VALHALLA TENSION
+      relative_byte_offset: 26045
+    - heading: SOURCE-FIDELITY EVIDENCE LOCK
+      relative_byte_offset: 27186
+    - heading: ACTIVE GROUP — FOOD, LOOTING FRICTION AND EMERGENT BEHAVIOR
+      relative_byte_offset: 28248
+    - heading: MAIN-SEVEN COMEDY DIFFERENTIATION
+      relative_byte_offset: 33283
+    - heading: KAZE-SPECIFIC RUNTIME ARBITRATION — CONTROLLING
+      relative_byte_offset: 34566
+    - heading: S12 SURVIVAL-LOOP / WHEREABOUTS / BRIAN CORRECTION
+      relative_byte_offset: 34619
+    - heading: Food / ecology persistence
+      relative_byte_offset: 34674
+    - heading: Anime Zion and Sergio
+      relative_byte_offset: 35257
+    - heading: Anime Brian — newest status
+      relative_byte_offset: 35644
+    - heading: S12 CURRENT BRIAN STATUS — MAIN CANON SUPERSESSION
+      relative_byte_offset: 36217
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 36709
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 37515
+    - heading: S39 ARTHUR — DRY PARTICIPANT, TRANSLATOR AND OCCASIONAL INSTIGATOR
+      relative_byte_offset: 38268
+  canon/characters/s37_kit_application.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Sins — current kit retrieval and application
+      relative_byte_offset: 514
+    - heading: Start with the actual problem and the whole available kit
+      relative_byte_offset: 1290
+    - heading: Choosing the option that matters
+      relative_byte_offset: 3576
+    - heading: Arthur and Chris — firearm selection and charge
+      relative_byte_offset: 4138
+    - heading: Kaze — applied removals and remaining choices
+      relative_byte_offset: 7431
+    - heading: Daniel–Kaze dynamic
+      relative_byte_offset: 9455
+    - heading: 'Daniel: hair is a main trick, not an emergency footnote'
+      relative_byte_offset: 9904
+    - heading: 'Daniel: exact current weapon and movement set'
+      relative_byte_offset: 11808
+    - heading: Chris and Billy are two agents, not two outside bodies
+      relative_byte_offset: 14976
+    - heading: Explicitly restored signature-move opportunities
+      relative_byte_offset: 17602
+    - heading: 'Billy: Kancho belongs inside his fighting language'
+      relative_byte_offset: 18032
+    - heading: 'Chris: Moose Knuckle Menace Man needs its real trigger'
+      relative_byte_offset: 19647
+    - heading: Other neglected signature options remain live
+      relative_byte_offset: 21266
+    - heading: Arthur details that must not drift
+      relative_byte_offset: 22409
+    - heading: Utility powers also change the calendar
+      relative_byte_offset: 23487
+    - heading: Final anti-nerf check
+      relative_byte_offset: 24332
+    - heading: S38 Billy / Chris current-authority routing
+      relative_byte_offset: 24904
+    - heading: S39 retained full-kit / integrated core speech route
+      relative_byte_offset: 25620
+  character_sources/Agent_47_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Arthur_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Arthur Morgan — current complete character and combat source
+      relative_byte_offset: 0
+    - heading: Complete current body and weapon mechanics
+      relative_byte_offset: 8075
+    - heading: TB / serum / biological evolution
+      relative_byte_offset: 8122
+    - heading: Cybernetic / living-machine reconstruction — exact body map
+      relative_byte_offset: 10179
+    - heading: Vibranium kinetic bank — right-arm / shoulder core
+      relative_byte_offset: 12121
+    - heading: Ocular/scouter functions
+      relative_byte_offset: 13525
+    - heading: AllSpark / machine-life behavior
+      relative_byte_offset: 15392
+    - heading: Visual/carry identity
+      relative_byte_offset: 16537
+    - heading: Cyber-Arthur mindset / combat participation — current
+      relative_byte_offset: 17902
+    - heading: Arthur firearm ecosystem — shared catastrophic architecture
+      relative_byte_offset: 19105
+    - heading: THE COUNT — catastrophic long-range penetrator / artillery rifle
+      relative_byte_offset: 22840
+    - heading: THE COUNT safety / charge / Hypercharge
+      relative_byte_offset: 23678
+    - heading: Full-charge damage behavior
+      relative_byte_offset: 25068
+    - heading: Charging sound / system signature
+      relative_byte_offset: 25749
+    - heading: Arthur-defined authorization / handoff
+      relative_byte_offset: 26228
+    - heading: Reputation / opponent evidence
+      relative_byte_offset: 26975
+    - heading: Historical reconstruction and carried relationships
+      relative_byte_offset: 27395
+    - heading: ARTHUR MORGAN — ENHANCEMENT / THE COUNT PACKAGE — CURRENT CARRIED STATE
+      relative_byte_offset: 27451
+    - heading: Catastrophic death / emergency reconstruction trigger
+      relative_byte_offset: 28277
+    - heading: s20 CYBER-ARTHUR — COMPLETED PRE-RESET SEQUENCE / CURRENT CARRIED STATE
+      relative_byte_offset: 29959
+    - heading: Completed order — carried provenance
+      relative_byte_offset: 30037
+    - heading: Emergency rescue and rebuild
+      relative_byte_offset: 31530
+    - heading: Brief death / astral fever-dream lock
+      relative_byte_offset: 34952
+    - heading: Death Note / ontology consequence
+      relative_byte_offset: 36377
+    - heading: No Doctor Doom surgery-team lane
+      relative_byte_offset: 36828
+    - heading: S29 ARTHUR COMBAT AND FIDELITY
+      relative_byte_offset: 37213
+    - heading: S30 ARTHUR JUDGMENT AND WEAPON COMPANION
+      relative_byte_offset: 38409
+    - heading: S32 CYBER-ARTHUR / CHRIS-TEEMO CROSS-DIMENSION LINK
+      relative_byte_offset: 39289
+    - heading: Arthur source-age correction
+      relative_byte_offset: 40540
+    - heading: Pending vehicle encounter — retained selected application
+      relative_byte_offset: 40837
+  character_sources/Black_Mimir_Narration_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: FOURTH_WALL
+      relative_byte_offset: 345
+    - heading: STARKILLER_KEKE_CALLBACKS
+      relative_byte_offset: 1409
+    - heading: Controlling project identity
+      relative_byte_offset: 5159
+    - heading: Evidence and application
+      relative_byte_offset: 6174
+    - heading: Thor and Heimdall recognition protocol
+      relative_byte_offset: 8562
+    - heading: Narration execution checklist
+      relative_byte_offset: 10390
+  character_sources/Daniel_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Frank_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Heimdall_GOW_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Heisenberg_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Jesse_Pinkman_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Jormungandr_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Matt_Murdock_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Ryuk_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Teemo_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  character_sources/Thor_Character_Source.txt:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  approved_rolloff/staged/ZID_CHARACTER_AND_REVEAL_PATCH.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Zid — author-directed fusion and fireplace reveal
+      relative_byte_offset: 908
+  canon/characters/Dana_Mana_Restored_Current_Access_20261019.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DAYNAH
+      relative_byte_offset: 345
+    - heading: MAHNAH_THEFT
+      relative_byte_offset: 1284
+    - heading: STATUS_AND_RELEASE
+      relative_byte_offset: 2398
+    - heading: Dana and Mana — reinstated current roster / full-owner access
+      relative_byte_offset: 3467
+  canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: STARKILLER_KEKE_CALLBACKS
+      relative_byte_offset: 345
+    - heading: POST-VALHALLA KRATOS + SAME BLACK MIMIR PHYSICAL COMPANION
+      relative_byte_offset: 1658
+  canon/characters/K_K_E34_Application_State_20261019.md:
+    physical_source: 06_OTHER_MAIN_CAST(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: STARKILLER_KEKE_CALLBACKS
+      relative_byte_offset: 345
+    - heading: K.K. (Keke) — E34 delivered application, complete source preserved
+      relative_byte_offset: 1658
+  topic_sources/Season_3_Episode_Cards.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Full_46_Card_Master_Plan.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Billy_Expanded_Causal_Reblock_20261010.md:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'Billy''s expanded special: causal reblock without episode quota'
+      relative_byte_offset: 7398
+    - heading: Chronology and knowledge release hard gates (R9 Pro QAPX candidate)
+      relative_byte_offset: 8150
+    - heading: Reveal order, responsibility, and proof
+      relative_byte_offset: 9413
+    - heading: Segment into episodes ONLY after these earned-break tests
+      relative_byte_offset: 11481
+    - heading: Proposed causal movements (not guaranteed episodes)
+      relative_byte_offset: 12113
+    - heading: Critical information/timing table
+      relative_byte_offset: 17057
+    - heading: Delivery and memory constraints
+      relative_byte_offset: 18443
+    - heading: Open, deferred, and truly decided
+      relative_byte_offset: 19279
+    - heading: Release candidate interpretation
+      relative_byte_offset: 19989
+  topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  KAZE_Act_XIV_Episode_2.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Narration_and_Episode_Presentation_Source.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: SEASON_DIRECTION
+      relative_byte_offset: 345
+    - heading: FOURTH_WALL
+      relative_byte_offset: 1145
+  approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season3_Current_Roster_Register_20261018.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  state/evidence/S3_Reset_Episode_20_20261018.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json:
+    physical_source: 13_SEASON3_CURRENT.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: THE SINS — scene construction and revision
+      relative_byte_offset: 467
+    - heading: Authority and scope
+      relative_byte_offset: 900
+    - heading: 1. Prepare the episode's sources and available choices
+      relative_byte_offset: 2736
+    - heading: 2. Construct from people, consequences and the season's current direction
+      relative_byte_offset: 5707
+    - heading: 3. Draft an experience worth hearing
+      relative_byte_offset: 8912
+    - heading: 4. Read the whole episode, correct it, then release
+      relative_byte_offset: 12328
+    - heading: 5. Preserve, deliver and reconcile
+      relative_byte_offset: 16166
+    - heading: Targeted fight construction and review refinement — 17 October 2026
+      relative_byte_offset: 17816
+  topic_sources/Season_3_Condensed_Outline.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Construction_Repertoire.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Continuity_and_Crossover_Source.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Core_Plots.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Darkin_Plots.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Feature_Coverage.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Individual_Plot_Coverage.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_Reblocked_21_Card_Master_Plan.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Full_Plot_Evidence_Limits_20261008.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  reference/research/Season3_140_Technique_Catalog_20261010.csv:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  reference/research/Season3_Research_Open_Gates_20261010.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: SEASON 3 LOCAL RC — UNRESOLVED GATES (not fake resolutions)
+      relative_byte_offset: 0
+    - heading: Immediate / scene-bound
+      relative_byte_offset: 64
+    - heading: Later cast and technical work
+      relative_byte_offset: 1615
+    - heading: Safety statuses
+      relative_byte_offset: 2388
+  archive/pre_full_plot_20261008/Season_3_Condensed_Outline.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  archive/pre_full_plot_20261008/Season_3_Reblocked_21_Card_Master_Plan.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Season 3 — finalized condensed main-story outline
+      relative_byte_offset: 1479
+    - heading: 18. What the Label Hides — VI.3, VI.4
+      relative_byte_offset: 1968
+    - heading: 19. The Other Man’s Winnings — VII.1
+      relative_byte_offset: 2691
+    - heading: 20. The Harbor That Wasn’t There — VII.2
+      relative_byte_offset: 3254
+    - heading: 21. What the Water Keeps — VII.3, VII.4
+      relative_byte_offset: 4714
+    - heading: 22. Hospitality with Teeth — VII.5
+      relative_byte_offset: 5535
+    - heading: 23. The Hunted Cargo — VIII.1, VIII.2
+      relative_byte_offset: 6129
+    - heading: 24. The Mountain Does Not Sell Itself — VIII.3, VIII.4
+      relative_byte_offset: 6608
+    - heading: 25. The Names in the Sand — VIII.5
+      relative_byte_offset: 7090
+    - heading: 26. The Money Is Not the Point — IX.1, IX.2
+      relative_byte_offset: 7952
+    - heading: 27. Who Gets to Finish the Contract — IX.3, IX.4
+      relative_byte_offset: 8415
+    - heading: 28. Too Many Wills — IX.5, X.1
+      relative_byte_offset: 9195
+    - heading: 29. The Price of Keeping It — X.2, X.3
+      relative_byte_offset: 10030
+    - heading: 30. What a Prisoner Can Still Choose — X.4
+      relative_byte_offset: 10921
+    - heading: 31. The World Beneath — X.5
+      relative_byte_offset: 12281
+    - heading: 32. Pick the Job, Then Do It — XI.1, XI.2
+      relative_byte_offset: 13966
+    - heading: 33. Keep Your Name — XI.3, XI.4
+      relative_byte_offset: 14495
+    - heading: Continuity
+      relative_byte_offset: 15173
+  topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Approved Season 3 portrayal corrections — 17 October 2026 Honolulu
+      relative_byte_offset: 0
+    - heading: 'Chris: recovery and practical repair'
+      relative_byte_offset: 428
+    - heading: 'Daniel: accelerated simian recovery — retained by later rework'
+      relative_byte_offset: 2883
+    - heading: 'Chris and Kaze: craft instruction and earned frustration'
+      relative_byte_offset: 4070
+    - heading: Manson & Meatwad's Inside Job
+      relative_byte_offset: 5276
+    - heading: 'TPP: strengthen distinct engines, keep consequences'
+      relative_byte_offset: 9815
+    - heading: Kaze romance — current owner
+      relative_byte_offset: 11395
+    - heading: Scene preparation and whole-draft review integration
+      relative_byte_offset: 12011
+  canon/presentation/S3_E34_Comedy_Source_Application_20261019.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S7NS — scene selection quality repair after actual E34 delivery
+      relative_byte_offset: 0
+  continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S7NS — Mana shoplifting integrated Season 3 outline
+      relative_byte_offset: 0
+    - heading: Latest author scope and correction
+      relative_byte_offset: 208
+    - heading: Protected origin and creative attribution
+      relative_byte_offset: 1089
+    - heading: Placement in the active season — resolved relative order
+      relative_byte_offset: 2085
+    - heading: Integrated causal progression
+      relative_byte_offset: 3773
+    - heading: Fidelity, exclusions and future-only boundaries
+      relative_byte_offset: 8247
+  continuity/SEASON3_ACTIVE_OUTLINE.json:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/SEASON3_NEXT.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: CURRENT AFTER EPISODE50
+      relative_byte_offset: 0
+    - heading: Preserved prior planning snapshot
+      relative_byte_offset: 1271
+    - heading: Latest scoped future outline integration — Mana shoplifting
+      relative_byte_offset: 1309
+    - heading: LATEST QAPX HANDOFF — ALL POST-E32 AUTHOR CHANGES STAGED; NOT INSTALLED
+      relative_byte_offset: 2304
+    - heading: Current verified post-E32 WORK checkpoint
+      relative_byte_offset: 3719
+    - heading: 'NEWEST AUTHOR: MATURE WORLD SERPENT / ALL ROSTER MEETINGS / SIGNATURES
+        / HARD CHARACTER ERASURE'
+      relative_byte_offset: 4347
+    - heading: E33 newest narrator-only and Chris/Dana gaming source
+      relative_byte_offset: 6350
+    - heading: 'NEWEST AUTHOR CUTOVER: DEADPOOL MAIN NARRATOR + TPP ALL-ROSTER RIVALRY
+        (AFTER E32)'
+      relative_byte_offset: 7204
+    - heading: 'LATEST AUTHOR DIRECTIVES AFTER E32: BRUSTA TRUE IDENTITY, CLIFFORD
+        FUTURE SURGERY, KAZE ROMANCE OFF'
+      relative_byte_offset: 9655
+    - heading: Current E33 character-first planning (WORK only)
+      relative_byte_offset: 11752
+    - heading: 'LATEST DIRECT AUTHOR RESTORATION: DANA & MANA AFTER DELIVERED E32'
+      relative_byte_offset: 12272
+    - heading: Living roster reencounters after E31
+      relative_byte_offset: 14693
+    - heading: Latest world-scale Yormungander and autonomous roster correction after
+        delivered E31
+      relative_byte_offset: 15270
+    - heading: Current Season 3 living-world / rival-crew / organized-crime correction
+        after E31
+      relative_byte_offset: 16720
+    - heading: Latest Zid / Mimir / Runeterra author review after Episode 31
+      relative_byte_offset: 17931
+    - heading: Speech, behavior and relationship fidelity after E31
+      relative_byte_offset: 19016
+    - heading: Current continuation overlay after delivered E31
+      relative_byte_offset: 19689
+    - heading: Season 3 — group-led continuation after Episode 29
+      relative_byte_offset: 20440
+  canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DREVIL_BRIAN_FINAL_MOTIVE
+      relative_byte_offset: 345
+    - heading: TPP_RELATIONSHIPS
+      relative_byte_offset: 1473
+    - heading: S7NS — Dr. Evil fidelity and TPP leadership
+      relative_byte_offset: 3710
+    - heading: Latest exact author direction
+      relative_byte_offset: 3999
+    - heading: Leadership and agency
+      relative_byte_offset: 4821
+    - heading: Research actually performed
+      relative_byte_offset: 6829
+    - heading: Film evidence and the distinct lesson from each
+      relative_byte_offset: 7951
+    - heading: Creator and production evidence
+      relative_byte_offset: 10365
+    - heading: Speech and behavior application for S7NS
+      relative_byte_offset: 13516
+    - heading: 'Resource-backed leadership: granted premise and remaining choices'
+      relative_byte_offset: 15517
+    - heading: Original proposed takeover construction
+      relative_byte_offset: 17924
+    - heading: Use within the existing review, not a new process
+      relative_byte_offset: 19351
+    - heading: Newest author approval — Clifford's real laser-beam lightsaber
+      relative_byte_offset: 20495
+    - heading: Latest author-selected gift motive and mistaken-Vader reveal
+      relative_byte_offset: 22057
+    - heading: Latest author scene — fake call, game research and painfully relatable
+        boss
+      relative_byte_offset: 25479
+    - heading: Targeted research for the new beat
+      relative_byte_offset: 30149
+    - heading: Assistant brainstorming — PROPOSED, not author-selected scenes or locked
+        lines
+      relative_byte_offset: 33043
+    - heading: Newest author approval — community memes, branch scars, accidental
+        spoiler and Brian's founding claim
+      relative_byte_offset: 35857
+    - heading: Latest post-E50 direct-author relationship override
+      relative_byte_offset: 42649
+    - heading: Latest continuing fan-love / Dutch enablement override — 22 October
+        2026
+      relative_byte_offset: 43632
+  continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'Post-E50 author direction: ensemble, comedy, cast closure and K.K.'
+      relative_byte_offset: 0
+    - heading: Original author words
+      relative_byte_offset: 406
+    - heading: Selected directions
+      relative_byte_offset: 2347
+    - heading: Confirmed audit
+      relative_byte_offset: 4192
+    - heading: Evidence and proposal owner
+      relative_byte_offset: 5177
+  continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Latest controlling audio and narrator-answer amendment
+      relative_byte_offset: 0
+    - heading: Fourth-wall recovery, poker revision and animal-scope clarification
+      relative_byte_offset: 522
+    - heading: Exact author words
+      relative_byte_offset: 933
+    - heading: Resume exactly, preserve completed work
+      relative_byte_offset: 2294
+    - heading: Animal attitudes — newest scope controls
+      relative_byte_offset: 2857
+    - heading: Existing literal fourth-wall permissions — restore use, not first unlock
+      relative_byte_offset: 3776
+    - heading: Selected poker scene beat — E50 same-span revision only, not occurred
+        yet
+      relative_byte_offset: 5652
+    - heading: Buried-character audit and normal ongoing application
+      relative_byte_offset: 7402
+  continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Post-E50 — TTS spelling, faction relationships and Brian comedy correction
+      relative_byte_offset: 0
+    - heading: Exact author words
+      relative_byte_offset: 426
+    - heading: Controlling presentation spelling
+      relative_byte_offset: 1907
+    - heading: Selected relationship directions
+      relative_byte_offset: 2693
+    - heading: 'Brian / Busta Rhymes: pull the gag back substantially'
+      relative_byte_offset: 2730
+    - heading: 'Dr. Evil / Brian: closeness retains savage, deliberate ego destruction'
+      relative_byte_offset: 3295
+    - heading: 'Arthur + Chris / Clifford: active on-sight hazing and bullying'
+      relative_byte_offset: 4173
+    - heading: 'Dutch / Arthur: Bob''s death and chosen allegiance make this personal'
+      relative_byte_offset: 5240
+    - heading: 'Dr. Evil / Kaze and the other Sins: personal amusement amid conflicting
+        interests'
+      relative_byte_offset: 6244
+    - heading: 'Brian / Dutch: desperate appeal met with intentional abandonment'
+      relative_byte_offset: 7072
+    - heading: Supersession and preserved scope
+      relative_byte_offset: 7946
+    - heading: Existing review application
+      relative_byte_offset: 8589
+  continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Post-E50 author approval and corrections — Kaze, Starkiller, mobility
+        and cast
+      relative_byte_offset: 0
+    - heading: Exact author words
+      relative_byte_offset: 451
+    - heading: Explicit approvals
+      relative_byte_offset: 4224
+    - heading: Kaze / Chris — uniquely effective natural instigator
+      relative_byte_offset: 7719
+    - heading: Clifford mobility — definitive correction
+      relative_byte_offset: 8389
+    - heading: Kaze — extreme pettiness, opposition and refused risk
+      relative_byte_offset: 9495
+    - heading: Chris, Arthur and Mahnah — distinct animal behavior
+      relative_byte_offset: 11158
+    - heading: Shake and Meatwad — selected voluntary exit after Frylock's death
+      relative_byte_offset: 12383
+    - heading: Kaze seeks Starkiller alone — inquiry, no predetermined fight
+      relative_byte_offset: 13228
+    - heading: Clifford unsolicited trauma / Billy unsolicited lore
+      relative_byte_offset: 14727
+    - heading: Scope and open construction
+      relative_byte_offset: 15689
+  continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'S7NS — Episode45 revision: DrEvil/Brian petty rivalry and slow admiration'
+      relative_byte_offset: 0
+    - heading: Exact author note
+      relative_byte_offset: 322
+    - heading: Scoped interpretation and continuity
+      relative_byte_offset: 1450
+  continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Restaurant consequences, Daynah's hurt-to-anger, and Brian's earned
+        belonging/reversal
+      relative_byte_offset: 0
+    - heading: '1. Required serious consequences: Golden Heron mass killing'
+      relative_byte_offset: 558
+    - heading: '2. Daynah: hurt expressed through anger, especially active Hulk forms'
+      relative_byte_offset: 4171
+    - heading: '3. Dr. Evil and Brian: genuine attachment is allowed to become meaningful
+        before the major reversal'
+      relative_byte_offset: 5793
+    - heading: Supersession / source checks
+      relative_byte_offset: 8204
+    - heading: Exact raw latest author message
+      relative_byte_offset: 9634
+    - heading: Save boundary
+      relative_byte_offset: 10531
+  continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S7NS — Brian's Busta Rhymes obsession
+      relative_byte_offset: 0
+    - heading: Exact author note
+      relative_byte_offset: 172
+    - heading: Scope
+      relative_byte_offset: 380
+  continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'S7NS — Episode 49 author direction: Dana, Brian and the BELLY trio'
+      relative_byte_offset: 0
+    - heading: Original direct author wording
+      relative_byte_offset: 328
+    - heading: Current application
+      relative_byte_offset: 703
+    - heading: Episode49 preparation
+      relative_byte_offset: 2524
+  continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S7NS — Brian sleep stages, Mahnuh poker and expanded scale comedy
+      relative_byte_offset: 0
+    - heading: Exact direct author message
+      relative_byte_offset: 402
+    - heading: Preserved application
+      relative_byte_offset: 2163
+    - heading: Episode50 candidate boundary
+      relative_byte_offset: 4901
+  continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Brian's left-slipper sleepwalk and Dr. Evil's deliberate long con
+      relative_byte_offset: 0
+    - heading: Exact latest author words
+      relative_byte_offset: 347
+    - heading: Real-life sleepwalking anecdote — author attribution and exact mechanism
+      relative_byte_offset: 691
+    - heading: Dr. Evil's only purpose for getting close — latest explicit supersession
+      relative_byte_offset: 2446
+    - heading: Source and integration
+      relative_byte_offset: 4757
+  continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Deadpool — unhinged, painfully specific comparison humor
+      relative_byte_offset: 0
+    - heading: Exact author wording
+      relative_byte_offset: 304
+    - heading: Selected application
+      relative_byte_offset: 459
+  continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Post-E50 — mask/audio custody, narrator reciprocity, callbacks and
+        omitted vehicle
+      relative_byte_offset: 0
+    - heading: Exact author words — mask, collaboration and callbacks
+      relative_byte_offset: 436
+    - heading: Exact author addition — narrator exchange and R2/Starkiller question
+      relative_byte_offset: 5147
+    - heading: Preceding unfinished fourth-wall work retained
+      relative_byte_offset: 6919
+    - heading: Banjo custody and mask voice — definitive latest override
+      relative_byte_offset: 7767
+    - heading: Earned Predator mask, with Teemo deletion preserved
+      relative_byte_offset: 9445
+    - heading: Fourth-wall return, Wade recognition and actual back-and-forth
+      relative_byte_offset: 10604
+    - heading: Possible Kratos/Mimir follow-up and remembered history
+      relative_byte_offset: 12936
+    - heading: Brian current height — source gap, concrete proposed design
+      relative_byte_offset: 14306
+    - heading: Chris's car and R2 — restore source continuity
+      relative_byte_offset: 15089
+    - heading: Starkiller/R2 fidelity check and proposed connection
+      relative_byte_offset: 16364
+    - heading: Collaboration feedback — evidence and authorship
+      relative_byte_offset: 18511
+    - heading: Continuity scope
+      relative_byte_offset: 20046
+  continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Mahnah's crucifix theft, Daynah's family trust, and Chris's contribution
+      relative_byte_offset: 0
+    - heading: 'Selected direction: habitual theft and sudden disproportion'
+      relative_byte_offset: 569
+    - heading: 'Selected future scene: the church crucifix'
+      relative_byte_offset: 1438
+    - heading: 'Explicit historical-fate supersession: fictional Jesus'
+      relative_byte_offset: 2901
+    - heading: 'Daynah: betrayal by omission, protective father energy'
+      relative_byte_offset: 4370
+    - heading: 'Required episode contribution: the exact four-turn exchange'
+      relative_byte_offset: 5663
+    - heading: Scope guard and unresolved choices
+      relative_byte_offset: 6970
+    - heading: Raw latest author note
+      relative_byte_offset: 8019
+    - heading: Integration status
+      relative_byte_offset: 11967
+  continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'TPP: persistent Clifford fan love and Dutch''s enabling'
+      relative_byte_offset: 0
+    - heading: Exact author words
+      relative_byte_offset: 567
+    - heading: Exact latest author correction (R2)
+      relative_byte_offset: 872
+    - heading: Selected three-way relationship
+      relative_byte_offset: 1148
+    - heading: Joke mechanism and variation
+      relative_byte_offset: 3779
+    - heading: Existing origin and knowledge stay intact
+      relative_byte_offset: 5404
+    - heading: Preserve other current directions
+      relative_byte_offset: 6718
+    - heading: Integration and authorship
+      relative_byte_offset: 7685
+  continuity/author/S7NS_Cumulative_Approved_Update_20261022.md:
+    physical_source: 15_SEASON3_PLOTS.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S7NS cumulative approved update — 22 October 2026
+      relative_byte_offset: 0
+    - heading: SEASON_DIRECTION
+      relative_byte_offset: 502
+    - heading: RESTAURANT
+      relative_byte_offset: 1301
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 2464
+    - heading: DAYNAH
+      relative_byte_offset: 3577
+    - heading: MAHNAH_THEFT
+      relative_byte_offset: 4515
+    - heading: JESUS
+      relative_byte_offset: 5628
+    - heading: BRIAN_BODY_AND_SLEEP
+      relative_byte_offset: 6336
+    - heading: DREVIL_BRIAN_FINAL_MOTIVE
+      relative_byte_offset: 8115
+    - heading: TPP_RELATIONSHIPS
+      relative_byte_offset: 9242
+    - heading: BILLY_CLIFFORD_HOUSEHOLD
+      relative_byte_offset: 11404
+    - heading: FOURTH_WALL
+      relative_byte_offset: 12547
+    - heading: AUDIO_MASK_VEHICLE
+      relative_byte_offset: 13610
+    - heading: STARKILLER_KEKE_CALLBACKS
+      relative_byte_offset: 14999
+    - heading: REQUIRED_CHRIS_CONTRIBUTION
+      relative_byte_offset: 16237
+    - heading: APPROVED_PLOT_MENU
+      relative_byte_offset: 17039
+    - heading: APPROVED_RELATIONSHIP_MENU
+      relative_byte_offset: 17699
+    - heading: STATUS_AND_RELEASE
+      relative_byte_offset: 19412
+  reference/research/Arcane_Storytelling_Research_and_Application.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S37 research evidence scope
+      relative_byte_offset: 0
+    - heading: Arcane storytelling research and application
+      relative_byte_offset: 446
+    - heading: What the creators describe
+      relative_byte_offset: 2351
+    - heading: How a subplot earns its place
+      relative_byte_offset: 5165
+    - heading: The strongest existing connections
+      relative_byte_offset: 6272
+    - heading: The enhancement arcs should change relationships
+      relative_byte_offset: 8518
+    - heading: Earn Heisenberg's Season 2 endpoint
+      relative_byte_offset: 10785
+    - heading: Connect Noxus without making Season 2 a prologue
+      relative_byte_offset: 12247
+    - heading: Scene and act design
+      relative_byte_offset: 13898
+    - heading: The final planning check
+      relative_byte_offset: 15197
+    - heading: Sources
+      relative_byte_offset: 16410
+    - heading: Historical proposed arrangement for Seasons 2 and 3
+      relative_byte_offset: 18520
+    - heading: What should stay and what should move
+      relative_byte_offset: 19306
+    - heading: The Season 2 cause and effect chain
+      relative_byte_offset: 20623
+    - heading: Revised Season 2 card proposal
+      relative_byte_offset: 23124
+    - heading: Upgrades and care must cause choices
+      relative_byte_offset: 29174
+    - heading: Season 3 needs four connected conflicts
+      relative_byte_offset: 31358
+    - heading: The proposed Season 3 progression
+      relative_byte_offset: 34047
+    - heading: Reveal offscreen lives through present trouble
+      relative_byte_offset: 36667
+    - heading: Keep the map and the calendar understandable
+      relative_byte_offset: 37700
+    - heading: New viewer friendly narration
+      relative_byte_offset: 38956
+    - heading: Episode design and final checks
+      relative_byte_offset: 42942
+    - heading: Historical pre-integration readiness review — 6 October 2026 UTC
+      relative_byte_offset: 45031
+  reference/research/Crossover_Fidelity_Audit.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S37 research evidence scope
+      relative_byte_offset: 0
+    - heading: Season 3 crossover fidelity audit — source and scene findings
+      relative_byte_offset: 446
+    - heading: Scope and honest completion status
+      relative_byte_offset: 1458
+    - heading: 1. Thor — God of War Ragnarök
+      relative_byte_offset: 2419
+    - heading: 2. Heimdall — God of War Ragnarök
+      relative_byte_offset: 3953
+    - heading: 3. Deadpool — Ryan Reynolds, post–Deadpool & Wolverine
+      relative_byte_offset: 5413
+    - heading: 4. Tai Lung — Kung Fu Panda (2008)
+      relative_byte_offset: 6865
+    - heading: 5. Maul — The Clone Wars, immediately before the Ahsoka duel
+      relative_byte_offset: 8178
+    - heading: 6. Shang Tsung — Mortal Kombat 1, New Era
+      relative_byte_offset: 10031
+    - heading: 7. Riddick — 2013 film
+      relative_byte_offset: 11468
+    - heading: 8. Dutch and the established Van der Linde group
+      relative_byte_offset: 12764
+    - heading: '9. Magneto — Earth-616, X-Men Red (2022) #1'
+      relative_byte_offset: 14310
+    - heading: 10. Lord Starkiller — actual dark-side Sith Stalker
+      relative_byte_offset: 15806
+    - heading: What this means for estimating their time in Noxus
+      relative_byte_offset: 18590
+    - heading: Cross-system questions research cannot answer as canon
+      relative_byte_offset: 20470
+    - heading: Remaining gates and exact continuation
+      relative_byte_offset: 21493
+    - heading: Specific remaining evidence, not another biography restart
+      relative_byte_offset: 22653
+    - heading: Source register and read coverage
+      relative_byte_offset: 24590
+    - heading: Performance and interaction continuation — 6 October 2026 UTC
+      relative_byte_offset: 29296
+    - heading: What the new performance sources establish
+      relative_byte_offset: 29630
+    - heading: 'Daredevil: approved bounded capability baseline'
+      relative_byte_offset: 32318
+    - heading: 'Magneto: the remaining issue access is precisely bounded'
+      relative_byte_offset: 33976
+    - heading: Cross-system interaction register
+      relative_byte_offset: 34623
+    - heading: Finite completion status
+      relative_byte_offset: 38350
+    - heading: New source register
+      relative_byte_offset: 39706
+  reference/research/League_Cinematic_Evidence_Ledger.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S37 research evidence scope
+      relative_byte_offset: 0
+    - heading: League cinematic evidence — Noxus fidelity extension
+      relative_byte_offset: 446
+    - heading: What this pass actually checked
+      relative_byte_offset: 681
+    - heading: C1 — Welcome to Noxus
+      relative_byte_offset: 2751
+    - heading: Direct visual observations
+      relative_byte_offset: 2779
+    - heading: Production evidence and reconciliation
+      relative_byte_offset: 4169
+    - heading: Consequences for later writing — interpretation, not new plot
+      relative_byte_offset: 5193
+    - heading: C2 — Awaken
+      relative_byte_offset: 6049
+    - heading: C3 — After Victory
+      relative_byte_offset: 7160
+    - heading: C4–C6 — Useful sources that remain partially checked
+      relative_byte_offset: 7986
+    - heading: Rules for using cinematic evidence in this project
+      relative_byte_offset: 9093
+    - heading: Source register
+      relative_byte_offset: 10290
+    - heading: Coverage checkpoint and next usable step
+      relative_byte_offset: 13815
+  reference/research/Noxus_Cast_Fidelity_Research.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S37 research evidence scope
+      relative_byte_offset: 0
+    - heading: Noxus cast fidelity research — Season 3
+      relative_byte_offset: 446
+    - heading: What this research establishes
+      relative_byte_offset: 708
+    - heading: Noxus as a setting
+      relative_byte_offset: 3156
+    - heading: Individual fidelity findings
+      relative_byte_offset: 4736
+    - heading: Swain
+      relative_byte_offset: 4769
+    - heading: LeBlanc
+      relative_byte_offset: 6087
+    - heading: Darius
+      relative_byte_offset: 7922
+    - heading: Draven
+      relative_byte_offset: 9279
+    - heading: Katarina
+      relative_byte_offset: 10124
+    - heading: Talon
+      relative_byte_offset: 11489
+    - heading: Riven
+      relative_byte_offset: 12483
+    - heading: Vladimir
+      relative_byte_offset: 14337
+    - heading: Elise
+      relative_byte_offset: 15910
+    - heading: Sion
+      relative_byte_offset: 17120
+    - heading: Briar
+      relative_byte_offset: 18356
+    - heading: Samira
+      relative_byte_offset: 19168
+    - heading: 'Crossovers: preserve the approved starting conditions'
+      relative_byte_offset: 20639
+    - heading: What can be estimated about the offscreen interval
+      relative_byte_offset: 22719
+    - heading: Remaining work, precisely
+      relative_byte_offset: 24027
+    - heading: Source register
+      relative_byte_offset: 25965
+    - heading: New performance-intent evidence — 6 October 2026 UTC
+      relative_byte_offset: 31144
+    - heading: Cast-wide writing checks
+      relative_byte_offset: 33548
+    - heading: New source register
+      relative_byte_offset: 35157
+  reference/research/S39_Speech_Fidelity_Evidence.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: S39 SPEECH FIDELITY EVIDENCE — RESEARCH LEDGER
+      relative_byte_offset: 0
+    - heading: Vaas reference scope
+      relative_byte_offset: 327
+    - heading: Southern speech reference scope
+      relative_byte_offset: 1585
+    - heading: Chris reference scope
+      relative_byte_offset: 2096
+    - heading: Fossil/chronology scope
+      relative_byte_offset: 2506
+  research_sources/Billy_Music_and_Speech_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Daniel_Davidson_Cummins_Speech_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Daniel_Jo_Koy_Comedy_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Ensemble_Instigation_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Expanded_Cast_Dependencies.json:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Expanded_Feature_Audit.json:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Expanded_Fidelity_Audit_Report.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: 'KAZE VS. MULTIVERSE: Expanded Cast Fidelity Audit'
+      relative_byte_offset: 0
+    - heading: What was covered
+      relative_byte_offset: 277
+    - heading: Problems fixed
+      relative_byte_offset: 1786
+    - heading: F01. Varus exclusion grammar
+      relative_byte_offset: 1805
+    - heading: F02. Stale 24-name gang owner
+      relative_byte_offset: 1939
+    - heading: F03. Illaoi support
+      relative_byte_offset: 2094
+    - heading: F04. False pure-duel definition
+      relative_byte_offset: 2203
+    - heading: F05. Kalista access
+      relative_byte_offset: 2360
+    - heading: F06. Briar chronology
+      relative_byte_offset: 2483
+    - heading: F07. Fiddlesticks continuity collision
+      relative_byte_offset: 2681
+    - heading: F08. Darkin identity/source ambiguity
+      relative_byte_offset: 2873
+    - heading: F09. Missing physical release dependencies
+      relative_byte_offset: 3031
+    - heading: F10. Current project instructions
+      relative_byte_offset: 3292
+    - heading: F11. Source retrieval gaps
+      relative_byte_offset: 3488
+    - heading: F12. Dependency and owner readback
+      relative_byte_offset: 3671
+    - heading: F13. Remaining card count
+      relative_byte_offset: 3818
+    - heading: F14. Obsolete task description
+      relative_byte_offset: 3974
+    - heading: Important details verified or protected
+      relative_byte_offset: 4105
+    - heading: What remains genuinely unresolved
+      relative_byte_offset: 6339
+    - heading: Package and installation
+      relative_byte_offset: 8271
+  research_sources/Frank_Speech_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Heimdall_GOW_Combat_and_Fidelity_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Heisenberg_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Jormungandr_and_Thor_Research.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Kaze_Removal_Evidence.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research_sources/Phish_Billy_Development_Options.txt:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  research/GOW_Baldur_Kratos_Fidelity_20261018.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: God of War additions — researched fidelity and application
+      relative_byte_offset: 428
+    - heading: Baldur — version, psychology, voice and combat
+      relative_byte_offset: 956
+    - heading: Kratos — post-Valhalla identity
+      relative_byte_offset: 3169
+    - heading: Kratos — usable combat coverage and equipment boundary
+      relative_byte_offset: 4754
+    - heading: Kaze matchup interaction register — analysis, not outcomes
+      relative_byte_offset: 6929
+    - heading: Evidence register and reading coverage
+      relative_byte_offset: 9150
+  research/S7NS_E34_Comedy_Research_Routes_20261019.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Latest S7NS research paths — full-owner discovery, not truncated research
+        replacement
+      relative_byte_offset: 0
+  continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Latest author clarification after this audit
+      relative_byte_offset: 0
+    - heading: Buried character permissions — scoped source audit after E50
+      relative_byte_offset: 565
+    - heading: Confirmed issue
+      relative_byte_offset: 1099
+    - heading: Confirmed permission map
+      relative_byte_offset: 1941
+    - heading: Other surviving material recovered
+      relative_byte_offset: 2976
+    - heading: Older contradictions that must stay superseded
+      relative_byte_offset: 5549
+    - heading: Source evidence and retrieval limitations
+      relative_byte_offset: 6489
+    - heading: Repair and remaining scope
+      relative_byte_offset: 9367
+  continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Post-E50 ensemble audit and brainstorm
+      relative_byte_offset: 0
+    - heading: What needs correcting
+      relative_byte_offset: 398
+    - heading: Cast-cut audit
+      relative_byte_offset: 2894
+    - heading: K.K. and the planting
+      relative_byte_offset: 4239
+    - heading: Plot ideas that add depth without crowding episodes
+      relative_byte_offset: 5706
+    - heading: Dialing up the humor
+      relative_byte_offset: 9414
+    - heading: Relationship behavior menu
+      relative_byte_offset: 11080
+    - heading: Sins and their household
+      relative_byte_offset: 11289
+    - heading: TPP and cross-faction friction
+      relative_byte_offset: 13738
+    - heading: Independent and native cast
+      relative_byte_offset: 15821
+    - heading: Source scope and fidelity
+      relative_byte_offset: 18037
+  continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json:
+    physical_source: 19_RESEARCH(1).md
+    locator: MANIFEST.yaml.logical_modules
+    headings: []
+  canon/characters/dana_mana.md:
+    physical_source: dana_mana.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DAYNAH
+      relative_byte_offset: 345
+    - heading: MAHNAH_THEFT
+      relative_byte_offset: 1284
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 2398
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 3586
+    - heading: DANA — MATERIAL MECHANICS — COMMITTED s5
+      relative_byte_offset: 3757
+    - heading: DANA PEEK-A-BOO / KAHUHU BOXING
+      relative_byte_offset: 5231
+    - heading: DANA COMPLETE COMBAT INTEGRATION
+      relative_byte_offset: 6955
+    - heading: POST-KAHUNA-SOVEREIGN FUTURE TREE
+      relative_byte_offset: 13367
+    - heading: DANA — ENDGAME GAMMA-SAIYAN MUTATION
+      relative_byte_offset: 18815
+    - heading: BIG KAHUNA
+      relative_byte_offset: 20781
+    - heading: SUPER SAIYAN / GAMMA PROGRESSION
+      relative_byte_offset: 23201
+    - heading: KAHUNA SOVEREIGN
+      relative_byte_offset: 25779
+    - heading: MANA EARNED-FORM USE / TACTICAL TRANSITIONS
+      relative_byte_offset: 27005
+    - heading: MANA — MATERIAL MECHANICS — COMMITTED s5
+      relative_byte_offset: 29213
+    - heading: MANA — IRRADIATED CANINE / GAMMA-GUARDIAN EVOLUTION
+      relative_byte_offset: 30701
+    - heading: 3. DANA
+      relative_byte_offset: 31884
+    - heading: DANA OFFICIAL VISUAL REFERENCE — CONTROLLING
+      relative_byte_offset: 32057
+    - heading: PROTECTOR-PRECISION TRANSFORMATION
+      relative_byte_offset: 35278
+    - heading: DANA DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 36741
+    - heading: ORNN + VOLIBEAR MODERN TRAINING
+      relative_byte_offset: 38694
+    - heading: ORNN + VOLIBEAR COEXISTENCE / FINAL-TRIAL LOCK
+      relative_byte_offset: 41860
+    - heading: KAHUHU, FISTS OF THE LAST WALL
+      relative_byte_offset: 44817
+    - heading: 7. MANA
+      relative_byte_offset: 47503
+    - heading: MANA OFFICIAL VISUAL REFERENCE AND CONFIRMED SCALE
+      relative_byte_offset: 47884
+    - heading: DANA / MANA PARTNERSHIP
+      relative_byte_offset: 48710
+    - heading: COMBAT BODY LANGUAGE
+      relative_byte_offset: 49589
+    - heading: EXTREME SCENT / TRACKING
+      relative_byte_offset: 49905
+    - heading: SUPER SAIYAN — CHARACTER-SPECIFIC EXCEPTION
+      relative_byte_offset: 51479
+    - heading: GIANT BLUE-NOSE PIT FORM
+      relative_byte_offset: 52263
+    - heading: STACKING / POWER CEILING
+      relative_byte_offset: 53479
+    - heading: TAIL WEAKNESS
+      relative_byte_offset: 54869
+    - heading: BASELINE PERSONALITY / NON-COMBAT
+      relative_byte_offset: 55829
+    - heading: MANA — INDEPENDENT AGENCY / BITE KIT / CANINE INTERFERENCE
+      relative_byte_offset: 56586
+    - heading: MANA — FOOD BEGGING
+      relative_byte_offset: 58671
+    - heading: MANA DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 59761
+    - heading: S12 CONTINUOUS PROGRESSION ENFORCEMENT
+      relative_byte_offset: 62442
+    - heading: s17 MANA — SILENT FOURTH-WALL AWARENESS
+      relative_byte_offset: 63250
+    - heading: S29 DANA / MANA EXPANSION
+      relative_byte_offset: 63724
+    - heading: S30 MANA FORM SCALES AND APPROVED ART
+      relative_byte_offset: 68363
+    - heading: S30 DANA VISUAL AND PROTECTOR JUDGMENT
+      relative_byte_offset: 69687
+    - heading: S32 MANA OWNERSHIP / DANA-MANA PORTRAYAL CORRECTION
+      relative_byte_offset: 70559
+    - heading: Reboot identity correction
+      relative_byte_offset: 71373
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 71687
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 73143
+    - heading: S39 DANA — CORE BASELINE / GAMMA SPEECH SPLIT
+      relative_byte_offset: 73791
+    - heading: Baseline Dana
+      relative_byte_offset: 74447
+    - heading: Every active gamma/Kahuna form
+      relative_byte_offset: 75083
+    - heading: Selected social and emotional applications
+      relative_byte_offset: 77056
+    - heading: S39 MANA — NONVERBAL SOCIAL PARTICIPATION
+      relative_byte_offset: 78006
+  character_sources/Dana_Character_Source.txt:
+    physical_source: Dana_Character_Source 2.txt
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: DAYNAH
+      relative_byte_offset: 345
+    - heading: CURRENT DANA/CHRIS RDR2 FAMILY DOWNTIME AFTER E32
+      relative_byte_offset: 7291
+  character_sources/Mana_Character_Source.txt:
+    physical_source: Mana_Character_Source 2.txt
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: MAHNAH_THEFT
+      relative_byte_offset: 345
+    - heading: KAZE_CHRIS_ANIMALS
+      relative_byte_offset: 1459

@@ -1,0 +1,1619 @@
+  "romance_owner": "continuity/author/Kaze_Romance_OFF_After_E32_20261018.json",
+  "KAZE_ROMANCE_ENABLED": false,
+  "solo_schedule": {
+    "status": "SUPERSEDED_BY_ENSEMBLE_RESUME_AFTER_E27",
+    "authority": "continuity/author/Briar_Exit_Ensemble_Resume_After_E27.json",
+    "historical_owner": "state/work/Kaze_Solo_Romance_20261018.json",
+    "completed_span": "E21–27 delivered; no further exclusive solo allocation."
+  },
+  "ensemble_hold": {
+    "status": "SUPERSEDED_BY_ENSEMBLE_RESUME_AFTER_E27",
+    "authority": "continuity/author/Briar_Exit_Ensemble_Resume_After_E27.json",
+    "historical_owner": "state/work/Kaze_Solo_Romance_20261018.json",
+    "active": false
+  },
+  "female_life_override": "state/work/Female_Roster_Restoration_20261018.json",
+  "female_roster_audit": "reference/Female_Roster_Audit_20261018.json",
+  "current_author_boundaries": {
+    "0": "W",
+    "1": "O",
+    "2": "R",
+    "3": "K",
+    "4": " ",
+    "5": "o",
+    "6": "n",
+    "7": "l",
+    "8": "y",
+    "9": ";",
+    "10": " ",
+    "11": "n",
+    "12": "o",
+    "13": " ",
+    "14": "E",
+    "15": "3",
+    "16": "0",
+    "17": " ",
+    "18": "g",
+    "19": "e",
+    "20": "n",
+    "21": "e",
+    "22": "r",
+    "23": "a",
+    "24": "t",
+    "25": "e",
+    "26": "d",
+    "27": " ",
+    "28": "o",
+    "29": "r",
+    "30": " ",
+    "31": "s",
+    "32": "t",
+    "33": "o",
+    "34": "r",
+    "35": "y",
+    "36": " ",
+    "37": "t",
+    "38": "i",
+    "39": "m",
+    "40": "e",
+    "41": " ",
+    "42": "a",
+    "43": "d",
+    "44": "v",
+    "45": "a",
+    "46": "n",
+    "47": "c",
+    "48": "e",
+    "49": "d",
+    "50": ".",
+    "51": " ",
+    "52": "N",
+    "53": "a",
+    "54": "g",
+    "55": "a",
+    "56": "n",
+    "57": "e",
+    "58": "k",
+    "59": "a",
+    "60": " ",
+    "61": "a",
+    "62": "n",
+    "63": "d",
+    "64": " ",
+    "65": "o",
+    "66": "r",
+    "67": "i",
+    "68": "g",
+    "69": "i",
+    "70": "n",
+    "71": "a",
+    "72": "l",
+    "73": " ",
+    "74": "b",
+    "75": "a",
+    "76": "l",
+    "77": "l",
+    "78": "i",
+    "79": "s",
+    "80": "t",
+    "81": "a",
+    "82": " ",
+    "83": "d",
+    "84": "r",
+    "85": "o",
+    "86": "p",
+    "87": "p",
+    "88": "e",
+    "89": "d",
+    "90": " ",
+    "91": "f",
+    "92": "r",
+    "93": "o",
+    "94": "m",
+    "95": " ",
+    "96": "o",
+    "97": "n",
+    "98": "g",
+    "99": "o",
+    "100": "i",
+    "101": "n",
+    "102": "g",
+    "103": " ",
+    "104": "p",
+    "105": "a",
+    "106": "r",
+    "107": "t",
+    "108": "y",
+    "109": " ",
+    "110": "a",
+    "111": "n",
+    "112": "d",
+    "113": " ",
+    "114": "a",
+    "115": "c",
+    "116": "t",
+    "117": "i",
+    "118": "v",
+    "119": "e",
+    "120": " ",
+    "121": "p",
+    "122": "l",
+    "123": "o",
+    "124": "t",
+    "125": ";",
+    "126": " ",
+    "127": "b",
+    "128": "r",
+    "129": "i",
+    "130": "e",
+    "131": "f",
+    "132": " ",
+    "133": "l",
+    "134": "e",
+    "135": "a",
+    "136": "v",
+    "137": "e",
+    "138": "-",
+    "139": "b",
+    "140": "e",
+    "141": "h",
+    "142": "i",
+    "143": "n",
+    "144": "d",
+    "145": " ",
+    "146": "p",
+    "147": "e",
+    "148": "n",
+    "149": "d",
+    "150": "i",
+    "151": "n",
+    "152": "g",
+    "153": " ",
+    "154": "n",
+    "155": "e",
+    "156": "x",
+    "157": "t",
+    "158": " ",
+    "159": "a",
+    "160": "u",
+    "161": "t",
+    "162": "h",
+    "163": "o",
+    "164": "r",
+    "165": "i",
+    "166": "z",
+    "167": "e",
+    "168": "d",
+    "169": " ",
+    "170": "P",
+    "171": "L",
+    "172": "A",
+    "173": "Y",
+    "174": ",",
+    "175": " ",
+    "176": "n",
+    "177": "o",
+    "178": " ",
+    "179": "h",
+    "180": "o",
+    "181": "s",
+    "182": "t",
+    "183": "/",
+    "184": "l",
+    "185": "i",
+    "186": "b",
+    "187": "e",
+    "188": "r",
+    "189": "a",
+    "190": "t",
+    "191": "i",
+    "192": "o",
+    "193": "n",
+    "194": "/",
+    "195": "d",
+    "196": "e",
+    "197": "p",
+    "198": "l",
+    "199": "o",
+    "200": "y",
+    "201": "m",
+    "202": "e",
+    "203": "n",
+    "204": "t",
+    "205": " ",
+    "206": "o",
+    "207": "r",
+    "208": " ",
+    "209": "s",
+    "210": "u",
+    "211": "r",
+    "212": "p",
+    "213": "r",
+    "214": "i",
+    "215": "s",
+    "216": "e",
+    "217": "-",
+    "218": "p",
+    "219": "o",
+    "220": "w",
+    "221": "e",
+    "222": "r",
+    "223": " ",
+    "224": "d",
+    "225": "e",
+    "226": "t",
+    "227": "o",
+    "228": "u",
+    "229": "r",
+    "230": ".",
+    "231": " ",
+    "232": "R",
+    "233": "o",
+    "234": "m",
+    "235": "a",
+    "236": "n",
+    "237": "c",
+    "238": "e",
+    "239": " ",
+    "240": "O",
+    "241": "N",
+    "242": ";",
+    "243": " ",
+    "244": "e",
+    "245": "n",
+    "246": "s",
+    "247": "e",
+    "248": "m",
+    "249": "b",
+    "250": "l",
+    "251": "e",
+    "252": "/",
+    "253": "g",
+    "254": "r",
+    "255": "o",
+    "256": "u",
+    "257": "p",
+    "258": " ",
+    "259": "o",
+    "260": "u",
+    "261": "t",
+    "262": "l",
+    "263": "i",
+    "264": "n",
+    "265": "e",
+    "266": " ",
+    "267": "r",
+    "268": "e",
+    "269": "t",
+    "270": "a",
+    "271": "i",
+    "272": "n",
+    "273": "e",
+    "274": "d",
+    "275": ".",
+    "276": " ",
+    "277": "B",
+    "278": "r",
+    "279": "i",
+    "280": "a",
+    "281": "r",
+    "282": " ",
+    "283": "o",
+    "284": "f",
+    "285": "f",
+    "286": "s",
+    "287": "t",
+    "288": "a",
+    "289": "g",
+    "290": "e",
+    "291": ",",
+    "292": " ",
+    "293": "h",
+    "294": "i",
+    "295": "s",
+    "296": "t",
+    "297": "o",
+    "298": "r",
+    "299": "y",
+    "300": " ",
+    "301": "p",
+    "302": "r",
+    "303": "e",
+    "304": "s",
+    "305": "e",
+    "306": "r",
+    "307": "v",
+    "308": "e",
+    "309": "d",
+    "310": ".",
+    "311": " ",
+    "312": "Z",
+    "313": "e",
+    "314": "r",
+    "315": "i",
+    "316": " ",
+    "317": "e",
+    "318": "x",
+    "319": "p",
+    "320": "l",
+    "321": "i",
+    "322": "c",
+    "323": "i",
+    "324": "t",
+    "325": "l",
+    "326": "y",
+    "327": " ",
+    "328": "a",
+    "329": "d",
+    "330": "u",
+    "331": "l",
+    "332": "t",
+    "333": ".",
+    "334": " ",
+    "335": "T",
+    "336": "h",
+    "337": "r",
+    "338": "e",
+    "339": "e",
+    "340": " ",
+    "341": "f",
+    "342": "u",
+    "343": "t",
+    "344": "u",
+    "345": "r",
+    "346": "e",
+    "347": " ",
+    "348": "p",
+    "349": "r",
+    "350": "e",
+    "351": "g",
+    "352": "n",
+    "353": "a",
+    "354": "n",
+    "355": "c",
+    "356": "i",
+    "357": "e",
+    "358": "s",
+    "359": " ",
+    "360": "s",
+    "361": "e",
+    "362": "l",
+    "363": "e",
+    "364": "c",
+    "365": "t",
+    "366": "e",
+    "367": "d",
+    "368": " ",
+    "369": "w",
+    "370": "i",
+    "371": "t",
+    "372": "h",
+    "373": "o",
+    "374": "u",
+    "375": "t",
+    "376": " ",
+    "377": "d",
+    "378": "i",
+    "379": "s",
+    "380": "c",
+    "381": "o",
+    "382": "v",
+    "383": "e",
+    "384": "r",
+    "385": "y",
+    "386": ".",
+    "latest_relationship_TTS_owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md"
+  },
+  "adult_character_pins": {
+    "Tristana": "18, explicit author setting recovered Sep10; no prior romance/death imported",
+    "Gwen": "Previously selected adult romantic portrayal; no invented numerical age or old partner event",
+    "Zeri": "Adult in the selected current branch by explicit author clarification. This is a permanent character setting, not an elapsed-time event. No exact age, relationship, fertility or power upgrade inferred."
+  },
+  "solo_opening": {
+    "status": "SUPERSEDED_BY_ENSEMBLE_RESUME_AFTER_E27",
+    "authority": "continuity/author/Briar_Exit_Ensemble_Resume_After_E27.json",
+    "historical_owner": "state/work/Kaze_Solo_Romance_20261018.json"
+  },
+  "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+  "noxus_research_owner": "research/Noxus_Women_20261018.md",
+  "briar_first_meeting_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+  "authority_override": "continuity/author/Naganeka_Ballista_Dropped_After_E29.json",
+  "concise_outline": "continuity/SEASON3_NEXT.md",
+  "editorial_feedback": "continuity/editorial/E27_Attention_Feedback.json",
+  "provenance": {
+    "complete_selected_outline": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "original_sha256": "9e98b4efea54fcee55a1bf395a85761aef11c5d1525b5adc062d68a935a37d61",
+    "scope": "Resolved operational copy of complete outline; original bundled owner preserved. Scoped scheduling/status edits only. Full actor/mechanics sources still required."
+  },
+  "next_episode_direction": {
+    "current": "Continue exact delivered40 from stream/body endpoint.",
+    "prepared": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "scope": "Single41 prepared only, exact playback awaitsPLAY. No new current event from outline.",
+    "next_selected_after41": "Gift/Vader reveal and research scene chain remains future with knowledge/resource prerequisites, not automatically42."
+  },
+  "authority_overrides": [
+    "continuity/author/Kaze_Romance_OFF_After_E26.json",
+    "continuity/author/Briar_Exit_Ensemble_Resume_After_E27.json",
+    "continuity/author/Kaze_Romance_ON_Ensemble_After_E28.json",
+    "continuity/author/Naganeka_Ballista_Dropped_After_E29.json",
+    "continuity/author/World_Serpent_and_Autonomous_S3_Roster_After_E31_20261018.json",
+    "continuity/author/Recurring_Living_Roster_Encounters_After_E31_20261018.json",
+    "continuity/author/Dana_Mana_Reinstated_After_E32_20261018.json",
+    "continuity/author/TPP_Tracy_Clifford_and_Kaze_Romance_OFF_After_E32_20261018.json",
+    "continuity/author/Brusta_Tracy_Clifford_Kaze_Off_After_E32_20261018.json",
+    "continuity/author/Kaze_Romance_OFF_After_E32_20261018.json",
+    "continuity/author/TPP_Tracy_Rage_New_Recruits_WTF_Cast_20261019.json",
+    "continuity/author/BELLY_Shake_Frylock_Catastrophic_Absurdism_After_E32_20261019.json",
+    "continuity/author/Deadpool_Primary_Narrator_TPP_Worldwide_Rivalry_After_E32_20261019.json",
+    "continuity/author/Deadpool_NarratorOnly_Dana_Chris_RDR2_After_E32_20261019.json",
+    "continuity/author/Older_World_Serpent_Intersections_NoTeemo_Kancho_Moose_RDR2_After_E32_20261019.json",
+    "continuity/author/Mimir_Kratos_Chris_Stash_Clifford_Visual_QAPX_After_E32_20261019.json"
+  ],
+  "encounter_register": "continuity/Runeterra_Women_Encounter_Register.json",
+  "encounter_register_sha256": "705c5cdf25ae6cb5823e85cb1940f014782634b90b90ff362de5fa13274790dd",
+  "cross_movement_women_slots": [
+    "RW_EVELYNN",
+    "RW_KINDRED"
+  ],
+  "prepared_episode": {
+    "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "His Own Two Feet",
+    "status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+    "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+    "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+    "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "GoogleDrive_manuscript_native_index_exact": true,
+      "GoogleDrive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_checkpoint_status": true,
+      "Notion_episode_index_hash_checkpoint_links": true,
+      "Notion_author_page_hash": true
+    },
+    "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+    "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback."
+  },
+  "playback_control": {
+    "paused": true,
+    "authorized_episode": null,
+    "last_delivered_episode": 50,
+    "next_episode": 51,
+    "basis": "Post-E50 WORK only"
+  },
+  "historical_prior_to_E30_cursor": {
+    "status": "ACTIVE_ENSEMBLE_AFTER_E29_ROMANCE_ON_NAGANEKA_DROPPED",
+    "current_cursor": "E29 DELIVERED_PROVISIONAL, author acceptance NOT_ASSERTED; next E30. Evening at the Noxian harbor shelf: Billy sole exterior with Kaze and Naganeka in the original ballista/carriage; Chris, Arthur, Daniel, Charles and Meatwad inside BELLY. Samira last observed departing south with recovered weapons. Naganeka/ballista dropped from prospective party/plot; brief leave-behind and inland departure not yet performed.",
+    "next_episode": 30,
+    "playback_control": {
+      "paused": true,
+      "authorized_episode": null,
+      "next_episode": 30,
+      "basis": "E29 delivered verbatim and reconciled as DELIVERED_PROVISIONAL; acceptance NOT_ASSERTED. Current command is WORK only. E30 requires a new PLAY request; no story time or discard has occurred."
+    }
+  },
+  "delivered_evidence_after_original_cursor": {
+    "E30": {
+      "title": "The Right of Passage",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "manuscript_sha256": "32dcc04c32d793b82cc8eb4737bbe10f19a22745f7b57d328bbe8cee54f4ad2f",
+      "source": "continuity/episodes/E30/DELIVERY_RECONCILIATION.json",
+      "important": "Magneto independently met, bridge/refugees crossed; ballista physically abandoned."
+    },
+    "E31": {
+      "title": "Dead Money",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "manuscript_sha256": "8aff3a9fd9266b5a38477270099c35ac1eb9da859d7ace3d6352d9cd9f907845",
+      "source": "continuity/episodes/E31/S3_Episode_31_Checkpoint.json; actual delivered prose in chat",
+      "important": "Katarina first meeting and independent departure; two chests taken by Billy. Old prepared label no longer proves undelivered."
+    },
+    "author_acceptance": "NOT_ASSERTED"
+  },
+  "current_author_world_serpent_override": "continuity/author/World_Serpent_and_Autonomous_S3_Roster_After_E31_20261018.json",
+  "current_roster_agency_policy": "Determine every material Noxian and crossover actor's real snapshot, desire, bounded knowledge, position, actual independent actions and transport before intersection; plausible self-directed regional/faction consequences need real causes. This is not a mandatory cameo schedule.",
+  "post_E31_next_direction": {
+    "priority": "A living, independent Runeterra: source-valid worldwide physical serpent scale & response; real actor-motivated Noxus/crossover developments, Sins relationships and crime, TPP active rivals; existing scene doctrine and review; no filler/cameo quotas.",
+    "other_current_guidance": [
+      "continuity/author/Zid_Betrayal_TPP_Author_Direction_After_E31.json",
+      "continuity/author/Sins_Full_Kit_Utilization_After_E31.json",
+      "continuity/author/Kaze_Romance_ON_Ensemble_After_E28.json",
+      "continuity/editorial/Mimir_Narration_Runeterra_Lore_Audit_After_E31_20261018.json",
+      "continuity/editorial/S3_Living_World_Gang_Crime_TPP_Roster_Audit_After_E31_20261018.json"
+    ],
+    "no_play": true
+  },
+  "prepared_episode_historical_label": "Original prepared_episode object describes E29's original checkpoint. It is preserved for provenance, not active E32 preparation.",
+  "recurring_living_encounter_authority": "continuity/author/Recurring_Living_Roster_Encounters_After_E31_20261018.json",
+  "recurring_living_encounter_rule": "Living cast may meet and remeet Sins, Noxian actors, TPP and each other as often as real motives/encounters support. A completed introductory appearance never removes availability. Respect dead status and explicit offstage hold.",
+  "prepared_episode_after_E31": {
+    "episode": 32,
+    "title": "No Horizon",
+    "manuscript": "continuity/episodes/E32/S3_Episode_32_No_Horizon.txt",
+    "manuscript_sha256": "2ecb5636e02885b90e07b222a18b6865961173fecd7ca5a79424cc220b1849ad",
+    "checkpoint": "continuity/episodes/E32/S3_Episode_32_Checkpoint.json",
+    "checkpoint_sha256": "f85963d42eaa3aac908b24df3dc8523d3854e66ea68977089908257fe93da9b6",
+    "review": "continuity/episodes/E32/S3_Episode_32_Review.json",
+    "body_words": 4454,
+    "estimated_minutes_at_150_wpm": 29.69,
+    "status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+    "author_acceptance": "NOT_ASSERTED"
+  },
+  "dana_mana_reinstatement_owner": "continuity/author/Dana_Mana_Reinstated_After_E32_20261018.json",
+  "dana_mana_full_owner_routes": "routing/Dana_Mana_Active_Owner_Route_20261018.json",
+  "sins_current_membership_override": {
+    "Dana": "ACTIVE_LOYAL_SIN, male, never betrayed",
+    "Mana": "ACTIVE_LOYAL_CANINE_FAMILY_MEMBER, male and nonverbal, Dana's dog, never betrayed",
+    "link": "continuity/author/Dana_Mana_Reinstated_After_E32_20261018.json",
+    "other_member_status": "Existing ensemble unchanged; Zid betrayal to TPP remains future and separate",
+    "current_location": "Neither actor shown/located in E32; reintroduce only with real travel/evidence."
+  },
+  "current_plan_after_E32": {
+    "next": 33,
+    "focus": "Group-led living world; restore Dana+Mana's full sourced personalities, abilities and ongoing relationships alongside others in earliest causally sound scene; do not force a betrayal excuse, inactive old-branch events or re-recruitment. Preserve E32 World Serpent/TPP/Noxian consequences.",
+    "no_play_now": true
+  },
+  "actor_driven_outline_revision": {
+    "version": "S3_AUTHOR_REQUEST_POST_E32",
+    "mode": "WORK_NO_PLAY",
+    "principle": "Each roster character chooses based on personal desire, psychological tensions, source-era history, actual location/resources/knowledge, relationships and consequences. A selected encounter or duel is not a compelled choice or result.",
+    "complete_profile_library": "/S7NS/Season3_Character_Agency_Matrix_Active_Clean_20261019.json",
+    "reference_map_library": "/S7NS/Season3_Character_Agency_Reading_Map_Active_Clean_20261019.md",
+    "current_cursor": "E32 DELIVERED_PROVISIONAL; E33 not played; Dana and Mana restored loyal, Zid betrayal future.",
+    "source_backed_noxus_crossover_guide": "continuity/roster_agency/S3_Noxus_Crossover_Choice_Gates.md",
+    "library_extended_matrix": "/S7NS/Season3_Character_Agency_Matrix_Active_Clean_20261019.json",
+    "coverage": {
+      "active_noxian": 12,
+      "active_crossover_and_source_era": 13,
+      "core_extended_identity_cards": 111,
+      "individually_scoped_female_champion_roles": 70
+    },
+    "evidence_scope": "25 current Noxian/crossover personality/decision gates independently available in GitHub. Full 112+70 individually scoped reading matrix saved in Library and routed as a derived working view. Complete original actor source always controls.",
+    "current_cast_state": "E32 No Horizon DELIVERED_PROVISIONAL; E33 next not played. Restored Dana and Mana loyal with latest physical position unresolved; Zid still gang until enacted future betrayal, TPP independent rivals.",
+    "actor_agency_flow": [
+      "Verify exact current branch, latest specific author and actual delivered status first.",
+      "Consult individual actor complete owner and source-era psychology rather than giving a fixed villain/hero job.",
+      "Identify independently chosen objective, personal contradiction, current physical place, ability/gear, witness information and credible means to reach a situation.",
+      "Other faction responds from their own legitimate interest; allow refusals, exits, unstable agreements, failures and successes.",
+      "A major encounter or reencounter needs some irreversible local shift, remembered relationship consequence or changed resource, not a quick name-drop.",
+      "Retain exact fatal/hold gates and existing outcomes; plans do not certify future events.",
+      "Mimir tells it with his catalog of optional 140 techniques as actual narration rather than enumerating roster facts."
+    ],
+    "romance": "OFF by latest post-E32 author decision; past intimacy retained; formerly mandatory 99 percent attraction not forced while OFF.",
+    "reading_map_library": "/S7NS/Season3_Character_Agency_Reading_Map_After_Brusta_20261018.md",
+    "brusta_identity": "Tracy Morgan not Busta; Brian human not Family Guy. Full current routes override obsolete library keys.",
+    "reviewed_core_and_extended": 111
+  },
+  "conditional_actor_intersections_examples": [
+    "A soldier's real report might force a conflict between military logistics and a noble's attempt to hide a loss; Swain/Darius could disagree on how to respond.",
+    "LeBlanc might pursue information about a source-valid imported anomaly while Vladimir wants something else; neither holds their opponent's private thoughts.",
+    "Katarina may keep her own mission and real attraction to Kaze without serving as permanent companion.",
+    "TPP may try to monetize its stolen ledger while Sins pursue independent theft; they can compete over a buyer only after actual access.",
+    "Thor and the serpent have an actual E32 no-throw history; a later encounter should build on that choice, not reset a compulsory duel."
+  ],
+  "outline_semantic_coverage_note": "The 25 selected current Noxian/crossover actor profiles have individual source-bounded psychological decision gates in the connected guide; 111 operative/extended and 70 female champion profiles in the S7NS Library are supplemental full reference, NOT evidence all 182 have been independently audio-verified or deployed. Source phase and gaps retained; unselected contexts are not treated as current plot.",
+  "latest_author_TPP_and_romance": "continuity/author/TPP_Tracy_Clifford_and_Kaze_Romance_OFF_After_E32_20261018.json",
+  "TPP_Tracy_identity": {
+    "physical_person": "Tracy Morgan",
+    "mistaken_identity": "Busta Rhymes (sometimes mangled to Buster Ryans)",
+    "existing_alias": "Brusta Thymes",
+    "Brian": "fictional adult human miniature conjoined to Tracy's shoulder, NOT Brian Griffin",
+    "tracy_psychology": "FURIOUS, not amiable; resents entire gang, is trapped physically with unwanted Brian on shoulder, wants autonomy and to stop mistaken name. Does NOT want TPP affiliation; no automatic agreement.",
+    "continuity": "E1–32 prior 'Busta' references reflect characters' mistaken beliefs, no old prose rewrite"
+  },
+  "Clifford_upcoming_reconstruction": {
+    "status": "COMPLETED_E33_AUTHOR_INTENT_CORRECTED",
+    "patient": "same adult Jack/Clifford Marston",
+    "outcome": "Restored independent walking, no wheelchair needed; crooked neck/tattoos persist; no new Force powers",
+    "evidence": "continuity/episodes/E33/S3_Episode_33_Checkpoint.json",
+    "current_correction_owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md"
+  },
+  "last_author_before_current_tracy_reveal": {
+    "KAZE_ROMANCE_ENABLED": false,
+    "romance_owner": "canon/relationships/Kaze_Adult_Romance_20261018.md",
+    "tpp_members": [
+      "Dutch van der Linde",
+      "Clifford Marston (same adult Jack)",
+      "Busta Rhymes / Brian Griffin (conjoined body, separate adult minds)"
+    ],
+    "brusta_identity": "One conjoined Busta/Brian with separate minds; Clifford is the same adult Jack Marston. Frank retains independent identity, body, agency and selected eventual separation; not equipment or an automatic TPP member. Dutch is Bob Ross’s twin. No duplicate/replacement actors."
+  },
+  "author_current_tpp_tracy_correction": "continuity/author/Brusta_Tracy_Clifford_Kaze_Off_After_E32_20261018.json",
+  "current_tpp_tracy_route": "routing/Brusta_Tracy_Brian_Clifford_Current_Access_20261018.json",
+  "current_tracy_speech_fidelity": "research_sources/Tracy_Morgan_Speech_Fidelity_After_E32_20261018.md",
+  "current_john_jack_voice_fidelity": "research_sources/John_Marston_RDR_Speech_and_Clifford_Contrast_20261018.md",
+  "current_tpp_comedy_fidelity": "continuity/editorial/TPP_Ensemble_Tone_After_E32_20261018.md",
+  "current_WTF_optional_candidates": "continuity/work/WTF_Crossover_Candidates_After_E32_20261018.json",
+  "current_post_E32_character_decisions": {
+    "brusta": "Tracy Morgan actual identity, TPP members mistake him for Busta Rhymes; Brian same fictional adult human with conjoined tiny body",
+    "clifford": "Adult Jack/Clifford, wheelchair still after E32; future off-brand Vader surgery returns walkability, fair fakeout final reveal.",
+    "KAZE_ROMANCE_ENABLED": false,
+    "source_controls": [
+      "continuity/author/Brusta_Tracy_Clifford_Kaze_Off_After_E32_20261018.json",
+      "continuity/author/Kaze_Romance_OFF_After_E32_20261018.json",
+      "routing/Brusta_Tracy_Brian_Clifford_Current_Access_20261018.json"
+    ],
+    "WTF": "Woody/Buzz author examples, other suggestions only, no selected arrivals.",
+    "play_status": "WORK_ONLY, E32 delivered provisional, E33 next not played."
+  },
+  "current_character_agency_matrix_library": "/S7NS/Season3_Character_Agency_Matrix_After_Brusta_20261018.json",
+  "latest_comedic_research_authority": "continuity/author/TPP_Tracy_Rage_New_Recruits_WTF_Cast_20261019.json",
+  "current_comedy_and_crude_language_source": "research/Comedy_Escalation_Profanity_RickMorty_Trover_20261019.md",
+  "new_tpp_roster_source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+  "TPP_author_selected_new_members": [
+    {
+      "name": "Eric Cartman / The Coon",
+      "age": "CHILD",
+      "status": "KILLED_BY_STARKILLER_E39_E40"
+    },
+    {
+      "name": "Jimmy Valmer",
+      "age": "CHILD",
+      "status": "KILLED_BY_STARKILLER_E39_E40"
+    },
+    {
+      "name": "Timmy Burch",
+      "age": "CHILD",
+      "status": "KILLED_BY_STARKILLER_E39_E40"
+    },
+    {
+      "name": "Dr. Evil",
+      "age": "ADULT",
+      "status": "JOINED_LEADERSHIP_ENACTED_E42",
+      "future_role": "LEADER_AUTHOR_SELECTED_20261021",
+      "fidelity_owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md"
+    }
+  ],
+  "season3_WTF_crossover_additions": [
+    {
+      "name": "Woody (Toy Story toy)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Buzz Lightyear (Toy Story toy)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Courage the Cowardly Dog",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Johnny Bravo",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Master Shake",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Daffy Duck",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Skipper (Penguins of Madagascar)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Kowalski (Penguins of Madagascar)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Rico (Penguins of Madagascar)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Private (Penguins of Madagascar)",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "source": "research/TPP_New_Members_WTF_Cast_Source_Fidelity_20261019.md",
+      "requirement": "Real physical arrival, canonical body/scale, psychology/agency and power limits; independent choice, no cameo quota."
+    },
+    {
+      "name": "Frylock",
+      "status": "AUTHOR_SELECTED_ROSTER_PROSPECTIVE_NOT_INTRODUCED",
+      "destination": "BELLY roommate, author-planned on-page entry",
+      "source": "research/Transcript_Based_Catastrophic_Absurdism_After_E32_20261019.md"
+    }
+  ],
+  "author_current_absurd_comedy_repair": {
+    "research": "research/Comedy_Escalation_Profanity_RickMorty_Trover_20261019.md",
+    "tone": "Bizarre, gleefully inappropriate, dark, filthy, surreal, gross, insulting, sudden emotional shifts, profane without word limits; jokes emerge from motives and real scene escalation.",
+    "pacing": "Sketch-like status reversals within driven episode; avoid endless improv and obligatory noise, use silence/punchline cuts.",
+    "content_limits": "Keep minor cast age-appropriate; adult raunch separate; speaker-specific vocabulary, not generic profanity smearing."
+  },
+  "current_TPP_Clifford_surgery": {
+    "status": "COMPLETED_E33_AUTHOR_INTENT_CORRECTED",
+    "patient": "same adult Jack/Clifford Marston",
+    "outcome": "Restored independent walking, no wheelchair needed; crooked neck/tattoos persist; no new Force powers",
+    "evidence": "continuity/episodes/E33/S3_Episode_33_Checkpoint.json",
+    "current_correction_owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md"
+  },
+  "BELLY_absurd_roommates_authority": "continuity/author/BELLY_Shake_Frylock_Catastrophic_Absurdism_After_E32_20261019.json",
+  "current_comedy_research": "research/Transcript_Based_Catastrophic_Absurdism_After_E32_20261019.md",
+  "BELLY_roommate_future": {
+    "Master_Shake": "AUTHOR_SELECTED_FUTURE_ENTRY_UNENACTED",
+    "Frylock": "AUTHOR_SELECTED_NEW_CROSSOVER_FUTURE_ENTRY_UNENACTED",
+    "current_residents": "Charles and Meatwad remain inside; Chris/Billy body rules unchanged",
+    "tone": "Hoarder's cave, salvage-fueled resident projects and grotesque character-driven escalating comedy; physical inventory and camera access evidence required"
+  },
+  "primary_narrator": "Deadpool / Wade Wilson",
+  "narration_current_owner": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+  "narrator_full_speech_research": "research/Deadpool_Primary_Narrator_Full_Speech_and_Rick_Contrast_20261019.md",
+  "deadpool_rick_style": "Film-accurate Wade Wilson as singular narrator, with selective Rick-like maximum contempt, cosmic/sexual gross analogies and aggressive cleverness but Wade's real personal attachment and vulnerability. No generic blended voice or alternate Rick narrator.",
+  "black_mimir_role_current": "Historical ordinary narrator through delivered E32; retains independent canon identity. Wade replaces him only prospectively from E33, no Mimir erasure or new scene.",
+  "existing_narration_catalog": "All 140 optional presentation techniques remain active through the new current narration owner. No quota, no script/meta-inworld knowledge.",
+  "author_selected_deadpool_narrator_change": "continuity/author/Deadpool_Primary_Narrator_TPP_Worldwide_Rivalry_After_E32_20261019.json",
+  "tpp_all_roster_intersection_owner": "continuity/roster_agency/TPP_MultiRoster_Elaborate_Failed_Genius_Plans_20261019.md",
+  "TPP_cross_roster_agency_policy": "TPP is eligible to encounter all living geographically and causally reachable native Noxian, regional Runeterran, Zaun/Piltover, Darkin, crossover, WTF, and Sins characters; they have independent agendas, body/age/source constraints, and may cooperate, compete, be hired, betray or refuse. Every encounter requires actual access and knowledge, not cameo quotas. **Newest specific exception: Deadpool is narrator-only from E33, never an available embodied TPP contact.**",
+  "zid_TPP_betrayal_and_plan_activation": {
+    "author_decision": "Selected future Zid betrayal of Sins and eventual joining of TPP remains guaranteed broad plot choice; must be enacted on page with actual travel, access and TPP participants' consent/responses.",
+    "last_actual": "Zid not in TPP at delivered E32, no retroactive successful betrayal or planning",
+    "scheme_engine": "Zid's approval hunger, petty resentment and actual knowledge help TPP develop absurd multi-stage anti-Sins scams with resources, disagreements, real criminal consequences and potential competent failures/successes.",
+    "source": "continuity/roster_agency/TPP_MultiRoster_Elaborate_Failed_Genius_Plans_20261019.md"
+  },
+  "current_tone_author_reaffirmed": "Catastrophic absurdism + grotesque BELLY roommates + improvisational verbal warfare + sudden sincerity + committed stupidity; actor-specific intense, uncapped profanity; Deadpool-first narration, Rick influence only.",
+  "latest_deadpool_narrator_only_dana_chris_authority": "continuity/author/Deadpool_NarratorOnly_Dana_Chris_RDR2_After_E32_20261019.json",
+  "deadpool_current_deployment": {
+    "only_function": "PRIMARY ORDINARY NARRATOR FROM E33",
+    "physically_deployed_from_E33": false,
+    "physical_crossovers_future": "DISALLOWED UNTIL LATER DIRECT AUTHOR REVERSAL",
+    "preserve": "E19 physical appearance, one historical hijack, and E1–E32 delivered text remain untouched",
+    "narrator_intro": "May introduce himself as Marvel Jesus, theatrical self-label not a power",
+    "narrator_derailments": "First-person, dramatically outrageous, obscene, zigzagging rants when ridiculous things happen; emotional sincerity and scene truth preserved",
+    "voice_priority": "Deadpool authentic film personality first; Rick-like cutting contempt and merciless intelligence as selective secondary seasoning"
+  },
+  "dana_chris_shared_RDR2_owner": "canon/relationships/Dana_Chris_RDR2_Contrast_After_E32_20261019.md",
+  "dana_chris_RDR2_portrayal": {
+    "status": "CURRENT_AUTHOR_CHOICES, RECURRING_ACTUAL_FUTURE_SCENES",
+    "Dana": "PREFERS HIGH HONOR RDR2 playthroughs and practical protective choices; may vary organically but high-honor recognizable.",
+    "Chris": "DOES NOT CARE ABOUT HONOR, loots/antagonizes, mischievous and invested in saves/story.",
+    "place": "Single internal BELLY game, Chris must be inside, voluntary Dana ingress and actual chair/floor dimensions",
+    "owner": "canon/relationships/Dana_Chris_RDR2_Contrast_After_E32_20261019.md",
+    "played_afterE32": false
+  },
+  "latest_oct19_serpent_crossovers_combat_game_canon": "continuity/author/Older_World_Serpent_Intersections_NoTeemo_Kancho_Moose_RDR2_After_E32_20261019.json",
+  "latest_active_full_owner_route": "routing/Current_Roster_Kit_Overrides_20261019.json",
+  "current_world_serpent_identity": {
+    "version": "MATURE OLDER GOD OF WAR 2018 LAKE OF NINE JORMUNGANDR",
+    "one_actor": true,
+    "current_full_owner": "character_sources/Jormungandr_Character_Source.txt",
+    "actual_E32": "Single huge body encircled Runeterra; No Horizon scenes remain, only earlier youthful narrator/specification superseded",
+    "memories": "Recognizes Mimir's Giant speech, has independently interacted with Kratos and Atreus, Baldur/Thamur and Thor enmity. Not magically multilingual or informed about Noxus.",
+    "source": "Latest direct author overrides earlier young Ragnarok portrayal"
+  },
+  "all_living_rosters_can_encounter_each_other": {
+    "status": "CURRENT_AUTHOR",
+    "principle": "All plausible living Noxus/Runeterra/crossover/Sins/TPP/extended actors can meet one another, with or without gang. Repeat if motives/routes allow. Physically retired narrator-only Deadpool excluded, dead/held remain conditional.",
+    "illustrations": [
+      "Kratos crosses paths with toy-sized Buzz Lightyear, their sincere incompatible responsibilities cause comedy without shrinking Kratos or enlarging Buzz.",
+      "Lord Starkiller and Clone-Wars-era Maul each react in separate character-accurate ways if they encounter Clifford's still-PENDING cheap Spaceballs/Vader-like walking costume.",
+      "Cartman and Draven collide over publicity only with real venue, travel, ages and motives.",
+      "Magneto and Toy Story Woody can disagree on ownership only if actual shared circumstance is earned."
+    ],
+    "no_forced_meeting": true,
+    "no_skipping_time": true
+  },
+  "clifford_sith_parody_future": {
+    "status": "AUTHOR_SELECTED_MEDICAL_SCENE_AND_CROSSOVER_INTERSECTIONS_NOT_YET_ENACTED",
+    "Clifford": "Same adult Jack/Clifford Marston, not John Marston. Low-budget space-opera/Vader-esque restoration with real surgical/mechanical support, walking ability enacted only after valid procedure.",
+    "Starkiller": "Late TFU Sith Stalker genuinely has experience of Vader, can recognize an embarrassing echo yet decide how to respond independently.",
+    "Maul": "Clone Wars S7 snapshot knows Sidious and Anakin-linked future threat but NOT the later Darth Vader suit. May read parody as an insulting mock Sith, not automatically name a future figure he hasn't encountered.",
+    "stage": "Fair misdirection to audience during operation, final identity reveal Clifford. No real Anakin or Sith abilities."
+  },
+  "teemo_character_erasure": {
+    "authority": "authority/Character_Removal_Teemo_20261019.json",
+    "effect": "NOT ACTIVE IN ANY S7NS NARRATIVE OR CURRENT CHARACTER HISTORY. No existence, speech, gear mind, eye or tactical sensor borrowed from him, no removal explanation or replacement.",
+    "current_kit_source": "canon/characters/Chris_Billy_Signatures_Teemo_Erasure_20261019.md",
+    "source_filter": "Suppress historical module conflicts; no reinterpretation of older material as valid actor."
+  },
+  "billy_kancho_and_chris_moose_author_lock": {
+    "Billy": "Valid behind fully clothed two-finger Kancho lethal, 67 years training; seek more real opportunities without forced victim or mandatory use.",
+    "Chris": "MOOSE KNUCKLE MENACE MAN available on demand from any valid exterior position, no Greet-Greet-Antagonize speechless counter trigger; keep exact main choreography and landed body-only lethal effects.",
+    "owner": "canon/characters/Chris_Billy_Signatures_Teemo_Erasure_20261019.md"
+  },
+  "latest_author_Mimir_stash_Clifford_QAPX": "continuity/author/Mimir_Kratos_Chris_Stash_Clifford_Visual_QAPX_After_E32_20261019.json",
+  "mimir_kratos_after_valhalla": {
+    "same_mimir": "Same formerly narrating project Mimir reanimated head on post-Valhalla Kratos hip, full canon memory/voice and physical-sense limits. Deadpool alone narrates future main episodes.",
+    "Kratos": "Post-Valhalla reflective God of War, last seen E26 toward quarry hills; no later route inferred.",
+    "companion_owner": "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+    "physical_access": "As of newest author portrayal Mimir is physically on Kratos belt; his own previous omnipresent narrator access is retired."
+  },
+  "chris_BELLY_food_stash": {
+    "pepsi": "Pepsi in BOTTLES, not cans, no exact ounces",
+    "peanut_butter": "Reese's peanut butter (exact product unspecified)",
+    "cereal": "Eyeholes cereal",
+    "location": "Inside BELLY real hoarded domestic storage",
+    "inventory": "No endless replenishment; counts and shelving unknown",
+    "source": "canon/characters/Chris_Food_Stash_20261019.md"
+  },
+  "clifford_Marston_live_visual": {
+    "neck": "Bent/crooked due to retained repeated cliff falls/pushes by Chris and Arthur; appear consistently",
+    "tattoos": "Their earlier incomplete stick-and-poke markings + distinct incomplete TP from E17",
+    "condition": "Until author-enacted future surgery wheelchair/lived limitations persist; later walking surgery doesn't automatically heal neck or remove markings",
+    "source": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+    "event_status": "Current look, no new shove/tattoo/surgery PLAY"
+  },
+  "QAPX_cutover_stage": "Prepared new source owner files and consolidated replacement/project-instructions proposal, NOT yet installed or approved by QAPX.",
+  "latest_scoped_author_override": "continuity/author/KK_Keke_and_Zid_Scoped_Esketit_20261019.json",
+  "future_scope_correction_20261019": "K.K. rare-seed origin and future unanimous membership require first enacted events; do not auto-insert. Zid now outside Sins by author; old selected Sin betrayal and compulsory TPP entry canceled. Existing earlier card prose is historical/planning only where inconsistent.",
+  "latest_author_revision_20261021": {
+    "change_id": "S7NS_E36_E38_CAST_TRIM_DANIEL_DR_EVIL_20261021",
+    "owner": "continuity/author/S7NS_E36_E38_Cast_Trim_Daniel_DrEvil_20261021.md",
+    "status": "AUTHOR_SELECTED_PLAN_NOT_PLAYED",
+    "precedence": "Overrides conflicting future plans in this preserved outline; does not alter occurred episodes.",
+    "Daniel": "Opts out of revised restaurant visit; Tai Lung kills him in revenge; gang discovers after realistically elapsed days. Older Daniel-only survival commitment explicitly revoked. Repair R8/E39–40 dependencies in new revision.",
+    "selected_cast_reduction": [
+      "Frylock via Shake/acid without recovery",
+      "Cartman/Jimmy/Timmy by Lord Starkiller",
+      "K.K by Maul",
+      "Daniel by Tai Lung",
+      "Tracy via Brian's deliberate host theft; miniature Brian develops legs"
+    ],
+    "Brian_Dr_Evil": "Brian is Dr Evil's SCOTTY counterpart in the relationship, retaining miniature Mini-Me-like visual contrast and his own argumentative voice. No actual Scott/Mini-Me or father-son relation added.",
+    "Austin_Powers": "Removed from future cast and active arrival plans; film references remain research influences.",
+    "first_impressions": "All crossover badasses need hype entrances that work in audio and preserve real competence.",
+    "historical_removed_future_entries": [
+      {
+        "name": "Austin Powers",
+        "age": "ADULT",
+        "status": "JOINING_AUTHOR_SELECTED_NOT_YET_ENACTED"
+      }
+    ]
+  },
+  "latest_Dr_Evil_author_owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+  "latest_delivered_and_prepared_override_20261021": {
+    "last_delivered": {
+      "change_id": "S7NS_E50_ALL_IN_20261021",
+      "episode_span": [
+        50
+      ],
+      "episode_count": 1,
+      "title": "All In",
+      "status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "author_owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+      "manuscript": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+      "manuscript_sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+      "manuscript_git_blob_sha1": "6775a71254249a00a6f60c250c4f753c2ff93f1a",
+      "checkpoint": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+      "checkpoint_git_blob_sha1": "4f93033f7e3581b0a74615dfe58b19eb63ab92af",
+      "drive_manuscript_id": "1Iw9rR3ke_czzG-DSVDeX3Cd-kyZEtPDTMX4WMZD4m5g",
+      "drive_checkpoint_id": "1PCU5cSwq2VLkScefBkvPkFQBGnt4zWqACxrmcvMz8ZM",
+      "airtable_episode_record_ids": [
+        "recgzJP3OJ6uXFMrQ"
+      ],
+      "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+      "four_app_readbacks": {
+        "GitHub_pair_exact": true,
+        "Drive_pair_native_index_exact": true,
+        "Airtable_hash_checkpoint_status": true,
+        "Notion_hash_scope": true
+      },
+      "authorization": "Explicit PLAY50 only; no51.",
+      "next_action": "E50 delivered; new WORK audit only. Episode51 requires separate PLAY authorization.",
+      "delivery_reconciliation": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    "prepared_new_episode": null,
+    "authority": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "historical_next_episode_direction_before_E41": {
+    "priority": "Group-led substantive objective, suspense and developed ensemble comedy; resume main operation rather than another local acquisition tour.",
+    "Briar": "E28 voluntary departure completed. Offstage, prior relationship retained; no return scheduled.",
+    "Kaze": "Group reunion completed E29. At the next authorized PLAY, briefly leave Naganeka and the original ballista behind without a quest, sale, host unlock, surprise power or prolonged farewell. Do not imply that this happened during WORK; last observed E29 location remains the harbor shelf.",
+    "group": "E29 group reunion and inland direction selected. Billy sole exterior at the Noxian harbor shelf; Kaze outside and the other present Sins inside BELLY. Samira has departed south with her recovered weapons. Six cases remain returned; 2100 new common silver stays unallocated. Continue a substantive group-chosen operation and actual consequences; no repeated reunion, heist or ballista detour.",
+    "ending": "Deliver a meaningful local payoff/change in the main operation. Future hooks are supplementary, not the whole reward.",
+    "romance": "ON alongside the ensemble. Use individual regional slots when actual contact permits, without a hookup checklist or diverting every Sin into Kaze's subplot."
+  },
+  "mana_shoplifting_integration": {
+    "id": "MANA_SHOPLIFTING_TPP",
+    "status": "PARTLY_ENACTED_E41_E44_REMAINING_FUTURE",
+    "owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+    "title": "Mana discovers shoplifting; Chris and Billy conceal it; Dana finds the pattern; TPP exploits the demand",
+    "placement": {
+      "movement": "NOXUS_CONTEST",
+      "episode_number": null,
+      "origin": "Origin, Chris/Billy complicity and local Daynuh discovery enacted replacement41; do not replay.",
+      "TPP_collision": "After actual Dr Evil leadership and protected first/second meeting sequence; actual supply route connects both groups",
+      "gate": "Actual50 end controls; remaining wider collision not automatically completed."
+    },
+    "core": [
+      "Real incident adapted: Dana asleep, missing dog, surprise INSIDE shop",
+      "This adventure CREATES the habit",
+      "Increasingly inventive repeated canine theft; innocent returns",
+      "Chris deliberately enables and conceals",
+      "Billy witnesses through headlamp with own opinion/stake; if Chris exterior Billy is inside WITH own banjo and Chris Predator mask/headgear projects Billy VOICE per latest override.",
+      "Dana recognizes familiar behavior and investigates over time",
+      "Merchant response creates real opportunity for Dr Evil/Dutch",
+      "Causal convergence with Brian founder resentment and independent TPP aims"
+    ],
+    "payoff": "Compound discovery and material/relationship change; no final theft or ending selected",
+    "excluded": [
+      "whole-store theft or Billy powers on Mana",
+      "rejected parade sausage",
+      "forced ferry/truck/international-incident route",
+      "preview cleanup/job ending treated as canon",
+      "new episode prose during this WORK"
+    ],
+    "authorship": {
+      "real_Chris": "subject choice",
+      "real_Dana": "real store incident",
+      "Kaze": "fictional direction/Rain Man/Dr Evil/Billy scope",
+      "assistant": "causal integration and optional construction"
+    },
+    "story_days_advanced": 0,
+    "current_delivery_reconciliation": {
+      "origin_and_local_discovery": "ACTUALLY_DELIVERED_REPLACEMENT41",
+      "evidence": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+      "rule": "Do not replay origin or treatfullgrowingtheft/ChrisBillycomplicity/Daynuhdiscoveryasstillunwritten. BroaderTPPmerchantcollisionretainsactual42–49progress and unperformed parts; no entirearccompletionasserted."
+    },
+    "latest_selected_extension_owner": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+    "latest_selected_extension": {
+      "theft": "Habit includes useless nonfood objects; uneven escalation can jump without warning; example counts not quotas. Existing origin not replayed.",
+      "church": {
+        "status": "SELECTED_UNENACTED",
+        "beat": "During service Mahnah bites/rips off huge crucifix and carries it home; congregants react; Daynah sees; Billy historical callback.",
+        "object": "DIFFERENT_FROM_PRESERVED_ANCIENT_CROSS_AND_CROWN",
+        "episode": null
+      },
+      "Daynah": {
+        "primary_hurt": "Family lying, concealing and excluding him; not automatically theft/gambling/enabling itself",
+        "Mahnah_bond": "Raised since pup; protective disappointed-father energy",
+        "group": "Oldest ordinary-human years, full personality; Billy ancient nonhuman",
+        "animal_scope": "Rest of gang does not operate like Kaze/Chris/Mahnah"
+      },
+      "origin": "Already enacted; not replayed",
+      "Jesus_fate": {
+        "status": "AUTHOR_CONFIRMED_FICTIONAL_BACKSTORY",
+        "fate": "Dead, digested by Billy, converted to feces and defecated",
+        "supersedes": "Prior UNKNOWN post-swallow fate ONLY",
+        "ancient_relics": "Separately preserved; custody/gift status not changed"
+      }
+    }
+  },
+  "latest_outline_work": {
+    "change_id": "S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022",
+    "owner": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+    "checkpoint": "continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json",
+    "status": "PREPARED_CUMULATIVE_PATCH_NO_PLAY",
+    "story_days_advanced": 0,
+    "delivered_state_unchanged": true
+  },
+  "latest_E49_author_direction": {
+    "owner": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+    "status": "AUTHOR_SELECTED",
+    "Dana": "Sustainedbaselineexpressionandvoluntaryinstigation; sourceownedactiveformthirdpersononly.",
+    "Brian": "Distinctverbalassaultsfromallreachablefactionsongoing;notuniversalteleportedchorus/passiveidentityerasure;retainBusta/DrEvilslowburn.",
+    "BELLY": "Charles,Meatwad,Shake disruptioncanreachoutsidebyBillyactualpermission/physicalroute. SeparateactualShake/Frylockfromroleinfluences; preserveagency,privacy,membership.",
+    "episode_span": [
+      49
+    ],
+    "episode50_authorized": false
+  },
+  "BELLY_current_played_roster_reconciliation": {
+    "evidence": "continuity/episodes/E33/S3_Episode_33_Under_New_Management.txt",
+    "Shake": "ACTUALLY_ENTERED33",
+    "Frylock": "ACTUALLY_ENTERED33",
+    "Charles_Meatwad": "Existingseparateresidents;notduplicatesofShake/Frylock",
+    "rule": "Oldfutureentryheadingsarehistoricalsnapshot,notcurrentabsence. New49outing ispreparedcandidateonly."
+  },
+  "prepared_E49_Public_Facing_20261021": {
+    "manuscript": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+    "sha256": "b53561a3ee515efd9476a684db20d58246975e62060230888ec2e3b0495c9e8b",
+    "checkpoint": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+    "status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+    "author_acceptance": "NOT_ASSERTED",
+    "previous_actual_delivery": 48
+  },
+  "latest_E50_author_direction": {
+    "owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "status": "AUTHOR_SELECTED",
+    "Brian_sleep": "Occasional stagedrecurrence; stage1seatedknees/hips/grunts, stage2sleepwalkingfood/coldcoffeemiscalledhot, stage3exactChrislasso/shirtthrow/whitehairybrightbuttocks/kick/quote/wakeupretained requiringrealovernightcontact. No newdiagnosis/parasitecause.",
+    "Brian_scale": "Increasevariedphysicalsmallhands/feet/climbing/eyeline/weightcomedy, not repetitivegagquota or bodyreset.",
+    "Mahnuh_poker": "KazeintroducesChrismoneygambling;ChristeachesMahnuhlearnedshove;Daynuhbeer/barreveal findsall3allinregardlesscards. Real localplayers/stakesandcanineidentity.",
+    "episode_span": [
+      50
+    ],
+    "episode51_authorized": false
+  },
+  "Brian_sleeping_stages_20261021": {
+    "owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "stage1": "PREPARED50_NOT_YET_CHAT_PLAYED",
+    "stage2": "PREPARED50_NOT_YET_CHAT_PLAYED",
+    "stage3": "AUTHOR_SELECTED_FUTURE_UNENACTED_REAL_CHRIS_PROXIMITY_REQUIRED",
+    "overplay": "Occasionalrecurrence, not everyepisode/night; preservewholethirdbeat.",
+    "additional_slipper_anecdote": {
+      "source": "Tristan/Kaze's direct real-life account, not Chris's anecdote or recovered independent transcript",
+      "real_sequence": "Tristan on phone → sleepwalking Brian approaches → removes Tristan's LEFT slipper → examines slipper with EYES CLOSED",
+      "status": "SELECTED_FUTURE_ADAPTATION_NOT_ENACTED",
+      "placement": "Additional occasional sleepwalking behavior alongside existing stage2 repertoire; no compulsory episode order",
+      "fiction_witness": "Kaze is natural self-insert adaptation; no unperformed scene/phone acquisition recorded",
+      "limits": "Preserve left side, phone context and closed eyes; do not diagnose cause or add injury/confrontation to the real account"
+    }
+  },
+  "Mahnuh_gambling_20261021": {
+    "owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "status": "PREPARED50_NOT_YET_CHAT_PLAYED",
+    "mechanism": "Source-approvedabsurdpoker withnonverbalcaninelearnednosepushandactualChrishandlingcards;notasavant/translatedmind.",
+    "actual_theft_origin": 41,
+    "remaining_TPP_arc": "Preserveexistingactualmeetings/businessresources;futurecollisionsactualaccessrequired."
+  },
+  "prepared_E50_All_In_20261021": {
+    "change_id": "S7NS_E50_ALL_IN_20261021",
+    "episode_span": [
+      50
+    ],
+    "episode_count": 1,
+    "title": "All In",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "manuscript": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+    "manuscript_sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+    "manuscript_git_blob_sha1": "6775a71254249a00a6f60c250c4f753c2ff93f1a",
+    "checkpoint": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "4f93033f7e3581b0a74615dfe58b19eb63ab92af",
+    "drive_manuscript_id": "1Iw9rR3ke_czzG-DSVDeX3Cd-kyZEtPDTMX4WMZD4m5g",
+    "drive_checkpoint_id": "1PCU5cSwq2VLkScefBkvPkFQBGnt4zWqACxrmcvMz8ZM",
+    "airtable_episode_record_ids": [
+      "recgzJP3OJ6uXFMrQ"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit PLAY50 only; no51.",
+    "next_action": "E50 delivered; new WORK audit only. Episode51 requires separate PLAY authorization.",
+    "delivery_reconciliation": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "historical_outline_fields_before_post_E50_reconciliation": {
+    "status": "ACTIVE_ENSEMBLE_AFTER_DELIVERED_E32_DANA_MANA_LOYAL_RESTORED",
+    "next_new_main_episode": 41,
+    "current_cursor": "E32 No Horizon DELIVERED_PROVISIONAL. E33 next NOT played. New author truth: Brusta's conjoined host is Tracy Morgan, TPP mistake him for Busta, human miniature Brian not Brian Griffin. Clifford is adult Jack with later surgery staged as Vader fakeout. Kaze romance OFF prospectively. Dana and Mana remain loyal Sins.",
+    "opening": "Continue after delivered E29 at the Noxian harbor shelf when PLAY is authorized. The group has reunited; Samira departed south with her recovered weapons. Briefly leave Naganeka and the original ballista behind under the latest author directive, then continue the group objective. The leave-behind and inland departure have not occurred in WORK.",
+    "playback_control": {
+      "paused": true,
+      "authorized_episode": null,
+      "last_delivered_episode": 40,
+      "next_episode": 41,
+      "basis": "Full39–40 response observed.41 preparation only; fresh PLAY needed."
+    },
+    "TPP_author_selected_new_members": [
+      {
+        "name": "Eric Cartman / The Coon",
+        "age": "CHILD",
+        "status": "KILLED_BY_STARKILLER_E39_E40"
+      },
+      {
+        "name": "Jimmy Valmer",
+        "age": "CHILD",
+        "status": "KILLED_BY_STARKILLER_E39_E40"
+      },
+      {
+        "name": "Timmy Burch",
+        "age": "CHILD",
+        "status": "KILLED_BY_STARKILLER_E39_E40"
+      },
+      {
+        "name": "Dr. Evil",
+        "age": "ADULT",
+        "status": "JOINED_LEADERSHIP_ENACTED_E42",
+        "future_role": "LEADER_AUTHOR_SELECTED_20261021",
+        "fidelity_owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md"
+      }
+    ],
+    "current_TPP_Clifford_surgery": {
+      "status": "FUTURE_AUTHOR_SELECTED_UNENACTED",
+      "patient": "Clifford = adult Jack Marston, not father John or Anakin",
+      "presentation": "Vader-like deliberately misleading operation; reveal Clifford at end of surgical sequence, genuine physical/technical costs.",
+      "source": "research_sources/John_Marston_RDR_Speech_and_Clifford_Contrast_20261018.md"
+    },
+    "Clifford_upcoming_reconstruction": {
+      "status": "AUTHOR_SELECTED_FUTURE_NOT_ENACTED",
+      "patient": "adult Jack Clifford Marston, not John Marston or Anakin Skywalker",
+      "reveal": "Vader-style surgical misdirection, final Clifford reveal",
+      "walk": "earned through source-bounded operation and mechanical components, with costs/limitations"
+    },
+    "latest_delivered_and_prepared_override_20261021": {
+      "precedence": "Latest actual full39–40 R2 response and current41 preparation outrank all older numbered placements/statuses in this preserved outline.",
+      "last_delivered": {
+        "episode": 40,
+        "title": "A Place to Wait",
+        "feature_span": [
+          39,
+          40
+        ],
+        "combined_feature": true,
+        "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+        "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+        "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+        "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+        "delivery_status": "DELIVERED_PROVISIONAL",
+        "author_acceptance": "NOT_ASSERTED",
+        "delivery_reconciliation": "continuity/features/E39_E40/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+        "delivery_basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+        "originals_preserved": true
+      },
+      "prepared": {
+        "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+        "episode": 41,
+        "episode_span": [
+          41
+        ],
+        "title": "His Own Two Feet",
+        "status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+        "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+        "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+        "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+        "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+        "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+        "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+        "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+        "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+        "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+        "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+        "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+        "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+        "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+        "author_acceptance": "NOT_ASSERTED",
+        "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+        "four_app_readbacks": {
+          "GitHub_manuscript_exact": true,
+          "GitHub_checkpoint_exact": true,
+          "GoogleDrive_manuscript_native_index_exact": true,
+          "GoogleDrive_checkpoint_native_index_exact": true,
+          "Airtable_episode_hash_checkpoint_status": true,
+          "Notion_episode_index_hash_checkpoint_links": true,
+          "Notion_author_page_hash": true
+        },
+        "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+        "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback."
+      },
+      "Daniel_current": "Dead, body recovered at original stream; burial only in candidate41. Gang ignorant of Tai Lung.",
+      "TPP_current": "Cartman/Jimmy/Timmy dead, survivors rented room72silver as of40; no later deaths/new legs/Dr Evil leadership yet occurred.",
+      "selected_future_owners_retained": true
+    }
+  },
+  "historical_TPP_fields_before_post_E50": {
+    "members": [
+      "Dutch van der Linde",
+      "Clifford Marston (same adult Jack Marston; surgery future)",
+      "Tracy Morgan (full-sized, incorrectly believed to be Busta Rhymes by TPP) / Brian (miniature fictional adult shoulder-conjoined, independent mind)"
+    ],
+    "identity": "ONE conjoined existing full-size Tracy Morgan + miniature project-human Brian with TWO distinct adult minds. The gang believes him to be Busta Rhymes and still calls Brusta Thymes. The real Busta Rhymes is not a duplicate actor; prior Busta-identifications by TPP are mistaken. Clifford is adult Jack, not John, with future low-budget Vader surgical reconstruction not yet enacted.",
+    "current_state": "Last-confirmed E17/E20: four minds/three bodies; marks and artist killing retained, 2 silver10 copper, 4 silver rent was due E20 evening, 3 silver loan, unfinished Tahiti painting/four mangoes at HQ. Four subsequent overnights elapsed; no payment/eviction/theft outcome auto-granted. Return available when causal.",
+    "current_true_identity": "Tracy Morgan (mistaken for Busta Rhymes by all TPP members, including Brian)",
+    "current_future_leadership_20261021": {
+      "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+      "status": "AUTHOR_SELECTED_NOT_ENACTED",
+      "leader": "Dr Evil via resources",
+      "right_hand": "Dutch",
+      "Brian": "Scotty relationship role",
+      "Clifford": "Field enforcer/security APPROVED; Dr Evil gifts real laser-beam lightsaber, not yet enacted",
+      "resource_scope": "Substantive source-compatible advantage selected; specific entry assets/extraction snapshot not yet selected",
+      "principle": "Characters retain individual motives, speech, agency and sourced capabilities; show actual acceptance and real resource access."
+    },
+    "CLIFFORD_RECONSTRUCTION_AUTHOR_DIRECTION": "Future genuinely walk-enabling surgery with final-beat patient reveal: looks like Anakin/Darth Vader transformation until Clifford is named; no literal Vader, no accomplished surgery at E32."
+  },
+  "latest_author_post_E50": {
+    "change_id": "S7NS_POST_E50_ENSEMBLE_COMEDY_CAST_KK_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md",
+    "report": "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md",
+    "selected": [
+      "Recover consequential buried threads",
+      "Increase character-specific absurd/grotesque/dark comedy",
+      "Approximately halve recent political exposition duration",
+      "Complete already-selected cast-cut construction",
+      "K.K.-specific future regrowth mechanic"
+    ],
+    "specific_plot_and_relationship_ideas": "PROPOSED",
+    "actual_KK_life_status": "DEAD_AT_E50_NO_REGROWTH_YET",
+    "fictional_time_advanced": 0
+  },
+  "actual_after_E50": {
+    "evidence": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "state": {
+      "chronology": "49 day17 afternoon→50 night17 stage1 aboard. Sins camp17, walk18, camp18, reach old works/settlement day19. Stage2 aboard night18 explicitly a one-night lookback; card scene resumes afternoon19. Actual two overnights/two-day journey, no simultaneous distant bodies.",
+      "driver_lead": "Original driver located by existing foreman near wheelwright shed. Confirms Maul appeared across gap during cart danger and learned Kaze's name from driver's rumor; no witnessed previous path, portal, sender or routehome. Kaze learns Maul wasn't originally seeking him. Asked lead is resolved with bounded dead end, not forgotten. Driver permits Arthur to retain same local torn survey; no new map/weapon.",
+      "Sins_end": "At barn drinking house below works afternoon19. Kaze chooses seek actual road toward Swain's capital after local mason identifies official seat; no appointment/actualcapitalarrival or Swain summons. Arthur has open-road information from foreman, map and Maul hilt/control protected, Daniel110purse unopened. Daynuh baseline and Mahnuh canine base unchanged. Chris sole exterior; Billy full-sized interior seeing actual headlamp, speaking banjo. All BELLY residents still inside including lifeless stoneDeathMountain.",
+      "poker": "Kaze teaches Chris actual-money game; Chris shares finite new roll and teaches Mahnuh nose-push through food. Daynuh wakes, searches actual near-yard route, enters bar for beer and finds all3 allin with3locals. Source41 promise bring wandering dog toDaynuh is directly challenged. Chris firstwins8, Mahnuh nextwins8, mason lastwins18; no coercion/cheat, all dedicatedrollcash0 at end. Internal bankroll/borrowing banter not settled into repayment terms; no external gambling debt/credit or collateral bet. Daynuh frustrated, funny and eventually laughs, not stupid/passive or moral lecture.",
+      "Brian_stage1": "First witnessed by DrEvil/Dutch/Clifford night17: sitting asleep, knees repeatedly open/close, hips thrust, effort grunts, wakes on shoulder touch and denies with adjustedposition. Not new wakinggym/no medical diagnosis or parasite cause. Actual tiny-body cloth/bench/eyeline/feet/rung/table-corner comedy.",
+      "Brian_stage2": "Separate night18 actual sleepwalking galley; handles ordinarycloth/spoon/bread/butter, makes spoon-in-bread arrangement, lifts crewcupwithbothhands and spills coldcoffee onshirt, saysHot. Dutch verifies cupcold and removes utensil before bite; wakes,claims cooled, climbs down. No actualburn/fall or new injury/cure. DrEvil/TPP hostile amused response; identity/founder/DJ/Busta/pinky/conditionalMiniMearc intact.",
+      "Brian_stage3": "AUTHOR_SELECTED_FUTURE_UNENACTED: exact Chris shirtlasso/throw/turn/whitehairedhairybuttocks brightness/kick/exactBRIAN_WHAT_THE_FUCK/wake-shortsup-dismissal sequence retained full in newest owner. Requires actual future sharednight/access. No claim Chris saw stages1/2 remotely. Deferral explicitly disclosed in commentary; no fixedepisode51 commitment.",
+      "others": "Swain/Darius/Orra hidden-plate investigation and actual49local report continue as unresolved actor threads; two elapsed days do not imply confirmed order arrival/outcome or freeze all actors. No cutaway/new champion forced. Daniel killer stillunknownSins. Daniel/Tracy/KK/Maul/Cartman/Jimmy/Timmy remain permanentlydead. RomanceOFF/Briaroffactive/Teemoexcluded/ZidnotSin."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Same prior5 retained, not paid again.",
+      "new_salvage_discovery": "Four ordinary working brass hinges physically found in existing mixed ironmongery, not a rare artifact/device or new power. Billy releases same4 then Chris sells them.",
+      "sale": "4hinges→6silver+onebeer, actual accepted barter; hinges now keeper, beer consumedDaynuh. No repair service assumed.",
+      "new_dedicated_personal_gambling_roll": {
+        "source_silver": 6,
+        "first_hand": {
+          "Kaze": 2,
+          "Chris": 2,
+          "cordmaker": 2,
+          "mason": 2,
+          "pot": 8,
+          "winner": "Chris",
+          "Chris_unbet": 2,
+          "roll_total_after": 10
+        },
+        "second_hand": {
+          "Kaze": 2,
+          "Chris": 2,
+          "Mahnuh": 2,
+          "mason": 2,
+          "pot": 8,
+          "winner": "Mahnuh",
+          "Chris_unbet": 4,
+          "roll_total_after": 12
+        },
+        "third_hand": {
+          "Kaze": 2,
+          "Chris": 4,
+          "Mahnuh": 6,
+          "mason": 6,
+          "sidepots": [
+            8,
+            6,
+            4
+          ],
+          "pot": 18,
+          "winner": "mason",
+          "roll_total_after": 0
+        },
+        "net_silver": -6,
+        "external_credit": 0,
+        "internal_loan_terms": "Not fixed; bankroll/borrow banter not automatically forgiven or converted to scheduled debt."
+      },
+      "new_income_silver": 6,
+      "new_gambling_outflow_net_silver": 6,
+      "new_cash_spending_other": 0,
+      "shots": 0,
+      "lightsaber_activations": 0,
+      "new_deaths": 0,
+      "Maul_hilt": "Arthur,one",
+      "Clifford_gift": "Clifford,oneunchanged",
+      "E31_chests": "Unopened/uncounted",
+      "ordinary_use": "Chris finite own food morsels reward dog, no new immunity. Two breadpieces/butter/spoon and oldcoffeecup from crewgalley; coffee spills cold, no loss of money/infinitefood mechanic.",
+      "Death_Mountain": "Same single lifeless ordinary stone inside with Meatwad."
+    }
+  },
+  "latest_author_relationship_TTS_correction": {
+    "change_id": "S7NS_POST_E50_TTS_FACTION_BEEF_BRIAN_REBALANCE_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE_PORTRAYAL_WORK_ONLY",
+    "tts": {
+      "Dana": "Daynah",
+      "Mana": "Mahnah",
+      "historical_manuscripts": "PRESERVED",
+      "voice_test": "NOT_PERFORMED"
+    },
+    "Brian_Busta": "SUBSTANTIALLY_REDUCE_AND_REST_GAG; occasional earned fresh recurrence only, no automatic insertions",
+    "DrEvil_Brian": "Closeness retains savage deliberate praise/build-up then precise ego destruction; vary implementation; retain tiny adult founder/DJ, Scotty/daddy and conditional MiniMe",
+    "Arthur_Chris_Clifford": "Genuine personal beef; on-sight hazing/bullying, not softened neutral banter; Clifford retains agency/competence and actual physical consequences",
+    "Dutch_Arthur": "Personal resentment: Chris killed Dutch twinBob and Arthur chooses Sins includingChris overDutch after long history. Controlled civility possible, emotional neutrality not.",
+    "DrEvil_Sins": "No inherent personal beef. Kaze and Sins findDrEvil funny; Kaze/DrEvil can side together aboutBrian. TPP members' grievances/objectives cause conflict without universal hatred or blanketalliance.",
+    "Brian_Dutch": "Desperate appeal for support meets conspicuous deliberately distant gaze/nonresponse; vary related calculated abandonment, not obliviousness.",
+    "story_days_advanced": 0,
+    "new_events": [],
+    "episode51_authorized": false
+  },
+  "latest_post_E50_selected_owner": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+  "latest_author_approvals_and_corrections": {
+    "change_id": "S7NS_POST_E50_APPROVALS_KAZE_STARKILLER_CAST_MOBILITY_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+    "status": "AUTHOR_SELECTED_DEVELOPMENT_NOT_ENACTED",
+    "approved_latest_plot_combinations": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "approved_latest_relationship_behaviors": "ALL20; newest specific corrections control",
+    "approved_editorial_assessment": true,
+    "Kaze_Chris": "Kaze uniquely knows how to get under Chris's skin; naturally chaotic personal instigator, preserve Chris competence/counterplay",
+    "Clifford_mobility": "Surgery restores independent walking; NO WHEELCHAIR NEEDED. Previous chair/rest/support dependence is superseded adaptation, not required current function.",
+    "Kaze_opposition": "Categorical refusal of enemy loose-end risk; intends killing enemy affiliates released by anySin, not execution ofSin. Petty cruelty to enemy-owned animals incl deliberate hostage betrayal after compliance. Preserve Frank absolute.",
+    "animal_stances": {
+      "Kaze": "Petty malicious cruelty/hostage betrayal possible",
+      "Chris": "Willing to kill opponent-owned animals, context matters",
+      "Arthur": "Maximumlowhonor retained; newestrest-of-gangclarification supersedesautomatictrioanimalstance",
+      "Mana": "Apex predator actively hunts edible prey smaller and sometimeslarger, raw bones included, noKi/nonverbal unchanged",
+      "others": "DO_NOT_OPERATE_SAME_AS_KAZE_CHRIS_MAHNAH"
+    },
+    "household_exit": "Shake+Meatwad voluntarily depart when/after actual Frylock death. Charles remains. All alive/interior atactual50; no departure/death enacted.",
+    "Starkiller_inquiry": {
+      "seeker": "Kaze SOLO",
+      "trigger": "Credible report of another lightsaber user",
+      "purpose": "Ask affiliation/involvement in KK and/orDaniel death; no initial fight/kill intent",
+      "evidence": "Maul hilt; actual Arthur custody requires handoff",
+      "outcome": "OPEN; depends actual Starkiller response, no preset duel/confession/alliance",
+      "actual_killers": "Maul→KK, TaiLung→Daniel, Starkiller→Cartman/Jimmy/Timmy; no automatic shared knowledge"
+    },
+    "Clifford_trauma": "Unsolicited inappropriate timing/uninterested listeners",
+    "Billy_lore": "Substantial unsolicited lore incl midfight to opponent; combat agency continues, no invented history or second exterior",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "latest_author_mask_meta_vehicle": {
+    "change_id": "S7NS_POST_E50_MASK_META_VEHICLE_CALLBACKS_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+    "status": "AUTHOR_SELECTED_CONFIGURATION_AND_FUTURE_BEATS_NO_PLAY",
+    "fourth_wall_owner": "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md",
+    "audit": "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md",
+    "permissions": {
+      "Kaze": "LITERAL",
+      "Chris": "LITERAL_LEARNED_FROM_BILLY",
+      "Billy": "LITERAL",
+      "Mana": "SILENT_CANINE",
+      "Daniel": "HISTORICAL_DEAD",
+      "others": "OWN_SOURCE_ONLY"
+    },
+    "narrator_reciprocity": "Three can hear/address/argue/roast currentWade; notautomaticallyhostile. May ask mysteryanswers; Wade maydiscloseTRUEESTABLISHEDanswerorwithhold. Actualrevelationchangesactor knowledge; newnarrowoverrideofblanketblock, nounresolvedanswerinvented.",
+    "Chris_exterior": {
+      "Billy": "FULLSIZE_INSIDE_WITH_OWN_BANJO",
+      "voice_projector": "CHRIS_PREDATOR_MASK_HEADGEAR",
+      "no_double_banjo": true,
+      "mask_use": "Combat default / wheneverChrischooses",
+      "modes": "Independent thermal/lowlight/magnification/audio; noTeemo orreplacementAI"
+    },
+    "Billy_exterior": "Ownbanjoexterior; existinginteriorChris voiceoutlet retained",
+    "poker_revision": "SELECTED_E50_SAME_SPAN_INSERTION_NOT_DRAFTED_OR_DELIVERED; realization→Waderecognition, orderingopen, usemask",
+    "Kratos_Mimir": "Possiblelaterreachableencounter withSAMEphysicalhead alreadywithKratos; noforced51",
+    "Daynah_Brian_history": "Priorlivinghead onDaynah rearhip; callbackwhenactuallyinformed/reachable, notnewheadbody",
+    "Brian_height": {
+      "status": "PROPOSED_NOT_LOCKED",
+      "barefoot_inches": 30,
+      "barefoot_cm": 76.2
+    },
+    "Subaru": "ONE1998blue/gold22B↔Xwing, ownPokeballdeployrecall, actualE20emptyrecalls, notnewacquisition",
+    "R2_D2": "Independentexistingcompanion; actualwhereaboutsUNRESOLVED, notautomaticballoccupant/ownedproperty",
+    "Starkiller_R2": "LaterTatooineDLCactualR2interceptionprimaryverified; pinnedpreDLCversiondoesnotrememberit. Recognitionoftypeinference, personalrecognitionunverified; theftnotautomatic",
+    "animal_scope": "Kaze/Chris/Mahnah statedbehavior; restoperate differently, Arthur lowhonornotautomaticmembershipintrio",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "latest_author_Mahnah_Daynah_Chris_contribution": {
+    "change_id": "S7NS_MAHNAH_CRUCIFIX_DAYNAH_TRUST_CHRIS_EXCHANGE_20261021",
+    "owner": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE_BEATS_AND_JESUS_FATE_CLARIFICATION_NO_PLAY",
+    "Mahnah": "Habit includes useless nonfood objects; uneven escalation can jump without warning; example counts not quotas. Existing origin not replayed.",
+    "church_crucifix": {
+      "status": "SELECTED_UNENACTED",
+      "beat": "During service Mahnah bites/rips off huge crucifix and carries it home; congregants react; Daynah sees; Billy historical callback.",
+      "object": "DIFFERENT_FROM_PRESERVED_ANCIENT_CROSS_AND_CROWN",
+      "episode": null
+    },
+    "Jesus_fate": {
+      "status": "AUTHOR_CONFIRMED_FICTIONAL_BACKSTORY",
+      "fate": "Dead, digested by Billy, converted to feces and defecated",
+      "supersedes": "Prior UNKNOWN post-swallow fate ONLY",
+      "ancient_relics": "Separately preserved; custody/gift status not changed"
+    },
+    "Daynah": {
+      "primary_hurt": "Family lying, concealing and excluding him; not automatically theft/gambling/enabling itself",
+      "Mahnah_bond": "Raised since pup; protective disappointed-father energy",
+      "group": "Oldest ordinary-human years, full personality; Billy ancient nonhuman",
+      "animal_scope": "Rest of gang does not operate like Kaze/Chris/Mahnah"
+    },
+    "Chris_contribution": {
+      "status": "REQUIRED_IN_EPISODE_NOT_YET_ENACTED",
+      "turns": [
+        [
+          "Chris",
+          "I farted."
+        ],
+        [
+          "Assistant",
+          "Noted."
+        ],
+        [
+          "Chris",
+          "Thanks."
+        ],
+        [
+          "Assistant",
+          "Yep."
+        ]
+      ],
+      "drafting_choice": "Chris/Wade; narrator replies preserve original assistant turns",
+      "episode": null,
+      "credit": "Real Chris first/third turns; assistant second/fourth; author direct recollection, original transcript not independently recovered"
+    },
+    "examples_not_new_facts": [
+      "Billy Big Bang/rock age hyperbole not literal origin",
+      "Tyson wording not new fictional identity",
+      "No clinical diagnosis from habit/addiction phrasing"
+    ],
+    "prior_completed_checkpoint": "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "prior_outline_work_before_crucifix": {
+    "change_id": "S7NS_MANA_SHOPLIFTING_SEASON3_OUTLINE_20261021",
+    "owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+    "status": "AUTHOR_SELECTED_OUTLINE_INTEGRATED_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_Mana_Shoplifting_Outline_Resume_20261021.json",
+    "preview_not_season_canon": true,
+    "delivered_state_unchanged": true
+  },
+  "latest_restaurant_Daynah_Brian_application": {
+    "change_id": "S7NS_RESTAURANT_CONSEQUENCES_DAYNAH_ANGER_BRIAN_REVERSAL_20261022",
+    "owner": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+    "status": "AUTHOR_SELECTED_FUTURE_CONSEQUENCES_AND_PORTRAYAL_NO_PLAY",
+    "restaurant": {
+      "requirement": "SERIOUS_LASTING_CONSEQUENCES_FOR_BOTH_CHRIS_AND_KAZE",
+      "actual": "Golden Heron massacre E36–38: five staff incl Madam Lin/chef Ren and six adult diners dead; Chris shoots, Kaze deliberately joins and destroys building/ruptures land.",
+      "evidence": "Preserved Chris-signed order book; later local constable custody; district captain has Kaze name/descriptions and real reports. No surviving interior victim or instant Swain knowledge.",
+      "construction": "Prioritize material consequences that alter choices/resources/access/relationships or create credible danger. Warnings, rumor or disposable guard waves alone do not fulfill direction.",
+      "specific_outcomes": "OPEN_NOT_ENACTED",
+      "candidate_routes": "Evidence-driven organized response; refused/conditioned useful access; independently motivated bereaved/affected parties. AI construction options, not selected events.",
+      "forced_remorse": false
+    },
+    "Daynah": {
+      "hurt": "Family deception/exclusion remains emotional cause",
+      "expression": "Hurt comes out through anger; active Hulk/gamma/Kahuna forms make it physically and verbally legible",
+      "register": "Baseline normal speech; all active earned gamma/Kahuna forms third-person Daynah, concrete direct feelings; intelligence/memory/agency retained",
+      "mechanics": "Existing forms/activation retained, no new form or automatic mandatory transformation at every slight"
+    },
+    "DrEvil_Brian": {
+      "motive": "SOLE PURPOSE OF GETTING CLOSE IS THE ULTIMATE REVERSAL: calculated manipulation/long con",
+      "supersedes": "Earlier permission for genuine affection or deep attachment on Dr Evil's side as motive",
+      "Brian_experience": "Brian's feeling of acknowledgment, acceptance and belonging may be sincere; actual competence can be recognized as part of bait",
+      "development": "Patient convincing closeness earns trust before major personal reversal; ordinary petty humor persists without discharging payoff",
+      "timing_mechanism": "OPEN_NOT_ENACTED",
+      "preserved": "Scotty/daddy; tiny adult Brian founder/DJ and agency; Mini-Me naming remains Dr Evil choice; Busta rest"
+    },
+    "prior_completed_checkpoint": "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0,
+    "prior_DrEvil_Brian_before_latest_motive": {
+      "arc": "Allow genuine understanding and deep feelings to develop naturally if they arise; Brian finally experiences meaningful recognition and belonging, including actual useful intelligence/knowledge/contributions",
+      "payoff": "Selected major eventual reversal aimed at the nastiest ego/trust/belonging destruction in the project, beyond another routine roast",
+      "craft": "Earn genuine attachment over meaningful scenes; no predetermined scene count, obligatory all-fake retcon, immediate rug-pull or automatic instant repair. Use what has actually developed.",
+      "preserved": "Scotty/daddy dynamic, Brian tiny adult founder/DJ identity and agency, conditional Mini-Me acceptance, petty humor/Busta rest",
+      "mechanism_timing_fate": "OPEN_NOT_ENACTED"
+    },
+    "latest_Brian_motive_owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md"
+  },
+  "prior_outline_work_before_restaurant_consequences": {
+    "change_id": "S7NS_MAHNAH_CRUCIFIX_DAYNAH_TRUST_CHRIS_EXCHANGE_20261021",
+    "owner": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE_BEATS_AND_JESUS_FATE_CLARIFICATION_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json",
+    "delivered_state_unchanged": true,
+    "story_days_advanced": 0
+  },
+  "latest_TPP_fanlove_application": {
+    "change_id": "S7NS_TPP_FAN_LOVE_DUTCH_UNINTENTIONAL_ENABLEMENT_R2_20261022",
+    "owner": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+    "status": "AUTHOR_SELECTED_RECURRING_PORTRAYAL_NO_PLAY",
+    "DrEvil": "Pseudo fan love toward Clifford persists and generally intensifies over time; researched RDR references and relatable/cool boss performance increasingly awkward.",
+    "origin": "Existing sincere Vader mistake, real completed lightsaber gift, unmasking, concealed mistake and later crew game/meme research are retained history. Dr Evil now knows Clifford/Jack; do not replay initial mistake or reset his knowledge.",
+    "Dutch": "NOT intentional encouragement. Right-hand man contains his reaction because of his position, power stakes and risk of escalation. Dr Evil misreads constrained politeness/noncorrection as approval; enabling is an unintended effect.",
+    "Clifford": "Privately suffers the cringe with Dutch, outwardly maintains courtesy/composure and plays along. Adult independent walking Jack retains agency, competence, grievances and unsolicited trauma.",
+    "mechanism": "Boss attempts rapport → Dutch restrains reaction to manage position/avoid escalation while Clifford holds composure → boss misreads tolerance as approval → worse unwanted attempt.",
+    "pacing": "Worsens over time without requiring every day/scene to escalate. Keep actual operations, useful decisions and distinct voices moving; no meme catchphrase saturation.",
+    "public_private": "Both hold it down publicly instead of exposing the bluff/calling out the boss. Private glances and constrained responses can convey embarrassment through actual scene access.",
+    "preserved_Brian_arc": "Latest sole-motive long con/reversal at continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md; prior genuine-affection permission superseded.",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0,
+    "revision": "R2_DIRECT_AUTHOR_INTENT_CORRECTION",
+    "escalation": "A serious Dutch blowup can move toward drawn guns and rarely de-escalate easily. Potential, not already occurred or automatic from any objection. Lesser social/positional costs remain possible; no new event selected.",
+    "supersedes": "Previous AI deliberate-enabler/hype-man interpretation only; original fan-love continuation and shared private cringe remain."
+  },
+  "prior_outline_work_before_TPP_fanlove": {
+    "change_id": "S7NS_RESTAURANT_CONSEQUENCES_DAYNAH_ANGER_BRIAN_REVERSAL_20261022",
+    "owner": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+    "status": "AUTHOR_SELECTED_FUTURE_CONSEQUENCES_AND_PORTRAYAL_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_Resume_20261022.json",
+    "delivered_state_unchanged": true,
+    "story_days_advanced": 0
+  },
+  "prior_outline_work_before_TPP_fanlove_R2": {
+    "change_id": "S7NS_DR_EVIL_CLIFFORD_FAN_LOVE_DUTCH_ENABLEMENT_20261022",
+    "owner": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+    "status": "AUTHOR_SELECTED_RECURRING_PORTRAYAL_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_TPP_Fan_Love_Resume_20261022.json",
+    "delivered_state_unchanged": true,
+    "story_days_advanced": 0
+  },
+  "latest_Brian_slipper_longcon_application": {
+    "change_id": "S7NS_BRIAN_SLIPPER_SLEEPWALK_DREVIL_LONG_CON_20261022",
+    "owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md",
+    "status": "AUTHOR_SELECTED_SLEEP_ANECDOTE_AND_RELATIONSHIP_MOTIVE_CORRECTION_NO_PLAY",
+    "slipper": {
+      "source": "Tristan/Kaze's direct real-life account, not Chris's anecdote or recovered independent transcript",
+      "real_sequence": "Tristan on phone → sleepwalking Brian approaches → removes Tristan's LEFT slipper → examines slipper with EYES CLOSED",
+      "status": "SELECTED_FUTURE_ADAPTATION_NOT_ENACTED",
+      "placement": "Additional occasional sleepwalking behavior alongside existing stage2 repertoire; no compulsory episode order",
+      "fiction_witness": "Kaze is natural self-insert adaptation; no unperformed scene/phone acquisition recorded",
+      "limits": "Preserve left side, phone context and closed eyes; do not diagnose cause or add injury/confrontation to the real account"
+    },
+    "DrEvil_Brian": {
+      "motive": "SOLE PURPOSE OF GETTING CLOSE IS THE ULTIMATE REVERSAL: calculated manipulation/long con",
+      "supersedes": "Earlier permission for genuine affection or deep attachment on Dr Evil's side as motive",
+      "Brian_experience": "Brian's feeling of acknowledgment, acceptance and belonging may be sincere; actual competence can be recognized as part of bait",
+      "development": "Patient convincing closeness earns trust before major personal reversal; ordinary petty humor persists without discharging payoff",
+      "timing_mechanism": "OPEN_NOT_ENACTED",
+      "preserved": "Scotty/daddy; tiny adult Brian founder/DJ and agency; Mini-Me naming remains Dr Evil choice; Busta rest"
+    },
+    "other_relationships": "No automatic TPP-wide conspiracy, new Dutch intention, or change to Clifford pseudo-fandom. Dutch's enabling remains unintended effect of restraint.",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0
+  },
+  "prior_outline_work_before_slipper_longcon": {
+    "change_id": "S7NS_TPP_FAN_LOVE_DUTCH_UNINTENTIONAL_ENABLEMENT_R2_20261022",
+    "owner": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+    "status": "AUTHOR_SELECTED_RECURRING_PORTRAYAL_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_TPP_Fan_Love_Resume_R2_20261022.json",
+    "delivered_state_unchanged": true,
+    "story_days_advanced": 0
+  },
+  "prior_outline_work_before_cumulative_patch": {
+    "change_id": "S7NS_BRIAN_SLIPPER_SLEEPWALK_DREVIL_LONG_CON_20261022",
+    "owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md",
+    "status": "AUTHOR_SELECTED_SLEEP_ANECDOTE_AND_RELATIONSHIP_MOTIVE_CORRECTION_NO_PLAY",
+    "checkpoint": "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json",
+    "delivered_state_unchanged": true,
+    "story_days_advanced": 0
+  },
+  "consolidated_selected_direction": {
+    "SEASON_DIRECTION": "Recover buried season-three threads through existing motives and Sins/TPP intersections. Increase original absurd, filthy, grotesque, dark and situational humor while retaining danger, affection, quiet and distinct voices. Deadpool needs original painfully specific obscene comparisons, not a repeated zipper line or profanity quota. Roughly halve recent Immortal Bastion/political explanation; show a consequential decision and its local effects. Finish existing arcs, avoid overpopulating scenes and keep resource accounting outside narration unless it changes a choice. Grief, favors, humiliations and crimes have persistent effects. All eight approved plot directions and twenty relationship behaviors below survive; specific unselected assistant examples remain proposals.",
+    "RESTAURANT": "SERIOUS_LASTING_CONSEQUENCES_FOR_BOTH_CHRIS_AND_KAZE are required unfinished follow-through. Golden Heron: five staff including Madam Lin and chef Ren, plus six adult diners, died. Chris initiated rifle fire over actual skim milk; Kaze knowingly joined, attacked fleeing people and drove excessive Black Marrow force through the building/strata, causing the actual Noxus-wide rupture. Preserve separate culpability and competent innocent victims. Chris's signed order book survived and was obtained by the local constable; district-captain reports identify Kaze through actual tollkeeper/runner evidence and his own name/rupture claim. There is no surviving interior worker/diner and no instant Swain omniscience.\nRequired consequences must materially change the perpetrators' choices, access, resources, danger or relationships and persist. Exact mechanism/outcome is still OPEN_NOT_ENACTED. Organized evidence-driven response, refused useful access or affected parties' independent action are construction options, not already-selected events. No forced remorse, arbitrary weakening, mandatory punishment death or endless disposable guard waves.",
+    "KAZE_CHRIS_ANIMALS": "Kaze uniquely knows how to get under Chris's skin: familiar triggers, precise timing, bait, overhelp, favors and withheld details. Preserve Chris's competence, counterplay and real attachment.\nKaze is naturally petty and refuses the chance of an enemy loose end harming family. An enemy affiliate's sincere promise does not satisfy him; if a Sin releases that enemy, Kaze intends killing THE RELEASED ENEMY, not the Sin. He may use an opponent's animal as leverage and deliberately kill it AFTER compliance. Do not sanitize this motive or invent guilt to justify victims. Other actors retain agency. Frank remains absolutely protected by his existing exception.\nChris's willingness to kill opposition-owned animals depends on context. Mahnah has apex-predator hunting/eating behavior toward smaller animals and sometimes larger prey, eating edible prey raw including bones when time permits. He remains a nonverbal canine without Ki. The rest of the gang DO_NOT_OPERATE_SAME_AS_KAZE_CHRIS_MAHNAH; Arthur retains maximum low honor without automatically inheriting their exact animal stance.",
+    "DAYNAH": "Spoken/TTS name: Daynah; canonical/search identity Dana. Full conversational range, craft, competence, jokes and capacity to instigate remain.\nPrimary hurt in Mahnah's theft/gambling arc: family deception, concealment and exclusion. Do not automatically make the offense theft/gambling/enabling itself. He raised Mahnah from puppyhood; protective disappointed-father energy extends toward the group, oldest by ordinary human-year comparison with ancient nonhuman Billy separate.\nHURT_EXPRESSED_THROUGH_ANGER: earned Hulk/gamma/Kahuna forms express the emotional injury through anger, concrete accusations, refusal and physical intensity. Active gamma/Kahuna forms, including Sovereign, keep third-person Daynah speech, intelligence, memory, skill and agency. Baseline keeps normal speech. Existing Storm Oath exact-wording exception remains. No new form, automatic transformation every slight, stupidity or universal shouting.",
+    "MAHNAH_THEFT": "Spoken/TTS name: Mahnah; canonical/search identity Mana. The shoplifting origin and local discovery occurred in replacement41; wider merchant/TPP developments retain their actual42–49 history. Do not restart the origin or erase Chris/Billy complicity.\nHabit includes useless NONFOOD objects. Escalation can stay familiar and then jump suddenly without foreshadowing; two/three/four example counts are NOT quotas.\nCHURCH_CRUCIFIX_SELECTED_UNENACTED: during a service Mahnah goes to the front, bites/rips an enormous crucifix from its mounting and returns carrying it like a fetch stick relative to his giant size. Congregants react to apparent hellhound/Cerberus-like intrusion; Daynah sees it and reacts; Billy gets the Jesus callback. Exact church, route, dimensions, final dialogue and episode remain open. No new Mahnah growth, whole-building theft or literal Cerberus transformation.\nThe Kaze→Chris→Mahnah teaching chain, actual-money all-in poker and Daynah bar discovery already occurred in50; no new bets/debts by documentation. Daynah's trust motive controls future interpretation.",
+    "JESUS": "FICTIONAL_JESUS_DEAD_DIGESTED_DEFECATED: author explicitly establishes Billy swallowed, digested and excreted Jesus Christ as fecal matter. This supersedes older UNKNOWN post-swallow fate on that point only. No resurrection loophole or hidden living passenger.\nBilly can recall/comment on continued worship. Earlier mistaken-identity dialogue and separately preserved original ancient cross/crown remain their own history/custody. Mahnah's stolen CHURCH cross is a DIFFERENT object. Do not digest, duplicate or erase the preserved artifacts or enact an unperformed gift merely by saving. Big Bang/rock/fossil-fuel remarks are age hyperbole, not a literal new cosmic origin or Billy becoming Jesus.",
+    "BRIAN_BODY_AND_SLEEP": "Brian remains the same independent miniature adult founder/DJ, with agency, actual organic legs after Tracy's fatal host theft42 and actual shaved head48. No Brian Griffin substitution, repeated conjoined return or head transformation.\nRest the oversaturated Busta Rhymes gag substantially; occasional fresh earned recurrence only. Increase varied tiny hands/feet, reach, sightline, climbing and ordinary-object scale humor without changing size.\nNUMERIC_HEIGHT_PROPOSED_ONLY: 2 feet6 /30 inches /76.2cm barefoot is a proposal awaiting author selection. No exact current height or weight is locked.\nSleep behavior recurs occasionally, not every night:\n- Stage1 seated sleep: opening/closing knees, hip thrusts and effort grunts, actually witnessed50.\n- Stage2 sleepwalking: handling random things/food and cold-coffee spill called hot, actually shown50.\n- CHRIS_SHIRT_LASSO_SELECTED_UNENACTED: Brian approaches Chris sleepwalking, removes shirt, spins it like a lasso and throws it away, turns his back/exposes bright white hairy buttocks. Chris says “BRIAN WHAT THE FUCK”, kicks his leg; Brian wakes, pulls up shorts and acts like nothing happened. Needs real proximity; first-time TPP witnesses may add comedy, not a mandatory every-night routine.\n- TRISTAN_LEFT_SLIPPER_EYES_CLOSED: new real account explicitly supplied by Tristan. Tristan is on phone; sleepwalking Brian approaches, removes his LEFT slipper and examines it with EYES CLOSED. Source witness/contributor is Tristan, not Chris. Selected future adaptation, not occurred50. Kaze is natural suggested self-insert witness; preserve phone detail with real prop access, no new present inventory or invented injury/medical cause. This supplements the repertoire; no forced stage ordering.",
+    "DREVIL_BRIAN_FINAL_MOTIVE": "SOLE_MOTIVE_CALCULATED_LONG_CON. Dr. Evil gets close to Brian ONLY to execute the ultimate reversal. This newest explicit correction supersedes the prior allowance for genuine affection/deep feelings developing on Dr. Evil's side as the reason for closeness.\nBrian can sincerely experience acknowledgment, usefulness and belonging. Factual intelligence/knowledge/contributions can be recognized as bait; Brian need not be incompetent. Build patient convincing attention and earned trust before the selected major exceptionally nasty reversal targets the particular status/pride/belonging that developed. Exact trigger, timing, method, audience, severity and aftermath remain OPEN. No already-enacted betrayal, forced death or expulsion.\nScotty/daddy relationship remains; imitation/pinky/role-model arc continues from actual prior steps; Mini-Me naming/acceptance is Dr. Evil's choice. Preserve Brian identity, founder/name credit, reactions and rested Busta. Ordinary petty praise/teardown can continue without using up the major payoff. Do not automatically make every TPP member an accomplice.",
+    "TPP_RELATIONSHIPS": "DUTCH_UNINTENTIONAL_ENABLEMENT. Dr. Evil's pseudo fan love toward Clifford persists and becomes more embarrassing over time. Existing sincere Vader mistake, completed real lightsaber gift, unmasking and bounded ship-crew RDR1/RDR2/community-meme research are history. He now knows Clifford/Jack; do not replay the first reveal/gift/research or restore literal Vader belief.\nDutch is right-hand man. He and Clifford privately die of cringe while publicly holding composure. Dutch does NOT intentionally egg on the boss. His position and conflict/escalation risk make him restrain his reaction; Dr. Evil MISREADS constrained politeness/noncorrection as approval. The enabling effect is unintended. A serious Dutch blowup can move toward drawn guns and be difficult to de-escalate; no gunfight already occurred or automatic violent response to every objection. Lesser positional/social costs are possible, not fixed events.\nClifford's strained recipient courtesy differs from Dutch's constrained diplomacy. Both keep agency, competence, actual grievances and practical objectives. Worsening over time is not a literal daily/scene quota.\nArthur and Chris haze/bully Clifford ON SIGHT from real personal beef; he remembers and can react/retaliate. CLIFFORD_NO_WHEELCHAIR_NEEDED: surgery already restored independent walking. Retain adult Jack identity, crooked neck, unfinished tattoos and real gifted laser saber, without new Force powers.\nDutch's resentment toward Arthur is personal: Chris killed Dutch's TWIN Bob Ross and Arthur chooses the Sins despite their long history. Controlled cooperation is possible, emotional neutrality is wrong.\nDr. Evil and Sins have no inherent personal feud; Kaze especially finds him funny and they may side about Brian. Actual TPP members' grievances/objectives still create conflict, no blanket alliance.\nBrian seeks Dutch's help and finds deliberate distant staring/nonresponse; Dutch notices and chooses not to rescue. Vary the abandonment.\nBrian founded/named TPP. Leadership/resource control, proposed trademark and actual enforceable ownership remain distinct; no completed rights transfer by a joke.",
+    "BILLY_CLIFFORD_HOUSEHOLD": "Billy tells substantial unsolicited lore/glory-day stories, even to an uninterested opponent MIDFIGHT while actions continue. Actual history/clearly framed boasts, one exterior and independent choices remain. Billy/Chris compete over memories/floor and useful knowledge.\nClifford trauma-dumps unasked at inappropriate times; he is articulate and remembers grievances.\nFrylock is still ALIVE after50; selected permanent Shake-caused acid death is pending, with hover ability/Billy sovereignty and actual causality preserved.\nAfter Frylock dies, Shake and Meatwad leave by OWN CHOICE; neither needs to die. Real egress/possessions/camera choices must occur. Charles stays. Until departure their separate roommate relationships remain available.\nActual deaths: Daniel by TaiLung36–38/discovered40/buried41; Tracy by Brian42; Cartman/Jimmy/Timmy by Starkiller39–40; Keke by Maul46; Maul by Kaze46. Shang Tsung/Riddick have unfinished endorsed compact fatal-arc development, exact killers/timing open. Tai Lung's later closure was only possible; no newly guaranteed death. Austin Powers character remains excluded.",

@@ -1,0 +1,1361 @@
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: conan_arnold
+  display_name: Conan (Arnold)
+  admission_rows:
+  - conan_arnold
+  continuity_id: null
+  identity_key: conan_arnold
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: highlander
+  display_name: Highlander
+  admission_rows:
+  - highlander
+  continuity_id: null
+  identity_key: highlander
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: he_man
+  display_name: He-man
+  admission_rows:
+  - he_man
+  continuity_id: null
+  identity_key: he_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: skelator
+  display_name: Skelator
+  admission_rows:
+  - skelator
+  continuity_id: null
+  identity_key: skelator
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: zohan
+  display_name: Zohan
+  admission_rows:
+  - zohan
+  continuity_id: null
+  identity_key: zohan
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: scuba_steve_from_big_daddy
+  display_name: Scuba Steve from Big Daddy
+  admission_rows:
+  - scuba_steve_from_big_daddy
+  continuity_id: null
+  identity_key: scuba_steve_from_big_daddy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: billy_madison_played_adam_sandler
+  display_name: Billy Madison played Adam Sandler
+  admission_rows:
+  - billy_madison_played_adam_sandler
+  continuity_id: null
+  identity_key: billy_madison_played_adam_sandler
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bernie_mac_don_t_be_a_menace
+  display_name: Bernie Mac (Don't be a menace)
+  admission_rows:
+  - bernie_mac_don_t_be_a_menace
+  continuity_id: null
+  identity_key: bernie_mac_don_t_be_a_menace
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: chef_south_park
+  display_name: Chef (South Park)
+  admission_rows:
+  - chef_south_park
+  continuity_id: null
+  identity_key: chef_south_park
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mr_poopybutthole
+  display_name: Mr. Poopybutthole
+  admission_rows:
+  - mr_poopybutthole
+  continuity_id: null
+  identity_key: mr_poopybutthole
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mr_meseeks
+  display_name: Mr. Meseeks
+  admission_rows:
+  - mr_meseeks
+  continuity_id: null
+  identity_key: mr_meseeks
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: eyehole_man
+  display_name: Eyehole Man
+  admission_rows:
+  - eyehole_man
+  continuity_id: null
+  identity_key: eyehole_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: eminem_marshall_mathers_slim_shady
+  display_name: Eminem / Marshall Mathers / Slim Shady
+  admission_rows:
+  - eminem_marshall_mathers_slim_shady
+  continuity_id: null
+  identity_key: eminem_marshall_mathers_slim_shady
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: 50_cent
+  display_name: 50 Cent
+  admission_rows:
+  - 50_cent
+  continuity_id: null
+  identity_key: 50_cent
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: king_kamehameha
+  display_name: King Kamehameha
+  admission_rows:
+  - king_kamehameha
+  continuity_id: null
+  identity_key: king_kamehameha
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: andre_the_giant
+  display_name: Andre the Giant
+  admission_rows:
+  - andre_the_giant
+  continuity_id: null
+  identity_key: andre_the_giant
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: hulk_hogan
+  display_name: Hulk Hogan
+  admission_rows:
+  - hulk_hogan
+  continuity_id: null
+  identity_key: hulk_hogan
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ultimate_warrior
+  display_name: Ultimate Warrior
+  admission_rows:
+  - ultimate_warrior
+  continuity_id: null
+  identity_key: ultimate_warrior
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_undertaker
+  display_name: The Undertaker
+  admission_rows:
+  - the_undertaker
+  continuity_id: null
+  identity_key: the_undertaker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: hacksaw_jim_duggan
+  display_name: Hacksaw Jim Duggan
+  admission_rows:
+  - hacksaw_jim_duggan
+  continuity_id: null
+  identity_key: hacksaw_jim_duggan
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: rick_flair_prime
+  display_name: Rick Flair(prime)
+  admission_rows:
+  - rick_flair_prime
+  continuity_id: null
+  identity_key: rick_flair_prime
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: rakeshi
+  display_name: Rakeshi
+  admission_rows:
+  - rakeshi
+  continuity_id: null
+  identity_key: rakeshi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: genghis_khan
+  display_name: Genghis Khan
+  admission_rows:
+  - genghis_khan
+  continuity_id: null
+  identity_key: genghis_khan
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: michael_jackson
+  display_name: Michael Jackson
+  admission_rows:
+  - michael_jackson
+  continuity_id: null
+  identity_key: michael_jackson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: michael_jackson_white
+  display_name: Michael Jackson(white)
+  admission_rows:
+  - michael_jackson_white
+  continuity_id: null
+  identity_key: michael_jackson_white
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: betty_white_80yrs_old
+  display_name: Betty white(80yrs old)
+  admission_rows:
+  - betty_white_80yrs_old
+  continuity_id: null
+  identity_key: betty_white_80yrs_old
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: prince_the_king_of_purple_rain
+  display_name: Prince the king of Purple Rain
+  admission_rows:
+  - prince_the_king_of_purple_rain
+  continuity_id: null
+  identity_key: prince_the_king_of_purple_rain
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: some_guy_that_coincidentally_has_the_name_jesus_but_not_the_prophet_kind
+  display_name: Some guy that coincidentally has the name Jesus but not the prophet kind
+  admission_rows:
+  - some_guy_that_coincidentally_has_the_name_jesus_but_not_the_prophet_kind
+  continuity_id: null
+  identity_key: some_guy_that_coincidentally_has_the_name_jesus_but_not_the_prophet_kind
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: yelawolf
+  display_name: Yelawolf
+  admission_rows:
+  - yelawolf
+  continuity_id: null
+  identity_key: yelawolf
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bob_ross
+  display_name: Bob Ross
+  admission_rows:
+  - bob_ross
+  continuity_id: null
+  identity_key: bob_ross
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: harambe
+  display_name: Harambe
+  admission_rows:
+  - harambe
+  continuity_id: null
+  identity_key: harambe
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mr_rogers
+  display_name: Mr, Rogers
+  admission_rows:
+  - mr_rogers
+  continuity_id: null
+  identity_key: mr_rogers
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: busta_rhymes
+  display_name: Busta Rhymes
+  admission_rows:
+  - busta_rhymes
+  continuity_id: null
+  identity_key: busta_rhymes
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: optimus_prime
+  display_name: Optimus Prime
+  admission_rows:
+  - optimus_prime
+  continuity_id: null
+  identity_key: optimus_prime
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: megatron
+  display_name: Megatron
+  admission_rows:
+  - megatron
+  continuity_id: null
+  identity_key: megatron
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ironhide
+  display_name: Ironhide
+  admission_rows:
+  - ironhide
+  continuity_id: null
+  identity_key: ironhide
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bumblebee
+  display_name: Bumblebee
+  admission_rows:
+  - bumblebee
+  continuity_id: null
+  identity_key: bumblebee
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: drift
+  display_name: Drift
+  admission_rows:
+  - drift
+  continuity_id: null
+  identity_key: drift
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: lockdown
+  display_name: Lockdown
+  admission_rows:
+  - lockdown
+  continuity_id: null
+  identity_key: lockdown
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sentinel_prime
+  display_name: Sentinel Prime
+  admission_rows:
+  - sentinel_prime
+  continuity_id: null
+  identity_key: sentinel_prime
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: starscream
+  display_name: Starscream
+  admission_rows:
+  - starscream
+  continuity_id: null
+  identity_key: starscream
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: shockwave
+  display_name: Shockwave
+  admission_rows:
+  - shockwave
+  continuity_id: null
+  identity_key: shockwave
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: soundwave
+  display_name: Soundwave
+  admission_rows:
+  - soundwave
+  continuity_id: null
+  identity_key: soundwave
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: grimlock
+  display_name: Grimlock
+  admission_rows:
+  - grimlock
+  continuity_id: null
+  identity_key: grimlock
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: barricade
+  display_name: Barricade
+  admission_rows:
+  - barricade
+  continuity_id: null
+  identity_key: barricade
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ratchet
+  display_name: Ratchet
+  admission_rows:
+  - ratchet
+  continuity_id: null
+  identity_key: ratchet
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peter_cullen
+  display_name: Peter Cullen
+  admission_rows:
+  - peter_cullen
+  continuity_id: null
+  identity_key: peter_cullen
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: warwick
+  display_name: Warwick
+  admission_rows:
+  - warwick
+  continuity_id: null
+  identity_key: warwick
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: viktor
+  display_name: Viktor
+  admission_rows:
+  - viktor
+  continuity_id: null
+  identity_key: viktor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ambessa
+  display_name: Ambessa
+  admission_rows:
+  - ambessa
+  continuity_id: null
+  identity_key: ambessa
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jinx
+  display_name: Jinx
+  admission_rows:
+  - jinx
+  continuity_id: null
+  identity_key: jinx
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: singed
+  display_name: Singed
+  admission_rows:
+  - singed
+  continuity_id: null
+  identity_key: singed
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ekko
+  display_name: Ekko
+  admission_rows:
+  - ekko
+  continuity_id: null
+  identity_key: ekko
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: vi
+  display_name: Vi
+  admission_rows:
+  - vi
+  continuity_id: null
+  identity_key: vi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: caitlyn_kiramman
+  display_name: Caitlyn Kiramman
+  admission_rows:
+  - caitlyn_kiramman
+  continuity_id: null
+  identity_key: caitlyn_kiramman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jayce_talis
+  display_name: Jayce Talis
+  admission_rows:
+  - jayce_talis
+  continuity_id: null
+  identity_key: jayce_talis
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: walter_white_heisenberg
+  display_name: Walter White / Heisenberg
+  admission_rows:
+  - walter_white_heisenberg
+  continuity_id: null
+  identity_key: walter_white_heisenberg
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jesse_pinkman
+  display_name: Jesse Pinkman
+  admission_rows:
+  - jesse_pinkman
+  continuity_id: null
+  identity_key: jesse_pinkman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: obito_uchiha
+  display_name: Obito Uchiha
+  admission_rows:
+  - obito_uchiha
+  continuity_id: null
+  identity_key: obito_uchiha
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: isshiki_otsutsuki
+  display_name: Isshiki Ōtsutsuki
+  admission_rows:
+  - isshiki_otsutsuki
+  continuity_id: null
+  identity_key: isshiki_otsutsuki
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: parallax
+  display_name: Parallax
+  admission_rows:
+  - parallax
+  continuity_id: null
+  identity_key: parallax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: lobo
+  display_name: Lobo
+  admission_rows:
+  - lobo
+  continuity_id: null
+  identity_key: lobo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: cosmic_ghost_rider
+  display_name: Cosmic Ghost Rider
+  admission_rows:
+  - cosmic_ghost_rider
+  continuity_id: null
+  identity_key: cosmic_ghost_rider
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: maestro
+  display_name: Maestro
+  admission_rows:
+  - maestro
+  continuity_id: null
+  identity_key: maestro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: king_thor_old_king_thor
+  display_name: King Thor / Old King Thor
+  admission_rows:
+  - king_thor_old_king_thor
+  continuity_id: null
+  identity_key: king_thor_old_king_thor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: herald_thor
+  display_name: Herald Thor
+  admission_rows:
+  - herald_thor
+  continuity_id: null
+  identity_key: herald_thor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: silver_surfer
+  display_name: Silver Surfer
+  admission_rows:
+  - silver_surfer
+  continuity_id: null
+  identity_key: silver_surfer
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: nimrod
+  display_name: Nimrod
+  admission_rows:
+  - nimrod
+  continuity_id: null
+  identity_key: nimrod
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sinister_strange
+  display_name: Sinister Strange
+  admission_rows:
+  - sinister_strange
+  continuity_id: null
+  identity_key: sinister_strange
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: strange_supreme
+  display_name: Strange Supreme
+  admission_rows:
+  - strange_supreme
+  continuity_id: null
+  identity_key: strange_supreme
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: molecule_man
+  display_name: Molecule Man
+  admission_rows:
+  - molecule_man
+  continuity_id: null
+  identity_key: molecule_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sentry_void
+  display_name: Sentry / Void
+  admission_rows:
+  - sentry_void
+  continuity_id: null
+  identity_key: sentry_void
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: trigon
+  display_name: Trigon
+  admission_rows:
+  - trigon
+  continuity_id: null
+  identity_key: trigon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: darkseid
+  display_name: Darkseid
+  admission_rows:
+  - darkseid
+  continuity_id: null
+  identity_key: darkseid
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: dark_phoenix
+  display_name: Dark Phoenix
+  admission_rows:
+  - dark_phoenix
+  continuity_id: null
+  identity_key: dark_phoenix
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: dormammu
+  display_name: Dormammu
+  admission_rows:
+  - dormammu
+  continuity_id: null
+  identity_key: dormammu
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: god_emperor_doom
+  display_name: God Emperor Doom
+  admission_rows:
+  - god_emperor_doom
+  continuity_id: null
+  identity_key: god_emperor_doom
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sung_jinwoo
+  display_name: Sung Jinwoo
+  admission_rows:
+  - sung_jinwoo
+  continuity_id: null
+  identity_key: sung_jinwoo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: weasel
+  display_name: Weasel
+  admission_rows:
+  - weasel
+  continuity_id: null
+  identity_key: weasel
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: king_shark
+  display_name: King Shark
+  admission_rows:
+  - king_shark
+  continuity_id: null
+  identity_key: king_shark
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: loki_mcu_tva_variant
+  display_name: Loki — MCU TVA Variant
+  admission_rows:
+  - loki_mcu_tva_variant
+  continuity_id: mcu_2012_loki_tva
+  identity_key: loki_mcu_tva_variant
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mario
+  display_name: Mario
+  admission_rows:
+  - mario
+  continuity_id: null
+  identity_key: mario
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: luigi
+  display_name: Luigi
+  admission_rows:
+  - luigi
+  continuity_id: null
+  identity_key: luigi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bowser
+  display_name: Bowser
+  admission_rows:
+  - bowser
+  continuity_id: null
+  identity_key: bowser
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: paper_mario
+  display_name: Paper Mario
+  admission_rows:
+  - paper_mario
+  continuity_id: null
+  identity_key: paper_mario
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: link_the_legend_of_zelda
+  display_name: Link — The Legend of Zelda
+  admission_rows:
+  - link_the_legend_of_zelda
+  continuity_id: null
+  identity_key: link_the_legend_of_zelda
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: america_chavez_mcu
+  display_name: America Chavez — MCU
+  admission_rows:
+  - america_chavez_mcu
+  continuity_id: null
+  identity_key: america_chavez_mcu
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: kang_the_conqueror_earth_616
+  display_name: Kang the Conqueror — Earth-616
+  admission_rows:
+  - kang_the_conqueror_earth_616
+  continuity_id: null
+  identity_key: kang_the_conqueror_earth_616
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: infinity_ultron
+  display_name: Infinity Ultron
+  admission_rows:
+  - infinity_ultron
+  continuity_id: marvel_what_if_season_1
+  identity_key: infinity_ultron
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: princess_peach
+  display_name: Princess Peach
+  admission_rows:
+  - princess_peach
+  continuity_id: null
+  identity_key: princess_peach
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bowser_jr
+  display_name: Bowser Jr.
+  admission_rows:
+  - bowser_jr
+  continuity_id: null
+  identity_key: bowser_jr
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: princess_zelda
+  display_name: Princess Zelda
+  admission_rows:
+  - princess_zelda
+  continuity_id: null
+  identity_key: princess_zelda
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ganondorf
+  display_name: Ganondorf
+  admission_rows:
+  - ganondorf
+  continuity_id: null
+  identity_key: ganondorf
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: samus_aran
+  display_name: Samus Aran
+  admission_rows:
+  - samus_aran
+  continuity_id: null
+  identity_key: samus_aran
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: kirby
+  display_name: Kirby
+  admission_rows:
+  - kirby
+  continuity_id: null
+  identity_key: kirby
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: spider_punk_hobie_brown
+  display_name: Spider-Punk / Hobie Brown
+  admission_rows:
+  - spider_punk_hobie_brown
+  continuity_id: sony_animated_across_spider_verse
+  identity_key: spider_punk_hobie_brown
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peter_parker_spider_man_earth_616
+  display_name: Peter Parker / Spider-Man — Earth-616
+  admission_rows:
+  - peter_parker_spider_man_earth_616
+  continuity_id: marvel_earth_616
+  identity_key: peter_parker_spider_man_earth_616
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: master_splinter
+  display_name: Master Splinter
+  admission_rows:
+  - master_splinter
+  continuity_id: null
+  identity_key: master_splinter
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: shredder
+  display_name: Shredder
+  admission_rows:
+  - shredder
+  continuity_id: null
+  identity_key: shredder
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: invincible_mark_grayson
+  display_name: Invincible / Mark Grayson
+  admission_rows:
+  - invincible_mark_grayson
+  continuity_id: null
+  identity_key: invincible_mark_grayson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: spider_man_noir
+  display_name: Spider-Man Noir
+  admission_rows:
+  - spider_man_noir
+  continuity_id: null
+  identity_key: spider_man_noir
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: cosmic_captain_universe_spider_man
+  display_name: Cosmic / Captain Universe Spider-Man
+  admission_rows:
+  - cosmic_captain_universe_spider_man
+  continuity_id: null
+  identity_key: cosmic_captain_universe_spider_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: huey_freeman
+  display_name: Huey Freeman
+  admission_rows:
+  - huey_freeman
+  continuity_id: null
+  identity_key: huey_freeman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: riley_freeman
+  display_name: Riley Freeman
+  admission_rows:
+  - riley_freeman
+  continuity_id: null
+  identity_key: riley_freeman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: robert_granddad_freeman
+  display_name: Robert “Granddad” Freeman
+  admission_rows:
+  - robert_granddad_freeman
+  continuity_id: null
+  identity_key: robert_granddad_freeman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: green_goblin_norman_osborn
+  display_name: Green Goblin / Norman Osborn
+  admission_rows:
+  - green_goblin_norman_osborn
+  continuity_id: null
+  identity_key: green_goblin_norman_osborn
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: hobgoblin
+  display_name: Hobgoblin
+  admission_rows:
+  - hobgoblin
+  continuity_id: null
+  identity_key: hobgoblin
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: cable_nathan_summers
+  display_name: Cable / Nathan Summers
+  admission_rows:
+  - cable_nathan_summers
+  continuity_id: null
+  identity_key: cable_nathan_summers
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: iceman_bobby_drake
+  display_name: Iceman / Bobby Drake
+  admission_rows:
+  - iceman_bobby_drake
+  continuity_id: null
+  identity_key: iceman_bobby_drake
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: quicksilver_pietro_maximoff
+  display_name: Quicksilver / Pietro Maximoff
+  admission_rows:
+  - quicksilver_pietro_maximoff
+  continuity_id: null
+  identity_key: quicksilver_pietro_maximoff
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_flash
+  display_name: The Flash
+  admission_rows:
+  - the_flash
+  continuity_id: null
+  identity_key: the_flash
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_spider_earth_15_peter_parker
+  display_name: The Spider — Earth-15 Peter Parker
+  admission_rows:
+  - the_spider_earth_15_peter_parker
+  continuity_id: marvel_earth_15
+  identity_key: the_spider_earth_15_peter_parker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: spider_carnage_earth_98311_peter_parker
+  display_name: Spider-Carnage — Earth-98311 Peter Parker
+  admission_rows:
+  - spider_carnage_earth_98311_peter_parker
+  continuity_id: marvel_animated_1994_earth_98311
+  identity_key: spider_carnage_earth_98311_peter_parker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: zombie_spider_man_earth_2149_peter_parker
+  display_name: Zombie Spider-Man — Earth-2149 Peter Parker
+  admission_rows:
+  - zombie_spider_man_earth_2149_peter_parker
+  continuity_id: marvel_earth_2149
+  identity_key: zombie_spider_man_earth_2149_peter_parker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mac_gargan_dark_avengers_spider_man
+  display_name: Mac Gargan — Dark Avengers Spider-Man
+  admission_rows:
+  - mac_gargan_dark_avengers_spider_man
+  continuity_id: marvel_earth_616_dark_reign
+  identity_key: mac_gargan_dark_avengers_spider_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_ancient_one
+  display_name: The Ancient One
+  admission_rows:
+  - the_ancient_one
+  continuity_id: null
+  identity_key: the_ancient_one
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: chris
+  display_name: Chris
+  admission_rows:
+  - chris_catfish_billy
+  continuity_id: null
+  identity_key: chris
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: catfish_billy
+  display_name: Catfish Billy
+  admission_rows:
+  - chris_catfish_billy
+  continuity_id: null
+  identity_key: catfish_billy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: furious_five__tigress
+  display_name: Tigress
+  admission_rows:
+  - furious_five
+  continuity_id: null
+  identity_key: furious_five__tigress
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: furious_five__monkey
+  display_name: Monkey
+  admission_rows:
+  - furious_five
+  continuity_id: null
+  identity_key: furious_five__monkey
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: furious_five__crane
+  display_name: Crane
+  admission_rows:
+  - furious_five
+  continuity_id: null
+  identity_key: furious_five__crane
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: furious_five__viper
+  display_name: Viper
+  admission_rows:
+  - furious_five
+  continuity_id: null
+  identity_key: furious_five__viper
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: furious_five__mantis
+  display_name: Mantis
+  admission_rows:
+  - furious_five
+  continuity_id: null
+  identity_key: furious_five__mantis
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: parr_family_block__mr_incredible_bob_parr
+  display_name: Mr. Incredible / Bob Parr
+  admission_rows:
+  - parr_family_block
+  continuity_id: null
+  identity_key: parr_family_block__mr_incredible_bob_parr
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: parr_family_block__elastigirl_helen_parr
+  display_name: Elastigirl / Helen Parr
+  admission_rows:
+  - parr_family_block
+  continuity_id: null
+  identity_key: parr_family_block__elastigirl_helen_parr
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: parr_family_block__violet_parr
+  display_name: Violet Parr
+  admission_rows:
+  - parr_family_block
+  continuity_id: null
+  identity_key: parr_family_block__violet_parr
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: parr_family_block__dash_parr
+  display_name: Dash Parr
+  admission_rows:
+  - parr_family_block
+  continuity_id: null
+  identity_key: parr_family_block__dash_parr
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ed_edd_eddy__ed
+  display_name: Ed
+  admission_rows:
+  - ed_edd_eddy
+  continuity_id: null
+  identity_key: ed_edd_eddy__ed
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ed_edd_eddy__edd_double_d
+  display_name: Edd / Double D
+  admission_rows:
+  - ed_edd_eddy
+  continuity_id: null
+  identity_key: ed_edd_eddy__edd_double_d
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ed_edd_eddy__eddy
+  display_name: Eddy
+  admission_rows:
+  - ed_edd_eddy
+  continuity_id: null
+  identity_key: ed_edd_eddy__eddy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: telatubbies__tinky_winky
+  display_name: Tinky Winky
+  admission_rows:
+  - telatubbies
+  continuity_id: null
+  identity_key: telatubbies__tinky_winky
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: telatubbies__dipsy
+  display_name: Dipsy
+  admission_rows:
+  - telatubbies
+  continuity_id: null
+  identity_key: telatubbies__dipsy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: telatubbies__laa_laa
+  display_name: Laa-Laa
+  admission_rows:
+  - telatubbies
+  continuity_id: null
+  identity_key: telatubbies__laa_laa
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: telatubbies__po_teletubbies
+  display_name: Po (Teletubbies)
+  admission_rows:
+  - telatubbies
+  continuity_id: null
+  identity_key: telatubbies__po_teletubbies
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__mickey_mouse
+  display_name: Mickey Mouse
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__mickey_mouse
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__minnie_mouse
+  display_name: Minnie Mouse
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__minnie_mouse
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__donald_duck
+  display_name: Donald Duck
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__donald_duck
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__daisy_duck
+  display_name: Daisy Duck
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__daisy_duck
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__goofy
+  display_name: Goofy
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__goofy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mickey_mouse_clubhouse__pluto
+  display_name: Pluto
+  admission_rows:
+  - mickey_mouse_clubhouse
+  continuity_id: null
+  identity_key: mickey_mouse_clubhouse__pluto
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: elmo_s_world__elmo
+  display_name: Elmo
+  admission_rows:
+  - elmo_s_world
+  continuity_id: null
+  identity_key: elmo_s_world__elmo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: elmo_s_world__dorothy
+  display_name: Dorothy
+  admission_rows:
+  - elmo_s_world
+  continuity_id: null
+  identity_key: elmo_s_world__dorothy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: elmo_s_world__mr_noodle_bill_irwin
+  display_name: Mr. Noodle (Bill Irwin)
+  admission_rows:
+  - elmo_s_world
+  continuity_id: null
+  identity_key: elmo_s_world__mr_noodle_bill_irwin
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: elmo_s_world__mr_noodle_s_brother_mr_noodle_michael_jeter
+  display_name: Mr. Noodle's brother Mr. Noodle (Michael Jeter)
+  admission_rows:
+  - elmo_s_world
+  continuity_id: null
+  identity_key: elmo_s_world__mr_noodle_s_brother_mr_noodle_michael_jeter
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: fantastic_4__reed_richards
+  display_name: Reed Richards
+  admission_rows:
+  - fantastic_4
+  continuity_id: marvel_earth_616
+  identity_key: fantastic_4__reed_richards
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: fantastic_4__susan_storm_richards
+  display_name: Susan Storm Richards
+  admission_rows:
+  - fantastic_4
+  continuity_id: marvel_earth_616
+  identity_key: fantastic_4__susan_storm_richards
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: fantastic_4__johnny_storm
+  display_name: Johnny Storm
+  admission_rows:
+  - fantastic_4
+  continuity_id: marvel_earth_616
+  identity_key: fantastic_4__johnny_storm
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: fantastic_4__ben_grimm
+  display_name: Ben Grimm
+  admission_rows:
+  - fantastic_4
+  continuity_id: marvel_earth_616
+  identity_key: fantastic_4__ben_grimm
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america
+  display_name: Steve Rogers / Captain America
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man
+  display_name: Tony Stark / Iron Man
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__thor
+  display_name: Thor
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__thor
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk
+  display_name: Bruce Banner / MCU Endgame Hulk
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye
+  display_name: Clint Barton / Hawkeye
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine
+  display_name: James Rhodes / War Machine
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon
+  display_name: Sam Wilson / Falcon
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier
+  display_name: Bucky Barnes / Winter Soldier
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch
+  display_name: Wanda Maximoff / Scarlet Witch
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__wong
+  display_name: Wong
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__wong
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther
+  display_name: T’Challa / Black Panther
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__shuri
+  display_name: Shuri
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__shuri
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__okoye
+  display_name: Okoye
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__okoye
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel
+  display_name: Carol Danvers / Captain Marvel
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man
+  display_name: Scott Lang / Ant-Man
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp
+  display_name: Hope van Dyne / Wasp
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord
+  display_name: Peter Quill / Star-Lord
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__drax
+  display_name: Drax
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__drax
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__mantis
+  display_name: Mantis
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__mantis
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__groot
+  display_name: Groot
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__groot
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__rocket
+  display_name: Rocket
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__rocket
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: avengers_mcu_endgame_battle_of_earth_contingent__nebula
+  display_name: Nebula
+  admission_rows:
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: avengers_mcu_endgame_battle_of_earth_contingent__nebula
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes

@@ -1,0 +1,7 @@
+{
+  "source": "event/current_roster.json",
+  "source_sha256": "f4aeba9b2bd0f564e7887e15175b0a570e7487985281b7afa3c538e08f8f12e1",
+  "projection_kind": "route_only_no_duplicated_state",
+  "current_state": "topic_sources/Current_Continuity_Source.txt",
+  "rule": "Read actual source; fame/roster/old readiness is not location, notice, access or knowledge."
+}

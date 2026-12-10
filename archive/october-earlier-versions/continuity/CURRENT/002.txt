@@ -1,0 +1,284 @@
+  },
+  "audience_TTS_names": {
+    "Dana": "Daynah",
+    "Mana": "Mahnah"
+  },
+  "prior_direct_author_scope_before_Wade_humor": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+  "latest_Deadpool_humor_direction": {
+    "change_id": "S7NS_DEADPOOL_UNHINGED_COMPARISON_HUMOR_20261021",
+    "owner": "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE",
+    "scope": "More original painfully specific grotesque/obscene comparisons like remembered penis/zipper example; scene-relevant, distinct Wade voice, no repeated zipper gag or joke quota",
+    "physical_deployment": "NARRATOR_ONLY_UNCHANGED",
+    "prior_TTS_relationship_owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md"
+  },
+  "prior_direct_author_scope_before_latest_approvals": "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md",
+  "latest_post_E50_approvals_and_corrections": {
+    "change_id": "S7NS_POST_E50_APPROVALS_KAZE_STARKILLER_CAST_MOBILITY_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+    "status": "AUTHOR_SELECTED_DEVELOPMENT_NOT_ENACTED",
+    "approved_latest_plot_combinations": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "approved_latest_relationship_behaviors": "ALL20; newest specific corrections control",
+    "approved_editorial_assessment": true,
+    "Kaze_Chris": "Kaze uniquely knows how to get under Chris's skin; naturally chaotic personal instigator, preserve Chris competence/counterplay",
+    "Clifford_mobility": "Surgery restores independent walking; NO WHEELCHAIR NEEDED. Previous chair/rest/support dependence is superseded adaptation, not required current function.",
+    "Kaze_opposition": "Categorical refusal of enemy loose-end risk; intends killing enemy affiliates released by anySin, not execution ofSin. Petty cruelty to enemy-owned animals incl deliberate hostage betrayal after compliance. Preserve Frank absolute.",
+    "animal_stances": {
+      "Kaze": "Petty malicious cruelty/hostage betrayal possible",
+      "Chris": "Willing to kill opponent-owned animals, context matters",
+      "Arthur": "Maximumlowhonor retained; newestrest-of-gangclarification supersedesautomatictrioanimalstance",
+      "Mana": "Apex predator actively hunts edible prey smaller and sometimeslarger, raw bones included, noKi/nonverbal unchanged",
+      "others": "DO_NOT_OPERATE_SAME_AS_KAZE_CHRIS_MAHNAH"
+    },
+    "household_exit": "Shake+Meatwad voluntarily depart when/after actual Frylock death. Charles remains. All alive/interior atactual50; no departure/death enacted.",
+    "Starkiller_inquiry": {
+      "seeker": "Kaze SOLO",
+      "trigger": "Credible report of another lightsaber user",
+      "purpose": "Ask affiliation/involvement in KK and/orDaniel death; no initial fight/kill intent",
+      "evidence": "Maul hilt; actual Arthur custody requires handoff",
+      "outcome": "OPEN; depends actual Starkiller response, no preset duel/confession/alliance",
+      "actual_killers": "Maul→KK, TaiLung→Daniel, Starkiller→Cartman/Jimmy/Timmy; no automatic shared knowledge"
+    },
+    "Clifford_trauma": "Unsolicited inappropriate timing/uninterested listeners",
+    "Billy_lore": "Substantial unsolicited lore incl midfight to opponent; combat agency continues, no invented history or second exterior",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "current_Clifford_mobility_override": {
+    "owner": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+    "walk": "INDEPENDENT_NO_WHEELCHAIR_NEEDED",
+    "older_chair_dependencies": "SUPERSEDED_DERIVED_PORTRAYAL",
+    "historical_manuscripts": "PRESERVED"
+  },
+  "prior_direct_author_scope_before_mask": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+  "latest_mask_meta_vehicle_application": {
+    "change_id": "S7NS_POST_E50_MASK_META_VEHICLE_CALLBACKS_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+    "status": "AUTHOR_SELECTED_CONFIGURATION_AND_FUTURE_BEATS_NO_PLAY",
+    "fourth_wall_owner": "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md",
+    "audit": "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md",
+    "permissions": {
+      "Kaze": "LITERAL",
+      "Chris": "LITERAL_LEARNED_FROM_BILLY",
+      "Billy": "LITERAL",
+      "Mana": "SILENT_CANINE",
+      "Daniel": "HISTORICAL_DEAD",
+      "others": "OWN_SOURCE_ONLY"
+    },
+    "narrator_reciprocity": "Three can hear/address/argue/roast currentWade; notautomaticallyhostile. May ask mysteryanswers; Wade maydiscloseTRUEESTABLISHEDanswerorwithhold. Actualrevelationchangesactor knowledge; newnarrowoverrideofblanketblock, nounresolvedanswerinvented.",
+    "Chris_exterior": {
+      "Billy": "FULLSIZE_INSIDE_WITH_OWN_BANJO",
+      "voice_projector": "CHRIS_PREDATOR_MASK_HEADGEAR",
+      "no_double_banjo": true,
+      "mask_use": "Combat default / wheneverChrischooses",
+      "modes": "Independent thermal/lowlight/magnification/audio; noTeemo orreplacementAI"
+    },
+    "Billy_exterior": "Ownbanjoexterior; existinginteriorChris voiceoutlet retained",
+    "poker_revision": "SELECTED_E50_SAME_SPAN_INSERTION_NOT_DRAFTED_OR_DELIVERED; realization→Waderecognition, orderingopen, usemask",
+    "Kratos_Mimir": "Possiblelaterreachableencounter withSAMEphysicalhead alreadywithKratos; noforced51",
+    "Daynah_Brian_history": "Priorlivinghead onDaynah rearhip; callbackwhenactuallyinformed/reachable, notnewheadbody",
+    "Brian_height": {
+      "status": "PROPOSED_NOT_LOCKED",
+      "barefoot_inches": 30,
+      "barefoot_cm": 76.2
+    },
+    "Subaru": "ONE1998blue/gold22B↔Xwing, ownPokeballdeployrecall, actualE20emptyrecalls, notnewacquisition",
+    "R2_D2": "Independentexistingcompanion; actualwhereaboutsUNRESOLVED, notautomaticballoccupant/ownedproperty",
+    "Starkiller_R2": "LaterTatooineDLCactualR2interceptionprimaryverified; pinnedpreDLCversiondoesnotrememberit. Recognitionoftypeinference, personalrecognitionunverified; theftnotautomatic",
+    "animal_scope": "Kaze/Chris/Mahnah statedbehavior; restoperate differently, Arthur lowhonornotautomaticmembershipintrio",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "core_character_fourth_wall_permissions": {
+    "Kaze": "LITERAL",
+    "Chris": "LITERAL_LEARNED_FROM_BILLY",
+    "Billy": "LITERAL",
+    "Mana": "SILENT_CANINE",
+    "Daniel": "HISTORICAL_DEAD",
+    "others": "OWN_SOURCE_ONLY"
+  },
+  "current_Chris_Billy_custody_audio_override": {
+    "Billy": "FULLSIZE_INSIDE_WITH_OWN_BANJO",
+    "voice_projector": "CHRIS_PREDATOR_MASK_HEADGEAR",
+    "no_double_banjo": true,
+    "mask_use": "Combat default / wheneverChrischooses",
+    "modes": "Independent thermal/lowlight/magnification/audio; noTeemo orreplacementAI"
+  },
+  "latest_source_behavior_audit": "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md",
+  "pending_same_span_revision_E50": {
+    "owner": "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md",
+    "latest_audio_owner": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+    "status": "AUTHOR_SELECTED_BEAT_NOT_DRAFTED",
+    "purpose": "Poker intrusivebuild/recollection ofexistingawareness, discoverWade narrator",
+    "frozen_original_unchanged": true
+  },
+  "current_original_vehicle_companion_routes": {
+    "owner": "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt",
+    "R2owner": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+    "fallback": "Attached05_CHRIS_BILLY/08_CROSSOVER_EXTENDED bundles viaMANIFEST byteindex",
+    "vehicle": "Owned/earned,samePokeballstoredvehicleatlastactualrecall",
+    "R2_location": "UNRESOLVED_NO_FABRICATED_STORAGE",
+    "latest_retrieval_owner": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md"
+  },
+  "prior_direct_author_scope_before_crucifix": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+  "latest_Mahnah_Daynah_Chris_contribution_application": {
+    "change_id": "S7NS_MAHNAH_CRUCIFIX_DAYNAH_TRUST_CHRIS_EXCHANGE_20261021",
+    "owner": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE_BEATS_AND_JESUS_FATE_CLARIFICATION_NO_PLAY",
+    "Mahnah": "Habit includes useless nonfood objects; uneven escalation can jump without warning; example counts not quotas. Existing origin not replayed.",
+    "church_crucifix": {
+      "status": "SELECTED_UNENACTED",
+      "beat": "During service Mahnah bites/rips off huge crucifix and carries it home; congregants react; Daynah sees; Billy historical callback.",
+      "object": "DIFFERENT_FROM_PRESERVED_ANCIENT_CROSS_AND_CROWN",
+      "episode": null
+    },
+    "Jesus_fate": {
+      "status": "AUTHOR_CONFIRMED_FICTIONAL_BACKSTORY",
+      "fate": "Dead, digested by Billy, converted to feces and defecated",
+      "supersedes": "Prior UNKNOWN post-swallow fate ONLY",
+      "ancient_relics": "Separately preserved; custody/gift status not changed"
+    },
+    "Daynah": {
+      "primary_hurt": "Family lying, concealing and excluding him; not automatically theft/gambling/enabling itself",
+      "Mahnah_bond": "Raised since pup; protective disappointed-father energy",
+      "group": "Oldest ordinary-human years, full personality; Billy ancient nonhuman",
+      "animal_scope": "Rest of gang does not operate like Kaze/Chris/Mahnah"
+    },
+    "Chris_contribution": {
+      "status": "REQUIRED_IN_EPISODE_NOT_YET_ENACTED",
+      "turns": [
+        [
+          "Chris",
+          "I farted."
+        ],
+        [
+          "Assistant",
+          "Noted."
+        ],
+        [
+          "Chris",
+          "Thanks."
+        ],
+        [
+          "Assistant",
+          "Yep."
+        ]
+      ],
+      "drafting_choice": "Chris/Wade; narrator replies preserve original assistant turns",
+      "episode": null,
+      "credit": "Real Chris first/third turns; assistant second/fourth; author direct recollection, original transcript not independently recovered"
+    },
+    "examples_not_new_facts": [
+      "Billy Big Bang/rock age hyperbole not literal origin",
+      "Tyson wording not new fictional identity",
+      "No clinical diagnosis from habit/addiction phrasing"
+    ],
+    "prior_completed_checkpoint": "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json",
+    "story_days_advanced": 0,
+    "episode51_authorized": false
+  },
+  "prior_direct_author_scope_before_restaurant_consequences": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+  "latest_restaurant_Daynah_Brian_application": {
+    "change_id": "S7NS_RESTAURANT_CONSEQUENCES_DAYNAH_ANGER_BRIAN_REVERSAL_20261022",
+    "owner": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+    "status": "AUTHOR_SELECTED_FUTURE_CONSEQUENCES_AND_PORTRAYAL_NO_PLAY",
+    "restaurant": {
+      "requirement": "SERIOUS_LASTING_CONSEQUENCES_FOR_BOTH_CHRIS_AND_KAZE",
+      "actual": "Golden Heron massacre E36–38: five staff incl Madam Lin/chef Ren and six adult diners dead; Chris shoots, Kaze deliberately joins and destroys building/ruptures land.",
+      "evidence": "Preserved Chris-signed order book; later local constable custody; district captain has Kaze name/descriptions and real reports. No surviving interior victim or instant Swain knowledge.",
+      "construction": "Prioritize material consequences that alter choices/resources/access/relationships or create credible danger. Warnings, rumor or disposable guard waves alone do not fulfill direction.",
+      "specific_outcomes": "OPEN_NOT_ENACTED",
+      "candidate_routes": "Evidence-driven organized response; refused/conditioned useful access; independently motivated bereaved/affected parties. AI construction options, not selected events.",
+      "forced_remorse": false
+    },
+    "Daynah": {
+      "hurt": "Family deception/exclusion remains emotional cause",
+      "expression": "Hurt comes out through anger; active Hulk/gamma/Kahuna forms make it physically and verbally legible",
+      "register": "Baseline normal speech; all active earned gamma/Kahuna forms third-person Daynah, concrete direct feelings; intelligence/memory/agency retained",
+      "mechanics": "Existing forms/activation retained, no new form or automatic mandatory transformation at every slight"
+    },
+    "DrEvil_Brian": {
+      "motive": "SOLE PURPOSE OF GETTING CLOSE IS THE ULTIMATE REVERSAL: calculated manipulation/long con",
+      "supersedes": "Earlier permission for genuine affection or deep attachment on Dr Evil's side as motive",
+      "Brian_experience": "Brian's feeling of acknowledgment, acceptance and belonging may be sincere; actual competence can be recognized as part of bait",
+      "development": "Patient convincing closeness earns trust before major personal reversal; ordinary petty humor persists without discharging payoff",
+      "timing_mechanism": "OPEN_NOT_ENACTED",
+      "preserved": "Scotty/daddy; tiny adult Brian founder/DJ and agency; Mini-Me naming remains Dr Evil choice; Busta rest"
+    },
+    "prior_completed_checkpoint": "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0,
+    "prior_DrEvil_Brian_before_latest_motive": {
+      "arc": "Allow genuine understanding and deep feelings to develop naturally if they arise; Brian finally experiences meaningful recognition and belonging, including actual useful intelligence/knowledge/contributions",
+      "payoff": "Selected major eventual reversal aimed at the nastiest ego/trust/belonging destruction in the project, beyond another routine roast",
+      "craft": "Earn genuine attachment over meaningful scenes; no predetermined scene count, obligatory all-fake retcon, immediate rug-pull or automatic instant repair. Use what has actually developed.",
+      "preserved": "Scotty/daddy dynamic, Brian tiny adult founder/DJ identity and agency, conditional Mini-Me acceptance, petty humor/Busta rest",
+      "mechanism_timing_fate": "OPEN_NOT_ENACTED"
+    },
+    "latest_Brian_motive_owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md"
+  },
+  "prior_direct_author_scope_before_TPP_fanlove": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+  "latest_TPP_fanlove_application": {
+    "change_id": "S7NS_TPP_FAN_LOVE_DUTCH_UNINTENTIONAL_ENABLEMENT_R2_20261022",
+    "owner": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+    "status": "AUTHOR_SELECTED_RECURRING_PORTRAYAL_NO_PLAY",
+    "DrEvil": "Pseudo fan love toward Clifford persists and generally intensifies over time; researched RDR references and relatable/cool boss performance increasingly awkward.",
+    "origin": "Existing sincere Vader mistake, real completed lightsaber gift, unmasking, concealed mistake and later crew game/meme research are retained history. Dr Evil now knows Clifford/Jack; do not replay initial mistake or reset his knowledge.",
+    "Dutch": "NOT intentional encouragement. Right-hand man contains his reaction because of his position, power stakes and risk of escalation. Dr Evil misreads constrained politeness/noncorrection as approval; enabling is an unintended effect.",
+    "Clifford": "Privately suffers the cringe with Dutch, outwardly maintains courtesy/composure and plays along. Adult independent walking Jack retains agency, competence, grievances and unsolicited trauma.",
+    "mechanism": "Boss attempts rapport → Dutch restrains reaction to manage position/avoid escalation while Clifford holds composure → boss misreads tolerance as approval → worse unwanted attempt.",
+    "pacing": "Worsens over time without requiring every day/scene to escalate. Keep actual operations, useful decisions and distinct voices moving; no meme catchphrase saturation.",
+    "public_private": "Both hold it down publicly instead of exposing the bluff/calling out the boss. Private glances and constrained responses can convey embarrassment through actual scene access.",
+    "preserved_Brian_arc": "Latest sole-motive long con/reversal at continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md; prior genuine-affection permission superseded.",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0,
+    "revision": "R2_DIRECT_AUTHOR_INTENT_CORRECTION",
+    "escalation": "A serious Dutch blowup can move toward drawn guns and rarely de-escalate easily. Potential, not already occurred or automatic from any objection. Lesser social/positional costs remain possible; no new event selected.",
+    "supersedes": "Previous AI deliberate-enabler/hype-man interpretation only; original fan-love continuation and shared private cringe remain."
+  },
+  "prior_direct_author_scope_before_slipper_longcon": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+  "latest_Brian_slipper_longcon_application": {
+    "change_id": "S7NS_BRIAN_SLIPPER_SLEEPWALK_DREVIL_LONG_CON_20261022",
+    "owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md",
+    "status": "AUTHOR_SELECTED_SLEEP_ANECDOTE_AND_RELATIONSHIP_MOTIVE_CORRECTION_NO_PLAY",
+    "slipper": {
+      "source": "Tristan/Kaze's direct real-life account, not Chris's anecdote or recovered independent transcript",
+      "real_sequence": "Tristan on phone → sleepwalking Brian approaches → removes Tristan's LEFT slipper → examines slipper with EYES CLOSED",
+      "status": "SELECTED_FUTURE_ADAPTATION_NOT_ENACTED",
+      "placement": "Additional occasional sleepwalking behavior alongside existing stage2 repertoire; no compulsory episode order",
+      "fiction_witness": "Kaze is natural self-insert adaptation; no unperformed scene/phone acquisition recorded",
+      "limits": "Preserve left side, phone context and closed eyes; do not diagnose cause or add injury/confrontation to the real account"
+    },
+    "DrEvil_Brian": {
+      "motive": "SOLE PURPOSE OF GETTING CLOSE IS THE ULTIMATE REVERSAL: calculated manipulation/long con",
+      "supersedes": "Earlier permission for genuine affection or deep attachment on Dr Evil's side as motive",
+      "Brian_experience": "Brian's feeling of acknowledgment, acceptance and belonging may be sincere; actual competence can be recognized as part of bait",
+      "development": "Patient convincing closeness earns trust before major personal reversal; ordinary petty humor persists without discharging payoff",
+      "timing_mechanism": "OPEN_NOT_ENACTED",
+      "preserved": "Scotty/daddy; tiny adult Brian founder/DJ and agency; Mini-Me naming remains Dr Evil choice; Busta rest"
+    },
+    "other_relationships": "No automatic TPP-wide conspiracy, new Dutch intention, or change to Clifford pseudo-fandom. Dutch's enabling remains unintended effect of restraint.",
+    "actual_delivered_episode": 50,
+    "episode51_authorized": false,
+    "story_days_advanced": 0
+  },
+  "prior_verified_checkpoint_before_cumulative_patch": "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json",
+  "cumulative_patch": {
+    "release": "S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022",
+    "owner": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+    "project_UI_installed": false,
+    "current_endpoint_unchanged": true,
+    "coverage": "PATCH_COVERAGE.json"
+  }
+}

@@ -1,0 +1,1216 @@
+### S37 predecessor owner — EXECUTION_INDEX.yaml
+HISTORICAL ONLY; NOT EXECUTABLE CURRENT AUTHORITY.
+BYTE_LENGTH: 56281
+SHA256: 6de57065d042d36d9240a5658aa22b8d4733c095d0bf130f918b8ae7a47f7e2c
+HISTORICAL_CONTENT_START
+schema_version: 2
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s37-SEASONS-2-3
+source_id: SRC-00
+module_id: execution_index
+authority: routing_only; mechanic definitions remain with owning sources; current availability remains state/current_state.yaml
+capability_routing_contract:
+  sequence:
+  - problem
+  - project_domain
+  - relevant_actor_or_system_function
+  - current_state_availability
+  - canonical_mechanic_owner
+  - mechanically_valid_combination
+  - resistance_or_interference
+  - actor_choice
+  - consequence
+  policy: Functional categories are retrieval folders, not powers, move menus or screen-time quotas. New mechanics
+    attach to an existing function unless they create a genuinely distinct problem class. Capability and current
+    availability remain separate.
+pipeline:
+- LOAD_CURRENT_HOT_STATE
+- ADVANCE_SHARED_RELATIVE_CLOCK
+- UPDATE_ACTIVE_GOAL_STACKS
+- RESOLVE_TIME_TO_IMPACT
+- MOVE_INFORMATION
+- UPDATE_KNOWLEDGE_BELIEFS
+- APPLY_LOGISTICS
+- CHECK_TERRITORY_OBSERVATION
+- WAKE_ELIGIBLE_ACTORS
+- APPLY_INSTITUTIONAL_DOCTRINE
+- UPDATE_RELATIONSHIPS_REPUTATIONS
+- APPLY_MATERIAL_CIVILIAN_EFFECTS
+- CHECK_PRESSURE_COLLISIONS
+- RESOLVE_CAUSAL_CONVERGENCE
+- TRIAGE_PRESSURES
+- SELECT_MATERIAL_CAMERA
+- RESOLVE_SELECTED_ACTION
+- RENDER_BLACK_MIMIR
+- COMPILE_CHANGED_EVENT_DELTAS
+- UPDATE_CONSEQUENCES
+- SAVE_VERIFIED_CONTINUATION_BOUNDARY
+- explicit_story_acceptance_only_via_CRE_12
+project_domains:
+  CAUSALITY:
+    question: What can actually happen next?
+    routes:
+    - time
+    - geography
+    - access
+    - causal_doors
+    - institutions
+    - consequences
+  KNOWLEDGE:
+    question: Who legitimately knows or believes what?
+    routes:
+    - event
+    - witness_or_evidence
+    - carrier_or_transmission
+    - recipient
+    - interpretation
+  CAPABILITY:
+    question: What can this actor actually do right now?
+    routes:
+    - powers
+    - forms
+    - injuries
+    - equipment
+    - resources
+    - resistances
+    - state_gates
+  MOTIVE_DECISION:
+    question: What would this actor actually choose?
+    routes:
+    - identity
+    - psychology
+    - objectives
+    - relationships
+    - incentives
+    - risk
+  CONFLICT:
+    question: What happens when mechanics or objectives collide?
+    routes:
+    - provenance
+    - scope
+    - access
+    - resistance
+    - partial_success
+    - interference
+    - adaptation
+  PRESENTATION:
+    question: What deserves camera time and how is it rendered?
+    routes:
+    - camera
+    - focalization
+    - genre_modulation
+    - temporal_structure
+    - scene_architecture
+    - episode_architecture
+    - information_control
+    - pacing
+    - transitions
+    - dialogue_subtext
+    - action_grammar
+    - motif_payoff_rhyme
+    - paragraph_flow
+    - naming_identity
+    - emotional_carrythrough
+    - immersion_first
+    - orientation
+  TEMPORAL:
+    question: What timing/order is actually supported?
+    routes:
+    - clocks
+    - partial_order
+    - travel
+    - transmission_delay
+    - recovery
+    - validity_scope
+  STATE_INTEGRITY:
+    question: What must persist, transfer, resolve or remain unknown?
+    routes:
+    - conservation
+    - custody
+    - injury_form
+    - obligations
+    - state_diff
+    - replay
+  RETRIEVAL:
+    question: Which owners can materially change this candidate?
+    routes:
+    - entity
+    - event
+    - objective
+    - mechanic
+    - provenance
+    - resource
+    - claim
+    - unknown
+    - consequence
+    - institution
+  VALIDATION:
+    question: Why is the candidate supported or blocked?
+    routes:
+    - compiler
+    - reality_court
+    - audience_court
+    - semantic_drift
+    - inspector
+    - tests
+characters:
+  Kaze:
+    owner: kaze_current
+    categories:
+      CLOSE_WORK:
+      - martial_combat
+      - dirty_fighting
+      - Black_Marrow
+      - soul_and_curse_contact
+      - regeneration_and_reconstruction
+      - mutable_anatomy
+      - spatial_close_range_routing
+      - BLACKCURRENT_close_delivery
+      - SHINIGAMI_SHRINE_cursed_close_work
+      - Swap_10m_physical_anchor
+      - Lightning_Blade
+      - one_handed_draw_parry
+      PURSUIT:
+      - predator_senses
+      - fear_links
+      - injury_tracking
+      - danger_mapping
+      - energy_or_conduit_trace
+      - adaptation
+      - spatial_pursuit
+      - BLACKCURRENT_conductive_trace_and_movement
+      - SHINIGAMI_SHRINE_spatial_or_soul_targeting_when_legitimate
+      - trust_based_impersonation
+      FIELD_CONTROL:
+      - Portals_saved_endpoints
+      - Portals
+      - distributed_body
+      - fear_manifestations
+      - Fear_Avatar
+      - delayed_sword_cuts
+      - Negative_Energy_environmental_pressure
+      - BLACKCURRENT_electromagnetic_EMP_area_control
+      - SHINIGAMI_SHRINE_domain_and_area_techniques
+      - Black_Fire
+      - eye_gravity_and_contact_absorption
+      EMBODIMENT_BEHAVIOR:
+      - restlessness_and_understimulation
+      - lived_in_specificity
+      - Blacklight_anatomy_presentation
+      - Black_Marrow_physical_personality
+      - signature_existing_system_combinations
+      BODY_HORROR:
+      - baseline_anatomical_optimization
+      - darker_grotesque_reshaping
+      - regeneration_as_offense
+      - distributed_detached_anatomy
+      - nonweapon_defensive_reinforcement_only
+      - BLACKLIGHT_extra_arms_and_mouths_when_legitimate
+      OCULAR_SHRINE_INTEGRATION:
+      - EMS_high_speed_and_muscle_reading
+      - EMS_copy_valid_nonbloodline_movement_or_sign
+      - ocular_illusion_with_eye_contact
+      - Rinnegan_gravity
+      - Rinnegan_valid_contact_energy_absorption
+      - Black_Fire_visual_focus
+      - Swap_10m_real_occupants
+      - cursed_energy_reinforcement
+      - Cleave_Dismantle
+      - Furnace
+      - RCT
+      - Domain_Amplification
+      - World_Cutting_Slash
+      - selective_open_or_closed_SHINIGAMI_SHRINE
+      BLACKCURRENT:
+      - Lightning_Blade
+      - Sharp_Spear_5m
+      - Lightning_Hounds
+      - dart_volleys
+      - compatible_sword_coating_when_manifested
+    execution_note: No named-special/ultimate menu. Combine only currently earned mechanics that actually fit.
+    owner_dependencies: &id001
+    - canon/characters/kaze_current.md
+    - canon/characters/kaze_future_progression.md
+    - canon/characters/kaze_psychology.md
+    - state/current_state.yaml
+    - visuals/visual_manifest.yaml
+  Chris:
+    owner: chris_catfish_billy_current
+    categories:
+      GUNFIGHTING:
+      - earned_firearms
+      - earned_Dead_Eye_only
+      - two_hip_revolvers_CHOW_MAIN_HAMMER_TIME
+      - VIOLET_ASCENDANCY_EARNED_CURRENT_STATE_VERIFIED
+      FABRICATION:
+      - tools
+      - measurement
+      - repair
+      - prototyping
+      - THE_CRITIC
+      - THE_CRITIC_Teemo_optic_sensor_revision
+      - THE_CRITIC_Teemo_toxic_area_denial_architecture
+      - Teemo_soul_consciousness_bound_to_THE_CRITIC
+      - future_engineering_when_earned
+      - hidden_blade_evidence_gated_and_existing_serum_mask_maintenance
+      SALVAGE:
+      - looting
+      - appraisal
+      - dismantling
+      - storage
+      - donor_parts
+      - CATFISH_MEOW
+      COOKING:
+      - chef_knowledge
+      - resource_food_evaluation
+      - preparation
+      RDR2_SOCIAL:
+      - RDR2_active_obsession
+      - dual_monitor_RDR2_and_FLESHLIGHT_station
+      - local_silent_replay_freeze_and_saved_clips
+      - foot_pedal_local_video_controls
+      - divided_attention_and_public_banjo_commentary
+      - RDR2_language
+      - Arthur_relationship
+      - banjo_channel
+      - social_bargaining
+      - fourth_wall_behavior
+      CLOSE_QUARTERS:
+      - GREET_GREET_ANTAGONIZE_FIGHTING
+      - dirty_boxing
+      - clinch_wrestling
+      - gun_fu_when_earned
+      - BONER_knife_work
+      - right_wrist_hidden_blade_when_earned
+      - improvised_weapons
+      BOND_SWITCHING:
+      - rapid_bond_switch_when_Chris_exterior
+      - request_return_control_when_Billy_exterior
+      - zero_incumbency_active_state_routing
+      PREDATOR_MASK:
+      - authentic_Jungle_Hunter_artifact_after_Act_I_Ep2_handoff
+      - Chris_primary_engineering_Act_I_Ep3
+      - design_sensors_only_as_implemented_tested
+      - first_proper_test_Omega_transition
+      - one_Teemo_across_Critic_mask
+      - Arthur_information_link_only_when_implemented
+    owner_dependencies:
+    - canon/characters/chris_catfish_billy_current.md
+    - canon/characters/chris_catfish_billy_future.md
+    - state/current_state.yaml
+  Catfish_Billy:
+    owner: chris_catfish_billy_current
+    categories:
+      COMBAT:
+      - MUDCAT_WRESTLING
+      - banjo
+      - TWANG
+      - MY_NAME_IS_MUD
+      - MR_KRINKLES_PARADE
+      - Kancho
+      - Pocket_Sand
+      - body_mass_tail_barbels_mouth
+      - bite_limb_severing_when_durability_allows
+      - pouch_items
+      - voluntary_announcements
+      - skilled_banjo_combat_with_actual_geometry
+      SWALLOW_BELLY:
+      - fast_size_independent_swallow_after_access
+      - capture_cheese_behavior
+      - defensive_swallow_to_BOYS_CLUB
+      - immediate_routing
+      - containment
+      - Billy_controlled_release_or_spit
+      - digestion_choice
+      - BELLY_OF_THE_BILLY
+      - MEAT_CANYON_to_future_CATFISH_PENITENTIARY
+      SENSING_MOVEMENT:
+      - six_barbels
+      - aquatic_senses
+      - water_zero_drag
+      - tail_propulsion
+      - pursuit
+      MEME_MECHANICS:
+      - owner_defined_absurd_biology_or_event_logic_without_extra_engineering_explanation
+      BOND_SWITCHING:
+      - rapid_takeover_from_Chris
+      - rapid_reversion_when_Billy_chooses
+      - Billy_retains_final_reversion_authority
+      - zero_incumbency_active_state_routing
+    EARNED_SERUM_EVOLUTION:
+    - permanent_evolved_baseline_current
+    - camouflage_regeneration_senses_current
+    - exterior_bayou_distinct_from_BELLY_current
+    owner_dependencies:
+    - canon/characters/chris_catfish_billy_current.md
+    - canon/characters/chris_catfish_billy_future.md
+    - state/current_state.yaml
+  Daniel:
+    owner: daniel
+    categories:
+      HAND_TO_HAND:
+      - drunken_martial_arts
+      - breakdance_lucha
+      - striking
+      - throws
+      WEAPONS:
+      - spear_with_size_change
+      - Ninja_Assassin_style_chain_blade
+      - shurikens
+      - barefoot_and_tail_grips
+      CRYOMANCY:
+      - cold
+      - ice_anatomy
+      - weapons
+      - clones
+      - terrain
+      - snow
+      - SEE_FOOD_actual_vomit_and_frozen_puke_family_when_chosen
+      MOVEMENT_MISCHIEF:
+      - existing_simian_movement
+      - hair_tools_scouts_decoys
+      - shapeshifting_without_borrowed_powers
+      - magical_lock_opening
+      - immobilization_spell
+      - spear_drawn_protective_circle
+      - cloud_somersault
+      - pickpocket_lockpick_deception
+      ADAPTATION:
+      - MONKEY_SEE_MONKEY_DO
+      - DRUNKEN_SYNTHESIS
+      - PROOF
+    owner_dependencies:
+    - canon/characters/daniel_repertoire.yaml
+    - canon/characters/daniel_humor.md
+    - state/current_state.yaml
+    execution_note: All eleven established forms unlocked by post-s29 user correction; exact active form/limits
+      remain state/owner-specific. No new entrance, scene or arbitrary borrowed Wukong power.
+  Arthur:
+    owner: chris_catfish_billy_future
+    categories:
+      GUNFIGHTING:
+      - source_faithful_1899_gunfighter_judgment
+      - Dead_Eye_source_skill_where_established
+      - revolver_rifle_weapon_transitions
+      - cover_angle_line_of_fire
+      CYBER_BODY:
+      - post_blast_only
+      - permanent_compatible_BLACKLIGHT
+      - rebuilt_limbs_heart_and_right_eye
+      - strength_load_and_recoil_routing
+      - machine_life_coordination_after_offscreen_post_rebuild_integration
+      SENSORS_TRACKING:
+      - post_blast_red_cyber_eye
+      - magnification_low_light_thermal_range_vector_recording
+      - evidence_bounded_threat_estimate
+      COUNT_PLATFORM:
+      - post_blast_carried_current
+      - HIGH_NOON_to_THE_COUNT_one_transforming_primary_platform
+      - UNSHAKEN_separate_revolver_shared_support_architecture
+      - shared_feedstock_bounded_generated_ammunition
+      - hold_trigger_charge_with_weapon_specific_damage_expression
+      - THE_COUNT_safety_and_Hypercharge_full_charge_equivalent_each_shot
+      - Arthur_defined_authorization_and_emergency_handoff
+      - BLACKLIGHT_self_damage_regeneration_keeps_pace_with_supported_use
+      DEFENSE_RECOVERY:
+      - post_blast_BLACKLIGHT_recovery
+      - Vibranium_kinetic_capture_where_architecture_applies
+      - real_resource_and_damage_limits
+      MAINTENANCE_RESOURCES:
+      - compatible_feedstock_material_energy
+      - generated_round_or_shell_architecture_per_weapon_form
+      - field_maintenance_and_custody
+      CHRIS_TEEMO_LINK:
+      - unique_encrypted_unlimited_range_cross_dimensional_voice_video_data_link_when_functional
+      - bidirectional_selected_sensor_profile_marker_transfer
+      - no_remote_motor_or_weapon_control
+    execution_note: Full carried Cyber-Arthur + UNSHAKEN pair + HIGH NOON/THE COUNT one transforming primary; bounded
+      feedstock/charge/aim/recoil. Historical first ordinary full-charge retained; actual Piltover/Zaun fully charged
+      use required Ep2 with persistent physical consequences. No discarded-route Hypercharge knowledge imported.
+hard_negatives:
+- id: KAZE_NO_COMBAT_CLAWING
+  value: false
+  meaning: No claw swipes, scratches/rakes, or claw-hand fighting substitute.
+- id: FLESHLIGHT_MATTER_TRANSFER
+  value: false
+  meaning: Hat-aperture observation does not pass hands, weapons, objects, salvage or ammunition.
+- id: FLESHLIGHT_AUDIO_CAPTURE
+  value: false
+  meaning: The local FLESHLIGHT live video, replay and saved clips contain images only; no new exterior microphone,
+    audio track or inbound-audio route.
+- id: FLESHLIGHT_REPLAY_WORLD_CONTROL
+  value: false
+  meaning: Local pause/replay controls do not pause, rewind, restore or control exterior events, Billy, swallowing
+    or digestion.
+- id: FLESHLIGHT_RECOIL_SUPPORT
+  value: false
+  meaning: THE FLESHLIGHT cannot brace THE CRITIC or route recoil.
+- id: FLESHLIGHT_OUTSIDER_VIEW_IN
+  value: false
+  meaning: Outsiders cannot look through Billy hat aperture into BELLY OF THE BILLY.
+- id: BANJO_MATTER_TRANSFER
+  value: false
+  meaning: Banjo is outward audio, not a matter channel.
+  value: false
+timed bark may serve roast-relay response.
+- id: BLACKLIGHT_SOUL_DISGUISE
+  value: false
+  meaning: Biological disguise does not copy unique soul/divine/conceptual identity or authority.
+- id: PROJECT_PRESENTATION_OWNS_CAUSALITY
+  value: false
+  meaning: Presentation follows resolution and cannot choose outcomes.
+- id: COUNT_HIGH_NOON_SIMULTANEOUS_DUPLICATES
+  value: false
+  meaning: HIGH NOON and THE COUNT are two states of one transforming primary platform, not independent simultaneous
+    primaries.
+- id: COUNT_ALLSPARK_CONSCIOUSNESS
+  value: false
+  meaning: AllSpark contribution supplies machine-life reflex/adaptive coordination only; THE COUNT and Arthur cybernetics
+    do not gain an independent mind.
+- id: TEEMO_CRITIC_JARVIS_AI
+  value: false
+  meaning: Current Teemo-in-THE-CRITIC is Teemo soul-consciousness bound to the rifle, not AI/JARVIS/aimbot/omniscient
+    computer.
+- id: CATFISH_CURRENT_SELF_ESCAPE_PRELOAD
+  value: false
+  meaning: Billy-controlled release/regurgitation is the only currently established BELLY OF THE BILLY exit; future
+    Penitentiary breakout mechanism stays unresolved until earned.
+- id: ARTHUR_PREBLAST_CYBER_PRELOAD
+  value: false
+  meaning: Historical pre-blast scenes still cannot preload Cyber-Arthur. At the current Second Temporal Relaunch
+    pilot opening, Cyber-Arthur, UNSHAKEN, HIGH NOON/THE COUNT and AllSpark/IDC Power Stone integration are carried
+    earned state.
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  value: false
+  meaning: Old Kamui/Kokugan remains retired; s29 right Eternal Mangekyō/left Six-Tomoe replacement is current.
+    Images cannot override it.
+- id: MINI_BILLY_STABLE_COEXISTENCE
+  value: false
+  meaning: No mini-Billy exists in current execution; inside-out switching preserves one exterior body and the inactive
+    full-size partner inside.
+- id: CHRIS_BILLY_EXTERIOR_STATE_INERTIA
+  value: false
+  meaning: Chris or Billy being the current exterior state does not itself justify keeping that state; the owner
+    resolves switching from actual motive, utility, timing and agency with no quota.
+- id: RAPID_BOND_SWITCH_INVULNERABILITY
+  value: false
+  meaning: The rapid bond switch is near-instant but grants no teleportation, phasing, invulnerability frames, automatic
+    restraint escape, injury reset or position reset.
+- id: UNCLE_RUCKUS_ACTIVE_NARRATOR
+  value: false
+  meaning: Uncle Ruckus removed. Black Mimir ordinary narrator; only specifically authorized brief S3 Deadpool hijack
+    is allowed.
+- id: PRESENTATION_CHANGES_RESOLVED_CAUSALITY
+  value: false
+  meaning: Presentation CRFA may change disclosure and style only; it cannot rewrite resolved events, chronology,
+    actor choice, mechanics, injuries, deaths, resources, knowledge or consequence.
+- id: OFFSCREEN_MEANS_PAUSED
+  value: false
+  meaning: Materially active actors/factions continue from their own motives off-camera; tiered simulation is a
+    performance strategy, not a pause.
+- id: BIG_NAME_SURVIVAL_OR_DURATION_PROTECTION
+  value: false
+  meaning: Fame itself grants nothing. Explicit S37 named authoring survival constraints control setup selection;
+    never invent immunity or erase valid outcomes.
+- id: NARRATOR_STORY_STRUCTURE_AWARENESS
+  value: false
+  meaning: Black Mimir may derail emotionally but never narrates episode/plot/story construction as in-world fact.
+- id: SWALLOWED_EXPLOSIVE_PROPAGATION
+  value: false
+  meaning: Explosions after legitimate Billy intake do not injure Billy or BELLY OF THE BILLY occupants; this does
+    not universalize to exotic nonphysical effects.
+- id: PENITENTIARY_FUTURE_SEASON_FORESHADOW
+  value: false
+  meaning: CATFISH PENITENTIARY may grow visibly in Season Two, but narration never advertises a future-season payoff.
+- id: KAZE_BASELINE_VISIBLE_BLACK_MARROW
+  value: false
+  meaning: Black Marrow is not visibly carried at baseline; Kaze manifests it from/reintegrates it into his body.
+- id: OMEGA_TEEMO_PRELOAD_BEFORE_MASK_TEST
+  value: false
+  meaning: Current Teemo stays post-ASU and Critic-only until the future on-screen first completed Predator-mask
+    test triggers the Omega transition.
+- id: PREDATOR_MASK_FULL_SUITE_PRETEST
+  value: false
+  meaning: Mask is not yet transferred/integrated at reboot root; full suite requires actual engineering/testing.
+- id: ARTHUR_CHRIS_LINK_REMOTE_CONTROL
+  value: false
+  meaning: Cross-dimensional link shares information/calls only; it never grants remote body, weapon, aim or Dead
+    Eye control.
+- id: KAZE_BLACKLIGHT_EXTRA_WEAPON_MORPHS
+  value: false
+  meaning: No new BLACKLIGHT weapon morphs beyond Black Marrow; no stretching/tendril combat substitute.
+source_layers:
+  PROJECT: hot execution runtime and controlling active owners
+  NOTION: control plane / staged and committed decisions / source map / relations; not mutable-state authority
+  GOOGLE_DRIVE: deep archive / originals / large files / backups / old cutovers / cold evidence
+  GITHUB: versioning / diffs / rollback / validator and compiler scripts / automated tests
+  READWISE: optional external research intake/highlights; never canon by storage alone
+  status: Architectural roles only. No external service is required or certified installed; all controlling owners
+    are in the clean manifest. Optional archives/tools never outrank those owners.
+accepted_part_delta_fields:
+- location_presence
+- injuries_forms
+- possessions_resources_ammunition
+- custody_prisoners
+- knowledge_belief_transmission
+- objectives
+- relationships_reputation
+- deaths_survival
+- acquisitions_progression
+- geography_institutions
+- unresolved_additions_resolutions
+rule_registry:
+  PLAY_SOURCE_CLOSURE:
+    owner: runtime
+    section: Authority and bootstrap
+  PART_FRESH_EXECUTION:
+    owner: engine
+    section: S24 working continuation — existing CRE-12 pending_event
+  CAMERA_WORLD_FIRST:
+    owner: engine
+    section: World-first steady state
+  CAMERA_ZERO_INCUMBENCY:
+    owner: engine
+    section: S24 roster-aware camera selection — existing CRE-02/07/11/14
+  CAMERA_NO_FORCED_ROTATION:
+    owner: engine
+    section: S24 roster-aware camera selection — existing CRE-02/07/11/14
+  CAMERA_CLOSING_WINDOW_TIEBREAK:
+    owner: engine
+    section: CRE-02 — Execution cycle, adaptive causal-resolution budget and responsibility separation
+  BEAT_RETURN_REQUIRES_DELTA:
+    owner: engine
+    section: S24 scene-return and progression checks — existing CRE-11/14
+  MUST_SHOW_IRREVERSIBLE:
+    owner: engine
+    section: Major-event visibility
+  ENSEMBLE_BALANCE_DIAGNOSTIC:
+    owner: engine
+    section: S24 roster-aware camera selection — existing CRE-02/07/11/14
+  WHOLE_WORLD_CONTINUES:
+    owner: engine
+    section: CRE-07 — Consequences, causal shadows, off-screen agency, absences and scars
+  NO_FILLER_STATE_DELTA:
+    owner: engine
+    section: S24 scene-return and progression checks — existing CRE-11/14
+  UNKNOWN_FAIL_CLOSED:
+    owner: engine
+    section: Validation and fail-closed behavior
+  ACCEPTANCE_ZERO_CONTAMINATION:
+    owner: engine
+    section: S24 working continuation — existing CRE-12 pending_event
+  STATE_CONSERVATION:
+    owner: engine
+    section: CRE-07 — Consequences, causal shadows, off-screen agency, absences and scars
+  OPEN_OBLIGATION_MEMORY:
+    owner: engine
+    section: CRE-13 — Compressed record contract and ownership map
+  CONSEQUENCE_COMPLETENESS:
+    owner: engine
+    section: CRE-07 — Consequences, causal shadows, off-screen agency, absences and scars
+  RELATIONSHIP_DIMENSIONS:
+    owner: engine
+    section: CRE-04 — Individual agency, institutional actors, relationships and counterfactual character validation
+  ACTOR_INTENT_CONTINUITY:
+    owner: engine
+    section: CRE-04 — Individual agency, institutional actors, relationships and counterfactual character validation
+  FAILURE_MEMORY:
+    owner: engine
+    section: CRE-06 — Evidence, investigation, adversary learning and distributed response
+  ACTOR_MEMORY_STRATA:
+    owner: engine
+    section: CRE-05 — Information transport, objective truth, actor belief and institutional knowledge separation
+  ACTOR_DECISION_CONTEXT:
+    owner: engine
+    section: CRE-04 — Individual agency, institutional actors, relationships and counterfactual character validation
+  ACTIVE_SITUATION_AFFORDANCES:
+    owner: engine
+    section: CRE-04 — Individual agency, institutional actors, relationships and counterfactual character validation
+  BOUNDED_LOCAL_ACTION_TEST:
+    owner: engine
+    section: CRE-10 — Prospective state, impossibility discovery, future-plan veto, emergence and branch preflight
+  COUNTERFACTUAL_SCENE_VALUE:
+    owner: engine
+    section: S24 scene-return and progression checks — existing CRE-11/14
+  EVENT_PRE_POST_CONDITIONS:
+    owner: engine
+    section: CRE-12 — Event/part projection, transactional acceptance, post-acceptance verification and rollback
+  STATE_DIFF_QA:
+    owner: engine
+    section: CRE-12 — Event/part projection, transactional acceptance, post-acceptance verification and rollback
+  DETERMINISTIC_STATE_REPLAY:
+    owner: engine
+    section: CRE-12 — Event/part projection, transactional acceptance, post-acceptance verification and rollback
+  TEMPORAL_FACT_VALIDITY:
+    owner: engine
+    section: CRE-08 — Local clocks and cross-universe time
+  TEMPORAL_CONSISTENCY:
+    owner: engine
+    section: CRE-08 — Local clocks and cross-universe time
+  ENTITY_EVENT_DUAL_VIEW:
+    owner: engine
+    section: CRE-13 — Compressed record contract and ownership map
+  CAUSAL_RETRIEVAL:
+    owner: engine
+    section: Canon Compiler
+  SOURCE_FRESHNESS_GATE:
+    owner: engine
+    section: Dependency invalidation
+  CAMERA_STARVATION_DIAGNOSTIC:
+    owner: engine
+    section: S24 roster-aware camera selection — existing CRE-02/07/11/14
+  DIAGNOSTIC_EXPLAINABILITY:
+    owner: engine
+    section: Validation and fail-closed behavior
+  DERIVED_VIEWS_NOT_TRUTH:
+    owner: engine
+    section: Dependency invalidation
+  SEMANTIC_DRIFT_FAIL:
+    owner: engine
+    section: Validation and fail-closed behavior
+  IMMERSION_FIRST_NARRATION:
+    owner: narrator_shared
+    section: IMMERSION FIRST / SHOW ONCE
+  EPISODE_NUMBER_TITLE_HEADER:
+    owner: narrator_shared
+    section: EPISODE IDENTITY
+  FIRST_PRESENTATION_KIT_ORIENTATION:
+    owner: narrator_shared
+    section: FIRST-PRESENTATION / NEW-VIEWER ORIENTATION
+  BLACK_MIMIR_SOLE_NARRATOR:
+    owner: narrator_shared
+    section: BLACK MIMIR — SOLE ACTIVE NARRATOR
+  NARRATOR_FACT_INTERPRETATION_FIREWALL:
+    owner: narrator_shared
+    section: BLACK MIMIR — SOLE ACTIVE NARRATOR
+  ONE_OWNER_PER_RULE:
+    owner: engine
+    section: Meta-arbitration and architecture compression
+  UNIVERSAL_CAUSAL_COMBAT_RESOLUTION:
+    owner: engine
+    section: Universal causal combat resolution — no name protection
+  HARD_FUTURE_NO_SURVIVAL_ARMOR:
+    owner: engine
+    section: Hard futures / no survival armor / no choreography forcing
+  PRESENTATION_CRFA:
+    owner: narrator_shared
+    section: PRESENTATION CRFA — NARRATIVE ARCHITECTURE ROUTER
+  DYNAMIC_FOCALIZED_GENRE_MODULATION:
+    owner: narrator_shared
+    section: DYNAMIC FOCALIZED GENRE MODULATION
+  NONLINEAR_TEMPORAL_PRESENTATION:
+    owner: narrator_shared
+    section: NONLINEAR / TEMPORAL STORYTELLING
+  STORY_TIME_DISCOURSE_TIME_FIREWALL:
+    owner: narrator_shared
+    section: NONLINEAR / TEMPORAL STORYTELLING
+  PARAGRAPH_FLOW_FRAGMENT_SCARCITY:
+    owner: narrator_shared
+    section: PARAGRAPH FLOW / PROSE CADENCE
+  HERO_VILLAIN_MONIKER_PRIMACY:
+    owner: narrator_shared
+    section: HERO / VILLAIN NAME PRIMACY
+  PRE_PLAYBACK_QA_GATE:
+    owner: narrator_shared
+    section: PRE-PLAYBACK QA GATE
+  AUTONOMOUS_OFFSCREEN_LIFE:
+    owner: engine
+    section: Autonomous off-screen life / no protagonist gravity
+  CONFLICT_ORIGIN_DIVERSITY:
+    owner: engine
+    section: Conflict-origin diversity
+  COOPERATIVE_COMBAT_SYNERGY:
+    owner: engine
+    section: Cooperative combat / team synergy
+  NO_CONVENIENCE_SIDELINING:
+    owner: engine
+    section: No-convenience sidelining / progression participation
+  CHRIS_BILLY_RAPID_BOND_SWITCH:
+    owner: chris_catfish_billy_current
+    section: TRANSFORMATION / RAPID BOND SWITCH
+  CHRIS_BILLY_ZERO_INCUMBENCY_SWITCHING:
+    owner: chris_catfish_billy_current
+    section: POST-ARTHUR ACTIVE-STATE ROUTING / ZERO-INCUMBENCY SWITCHING
+  STRUCTURAL_REPETITION_DETECTION:
+    owner: narrator_shared
+    section: SCENE / EPISODE ARCHITECTURE VARIATION
+  RESOLUTION_PRESENTATION_FIREWALL:
+    owner: engine
+    section: Presentation CRFA / resolution firewall
+  THE_COUNT_MIMIR_DISRUPTION:
+    owner: narrator_shared
+    section: THE COUNT — BLACK MIMIR DISRUPTION RELATIONSHIP
+  GENRE_GRAMMAR_REGISTRY:
+    owner: narrator_shared
+    section: Lazy Genre Grammar Registry
+  NEW_VIEWER_CONTINUITY_REWARD:
+    owner: narrator_shared
+    section: FIRST-PRESENTATION / NEW-VIEWER ORIENTATION
+  MIMIR_CONTEXTUAL_DERAILMENT:
+    owner: narrator_shared
+    section: BLACK MIMIR — CONTEXTUAL DERAILMENT / NO STORY-AWARENESS
+  OFFSCREEN_SCENE_MATERIALIZATION:
+    owner: engine
+    section: Off-screen causal centers as scenes
+  PILOT_TEEMO_FLASHBACK_OPENING:
+    owner: engine
+    section: S22 pilot presentation boundary
+  KAZE_PATTERN_INTERRUPTS_CHOREOGRAPHY:
+    owner: kaze_psychology
+    section: 0B.1 S22 IMPATIENCE / PATTERN-INTERRUPTION ENFORCEMENT
+  NORRA_DISRESPECT_THRESHOLD:
+    owner: kaze_current
+    section: NORRA — SECOND-RELAUNCH DISRESPECT THRESHOLD
+  CHRIS_DUAL_MONITOR_STATION:
+    owner: chris_catfish_billy_current
+    section: CHRIS — DUAL-MONITOR RDR2 / THE FLESHLIGHT STATION — COMMITTED s23
+  TEEMO_CRITIC_RELATIONSHIP:
+    owner: chris_catfish_billy_current
+    section: TEEMO-IN-THE-CRITIC — SPEECH / RESENTMENT / CHRIS RELATIONSHIP
+  BILLY_HAZARD_SWALLOW:
+    owner: chris_catfish_billy_current
+    section: BILLY — DANGEROUS / EXPLOSIVE / ABSURD-SCALE SWALLOWING
+  CATFISH_PENITENTIARY_LIVING_THREAD:
+    owner: chris_catfish_billy_current
+    section: MEAT CANYON -> CATFISH PENITENTIARY — LIVING CUMULATIVE PRISON
+  BANDLE_DIRECT_TEEMO_REVEAL:
+    owner: event/knockturnal.md
+    section: S33 pilot presentation spine / Bandle reveal
+  WORKING_CONTINUATION:
+    owner: engine
+    section: S24 working continuation — existing CRE-12 pending_event
+  ROSTER_AWARE_CAMERA_SELECTION:
+    owner: engine
+    section: S24 roster-aware camera selection — existing CRE-02/07/11/14
+  READABLE_PAGE_AND_TTS:
+    owner: narrator_shared
+    section: READABLE ON THE PAGE / CLEAR THROUGH TTS
+  OCCUPIED_OBJECT_INTAKE_FILTER:
+    owner: chris_catfish_billy_current
+    section: OCCUPIED LARGE OBJECTS — AUTOMATIC INTAKE SEPARATION
+  COMPACT_WORLD_RETRIEVAL:
+    owner: engine
+    section: CRE-02/13 retrieval and world index
+  RECOVERY_STATE_COMPRESSION:
+    owner: engine
+    section: CRE-05/07/12/13 recovery and compact state
+  AGENCY_PERFORMANCE_DIAGNOSTICS:
+    owner: engine
+    section: CRE-04/11/14 diagnostic enforcement
+  POST_RENDER_LISTENING_DIAGNOSTICS:
+    owner: engine
+    section: CRE-11/14 post-render listening and diagnostics
+  MEAT_CANYON_BRIEF_HIGHLIGHTS:
+    owner: narrator_shared
+    section: MEAT CANYON / CATFISH PENITENTIARY — brief highlights by default
+  CONSEQUENCE_DISCLOSURE_COMPRESSION:
+    owner: narrator_shared
+    section: Consequences without a compulsory aftermath loop
+  NO_GUARANTEED_CURIOSITY_PAYOFF:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  NO_CLUE_DAISY_CHAINS:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  EVIDENCE_FIRST_GEOGRAPHY:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  ENCOUNTER_INDEPENDENCE:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  STRUCTURAL_REPETITION_CHECK:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  INTERACTION_SATURATION:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  ESTABLISHED_CHARACTERIZATION_COMPRESSION:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  ORDINARY_INTERVALS_VALID:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  CAMERA_PRESSURE_OVER_PROTAGONIST_MOMENTUM:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  INDEPENDENT_PRESSURE_MAY_FIND_KAZE:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  NO_REPLACEMENT_FORMULA:
+    owner: engine
+    section: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+  NO_CONSEQUENCE_BANKING:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  PHYSICAL_REACTION_TIME:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  THREATS_INTERRUPT_SCENES:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  CONFLICT_THRESHOLDS_EXECUTE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  NO_REPEATED_WARNING_PHASE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  NO_COMBAT_WARMUP_REQUIREMENT:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  COMBAT_TIME_NOT_PROSE_TIME:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  SIMULTANEOUS_ACTION:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  DECISIVE_MISMATCHES_RESOLVE_FAST:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  ESCAPE_AT_SURVIVAL_THRESHOLD:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  PURSUIT_ON_VALID_ROUTE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  INJURIES_APPLY_IMMEDIATELY:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  WITNESSES_REACT_IMMEDIATELY:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  DISTRIBUTED_INSTITUTIONAL_RESPONSE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  FAST_INFORMATION_NOT_OMNISCIENCE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  CONSEQUENCES_COLLIDE_MID_PLAN:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  COMPRESS_LATENCY_NOT_CAUSALITY:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  NO_CONFLICT_PRESERVATION:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  FASTER_REALISM_NOT_MORE_VIOLENCE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  SILENT_MICRO_TIMELINE:
+    owner: engine
+    section: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+  UNSUPPORTED_CONVENIENCE_SUFFIX_REPAIR:
+    owner: engine
+    section: S27 evidence-bounded local suffix repair — existing CRE-01/12/14
+  SEMANTIC_PROJECTION_PARITY:
+    owner: engine
+    section: S28 semantic projection contracts
+  SEQUENCE_INFORMATION_NOT_AUTOPASS:
+    owner: engine
+    section: S28 sequence-level repetition decisions
+  INTERRUPTIBLE_ACTION_SUFFIX:
+    owner: engine
+    section: S28 actions in progress and interruption boundaries
+  GENERATED_OUTPUT_EVIDENCE_CLASSES:
+    owner: engine
+    section: S28 generated-output evidence and testing
+  VERIFIED_DELIVERY_CHECKPOINT:
+    owner: engine
+    section: S28 exact continuation evidence preservation
+  KAZE_VISUAL_CURRENT:
+    owner: kaze_future_progression
+    section: S30 KAZE VISUAL LOCK
+  KAZE_RYUK_PERCEPTION:
+    owner: kaze_future_progression
+    section: S30 SUPERNATURAL SIGHT — BOUNDED CROSSOVER RULE
+  KAZE_STRATEGY_LOYALTY:
+    owner: kaze_psychology
+    section: S30 STRATEGY, LEADERSHIP AND LOYALTY
+  CHRIS_PRIORITY_PROJECTS:
+    owner: chris_catfish_billy_future
+    section: CHRIS — TWO PRIORITY PROJECTS
+  DANIEL_MYTHIC_ADDITIONS:
+    owner: daniel
+    section: S30 DANIEL MYTHIC ADDITIONS
+  DANIEL_STRATEGIC_DECEPTION:
+    owner: daniel
+    section: S30 DANIEL DECEPTION AND GROUP STRATEGY
+  PRESENTATION_REACTION_REPETITION:
+    owner: narrator_shared
+    section: S30 VOICE, REPETITION AND PHYSICAL SCALE
+  ATLAS_REFERENCE_SCOPE:
+    owner: runeterra_core
+    section: S30 APPROVED REFERENCE ATLAS
+  SOURCE_THREE_LAYER_FIREWALL:
+    owner: runtime
+    section: Authority and bootstrap
+  MANIFEST_SELECTOR_PARITY:
+    owner: runtime
+    section: Accepted root and selected continuation
+  COORDINATED_LIVING_WORLD:
+    owner: engine
+    section: S30 coordinated living-world architecture — existing CRE-00 through CRE-14
+  KAZE_INTEGRATED_BODY_FIRST_COMBAT:
+    owner: kaze_current
+    section: S32 BODY-HORROR / EYE / BLACKCURRENT / SHRINE EXECUTION PRIORITY
+  CHRIS_PREDATOR_MASK:
+    owner: chris_catfish_billy_current
+    section: S32 CURRENT CHRIS KIT / JUNGLE HUNTER MASK BUILD
+  TEEMO_OMEGA_MASK_FIRST_TEST:
+    owner: chris_catfish_billy_current
+    section: S32 FUTURE FIRST-TEST TEEMO PRANK / OMEGA TRANSITION
+  CHRIS_TEEMO_ARTHUR_LINK:
+    owner: chris_catfish_billy_current
+    section: S32 CHRIS/TEEMO ↔ CYBER-ARTHUR UNIQUE LINK
+  POST_PLAYBACK_SNOWBALL:
+    owner: engine
+    section: S32 POST-PLAYBACK SNOWBALL / CAMERA-STARVATION CORRECTION
+  ACT_THREE_EPISODE_DELIVERY:
+    owner: narrator_shared
+    section: Act delivery contract
+  ABSOLUTE_PRODUCTION_FIREWALL:
+    owner: narrator_shared
+    section: Absolute production firewall
+  REBOOT_PHASE_EXCLUSIVITY:
+    owner: runeterra_core
+    section: LIVING RUNETERRA — SOURCE ECOLOGY AUTHORITY
+retrieval_contract:
+  bootstrap:
+  - manifest
+  - runtime
+  - current_state
+  - hot_runtime_if_hash_AND_projection_match
+  - execution_index
+  load_policy: Use the selected boundary and requested material recipe. Load only source pointers, region/event
+    route and decision-relevant records. Expand complete material closure; regional membership alone never loads
+    every champion. Full owner packets remain fallback when a narrow recipe is insufficient.
+  material_packet_fields:
+  - packet_id
+  - base_checkpoint
+  - task
+  - seed_entities
+  - seed_domains
+  - required_modules
+  - required_state_paths
+  - required_event_refs
+  - required_unknown_refs
+  - required_visual_refs
+  - unclosed_dependencies
+  - closure_status
+  dependency_edges:
+  - REQUIRES
+  - CAUSED_BY
+  - LEARNED_FROM
+  - SUPERSEDES
+  - CONTRADICTS
+  - DEPENDS_ON
+  - KNOWN_BY
+  - BELIEVED_BY
+  - WITNESSED_BY
+  - HIDDEN_FROM
+  - ENABLES
+  - DISABLES
+  - MODIFIES
+  - PROHIBITS
+  - UNRESOLVED_DEPENDENT
+  - PROVENANCE_SUPPLIED_BY
+  fail_closed: true
+  ordinary_play_metadata:
+  - state/HOT_RUNTIME.yaml#/selected_playback_state
+  - EXECUTION_INDEX.yaml#material_closure_contract
+  demand_load:
+    event/roster.yaml: exact identity/snapshot/group/scope ambiguity
+    state/accepted_events.jsonl: exact recovery/replay/transaction
+    derived/STATE_VIEWS.yaml: knowledge/resource/custody/obligation dependency
+    derived/JOURNAL_INDEX.yaml: transaction lookup
+    derived/OWNER_SECTIONS.yaml: bounded owner excerpts with complete material closure
+    reference/runeterra/core.md: regional ecology, source reconciliation, branch overlays and cross-region carriers
+    reference/runeterra/key_profiles.md: twin-city full standardized entity fields or detailed key voices
+    reference/runeterra/champion_appendix.md: remaining full regional entity fields
+derived_views:
+  material_retrieval_packet: PREFLIGHT; disposable; source closure only
+  actor_decision_context: PREFLIGHT; disposable; current actor decision inputs
+  active_situation_affordances: PREFLIGHT; disposable; available actions from established contexts
+  open_obligation_view: PREFLIGHT; derived from accepted consequences/objectives
+  temporal_constraint_graph: PREFLIGHT; partial-order only
+  entity_event_dual_projection: PREFLIGHT/QA; current entity view linked to accepted event history
+  resolved_event_packet: PREFLIGHT/EPISODE_PROJECTION; simulation-to-presentation handoff
+  world_state_inspector: QA only; evidence-grounded explanations
+  semantic_drift_report: QA only
+  change_impact_map: QA/maintenance only
+  genre_grammar_registry: PRESENTATION; derived/non-authoritative; compact roster-wide genre affinities plus demand-driven
+    deepening for active characters; never actor knowledge or canon
+  selected_playback_state: hash-gated disposable reference view; sole mutable authority remains current_state
+  roster_authoring_readiness: hash-gated disposable reference view; sole mutable authority remains current_state
+  active_centers: hash-gated disposable reference view; sole mutable authority remains current_state
+  shared_knowledge_resource_state: hash-gated disposable reference view; sole mutable authority remains current_state
+  audience_orientation_diagnostics: hash-gated disposable reference view; sole mutable authority remains current_state
+  runeterra_ecology: Owner-projected regional ecology; no activation, time or knowledge writes
+maintenance_tiers:
+  PATCH: affected owner + references + targeted schemas/tests
+  SYSTEM_BATCH: affected owner closure + semantic drift + schema impact + integration/regression + packaging
+  FULL_CUTOVER: full manifest/hash/schema + journal replay + semantic/negative/integration/edge/acceptance + rollback
+    + archive verification
+contradiction_taxonomy:
+- authority
+- identity_variant
+- presence_location
+- chronology
+- knowledge_belief
+- intent_agency
+- capability_availability
+- mechanics_provenance
+- resource_custody
+- injury_body_state
+- progression
+- relationship
+- institution
+- geography
+- consequence
+- prospect_future
+- presentation
+- acceptance_transaction
+change_impact:
+  camera:
+  - camera_freeze
+  - zero_incumbency
+  - no_forced_rotation
+  - closing_window_tiebreak
+  - return_requires_delta
+  - milestone_visibility
+  acceptance:
+  - journal_replay
+  - duplicate_delta
+  - rollback
+  - stale_projection
+  - current_state_rebuild
+  - hot_runtime_regeneration
+  knowledge:
+  - narrator_actor_firewall
+  - witness_transmission
+  - rumor_truth
+  - memory_route
+  mechanics:
+  - full_toolkit
+  - future_gain_gate
+  - cross_system_directionality
+  - resistance
+  - unknown_fail_closed
+  retrieval:
+  - material_owner_missing
+  - uncertain_relevance_load
+  - stale_cache
+  - causal_dependency_walk
+  temporal:
+  - impossible_travel
+  - early_information
+  - simultaneous_presence
+  - unknown_duration
+  presentation:
+  - qa_leakage
+  - director_tamper
+  - tts_orientation
+  - joke_physics
+  - immersion_first
+  - narrator_fact_interpretation
+  novelty_latency:
+  - function-level repetition
+  - independent evidence/geography
+  - noncompulsory curiosity payoff
+  - interaction saturation
+  - local micro-timeline
+  - information transport
+  - immediate injury/response
+  - independent support-set invalidation
+  - no accepted-state drift
+  runeterra_ecology:
+  - owner sections
+  - regional views
+  - relationship closure
+  - source refs
+  - snapshot/body exclusivity
+  - information/consequence paths
+  - world projection parity
+retirement_registry:
+  FIXED_EVENT_PART_COUNT:
+    status: RETIRED
+    replacement: adaptive event length / rolling causal horizon
+  COMPLETE_EVENT_SCRIPT_BEFORE_PLAY:
+    status: RETIRED
+    replacement: predictive rolling horizon
+  MANDATORY_WTF_ENDING:
+    status: RETIRED
+    replacement: natural changed-state boundary
+  AUTOMATIC_POST_PART_SUMMARY:
+    status: RETIRED
+    replacement: internal bookkeeping only unless requested
+  FULL_SOURCE_REREAD_EVERY_PLAY:
+    status: RETIRED
+    replacement: PLAY_SOURCE_CLOSURE / CAUSAL_RETRIEVAL
+  SCENE_MOMENTUM_INHERITANCE:
+    status: RETIRED
+    replacement: PART_FRESH_EXECUTION / CAMERA_ZERO_INCUMBENCY
+  CHRIS_RETIRED_BACKLOG:
+    status: RETIRED
+    replacement: Hidden blade and serum only; see CHRIS — TWO PRIORITY PROJECTS
+  OLD_KAZE_TATTOO_REFERENCES:
+    status: RETIRED
+    replacement: S30 KAZE VISUAL LOCK and final approved image
+    status: RETIRED
+    replacement: Explicit post-s29 current availability; images cannot reinstate gates
+source_policy:
+  one_canonical_definition_per_mechanic: true
+  capability_separate_from_availability: true
+  unknown_stays_unknown: true
+  physical_file_consolidation_may_bundle_logical_owners: true
+  one_canonical_definition_per_rule: true
+  stable_rule_ids: true
+  derived_views_non_authoritative: true
+  causal_retrieval_over_keyword_only: true
+  current_state_sole_mutable_authority: true
+  hot_runtime_derived_only: true
+  physical_consolidation_preserves_logical_owners: true
+  performance_optimization_never_reduces_simulation_depth: true
+  derived_dependency_validation: Validate all transitive dependencies, including research readiness, before using
+    any derived view; correct hashes alone do not prove projection contents.
+continuation_routing:
+  owner: authority/RUNTIME.md
+  state: state/current_state.yaml
+  checkpoint_pointer: /checkpoint
+  delivery_pointer: /playback
+  pending_pointer: /pending_event
+  initial_pending: null
+  old_cursor_selection: false
+  interruption: resume only verified prefix from this reboot; no skip, replay or backfill
+  selected_domain: DELIVERED_PROVISIONAL_NOT_ACCEPTED
+  accepted_pointer: /accepted_story
+coverage_routing:
+  owner: engine
+  scope: full admitted imported registry plus fixed host roster metadata
+  deep_load: material candidate owners only
+  derived_state: state/current_state.yaml::pending_event.presentation.coverage
+  counts_are_not_quotas: true
+architecture_contract:
+  module_set: MANIFEST.logical_modules
+  live_owners: Responsibility before authority; no last-paragraph-wins rule
+  physical_and_logical_separation: true
+  cold_evidence_role: History/recovery only; historical statuses cannot reactivate old rules
+  optional_missing_details: Block dependent use, not the whole project
+  state_binding: Manifest binds current reboot checkpoint/playback and exact current_state hash; no old pending
+    frontier.
+  instruction_snapshot: authority/RUNTIME.md#installable-project-instructions
+  readiness_selector_types:
+  - existing text selector
+  - JSON pointer to explicit source facts; separate deep-profile gate
+reliability_contracts:
+  authority: routing/schema only
+  projection_contract: Every derived view declares source dependencies, projection recipe and content hash. Exact
+    source content must match, not hashes alone. Runtime rejects dependency or projection drift.
+  view_validator: audit companion compile_views.py / validate_qapx.py; executable helpers are QA artifacts, declarative
+    owner contracts remain in clean set
+  delivery_evidence: verified complete output vs partial/unsent plan; no twice-counted delivery
+  no_play_in_qa: true
+runeterra_living_world:
+  schema_version: 1
+  authority: Routing only
+  core_owner: reference/runeterra/core.md
+  twin_city_owner: reference/runeterra/key_profiles.md

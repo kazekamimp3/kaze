@@ -1,0 +1,803 @@
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: knowledge
+      entities:
+        - Kaze
+        - Doctor Doom
+      result: Kaze legitimately learned Doctor Doom name/location route. Route existed and led to meeting; exact 
+        directions and later continued usefulness are not supplied.
+      evidence: archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not 
+        original dialogue or complete later transcript
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE
+    - event_id: W-KAZE-DOOM-INITIAL-EXCHANGE
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: encounter_relationship
+      entities:
+        - Kaze
+        - Doctor Doom
+      result: Kaze met Doctor Doom. Their established initial dialogue, personality clash, limited information exchange 
+        and non-hostile coexistence remain; exact lines/payload and physical endpoint are unrecovered.
+      evidence: archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not 
+        original dialogue or complete later transcript
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_PRESERVATION_DIRECTIVE
+    - event_id: W-KAZE-DOOM-VOLUNTARY-SEPARATION
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Kaze
+        - Doctor Doom
+      result: Kaze and Doom already separated voluntarily. No hostility or alliance inferred.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-KAZE-RETURN-PILTOVER
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Kaze
+      result: Kaze returned to Piltover; exact street and elapsed travel time were not supplied.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-CAMILLE-PERSONAL-CONFRONTATION
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Kaze
+        - Camille
+      result: Camille personally confronted Kaze about her stolen assembly. Kaze knows Camille Ferros by name, refused 
+        its return, and retains it. His persistent flirting met resistance and limited involuntary amusement.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-MAREK-VENN-DEATH-NOTE
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Light Yagami
+        - Marek Venn
+      result: Light Yagami killed Marek Venn using the Death Note and confirmed that it works in Runeterra. This private
+        cause is not investigator knowledge.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-MAREK-VENN-INVESTIGATION
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Caitlyn
+        - Kaze
+      result: Caitlyn investigated Marek Venn’s unexplained death. Kaze voluntarily accompanied her and assisted with 
+        reasoning. Persistent flirting produced increasing amusement/chemistry while Caitlyn maintained boundaries.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-CAITLYN-UNIDENTIFIED-VISITOR-CLUE
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Caitlyn
+        - unidentified young man
+      result: Caitlyn learned that an unidentified young man asked for Venn under his alias before the death. She has no
+        confirmed identity, Death Note explanation or omniscient culprit knowledge from this correction.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-ARTHUR-RETURN-FROM-VAN-DER-LINDE
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Arthur
+      result: Arthur returned to the group after his Van der Linde visit and remains Cyber-Arthur. Visit details and 
+        exact return route remain unprovided.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-CHRIS-JAYCE-MECHANICALLY-FUNCTIONAL
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Chris
+        - Jayce Talis
+      result: Their revolver modification reached mechanically functional status in delivered PLAY. Exact test results, 
+        performance, modified revolver identity and new specifications are not supplied.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-THREE-PROMISED-CHITAURI-RELEASED
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Chris
+        - Catfish Billy
+        - three promised Chitauri
+      result: The three promised Chitauri have been released and remain free. Exact released location, carried equipment
+        and current route are not supplied.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-MCU-CHITAURI-REGROUPING
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - surviving Chitauri
+      result: Surviving Chitauri forces are attempting to regroup. No completed reorganization or new commander/location
+        is inferred.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-MCU-ALLIED-CAPTURES-COMMS
+      status: USER_CONFIRMED_PROVISIONAL_COMPLETED
+      kind: recovered_delivered_fact
+      entities:
+        - Avengers
+        - captured Chitauri
+      result: Avengers have captured Chitauri personnel and are listening to military communications. Exact captors, 
+        prisoners, equipment, heard payloads and reception timing remain unknown.
+      evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum / user section 32
+      original_transcript_available: false
+    - event_id: W-KAZE-JINX-TWO-HOOKUPS
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: relationship_intimacy
+      entities:
+        - Kaze
+        - Jinx
+      result: Two consensual hookups completed; recurring sexual partners, nonexclusive; Jinx rejected possessive 
+        ownership and Kaze accepted it. Jinx retains autonomous wider identity.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-KAZE-VI-CAITLYN-PUBLIC-DRINK
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: relationship_social
+      entities:
+        - Kaze
+        - Vi
+        - Caitlyn Kiramman
+      result: After Vi previously declined a one-on-one ask, Vi voluntarily joined one public drink with Kaze and 
+        Caitlyn. No sex/relationship consent established for Vi or Caitlyn.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-CAMILLE-JAYCE-QUESTIONING
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: investigation
+      entities:
+        - Camille Ferros
+        - Jayce Talis
+      result: Camille later questioned Jayce through legitimate Ferros/institutional access; no omniscient surveillance 
+        or installed tracker inferred.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-KAZE-CAMILLE-TEA-AGREEMENT
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: relationship_negotiation
+      entities:
+        - Kaze
+        - Camille Ferros
+      result: Kaze and Camille met again; Camille agreed to tea/negotiation the next day in Ferros-controlled space and 
+        expects Kaze to bring the damaged assembly for examination. Kaze sexual pursuit active; no hookup/relationship 
+        consent established.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+      predecessor_events:
+        - W-CAMILLE-JAYCE-QUESTIONING
+      predecessor_scope: Only supplied dependency; array placement is not total chronology.
+    - event_id: W-LIGHT-VARIED-METHOD-WAVE
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: death_note_wave
+      entities:
+        - Light Yagami
+        - Ryuk
+      result: Light executed a multi-name varied-method Death Note wave; KIRA messages now exist. Exact victims/methods 
+        beyond supplied state remain bounded. Ryuk has been told about Venn.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-ARTHUR-PILTOVER-GAMBLING-KIRA-WITNESS
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: independent_scene
+      entities:
+        - Arthur Morgan
+        - Caitlyn Kiramman
+      result: Arthur independently gambled/played cards in Piltover, caught a cheat using his cyber-eye, witnessed a 
+        Kira death and became a Caitlyn witness. Exact current micro-position after that chain remains unknown.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-ORIANA-RELEASED-TO-SINGED
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: custody_release
+      entities:
+        - Orianna
+        - Singed
+      result: Orianna released from MEAT CANYON; free with Singed/his lab unless later moved, ball retained. She 
+        organized/assisted damaged lab and proposed observing Warwick somewhere Warwick accepts rather than forcibly 
+        taking him to the lab.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-ZERI-FIRELIGHT-MEDICINE-LOGISTICS
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: community_logistics
+      entities:
+        - Zeri
+        - Firelights
+        - Ekko
+      result: Zeri entered through a real neighborhood medicine/logistics problem; medicine delivery and 
+        stripped-battery consequences remain live.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-RENATA-SUN-GATES-LEVERAGE
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: economic_response
+      entities:
+        - Renata Glasc
+        - Glasc Industries
+      result: Renata independently leveraged Sun Gates commercial disruption through her own economic/institutional 
+        interests.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-JUNGLE-HUNTER-MASK-HANDOFF-CHRIS
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: custody_transfer
+      entities:
+        - Kaze
+        - Chris
+        - Jungle Hunter (1987)
+      result: Kaze gave/tossed the authentic Jungle Hunter mask to Chris on-screen. Chris owns the mask; handoff is not 
+        off-camera.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+      predecessor_events:
+        - W-JUNGLE-HUNTER-1987-KILLED-MASK-RETAINED
+      predecessor_scope: Only supplied dependency; array placement is not total chronology.
+    - event_id: W-CHRIS-PREDATOR-MASK-INTEGRATION-START
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: fabrication_progress
+      entities:
+        - Chris
+      result: Chris began disassembly/integration of the authentic mask into his own headlamp/cowl architecture; one 
+        brief internal lens flicker occurred; full functionality remains unresolved.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+      predecessor_events:
+        - W-JUNGLE-HUNTER-MASK-HANDOFF-CHRIS
+      predecessor_scope: Only supplied dependency; array placement is not total chronology.
+    - event_id: W-WARWICK-SEVIKA-RECOGNITION
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: recognition
+      entities:
+        - Warwick
+        - Sevika
+      result: Sevika personally saw mature pre-Viktorized Warwick/Vander; Warwick produced partial “Sev…” recognition. 
+        Sevika knows from Singed that Warwick is Vander and intends to slow the specific identity rumor while broader 
+        monster story persists.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+    - event_id: W-SINGED-ORIANA-WARWICK-OBSERVATION-PROPOSAL
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: planning_relationship
+      entities:
+        - Singed
+        - Orianna
+        - Warwick
+      result: With Orianna free, voluntary observation of Warwick in a place he accepts is an available approach; no 
+        moral reform or forced lab capture occurred.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+      predecessor_events:
+        - W-ORIANA-RELEASED-TO-SINGED
+      predecessor_scope: Only supplied dependency; array placement is not total chronology.
+    - event_id: W-EKKO-JINX-FIRELIGHT-CONTINUATION
+      status: PROVISIONAL_COMPLETED_USER_CONFIRMED
+      kind: relationship_community
+      entities:
+        - Ekko
+        - Jinx
+        - Firelights
+      result: Ekko/Jinx continuation included them flying together and later responding to local Firelight pressure; 
+        Ekko romantic interest/jealousy remains layered under Firelight leadership, not possessive ownership.
+      evidence: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02; summary-supported delivered PLAY, exact 
+        prose/order not reconstructed.
+      original_rendered_passage_available: false
+      evidence_level: EXPLICIT_CURRENT_USER_POST_PLAYBACK_PATCH
+  reality:
+    location: 'Independent centers after the newest explicit user preservation boundary: Kaze is back in Piltover; the Piltover
+      group, Ferros, Light/Ryuk, MEAT CANYON and MCU continue independently. Exact micro-positions and synchronization are
+      not supplied.'
+    exterior_group:
+      - Kaze
+      - Chris
+      - Arthur
+      - Daniel
+    chris:
+      location: With/around the Piltover group after Chris/Jayce work; exact current micro-position UNKNOWN.
+      state: EXTERIOR
+      carried: 'Exterior Chris current kit: CHOW MAIN right hip, HAMMER TIME left hip, BONER rear-left and THE CRITIC unless
+        physically removed. Authentic Jungle Hunter mask is Chris custody and an incomplete headlamp/cowl integration project.'
+      task: Chris/Jayce revolver modification is already mechanically functional; Predator-mask build is separately in 
+        progress after one lens flicker. No invented completed mask functions/tests.
+      prison_role: Not managing inmates; no knowledge of Orianna capture or subsequent fight automatically inferred.
+      predator_mask:
+        custody: CHRIS
+        build_state: INCOMPLETE_INTEGRATION
+        progress: Authentic Jungle Hunter core integrated into headlamp/cowl enough for one internal lens flicker
+        future_prank: NOT_YET_OCCURRED; first full test must reveal Teemo catch/Omega transition on-screen
+    billy:
+      state: NOT_EXTERIOR
+      location: Same shared-body continuity as Chris; not a separate exterior body. No new switch is enacted by 
+        recovery.
+      custody: Prisoners, equipment and storage persist through switches. Activity-specific Billy-active requirements 
+        remain unchanged.
+    kaze:
+      location: Piltover; returned after voluntary separation from Doom. Exact street/current micro-position UNKNOWN.
+      motive: Source psychology preserved. Doom separation, Camille confrontation and voluntary assistance to Caitlyn 
+        are completed history; no compulsory next encounter or mystery.
+      carried: Camille damaged cable/reel assembly and broken internal fragment, secured by living body fibers
+      detached_hand: Reabsorbed; no hand or free specimen left in Jayce workshop
+      no_invented_quest: true
+      retained_jungle_hunter_mask:
+        owner: Chris
+        origin: Jungle Hunter (1987)
+        status: TRANSFERRED_ON_SCREEN_TO_CHRIS
+        functional_condition: INCOMPLETE_CHRIS_INTEGRATION
+        equipped_state: NOT_COMPLETED
+      camille_identity_known: Camille Ferros; explicitly learned in preserved provisional PLAY.
+      camille_assembly_retained: true
+    arthur:
+      location: Active independently in Piltover after gambling/card scene and Kira-death witness chain; exact 
+        micro-position UNKNOWN.
+      hypercharge_first_reveal_completed: true
+      Tony_disclosure_completed: true
+      field_active: true
+      form: Cyber-Arthur; current mechanics remain in his owner.
+      latest_independent_scene: Won/caught cheating through cyber-eye context, witnessed a Kira death, became Caitlyn 
+        witness; cigar habit/low-honor identity/full Cyber-Arthur kit remain.
+      location: Around the Piltover group under the latest user-confirmed state; exact micro-positions UNKNOWN.
+        remains a nonverbal canine.
+      new_form_or_injury_from_recovery: false
+    daniel:
+      location: Around the Piltover group under the latest user-confirmed state; exact micro-position UNKNOWN.
+      unknown_transient_state_preserved: true
+    prison:
+      zone: MEAT CANYON
+      chitauri: 9996
+      bandle_yordles: 3
+      later_named_captives: []
+      known_current_total: 9999
+      scope_of_10003: Historical earlier count only; superseded as current total by the three promised releases.
+      bandle_yordles_must_remain_imprisoned: true
+      actor_complete_count_known: false
+      armed_captives_remain: true
+      injuries_relationships: Earlier wounded transport survivor and supplies/yordle assistance persist. Later fight 
+        adds the recovery worker split mouth, an opposing Chitauri leg injury, scorched ceiling and armed separation; no
+        new healing or death inferred. These describe the prior fight; the released recovery worker is now outside 
+        custody, with no new healing inferred.
+      named_equipment: {}
+      cell_micro_layout: Earlier shared-versus-adjacent Caitlyn/Jayce cell ambiguity remains historical unknown. Orianna
+        entered the later-described occupied holding area with an established bottleneck. No complete floor plan 
+        inferred.
+      count_reconciliation: 'After Orianna release: 9,996 Chitauri + 3 Bandle yordles = 9,999 known prisoners. Three Bandle
+        yordles remain imprisoned. No additional unseen intake/death/release inferred.'
+      released_in_this_suffix:
+        - Caitlyn Kiramman
+        - Jayce Talis
+        - one Chitauri technician
+        - Chitauri transport pilot
+        - Chitauri launch-recovery worker
+        - their third companion
+        - Orianna
+      release_pending: []
+      informal_groups: 9,996 Chitauri + 3 Bandle yordles remain available for inmate-driven alliances, trade, fights, 
+        protection, gangs, riots and relationships under real access/resources. Chris is not default warden.
+      highlight_presentation: Brief material updates by default; independent of Chris. No mandatory update each PLAY.
+      latest_release_status:
+        released:
+          - Chitauri transport pilot
+          - Chitauri launch-recovery worker
+          - their third companion
+        status: FREE
+        current_location: UNKNOWN
+        source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+    sanctuary_ii:
+      location: BIG NIGGA SHIT
+      living_occupants_remaining: 0
+      status: Captured; neither automatically deactivated nor repaired; no crew aboard requiring clearance.
+    teemo:
+      location: 'Current boundary: permanently bound to THE CRITIC. Predator-mask second binding/Omega transition is future
+        and must occur on-screen at first full test.'
+      state: Post-ASU Teemo remains current until future mask-binding trigger; Bandle attachments/resentment persist.
+    nano_gauntlet:
+      holder: Tony Stark / Iron Man
+      contains_all_six_stones: true
+      location: Last established with Tony at battlefield
+      knowledge_only_last_observed_not_paused: true
+    norra:
+      status: Dead in this provisional branch; covered at guarded Bandle gateway
+    local_tracker:
+      holder: Local guide after Chris returned it
+      location: Lower market; borrowed inspection did not transfer permanent ownership
+    alien_component:
+      blue_lens: Stored with Chris supplies; required matching controls/cannon housing already identified, not a new 
+        mystery
+      parent_cannon: Captured in oversized storage
+      advanced_project_completion: false
+      maintenance_records: Selected copied Sanctuary II service records obtained and demonstrated during inspection; 
+        actual understanding is bounded. No command access or flight mastery.
+    workstation:
+      available: Current s23 dual monitors and foot-controlled silent replay while Billy active
+      saved_clip: One short view of Arthur/destroyed craft was manually saved in delivered prose; does not prove a full 
+        firing recording or audio.
+      inventory: No other old clips inferred.
+    event:
+      global_onset_status: Established in the delivered provisional run; current population is not waiting for a new 
+        onset.
+      later_knockturnal_displacement_waves_allowed: false
+      reconciliation_aftereffects_new_remaps_allowed: false
+      geography: Previously established Zaun/Piltover travel persists. Later Noxian information access and Doom meeting 
+        are user-confirmed; exact route/coordinates unrecovered. Anonymous industrial structure and solely dependent 
+        geography are rejected; no replacement site.
+    mcu_endgame:
+      banner_snap_completed_in_current_working_branch: true
+      returned_population_restored_in_current_working_branch: true
+      banner_snap_injury: Previously depicted right-arm injury; no new healing or condition update inferred.
+      thanos_mcu_2014: Dead in working branch; Earth-616 identity unaffected.
+      ebony_maw: Current working status not established; do not import erased-branch death.
+      tony_stark: Last established alive at battlefield with Nano Gauntlet; no fatal snap.
+      thanos_force: Surviving Chitauri forces attempting to regroup; exact organization, route and current force count 
+        UNKNOWN.
+      allied_response: Avengers have captured Chitauri personnel and are listening to military communications; exact 
+        captors, counts, locations and heard payloads UNKNOWN. Other independently established aftermath persists.
+    native_threads:
+      Bandle: Norra covered at guarded gateway; witnesses testing paths; Arthur already delivered their message to 
+        Teemo. No Bandle-captive release.
+      Noxus: Checkpoint suffered casualties and withdrew; a rider carried observations of alien weapon/armor 
+        performance. Swain had reports and issued observation/adaptation orders. Later carrier/Zaun events are not 
+        automatically known there. Later user-confirmed Kaze/Swain interaction and exchange supersede any inference that
+        they have not met; precise exchanged payload and institutional dissemination remain unknown.
+      Piltover: Caitlyn Kira investigation, Arthur witness chain, Camille/Ferros, Sun Gates fallout and Renata 
+        commercial leverage are live independent pressures. No automatic citywide/foreign knowledge.
+      Zaun: Firelights/Ekko/Jinx/Vi/Zeri/Sevika/Warwick/Singed/Orianna/Renata-related centers continue independently 
+        from supplied delivered facts; no citywide omniscience.
+      Singed: Orianna is free with Singed/lab unless later moved; lab assistance/organization delivered. Singed remains 
+        clinical/ethically ruthless; voluntary Warwick observation approach available.
+      other_regions: Earlier bounded observations/concerns remain as depicted. They do not establish detailed unshown 
+        campaigns, counts, positions, alliances or universal awareness.
+    group_is_split: true
+    caitlyn:
+      custody: FREE
+      location: 'Active Marek Venn/Kira investigation; later Arthur Kira-death witness joins her evidence chain. Exact current
+        micro-position UNKNOWN.'
+      equipment: Current Hextech/current rifle retained when field-active; exact iteration/sidearm not invented.
+      knowledge: 'Preserves Venn non-clean fit, unidentified young-man/alias clue and latest identity-exposure analysis: compare
+        full legal name+portrait, name only, alias only, neither; victims may be controlled before death/used as message carriers;
+        public identity accessibility may matter. No culprit/Death Note identification.'
+      relationship_observation: Vi/Caitlyn relationship active. One public drink with Kaze+Vi occurred; no 
+        sex/relationship consent to Kaze.
+    jayce:
+      custody: FREE
+      location: Latest confirmed Chris/Jayce mechanical work in Piltover; exact current micro-position UNKNOWN.
+      equipment: Mercury Hammer retained
+      task: Chris/Jayce revolver modification reached mechanically functional status; no invented specifications, 
+        ammunition, firing result or further completed project.
+    camille:
+      custody: FREE
+      location: After questioning Jayce and meeting Kaze again, tea/negotiation is agreed for next day in 
+        Ferros-controlled space; exact current micro-position UNKNOWN.
+      condition: One cable assembly removed; damaged side disabled pending repair. Intact side remains. No repair 
+        completion or new injury invented.
+      knowledge: Knows Kaze retains and refused return of her assembly through direct confrontation; prior bounded 
+        report/harbor knowledge retained. No total power or prison-roster knowledge.
+      orders: 'Objective survives attraction: recover/examine stolen damaged assembly through legitimate Ferros evidence/negotiation
+        routes. No void observer/tracker branch.'
+      relationship_observation: Kaze sexual pursuit active; attraction/amusement may coexist with discipline. Tea 
+        agreement is not hookup/relationship consent.
+    sun_gates:
+      status: One gate removed from shipping obstruction to stone apron; operating machinery, vessel, walkway and 
+        landing/apron damage remain
+      injuries: Workers/crew injured as narrated; no fatality or total recovery established
+      ongoing: Vessel securing/rescue and local response proceed from real resources and information; not a mandatory 
+        next-camera scene.
+    spatial_routes:
+      lower_market_landing: Explicitly closed after crossing
+      workshop_harbor: Established during rescue and used for return; final closure was not narrated. Do not infer 
+        closed or limitless future availability.
+      gate_to_apron: Closed after moving the gate
+      workshop_rooftop_slit: Closed after brief discussion/assembly retrieval
+    doctor_doom:
+      last_supported_interaction: Voluntary separation after the retained initial exchange; completed, not replayed.
+      location: Independent after separation; exact current location UNKNOWN.
+      objectives: Independent source-defined objectives preserved; no new particular objective supplied
+      travel_with_kaze: Not currently traveling together in the newest user-confirmed state.
+      allegiance: No alliance inferred
+    jungle_hunter_1987:
+      status: Dead; killed by Kaze in user-confirmed provisional history
+      mask_holder: Chris
+      other_custody_or_rewards: Authentic mask only transferred; no other Jungle Hunter salvage/reward created.
+    ferros_observation:
+      status: ACTIVE
+      target: Kaze / retained mechanism
+      personnel: Unspecified authorized Ferros observers; not all house members
+      location_and_current_payload: UNKNOWN
+      source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+    marek_venn:
+      status: DEAD
+      cause_author_truth: Killed by Light Yagami using the Death Note
+      alias: Exact alias UNKNOWN
+      source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+      actor_knowledge_rule: Cause is private author truth except explicitly proven legitimate knowers; no 
+        research-to-investigator leakage.
+    light_ryuk:
+      activity: Experienced post-Higuchi Light has conducted a multi-name varied-method wave; KIRA messages exist. At 
+        latest boundary Light has written another name; resulting death/response not supplied.
+      light_confirmed_death_note_works: true
+      current_location: UNKNOWN
+      ryuk_specific_witness_payload: Ryuk has been told about Marek Venn; other private deaths still require 
+        witness/hearing/disclosure.
+      source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+    orianna:
+      custody: FREE
+      location: With Singed / his lab unless later moved
+      equipment: Ball retained
+      recent_actions: Organized/assisted damaged lab; proposed observing Warwick in a place Warwick accepts rather than 
+        forcibly dragging him to Singed lab
+    vi:
+      relationship: In active relationship with Caitlyn
+      equipment: Atlas Gauntlets available for field/combat
+      injuries: Existing shoulder/arm/ribs remain functionally relevant
+      kaze: Prior one-on-one ask received no; later voluntarily joined one public drink with Kaze+Caitlyn; no 
+        sex/relationship consent
+    ekko:
+      role: Firelight leader
+      equipment: Firelight combat mask + hoverboard + melee weapon + Z-Drive current by user override
+      relationship: Genuine romantic interest in Jinx; jealousy/friction possible but nonpossessive and secondary to 
+        Firelight/community identity
+      recent: Flew with Jinx and later responded to local Firelight pressure
+    jinx:
+      relationship_to_kaze: Two consensual hookups; recurring sexual partners; nonexclusive; Jinx rejected possessive 
+        ownership and Kaze accepted
+      other_identity: Inventor/bomber; Vi/Vander-Warwick/Silco/Zaun/Ekko/autonomy remain active
+      possessions_evidence: Keeps flattened BLACKLIGHT-struck bullet; has directly observed Kaze black 
+        blood/regeneration
+    zeri_firelights:
+      status: Active through real neighborhood medicine/logistics problem
+      live_consequences: Medicine delivery and stripped-battery consequences
+    renata:
+      status: Independently leveraging Sun Gates economic disruption through Glasc Industries/economic routes
+    sevika:
+      warwick: Knows from Singed Warwick is Vander; personally saw him; received partial “Sev…” recognition
+      information_intent: Slow specific Vander-identity rumor while broader monster story remains
+      identity: Independent pragmatic Zaun operator; not Vi/Jinx support only
+    warwick:
+      snapshot: Mature pre-Viktorized Arcane Season 2 Episode 6-era Warwick
+      identity: One active Vander-derived body; father-memory recognition fragments only
+      recognition: Vi; Powder/Jinx; “Drink”; partial “Sev…” to Sevika
+      danger: Predatory, blood/injury-reactive, regenerative, sensory-heavy; recognition can redirect but not 
+        domesticate
+  knowledge:
+    returning_travelers: Retain legitimate pre-reset memories; do not stage amnesia/first discovery of things they 
+      already experienced. Old-world locations or decisions are not guaranteed current-world facts.
+    Tony: Heard Arthur explanation once; no retroactive personal memory or established intimate trust.
+    Caitlyn_Jayce: Both know their confinement and release, Chitauri/Bandle prisoners and rifle Teemo. Jayce 
+      additionally witnessed ship inspection and subsequent workshop/harbor events. Neither knows Orianna intake merely 
+      from source/state access.
+    Chris: Knows/owns authentic Jungle Hunter mask, current incomplete integration and mechanically functional Jayce 
+      revolver project. Exterior kit includes THE CRITIC by default unless physically removed. Does NOT yet know Kaze 
+      future Teemo-mask prank/Omega consequence.
+    Mimir: First-person sole narration; remembers completed Hypercharge and delivered events. No narrator-script/source 
+      access, telepathy or actor knowledge transfer.
+    Kaze: Preserves prior legitimate experiences; gave Jungle Hunter mask to Chris on-screen. Knows his own intended 
+      future “catch” prank design only when/if he performs it; no preknowledge of Omega outcome. Venn/Kira culprit 
+      remains unproven to him.
+    Doctor_Doom: Preserves bounded prior exchange; knows the voluntary separation he participated in. Exact exchange 
+      payload and current dissemination UNKNOWN.
+    Swain: Participated in user-confirmed Kaze exchange; exact payload/terms and onward dissemination UNKNOWN. No 
+      universal knowledge of Kaze or his group.
+    Caitlyn: 'Preserves Venn non-clean fit, unidentified young-man/alias clue and latest identity-exposure analysis: compare
+      full legal name+portrait, name only, alias only, neither; victims may be controlled before death/used as message carriers;
+      public identity accessibility may matter. No culprit/Death Note identification.'
+    Light_Yagami: Experienced Kira; killed Venn and later multiple verified targets through varied methods; knows his 
+      own current written names/plans. Exact next result after latest written name remains unresolved.
+    Vi: Caitlyn/Vi relationship active. Vi participated in one public drink with Kaze+Caitlyn. Case knowledge remains 
+      only what Caitlyn actually conveyed; no telepathy.
+    Ryuk: Has been told about Venn. Other facts require witnessing/hearing/Light disclosure; no intelligence-service 
+      omniscience.
+    Arthur: Has his independent Piltover gambling/Kira-death observations and whatever he personally gave Caitlyn; no 
+      automatic full case file beyond actual exchange.
+  open_threads:
+    - thread: Kaze / Doom after voluntary separation
+      actors:
+        - Kaze
+        - Doctor Doom
+      want: Source-faithful independent interests; no guaranteed travel partnership or new mystery
+      obstacle: Exact current micro-positions and private exchange payloads remain unknown.
+      next_result: Separation is completed; both retain independent motives. No replay or compulsory reunion.
+    - thread: Chris independent mechanical project
+      actors:
+        - Chris
+        - Jayce Talis
+      want: Use or further assess the mechanically functional revolver modification as actual circumstances require
+      obstacle: Exact specifications, tests, ammunition and performance not supplied
+      next_result: Mechanical functionality is already reached; no repetitive fabrication loop or invented further 
+        completion.
+    - thread: Harbor consequences
+      actors:
+        - Arthur
+        - workers
+        - vessel crew
+        - local authorities
+      want: Secure damaged vessel, tend injuries and handle lost infrastructure
+      obstacle: Damage/resources/access remain real
+      next_result: Ongoing; no automatic repair, new casualty or compulsory main-group return.
+    - thread: Ferros response
+      actors:
+        - Camille
+        - Ferros personnel
+      want: Trace stolen mechanism and handlers
+      obstacle: Actual surveillance channels, Camille damaged side and undisclosed observer positions
+      next_result: Observation active after the personal confrontation; no automatic omniscience, repair, ambush or 
+        capture.
+    - thread: Prison society
+      actors:
+        - three Bandle yordles
+        - 9,996 Chitauri prisoners
+      want: Independent survival, alliances, protection, trade, territory, relationships, conflict or freedom under real
+        motives
+      obstacle: Billy-controlled exit, actual CLEAR MEAT barriers, injuries, equipment, resources and internal politics
+      next_result: 9,999 known prisoners remain after Orianna release; brief material highlights only; Chris not default
+        warden.
+    - thread: Three released Chitauri
+      actors:
+        - three freed Chitauri
+      want: Independent goals of the now-free three
+      obstacle: Exact location, onward travel and later activity unknown
+      next_result: Release completed; do not retain them in prison, release again, or invent their next action.
+      status: FULFILLED_RELEASE_OBLIGATION
+    - thread: Existing remote/native centers
+      actors:
+        - Bandle witnesses
+        - Noxian observers
+        - Swain
+        - Singed
+        - MCU allied responders and surviving forces
+      want: Already established independent goals
+      obstacle: Real travel/information/resource limits and unresolved current observations
+      next_result: Advance only through legitimate interval; do not invent off-screen completed campaigns or current 
+        omniscience.
+    - thread: Wider imported and host-world ensemble
+      actors: Admitted source-ready participants with legitimate current-scene eligibility
+      want: Actor-specific independent goals, not mandatory Kaze contact
+      obstacle: Resolve material identity/snapshot/access details for selected candidates
+      next_result: Consider meaningful current first portrayals as the existing engine allows. No predetermined 
+        participant, convenient arrival or retroactive adventure.
+    - thread: Marek Venn / Kira investigation
+      actors:
+        - Caitlyn
+        - Arthur
+        - Light Yagami
+        - Ryuk
+      want: Caitlyn reconstructs identity-access/timing/method patterns; Light manages exposure and continues strategy; 
+        Arthur is a legitimate witness carrier.
+      obstacle: No Death Note identification; exact latest written-name victim/result and complete witness payload 
+        remain unresolved.
+      next_result: Advance through evidence, public/institutional response, Light strategy or witness processing; no 
+        proof-test conveyor.
+    - thread: Camille / Ferros tea negotiation
+      actors:
+        - Camille
+        - Kaze
+        - Clan Ferros
+      want: Camille pursues assembly examination/recovery and Ferros interests; Kaze intends to attend/pursues Camille 
+        sexually.
+      obstacle: Tea is next day in Ferros-controlled space; exact time/route/terms and outcome unknown. Attraction does 
+        not resolve mission.
+      next_result: Pending; no invented surveillance/ambush/hookup.
+    - thread: Chris Predator-mask build
+      actors:
+        - Chris
+        - Kaze
+        - Teemo
+      want: Chris continues authentic Jungle Hunter mask integration; Kaze intends Teemo-as-catch prank for first full 
+        test.
+      obstacle: Build incomplete; current Teemo bound only to THE CRITIC; first full test/Omega transition not yet 
+        played.
+      next_result: Future first full test must occur on-screen; no off-screen binding, completed functions or Omega 
+        preload.
+    - thread: Warwick / Singed / Orianna / Sevika
+      actors:
+        - Warwick
+        - Singed
+        - Orianna
+        - Sevika
+        - Vi
+        - Jinx
+      want: Observe/manage Warwick through source-faithful motives while Vander recognition and rumor consequences 
+        spread through real carriers.
+      obstacle: Warwick remains dangerous; voluntary observation location/access not yet resolved; no full human 
+        restoration.
+      next_result: Voluntary observation approach remains available; no forced lab drag or moralized Singed.
+    - thread: Firelights / Jinx / Ekko / Zeri
+      actors:
+        - Ekko
+        - Jinx
+        - Zeri
+        - Firelights
+      want: Protect community, move medicine/resources, handle stripped-battery consequences and relationship friction.
+      obstacle: Independent logistics, injuries/resources and Jinx/Ekko history; no Kaze gravity.
+      next_result: Advance through actual neighborhood/community pressure; no cameo-only use.
+    - thread: Renata / Sun Gates commerce
+      actors:
+        - Renata Glasc
+        - Glasc Industries
+        - Piltover/Zaun commercial actors
+      want: Exploit or respond to Sun Gates disruption through economic leverage.
+      obstacle: Actual contracts, carriers, competitors and infrastructure limits.
+      next_result: Independent economic/political consequences may earn scenes.
+    - thread: Kaze adult relationship lanes
+      actors:
+        - Kaze
+        - Jinx
+        - Vi
+        - Caitlyn
+        - Camille
+      want: Kaze remains nonexclusive recurring partner with Jinx and continues legitimate interest in 
+        Vi/Caitlyn/Camille as circumstances permit.
+      obstacle: Vi prior no and current public-drink-only boundary; Caitlyn/Vi active relationship; Camille tea not 
+        sexual consent; all adult agency real.
+      next_result: No exclusivity assumed; no harassment after firm immediate refusal; progression only through mutual 
+        engagement.
+  presentation:
+    episode_number:
+    episode_number_status: PROTECTED_UNKNOWN; existing episode continuation may omit a new header; no restart or 
+      fabricated number.
+    coverage:
+      registry_rows: 237
+      fixed_runeterra_roster: 103
+      represented_domains:
+        - MCU Endgame
+        - Red Dead Redemption (Arthur)
+        - Runeterra
+      wider_imported_meaningful_scene_status: Newest user confirms the later Light/Ryuk, Van der Linde/Arthur and MCU 
+        developments in addition to retained encounters; no unsupplied scenes are reconstructed.
+      diagnostic: Do not select only MCU/Zaun/prison by recent-use inertia.
+      omitted_participants_positions_and_histories: UNKNOWN; do not manufacture backfill.
+      recent_local_centers:
+        - MEAT CANYON
+        - Zaun routes
+        - Jayce workshop
+        - Piltover rooftops/Camille
+        - Sun Gates
+      remote_current_placements_not_created_by_repair: true
+    completed_questions_not_to_repeat:
+      - Where the blue lens connects at basic level
+      - Whether the group will leave the battlefield for Zaun
+      - First revelation to Tony of Arthur erased-branch rebuild
+      - Whether Billy captured Jayce/Caitlyn
+      - Whether flashing salvage attracts patrols
+      - Whether Caitlyn and Jayce will be released from the initial abduction
+      - Whether the first technician can provide maintenance records and be released
+      - Whether the three transport-related Chitauri have agreed terms
+      - Whether the group reaches Jayce workshop
+      - First display/examination of Kaze maintained detached hand
+      - Whether Kaze took Camille cable mechanism
+      - Whether Kaze caused the Sun Gates incident
+      - Whether the vessel was freed / ruined gate removed from the channel
+      - Whether Jayce declined Kaze proposal but continued Chris separate work
+      - Whether Kaze killed Jungle Hunter (1987) and retained his mask
+      - Whether Kaze encountered Hulk
+      - Whether Kaze reached Noxian information routes and exchanged information with Swain
+      - Whether Kaze learned Doctor Doom name/location route and met him
+      - Initial Doctor Kaze/science joke payoff

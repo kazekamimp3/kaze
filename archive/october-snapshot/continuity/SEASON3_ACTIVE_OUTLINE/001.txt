@@ -1,0 +1,1291 @@
+{
+  "schema": "s7ns.forward-outline.v2",
+  "change_id": "S7NS_CINEMATIC_COMBAT_FIDELITY_OUTLINE_R21_20261024",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "status": "R21_AUTHOR_SELECTED_OUTLINE_WORK_ONLY_ACTUAL65_NEXT_NEW66",
+  "current_control": "S7NS_EYEHOLES_DUELS_SPACE_20261024",
+  "state_owner": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+  "current_actual_after_E58": {
+    "Daniel": "Same adult Daniel alive by explicit author-directed lazy return, not repeatable resurrection power. Genuinely drunk, permanent Byakugan, barefoot simian, baseline. Own spear returned from Kaze, bottle from Chris, 110-silver purse from Arthur. Historical death/burial not denied; precise body-return mechanism unelaborated. No killer identity newly disclosed. Prior fourth-wall awareness retained. No new acquired ability.",
+    "Sins": "Kaze, Chris exterior/Billy inside, Arthur, Daynah baseline, Mahnah baseline, Daniel at dry shelf on inland route late Day22. No capital arrival. Charles/Meatwad/Shake inside Billy; Frylock alive separate with whereabouts unknown. Keke not returned.",
+    "TPP": "Doctor/Dutch/Brian/Clifford aboard still-moored submarine. Screening retaliation success does not reconcile Clifford/Brian tattoo grievance. Brian soreness/tattoo/green hair remain; no new mooning. Doctor major calculated reversal still pending, mild acknowledgment/rap teardown only. Existing chair/ceiling damage persists.",
+    "camera": "Chris-owned camera physically held by Meatwad inside Billy; old screening footage retained. Doctor has one expressly copied private screening copy on recreation computer. Current fight footage is camera pointed at exterior monitor, not omniscient angles or public transmission. Audience reaction is Brian memory, not self-recorded playback.",
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal": 0,
+      "Daniel_personal": 110,
+      "Daniel_purse_now": "Daniel",
+      "TPP": 54,
+      "TPP_separate_receipt": 5,
+      "new_loot": "Four unopened ironbound transport chests, distinct from two E31 unopened chests; value not counted/distributed. Duck iron roasting pot quoted12silver; bolt ceremonial silver-threaded cloth quoted200silver, substantially cut into packaging, exact remainder/value unknown. Captain sword salvaged by Chris.",
+      "shots": "Arthur7 total: three revolver, one HighNoon, three ordinary Count; no full charge/Hypercharge. Chris4: one ChowMain, three Critic. Finite ammo/feedstock reduced, numeric reserves unestablished; no refill.",
+      "weapons_end": "Arthur Count configuration, one joined system; Chris normal tools and mask/headgear, acquired sword; Daniel spear/bottle; BlackMarrow integrated again.",
+      "bowl": "Mahnah took Brian floor bowl aboard submarine; no assertion it travelled inland."
+    },
+    "injuries": "Kaze spear/bolt wounds regenerating, blood/dirty clothes persist; no armor avoidance/gear reset. Billy shoulder/belly sword wounds healing inside, no exact completion asserted. Mahnah paw abrasion cleaned; rests. Daniel no described major wound; clone transfer not healing.",
+    "opposition": "Transfer guards killed/injured, exact aggregate count not assigned; merchants/driver escape. Crossing captain dead by valid clothed Kancho; mage and multiple soldiers killed, last injured fleeing soldier murdered by Kaze. One swallowed soldier severely injured; exact digestive final fate not newly asserted. Courier escaped inland carrying descriptions/driver report; destination and recipients not yet shown.",
+    "terrain": "Transfer yard gallery/wagon damaged. Bridge middle destroyed by defensive mage, gatehouse/three-arch aqueduct demolished by Kaze. Water spill alters road; remains impassable to ordinary traffic without repair.",
+    "consequences": "GoldenHeron evidence now produces named arrest/refusal, organized defense, bridge denial and loss of roadside trade access; courier escaped before force wins. Kaze/Chris no forced redemption. Daniel disapproval of final helpless-target killing, attachment persists.",
+    "knowledge_correction_from_delivered51": "Kaze, Chris and Billy heard Wade identify Tai Lung as Daniel's killer in51; Kaze relayed it to Arthur/Daynah. Current location remains unknown. Daniel's returned knowledge not automatically identical. This corrects an initial outline error, not a new revelation."
+  },
+  "latest_direct_author_scope": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+  "reader_outline": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+  "archive": {
+    "path": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json",
+    "sha256": "a25bd4ff7419d3aa57e24b2b777b5703c29c04791d21f85d69ad767ec8c3ca01",
+    "original_blob_sha1": "e056347f040cf792b6a7687e785b55a38ce4b9e9",
+    "rule": "Exact previous outline retained as provenance; old cursors/outcomes not current instructions",
+    "before_locked_R6": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_locked_R6_20261023.json",
+    "before_condensed_R7": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_condensed_R7_20261023.json"
+  },
+  "humor_application": " screen time; no filler or sterilization\n\nKaze, Chris, Billy, Arthur, Dana and their actual companions must substantially initiate, choose, act, adapt and affect consequences. A main character being mentioned, standing nearby, receiving an errand or supplying an interchangeable quip is not meaningful screen time. No equal-time quota; build the selected ensemble's sustained participation into the actual operations. Do not let crossover introductions or Brian's extended approach scenes displace the Sins' story.\n\nCut scenes whose only function is postponement: repeated refusals, re-explained information, council recaps without a new decision, walking to another permission desk, repeated caregiving, recurring inventory discussions, setup for setup, or another promise of later action. Merge necessary travel and logistics into the consequential scene. Do not label full author performances, genuine relationship development, dread, meaningful quiet or an earned ordinary success as filler merely because they are not plot acceleration.\n\nKaze's speech and humor fidelity governs **all S7NS collaboration**, including analysis, research, outlines, work updates and short replies. Use the existing S7NS — Kaze's Voice & Creative Fidelity skill and approved samples; do not make Kaze restate it for each response. Be direct, specific, candid and naturally responsive to his register. Do not replace his motives with therapeutic explanations, preemptively sanitize permitted material, or substitute bureaucratic language and generic profanity for invention. Do not mimic every typo or add forced swearing. Do not spread Kaze's speech over characters: each retains the complete individual voice owner.\n\nArcane, Rick and Morty, Trover and High on Life remain relevant influences alongside the existing approved influences. Apply their useful qualities through S7NS's own people, causality, dramatic weight and specific humor; no copied scenes, blended universal voice or compulsory reference jokes.\n\nThe existing **A01–A20 and T001–T120** catalog provides 140 available narrative techniques. Consult and use relevant techniques proactively without waiting for Kaze to name one. They serve clarity, tension, surprise, emotion, action or humor, not visible technique demonstrations. No quota, rotation, forced twist or second storytelling procedure. The existing Season3_Scene_Decision_Doctrine remains the ONE construction and revision procedure.\n\n",
+  "next_pair": {
+    "next_new_episode": 66,
+    "status": "NO_NEW_MANUSCRIPT_AUTHORIZED_BY_R21",
+    "execution_owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "play_authorized": false,
+    "later_numbering": "OPEN_FROM_REVISED_CONTINUITY"
+  },
+  "movements": [
+    {
+      "sequence": 1,
+      "title": "1. Repair62–63: the murder, departure and useful bargain",
+      "status": "SELECTED_REVISION_DIRECTION_NOT_WRITTEN",
+      "construction": "Shake is genuinely good at music and offers collaboration. Brian's jealousy drives his own deliberate murder, using the one theft of Clifford's actual lightsaber; Clifford's refuge is not retrospectively blamed for Brian's choice. Brian leaves TPP. Preserve the crime and consequences, not a softened misunderstanding.\n\nGet Brian physically to Starkiller through credible travel. Starkiller wants actionable transport information. Brian has something useful and bargains for a real audience, feedback and endorsement. Compact psychometry discovery/training and selected Trah-kah-tah instruction establish limited progress, not mastery or a training season. Preserve the COMPLETE original FORCE-FED, useful specific reaction, signed endorsement and selected information extraction/push. Starkiller can reassess, refuse further demands and pursue his own objective; earlier meeting/submarine failure is not replayed. Cut repeated refusal, persuasion and waiting loops.\n\nEaster's removal remains a revision direction. Reconcile Jesus/custody/funds and downstream dependencies only when the replacement exists; this outline does not erase delivered history. Do not automatically fill the space with a group photo or domestic replacement scene."
+    },
+    {
+      "sequence": 2,
+      "title": "2. Repair64–65: desert comedy with consequences",
+      "status": "SELECTED_REVISION_DIRECTION_NOT_WRITTEN",
+      "construction": "Retain the selected desert, wake, Jabba, Jar Jar and Busta-poster material with full protected comic performances. Give the imitation/collaboration and credit conflict real elapsed cause and response. Preserve Jar Jar's choices and competence. Cut meal/cup/caregiving/logistical repetition that keeps postponing the actual developments.\n\nShang offers bounded treatment; Baldur's failure to obtain the result he wants leads to the ACTUAL Episode65 killing. Shang is dead afterward. Do not schedule a living Shang/Heisenberg rivalry or another ordinary service from him. Carry the resulting witnesses, access, fear and practical information into the next development."
+    },
+    {
+      "sequence": 3,
+      "title": "3. NEW66: Chris's vehicle becomes the contested opportunity",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Starkiller acts on a useful lead to Chris's actual Subaru/X-wing and assesses what it can really do. Chris owns it, knows it and makes his own decision. Billy independently chooses how to support Chris within his one-exterior/body rules. Resolve a meaningful access decision, bargain, refusal or attempt in the encounter; do not create another chain of ship-inquiry errands. No guaranteed offworld flight, stolen ownership, permanent Starkiller membership or forced fight. No NEW66 manuscript is authorized by this installation."
+    },
+    {
+      "sequence": 4,
+      "title": "4. TPP earns its money",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Working job: recover an occupied waterfront gambling pavilion for its operator while leaving the cashroom and building usable. TPP must physically dislodge credible opposition, not merely arrive and get paid. The occupiers control entrances, an elevated gallery and water escape; they can relocate cash, counter entry and threaten the recoverable property.\n\nDutch combines persuasion and armed action, with his judgment actually affecting the job. Clifford performs a dangerous marksman contribution without his stolen lightsaber; earning this money matters to his independence/property. Dr. Evil controls timing and access while his grand presentation risks exposure; this is his plan's real success and his status is invested in it. TPP genuinely completes the paying operation and earns the payoff. Exact local names, amount and choreography can be resolved from available geography/resources. The operator need not be secretly evil to justify the Sins stealing from them."
+    },
+    {
+      "sequence": 5,
+      "title": "5. The Sins rob the collection",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Strike WHILE TPP is collecting the earned payoff. Arthur chooses the profitable target with his Dutch history affecting choices rather than replacing the objective. Dana initiates consequential action. Chris controls extraction while a petty personal priority can alter tactics. Billy chooses his contribution and exposure. Kaze applies active pressure with his actual kit. Mana makes an independent physical choice rather than replaying the fetch gag.\n\nTPP counterplays intelligently: route/cash control, cover, divided attention and use of known grudges. Do not inflate them into equal opponents for stronger Sins. The overlapping operation gives insults and absurd priorities physical consequences while enemies keep moving. Theft result remains OPEN: preserve whatever gains, losses, damage and changed grievances the actual construction earns. TPP's job success is not erased merely to make their loss funny."
+    },
+    {
+      "sequence": 6,
+      "title": "6. Brian's Baldur information buys a real reunion",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Working access: Brian and Jar Jar reach a northern Shurima landing and an actual crossing toward the coastal export-depot region connected to Jar Jar's home-information search. Baldur's post65 road departure leads toward onward passage to Zaun because of its medical/alchemical activity. Before departure, the selected art encounter lets Brian acquire the specific lower landing and departure time. He does not magically know future movements.\n\nKratos and Mimir obtain firsthand information from Shang's death aftermath. Kratos wants to understand this displaced living Baldur and prevent a renewed conflict involving people he knows; Mimir independently evaluates whether the lead is credible and useful. Brian's precise departure information saves a real search, and the schedule permits the full song and actual travel. Jar Jar answers truthfully from his knowledge; no contrived deafness or arbitrary withholding.\n\nShared history and recognition precede Brian monetizing the inquiry. Negotiate when the detail is supplied; the listeners may question, refuse or seek alternatives. Perform the complete FINAL meesa, thyself & boy. Both give specific honest constructive feedback: useful head/hip/shoulder links and wordplay, places explanation overruns effect, and the difference between surviving something and controlling it. Their voices and opinions remain distinct. Both requested signatures need consent, support for the book and a physically credible Mimir method. Retain the Shake-related question; the response is OPEN. No automatic additional ending, confession, forgiveness or repeat full Baldur performance."
+    },
+    {
+      "sequence": 7,
+      "title": "7. Noxian spectacle: Johnny Cage and reputation",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "A public exhibition/performance tied to Draven's reputation puts the Sins' behavior in an audience with actual consequences. Johnny has his own artistic/paid/audience objective and negotiates any use of Chris's camera; he is not an automatic unpaid crew member. Vanity, ownership, credit and control can escalate into physical action in the same scene. His competence can surprise people without making him an equal for everyone.\n\nDo not replay Tai Lung's existing Episode61 victory. Credible publicity can change the unresolved whereabouts thread without granting everyone private knowledge or forcing another first meeting. The public event changes access, reputation or a future opponent's informed choices."
+    },
+    {
+      "sequence": 8,
+      "title": "8. Zaun: take a stake, not another errand",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "The Sins choose to coerce a profitable stake or concession from Heisenberg's existing business. Their goal is concrete profit/control; no secretly righteous rescue mission is necessary. Use actual leverage, workforce, geography and resources. The real cure remains real, and Heisenberg's independent character is not retconned into a convenient justification.\n\nJesse makes his own choices about people and work. Matt follows actual people/evidence.47 operates through a bounded contract. Do not make all three members of one convenient umbrella conspiracy or summon every franchise associate together. The Sins must materially change the negotiation or operation."
+    },
+    {
+      "sequence": 9,
+      "title": "9. Delsin controls a useful industrial route",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Delsin demands payment or obedience for industrial access the Sins actually need. His full-Infamous behavior drives coercion and status; he is not a generic friendly rebel. Vertical routes, vents, smoke, neon/video sources and vulnerable structures make movement and replenishment matter. One power family is active at a time; sources are not infinite.\n\nEach Sin chooses a distinct way through or against this problem using existing abilities. Surprising angles, destructive impacts and resource denial can produce spectacular action without making Delsin Kaze's artificial equal. Let a decisive victory end the fight. The control of the route and actual structural damage persist."
+    },
+    {
+      "sequence": 10,
+      "title": "10. The Zaun outcome changes the region",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Settle control, profit, resources and losses from the operation. Magneto acts from his existing specific protection concern and is not automatically the Sins' ally. Regional natives make consequential independent decisions rather than delivering a council recap. Living/dead/restored source statuses remain individual.\n\nRick/Morty/Billy engineering can occur only with actual presence, consent, available body and prerequisites. Do not duplicate a completed injection/upgrade or delay the season for an artificial research arc. Meaningful interactions can continue amid the operation's result."
+    },
+    {
+      "sequence": 11,
+      "title": "11. Brian's consequences: a bounded recovery contract",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "R21 selects development of the previously proposed Bane recovery contract as a FUTURE plan, not a signed/paid contract or completed encounter. Employer: Dr. Evil; Clifford insists the stolen actual lightsaber is an independently valuable objective. Working terms:25 silver advance,75 for intact saber,100 for Brian alive. Verify available reserves or earned job funds before any payment. Money stolen from TPP cannot simultaneously fund the contract. No ledger deduction occurs in outline work.\n\nNo requirement to attack the Sins, Billy or unrelated property. Bane can refuse/renegotiate concealed or expanded danger, recover one objective, withdraw or change tactics. Brian's death forfeits the live-capture fee. Evil's wish for later cruelty is not control over Bane's choices. Bane follows actual departure witnesses, saber use and Brian's self-promotion, not private-journal omniscience.\n\nBrian's limited psychometry or learned timing can secure a real immediate advantage against a dangerous opponent, without instant mastery or a guaranteed final result. Capture, recovery and escape remain OPEN. Preserve Brian's earned successes instead of forcing every win into humiliation."
+    },
+    {
+      "sequence": 12,
+      "title": "12. Riddick's escape and selected fatal consequence",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Boba takes bounded paid defense of particular Heisenberg facilities/equipment during the Zaun conflict, not lifelong allegiance. Riddick escapes a hazardous worksite through the route/pursuit opened by the Sins' operation, observes conditions, retrieves accessible gear and kills a pursuer through actual competence. Billy's exterior commentary mistakes Riddick's silence for listening; preserve that selected joke mechanism without erasing the escape's danger. Their routes divide for a credible reason.\n\nBoba tracks the compromised exit and intercepts. Riddick refuses surrender; darkness, machinery and ambush give him a real advantage, and Boba counters with his actual selected armor/kit. Planned future fatal resolution: Boba kills Riddick during the escape fight, while Riddick damages the operation. This is a selected OUTLINE outcome, not an occurred death. Choreography must support it without forgotten skills, unlimited armor or making nearby Sins disappear. If actual continuity makes that impossible, flag the conflict rather than manufacture incompetence."
+    },
+    {
+      "sequence": 13,
+      "title": "13. Exterior horror: Vecna and Courage",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "An actual exterior obstruction/threat interrupts something the Sins are trying to do. Courage independently investigates or attempts rescue, with fear and resourcefulness both active. His observations, experiments and physical decisions change what can be understood or attempted. Vecna's exact limits, information access and actual threat remain source-bound.\n\nThe Sins actively test and respond; no repeated dream-only teasing or passive witness tour. Billy's protected body/interior is not compromised by invented access. Resolve the local objective and retain its consequences. Courage may leave; admission is not permanent passenger status or permission to bring his household along."
+    },
+    {
+      "sequence": 14,
+      "title": "14. Bilgewater: Arthur chooses the operation",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Arthur initiates a profitable criminal or territorial operation with a concrete target and personal choice. Graves/TF, Miss Fortune and Gangplank have separate interests; do not assemble every regional antagonist into one coalition. Other Sins affect the scheme, response and outcome through their own methods. Success changes resources, leverage, territory or a relationship, rather than ending with another invitation to the next job."
+    },
+    {
+      "sequence": 15,
+      "title": "15. Billy's sea conflicts have distinct triggers",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Nautilus and Pyke arise through their separate source triggers, not interchangeable sea-monster appearances. Nami and Illaoi retain their own objectives and refusals. Tahm's hospitality offers something actually wanted with a dangerous intelligible price. Billy's choices and relationships drive the scenes. No arrival episode for every listed name, generic exposition tour or compulsory defeat of all sea actors."
+    },
+    {
+      "sequence": 16,
+      "title": "16. The world-serpent changes an actual route",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "One older world-encircling Yormungander affects a real operation, route or geography. Billy's hatred collides with his practical objective; Thor wants homeward progress; Mimir contributes only knowledge he actually has. The serpent is independent. No duplicated serpent, free portal, automatic global catastrophe or forced fight. Scale is visible in physical geography and action rather than an adjective announcing greatness."
+    },
+    {
+      "sequence": 17,
+      "title": "17. Ionia: Kaze interferes with Kayn's seizure",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Working trigger: Kayn attempts to seize Xolaani's bloodletters, borrowing that conflict premise without importing all of a Legends of Runeterra alternate sequence as already happened history. Kaze follows real information and deliberately interferes from his own curiosity, interest in danger/mastery and chosen objective, not a compulsory heroic duty.\n\nKayn wants possession/control; Rhaast pursues his own agenda. Access, weapon custody, terrain and source-specific Darkin conditions shape the fight. The environment can be torn apart only at supported scale. No automatic Jun death, temple massacre, Xolaani apocalypse, Shadow Assassin outcome or Rhaast possession victory. No artificially prolonged parity. Yone needs an independent reason to be present and is not a mandatory preliminary boss."
+    },
+    {
+      "sequence": 18,
+      "title": "18. Darkin gates remain individual",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Styraatu's recovered keeper-handoff reference is PROSPECTIVE_UNPLAYED; actual custody remains UNVERIFIED. Do not rediscover or assign the harp to Billy from that proposal. Zaahen's source release through Xin Zhao's sacrifice is EXPANDED_SCOPE_NOT_SELECTED; this batch does not authorize that native fate change or a substitute body/duplicate Xin. Develop only what does not depend on it.\n\nIbaaros: a physical harpoon contest can be developed, but host species is not yet established and cannot be certified by invention. Taarosh needs a real bearer/release attempt; manifestation is not guaranteed and no free ghost army is added. Praa needs an actual spirit-boundary event, not an arbitrary BELLY portal. Naafiri is the existing pack. Preserve Aatrox's identity-erasure hold, the seven ancient dead as history, unknown Cebotaru/Valeeva roles, Varus exclusion and Naganeka's removal. No generic seven-boss itinerary."
+    },
+    {
+      "sequence": 19,
+      "title": "19. Later Noxus: cash in the season's consequences",
+      "status": "AUTHOR_SELECTED_FUTURE_DEVELOPMENT_NOT_OCCURRED",
+      "construction": "Chosen operation: take a major arena event's gate and wagering money under informed opposition. Prior reputation, methods, access and personal consequences now affect the attempt. TPP may pursue a competing bargain; Johnny has his own interest. Each Sin makes a consequential choice; the result settles an operation rather than merely advertising another one.\n\nDooku offers useful access/protection with terms designed to create dependence. Yoda independently investigates an actual report, recognizes his former student and acts from concern about coercion/power. The Sins exploit, reject or bargain for their own objective. Neither is another compulsory judge for Brian's music. Mordekaiser enters only with legitimate source access; do not invent a convenient portal. No all-villain cameo assembly or forced equal boss battle."
+    }
+  ],
+  "character_application": "## R21 — selected cast applications and research boundaries\n\nThe Knockturnal source screening covered295 actual registry rows; the source's header says297. Catalog admission alone never proves a current location, carried equipment, onstage appearance or alliance. The selected additions for future Season3 development are Johnny Cage, Delsin Rowe and Courage. Other catalog reserves are not automatically selected. Hondo remains removed; proposed Bossk/Embo/Aurra/IG88 are not added.\n\n### Johnny Cage — MK1 New Era\n\nUse the New Era Johnny after his ending begins his public media project. Self-mythologizing celebrity/showmanship, reputation and money coexist with growing responsibility, friendship and courage. His humor comes from sincere theatrical priorities, status mistakes, modern references and how other people answer him; he is not an endless quotation dispenser. Skilled close-range martial arts, mobility, feints and the selected Hype performance mechanic remain bounded by the actual kit. No older-timeline green ancestry powers or composite feats. No transported studio, crew, money or global media network merely from admitting him. At the Noxian performance he pursues his own audience/work and negotiates camera access with Chris.\n\nSources used in the focused text research: Mortal Kombat Warehouse MK1 biography/ending https://www.mortalkombatwarehouse.com/mk12/characters/johnnycage/ and dialogue https://www.mortalkombatwarehouse.com/mk12/dialogue/ . Treat versus intros as hypothetical exchanges, and later DLC knowledge as outside the chosen snapshot. Official Kombat Kast gameplay was routed through contemporary coverage https://www.playstationlifestyle.net/2023/07/06/mortal-kombat-1-johnny-cage-scorpion-gameplay/ ; this is secondary reporting, not a claim that the video was fully watched.\n\n### Delsin Rowe — full Infamous evil ending\n\nUse full-Infamous rank after the post-Augustine evil ending. Resentment, swagger, coercive self-interest, provocation and the demand to be recognized drive him; do not blend in the good-ending reformer. Preserve his relationship history and information cutoff. His modern playful speech can turn vindictive when refused; no compulsory banter in every exchange or new allies imported from the game.\n\nSmoke, neon, video and concrete have their own mobility, attack, resource and replenishment conditions. One family is active at a time. Actual source access matters. No unlimited charge, simultaneous all-family composite or copying arbitrary Runeterra magic. His industrial access demand creates a real choice for the Sins; he is not artificially upgraded to balance Kaze.\n\nPrimary sources consulted: PlayStation's official Delsin introduction https://blog.playstation.com/?p=120956 , neon reveal https://blog.playstation.com/?p=120615 and karma discussion https://blog.playstation.com/?p=124781 . Game text was accessed in mirrored, partially indexed script extracts https://infamous.fandom.com/wiki/Infamous%3A_Second_Son/Script ; supporting Power_Absorption, Evil_Karma, Video and Concrete wiki pages are secondary mechanics references. This does not certify a complete audiovisual playthrough or every source detail.\n\n### Courage — late original series\n\nUse the later original Cartoon Network series before the series ending closes; preserve the established broad snapshot rather than invent a precise unseen extraction scene. He is frightened, loyal, inventive and persistent. Physical reactions, expressive babble and selective clear speech carry much of his behavior. Terror does not erase problem-solving or independent choices. Do not convert him into a generic chatty human dog or a quiet prop.\n\nCartoon expressiveness remains available under the source mechanics, but not universal invulnerability, a portable inventory of every one-off artifact, or automatic solutions. Muriel, Eustace and the computer are not imported by selecting Courage. He cannot hear Wade without an established permission. The exterior Vecna situation gives him his own investigation/rescue purpose and a possible departure.\n\nCreator and writer sources: https://www.stretchfilms.com/about and https://dstevencohen.com/about . Full first-draft scripts read: Freaky Fred https://dstevencohen.com/wp-content/uploads/2013/10/freaky-fred-sample.pdf ; Wrath of the Librarian https://davidstevencohen.files.wordpress.com/2013/10/wrath-of-the-librarian-sample.pdf ; The Uncommon Cold https://dstevencohen.com/wp-content/uploads/2013/10/uncommon-cold-sample-1.pdf . Draft-specific details are not automatically aired canon. No complete-series viewing or TTS test is claimed.\n\n### Star Wars source-time choices for future use\n\nRead the existing research/StarWars_New_Roster_Fidelity_R19_20261023.md and complete individual owners for speech, psychology, kit and relationships. R21 resolves the former OPEN snapshot selections:\n\n- Yoda: Revenge of the Sith immediately BEFORE the Senate confrontation with Sidious. Order66 and Anakin's betrayal are known; this duel and later Luke training are not memories yet. This reconciles the recovered C3F source pin; no invented younger-prime multiplier.\n- Boba Fett: after delivering Han to Jabba, BEFORE the rescue/sail-barge battle. No remembered Sarlacc survival, Tusken years or later ruler history.\n- Cad Bane: immediately AFTER the successful Senate Hostage Crisis operation. No invented release from a later prison, future career memory or guaranteed employer obedience.\n- Count Dooku: immediately AFTER escaping the confrontation in The Lost One. The Jedi have discovered Tyranus's identity; no future execution knowledge.\n\nOnly compatible personal carried equipment is eligible. Selecting an actor does not transport a ship, army, assistants, Todo, crew, money or base. No new Star Wars character is added by this source-time selection. Distinct syntax, social behavior, priorities and tactics remain individual, not shared Kaze/Wade speech.\n\nThese are researched application notes and selected future source boundaries, not replacements for complete canon owners, new approved Kaze-voice samples, proof of a performed scene or exhaustive audiovisual certification. Future material claims still need their relevant full source passage.\n",
+  "optional_scenes": "Prior optional scene pool is historical at base commit daa49233196f8a84c48fe027b69537d529414052. Current selected sequence and unresolved gates are R21; no old cameo, first meeting, living Shang or departed Daniel scene is automatically active.",
+  "selection_dispositions": {
+    "Daniel": "DEPARTED_IN_DELIVERED_FAMILY_BUSINESS59 per existing receipt; no replay or ordinary future duel. Previous actual58 alive is historical.",
+    "Brian": "Actual murder, ONE Clifford saber theft and departure retained. R21 compact psychometry/Trakata selected FOR REVISION; no completed new acquisition asserted. Final song owner continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt. No fourth-wall hearing. Future Bane contract selected for development, results OPEN.",
+    "TPP": "Actual Dr. Evil/Dutch/Clifford after Brian departure; R21 earned paying operation and theft during collection selected. No automatic Brian return. Evil sole calculated-cruelty long con retains access/reliance prerequisites.",
+    "Mahnah": "Theft origin/poker/church completed; future theft and family-concealment consequences only as new chosen events.",
+    "BILLY_RICK_ENGINEERED_EVOLUTION": "Retain selected full future design from archive; actual current full-body owner and prerequisite verification mandatory. Explanation/injection same event when staged. No new award from outline; no duplicated completed injection.",
+    "Keke": "Dead actual; selected regrowth future with specific event and elapsed development, not Daniel mechanism.",
+    "Shang_Tsung_and_Riddick": "Shang killed by Baldur in ACTUAL65, no living future arc. Riddick selected future fatal resolution with Boba per R21 unit12; not yet occurred.",
+    "Starkiller": "Prior inquiry/failed submarine assessment completed. R6 future Xwing-bait apprenticeship rap/feedback/autograph/info extraction/Force-push selected; preDLC reconstructed version. Northern Shurima travel and actual return to Chris required. R7 audition63/vehicle66; fullrap+feedback+autograph protected.",
+    "Tai_Lung": "Existing61 victory preserved; whereabouts can progress through actual information, not replay. Daniel departed; no ordinary living rematch.",
+    "regional_encounters": "All individual women-register slots remain independent encounters; romanceOFF, scoped life restorations preserve prior harm and custody. No mandatory tour or romance.",
+    "champion_lives": "Draven/Olaf living baseline; later specific female restorations control Vi/Jinx/Caitlyn/Ambessa. No universal revival for Ekko/Warwick/Viktor or other dead. Samira actual later history retained. Full source governs each case.",
+    "duels": "Separate disposition per source row below; completed encounters not replayed, departed actor slots not reassigned, no automatic upgrades.",
+    "darkins": "Separate identities/gates below; Naganeka removed/ballista left, Varus/Valmar/Kai not active; Styraatu custody must be reconciled before scheduling; no restoration of ancient dead or independent Aatrox.",
+    "Thor_serpent": "Single older world-encircling Yormungander, distinct actor; no compulsory rivalry acceptance, free portal or automatic new catastrophe.",
+    "Baldur_Kratos_Mimir": "Earlier encounters completed; living histories and selected Mimir callbacks retained; no first-meeting reset.",
+    "BELLY": "Use actual65 and full current body/custody owners. Older58 resident list is historical; Shake murdered, no restoration. No future event assigned to interior without actual intake/access.",
+    "reserve_cameos": "Johnny Cage/Delsin Rowe/Courage selected for R21 future use under distinct snapshots; not occurred entrances or permanent Sins. Other reserves remain unselected unless previously separately selected.",
+    "disabled_or_retired": "RomanceOFF; Briaroffplot; Teemoerased; ZidnotSin and compulsory betrayal canceled; Frankindependentprotected; Maul/Tracy/Cartman/Jimmy/Timmy dead.",
+    "Easter": "Cut selected for future revision63, not retroactive deletion. Jesus/custody/funds/downstream dependencies reconciled only with actual replacement; photo remains optional.",
+    "VR": "Original console/game insideBilly; Jack physically visits with headset, leaves saber in submarine berth; later Billy guest/full RDR2 thenRDR1 over time. No console loan or remote gameplay."
+  },
+  "duel_disposition_register": [
+    {
+      "id": "DUEL-01",
+      "actor": "Kaze",
+      "opponent": "Kayn/Rhaast",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/0",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-02",
+      "actor": "Kaze",
+      "opponent": "Fiddlesticks",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/1",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-03",
+      "actor": "Kaze",
+      "opponent": "Yone",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/2",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-04",
+      "actor": "Kaze",
+      "opponent": "Mordekaiser",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/3",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-05",
+      "actor": "Kaze",
+      "opponent": "Zaahen",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/4",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-11",
+      "actor": "Chris",
+      "opponent": "Micah Bell",
+      "status": "COMPLETED_E3",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/5",
+      "forward_disposition": "COMPLETED_OPENING_HISTORY; no repeated first duel"
+    },
+    {
+      "id": "DUEL-12",
+      "actor": "Chris",
+      "opponent": "Jack Marston (adult 1914, RDR1)",
+      "status": "COMPLETED_E4",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/6",
+      "forward_disposition": "COMPLETED_OPENING_HISTORY; no repeated first duel"
+    },
+    {
+      "id": "DUEL-13",
+      "actor": "Chris",
+      "opponent": "Eyehole Man",
+      "status": "COMPLETED_E1",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/7",
+      "forward_disposition": "COMPLETED_OPENING_HISTORY; no repeated first duel"
+    },
+    {
+      "id": "DUEL-14",
+      "actor": "Chris",
+      "opponent": "Colm O'Driscoll",
+      "status": "COMPLETED_E5",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/8",
+      "forward_disposition": "COMPLETED_OPENING_HISTORY; no repeated first duel"
+    },
+    {
+      "id": "DUEL-15",
+      "actor": "Chris",
+      "opponent": "Mr. Nimbus",
+      "status": "COMPLETED_E2",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/9",
+      "forward_disposition": "COMPLETED_OPENING_HISTORY; no repeated first duel"
+    },
+    {
+      "id": "DUEL-16",
+      "actor": "Billy",
+      "opponent": "Tahm Kench",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/10",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-17",
+      "actor": "Billy",
+      "opponent": "Nautilus",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/11",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-18",
+      "actor": "Billy",
+      "opponent": "Pyke",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/12",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-19",
+      "actor": "Billy",
+      "opponent": "Illaoi",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/13",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-20",
+      "actor": "Billy",
+      "opponent": "Nami",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/14",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-21",
+      "actor": "Daniel",
+      "opponent": "Wukong",
+      "status": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/15",
+      "forward_disposition": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL; not inherited by Kaze; native actors independent"
+    },
+    {
+      "id": "DUEL-22",
+      "actor": "Daniel",
+      "opponent": "Gragas",
+      "status": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/16",
+      "forward_disposition": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL; not inherited by Kaze; native actors independent"
+    },
+    {
+      "id": "DUEL-23",
+      "actor": "Daniel",
+      "opponent": "Lee Sin",
+      "status": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/17",
+      "forward_disposition": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL; not inherited by Kaze; native actors independent"
+    },
+    {
+      "id": "DUEL-24",
+      "actor": "Daniel",
+      "opponent": "Sett",
+      "status": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/18",
+      "forward_disposition": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL; not inherited by Kaze; native actors independent"
+    },
+    {
+      "id": "DUEL-25",
+      "actor": "Daniel",
+      "opponent": "Akali",
+      "status": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/19",
+      "forward_disposition": "DISPLACED_BY_AUTHOR_SELECTED_FINAL_FAREWELL; not inherited by Kaze; native actors independent"
+    },
+    {
+      "id": "DUEL-26",
+      "actor": "Arthur",
+      "opponent": "Graves",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/20",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-27",
+      "actor": "Arthur",
+      "opponent": "Gangplank",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/21",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-28",
+      "actor": "Arthur",
+      "opponent": "Twisted Fate",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/22",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-29",
+      "actor": "Arthur",
+      "opponent": "Samira",
+      "status": "COMPLETED_E14",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/23",
+      "forward_disposition": "PRIOR_CURRENT_BRANCH_ENCOUNTER_COMPLETED; any reencounter preserves history, not a compulsory rematch"
+    },
+    {
+      "id": "DUEL-30",
+      "actor": "Arthur",
+      "opponent": "Miss Fortune",
+      "status": "PROSPECTIVE_NOT_OCCURRED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/24",
+      "forward_disposition": "RETAIN_SOURCE_GATES; reconcile current scene evidence before scheduling; no guaranteed victory or award"
+    },
+    {
+      "id": "DUEL-31",
+      "actor": "Frank Castle",
+      "opponent": "Lucian",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/25",
+      "forward_disposition": "RETIRED_BY_AUTHOR; Frank stays departed; no scheduling/reassignment."
+    },
+    {
+      "id": "DUEL-32",
+      "actor": "Frank Castle",
+      "opponent": "Vayne",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/26",
+      "forward_disposition": "RETIRED_BY_AUTHOR; Frank stays departed; no scheduling/reassignment."
+    },
+    {
+      "id": "DUEL-33",
+      "actor": "Frank Castle",
+      "opponent": "Akshan",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/27",
+      "forward_disposition": "RETIRED_BY_AUTHOR; Frank stays departed; no scheduling/reassignment."
+    },
+    {
+      "id": "DUEL-34",
+      "actor": "Frank Castle",
+      "opponent": "Kalista",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/28",
+      "forward_disposition": "RETIRED_BY_AUTHOR; Frank stays departed; no scheduling/reassignment."
+    },
+    {
+      "id": "DUEL-35",
+      "actor": "Frank Castle",
+      "opponent": "Talon",
+      "status": "RETIRED_BY_AUTHOR",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/29",
+      "forward_disposition": "RETIRED_BY_AUTHOR; Frank stays departed; no scheduling/reassignment."
+    },
+    {
+      "id": "DUEL-46",
+      "actor": "Kaze",
+      "opponent": "Baldur",
+      "status": "PRIOR_CURRENT_BRANCH_ENCOUNTER_COMPLETED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/30",
+      "forward_disposition": "PRIOR_CURRENT_BRANCH_ENCOUNTER_COMPLETED; any reencounter preserves history, not a compulsory rematch"
+    },
+    {
+      "id": "DUEL-47",
+      "actor": "Kaze",
+      "opponent": "Kratos",
+      "status": "PRIOR_CURRENT_BRANCH_ENCOUNTER_COMPLETED",
+      "source_pointer": "topic_sources/Season_3_Duel_Ledger.json#/records/31",
+      "forward_disposition": "PRIOR_CURRENT_BRANCH_ENCOUNTER_COMPLETED; any reencounter preserves history, not a compulsory rematch"
+    }
+  ],
+  "darkin_disposition_register": [
+    {
+      "identity": "Aatrox",
+      "mode": "HISTORICAL_IDENTITY_ERASURE_HOLD",
+      "fidelity_boundary": "Independent restoration remains unresolved. No clone, remnant consciousness, new Aatrox dialogue or resurrection is created.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/0",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Rhaast",
+      "mode": "SCYTHE_AND_KAYN_CONTEST",
+      "fidelity_boundary": "No fully transformed Rhaast or shadow-assassin Kayn granted without resolving their actual ongoing struggle. No fusion.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/1",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Naafiri",
+      "mode": "EXISTING_PACK_ACTOR",
+      "fidelity_boundary": "Pack consciousness does not confer global Darkin telepathy, infinite bodies or a strict single-body duel.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/2",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Zaahen",
+      "mode": "CONDITIONAL_FREE_BODY_ACTOR",
+      "fidelity_boundary": "Do not invent Xin Zhao's death/possession or a universal resurrection mechanic from a champion page.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/3",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Xolaani",
+      "mode": "WEAPON_WITH_SPECIFIC_LOCAL_INFLUENCE",
+      "fidelity_boundary": "No automatic Mihira consumption, world-ender form, universal blood-network range, host generation or protected weapon transfer.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/4",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Taarosh",
+      "mode": "WEAPON_BOUND_SHADOW_ISLES_CUSTODY",
+      "fidelity_boundary": "No automatic death-island body, new ghost army or transfer to the Sins. His participation is a complete attempted-release plot, not a living cameo.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/5",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Joraal",
+      "mode": "SHIELD_BOUND_DEMACIAN_CUSTODY",
+      "fidelity_boundary": "His traumatic speech is fragmented but meaningful; no psychiatric diagnosis, automatic host possession or lore-invented shield immunity.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/6",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Horazi",
+      "mode": "LODESTONE_BOUND_TARGON_TRACK",
+      "fidelity_boundary": "No automatic stone-guardian vessel, omniscient star vision, new Nami quest resolution or unexplained direct voice channel.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/7",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Naganeka of Zuretta",
+      "mode": "DROPPED_BY_AUTHOR",
+      "fidelity_boundary": "No arbitrary beast host, automatic summon, duplicated weapon, card-stat artillery output or uninformed cross-continent arrival.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/8",
+      "disposition": "BALLISTA_AND_ACTIVE_PLOT_DROPPED; historical source only; do not schedule."
+    },
+    {
+      "identity": "Anaakca",
+      "mode": "SPEAR_BOUND_FRELJORD_TRACK",
+      "fidelity_boundary": "No silent Sejuani cameo, completed possession from a card picture, invented immunities or new permanent gang spear.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/9",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Ibaaros",
+      "mode": "HARPOON_BOUND_SEA_TRACK",
+      "fidelity_boundary": "His exact potential vessel species remains unknown. No universal seawater possession or automatic fusion with Billy.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/10",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Baalkux",
+      "mode": "STAFF_BANDLEWOOD_TRACK",
+      "fidelity_boundary": "No newly invented infinite wood-body, arbitrary doorway into BELLY or full transported yordle civilization.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/11",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Praa",
+      "mode": "FAN_AT_SPIRIT_THRESHOLD",
+      "fidelity_boundary": "This closure does not grant Kaze spirit portals or establish that every Darkin can leave any sealed dimension.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/12",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Styraatu",
+      "mode": "HARP_UNEARTHED_ZAUN_TRACK",
+      "fidelity_boundary": "No literal game-keyword damage, instant destruction of all Zaun or undocumented Chirean vessel.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/13",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Cebotaru",
+      "mode": "ANCIENT_SURVIVOR_CURRENT_FATE_UNKNOWN",
+      "fidelity_boundary": "No invented modern weapon, host, resurrection or name-to-object identification.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/14",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Valeeva",
+      "mode": "ANCIENT_SURVIVOR_CURRENT_FATE_UNKNOWN",
+      "fidelity_boundary": "No active Varus, Valmar or Kai; no invented biological sibling relationship or secret modern instrument.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/15",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Ta’anari",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/16",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Xuuyan",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/17",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Syphax",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/18",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Zigantus",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/19",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Shabaka",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/20",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Shabake",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/21",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    },
+    {
+      "identity": "Enakai",
+      "mode": "CONFIRMED_HISTORICAL_DEAD",
+      "fidelity_boundary": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "source_pointer": "topic_sources/Season_3_Darkin_Plots.json#/22",
+      "disposition": "RETAIN_SEPARATE_IDENTITY_AND_SOURCE_GATES; history-only remains history; current custody must be reconciled"
+    }
+  ],
+  "source_routes": {
+    "duel_ledger": "topic_sources/Season_3_Duel_Ledger.json",
+    "darkin_owner": "topic_sources/Season_3_Darkin_Plots.json",
+    "household_owner": "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+    "full_opening_owner_routes": [
+      "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt",
+      "character_sources/Chris_Character_Source.txt",
+      "character_sources/Billy_Character_Source.txt",
+      "character_sources/Chris_Billy_BELLY_Source.txt",
+      "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+      "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+      "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt",
+      "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+      "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+      "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+      "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt",
+      "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+      "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt",
+      "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "character_sources/Arthur_Character_Source.txt",
+      "character_sources/Frank_Character_Source.txt",
+      "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "topic_sources/Chris_RDR2_Play_Behavior_Source.txt",
+      "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+      "approved_rolloff/staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md",
+      "topic_sources/Group_Relationships.txt",
+      "topic_sources/Capability_and_Speech_Overrides.txt",
+      "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json"
+    ],
+    "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+    "noxus_research_owner": "research/Noxus_Women_20261018.md",
+    "encounter_register": "continuity/Runeterra_Women_Encounter_Register.json",
+    "encounter_register_sha256": "705c5cdf25ae6cb5823e85cb1940f014782634b90b90ff362de5fa13274790dd",
+    "latest_active_full_owner_route": "routing/Current_Roster_Kit_Overrides_20261019.json",
+    "narration_current_owner": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+    "full_character_sources": "Use CURRENT and routing/Current_Roster_Kit_Overrides_20261019.json plus latest scoped author owners; summaries never replace full kits.",
+    "prior_future_selections": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_selected_future_threads",
+    "prior_crossover_selections": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/crossover_deployment",
+    "prior_champion_register": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/champion_consequence_register",
+    "prior_TPP_option_pool": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_selected_future_threads/TPP",
+    "prior_reserve_cameos": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/season3_WTF_crossover_additions",
+    "latest_locked_batch": "routing/S7NS_Locked_Batch_R6_20261023.json",
+    "latest_condensed_weave": "routing/S7NS_Condensed_Weave_R7_20261023.json"
+  },
+  "source_evidence": [
+    {
+      "path": "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md",
+      "role": "Author intent, original-premise fidelity, active comedy"
+    },
+    {
+      "path": "research/Rick_ATHF_Trover_TPP_Comedy_Dialogue_DeepPass_20261019.md",
+      "sha256": "90b428f8e64a562687c7ec685aba58814c42a49ae58d63d26276608713f3d54c",
+      "role": "Existing representative transcript-based mechanism analysis; not new exhaustive franchise viewing"
+    },
+    {
+      "path": "research/Transcript_Based_Catastrophic_Absurdism_After_E32_20261019.md",
+      "sha256": "ba56bb1e7546019f1072082a7548279b0644791883836c21decfdb30c94e012c",
+      "role": "Prior comedy research and application"
+    },
+    {
+      "path": "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md",
+      "role": "Distinct ensemble voices"
+    },
+    {
+      "path": "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md",
+      "role": "TPP comic crime mechanisms; historical roster superseded"
+    },
+    {
+      "path": "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md",
+      "role": "Wade verbal comparisons and author tone"
+    },
+    {
+      "path": "continuity/author/S7NS_E55_Deadpool_Bounded_Knowledge_No_Mystery_Spoilers_20261022.md",
+      "role": "Current narrator knowledge boundary"
+    },
+    {
+      "path": "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md",
+      "role": "Ensemble/cast author direction, later Daniel correction controls"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1ndQSe4-qD3WychWDKOvvtEaMKcipSQiOR2JaqoLxH6Y/view",
+      "role": "Supplied Brian analysis: public-post rhetoric only; private messages not incorporated"
+    },
+    {
+      "path": "continuity/author/S7NS_E55_E58_Approved_Rework_20261023.md",
+      "role": "Approved preceding episode construction; actual delivered replacements control"
+    },
+    {
+      "path": "continuity/author/S7NS_S3_Humor_Outline_After_E58_20261023.md",
+      "role": "Latest direct author scope and peaceful Daniel supersession"
+    }
+  ],
+  "previous_top_level_disposition": {
+    "status": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "branch_id": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/branch_id"
+    },
+    "state_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/state_owner"
+    },
+    "next_new_main_episode": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "working_episode_count": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/working_episode_count"
+    },
+    "count_is_quota": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/count_is_quota"
+    },
+    "latest_sequence_lock": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_sequence_lock"
+    },
+    "opening": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/opening"
+    },
+    "construction_principle": {
+      "disposition": "REVISED_FORWARD_ARCHITECTURE; individual gates remain in archived source",
+      "route": "continuity/S7NS_Season3_Revised_Outline_20261023.md"
+    },
+    "movements": {
+      "disposition": "REVISED_FORWARD_ARCHITECTURE; individual gates remain in archived source",
+      "route": "continuity/S7NS_Season3_Revised_Outline_20261023.md"
+    },
+    "episodes": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/episodes"
+    },
+    "author_selected_future_threads": {
+      "disposition": "RETAIN_NONCONFLICTING_SELECTIONS_WITH_EXPLICIT_CURRENT_DISPOSITIONS",
+      "route": "selection_dispositions plus continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_selected_future_threads"
+    },
+    "crossover_deployment": {
+      "disposition": "RETAIN_NONCONFLICTING_SELECTIONS_WITH_EXPLICIT_CURRENT_DISPOSITIONS",
+      "route": "selection_dispositions plus continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/crossover_deployment"
+    },
+    "champion_consequence_register": {
+      "disposition": "RETAIN_NONCONFLICTING_SELECTIONS_WITH_EXPLICIT_CURRENT_DISPOSITIONS",
+      "route": "selection_dispositions plus continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/champion_consequence_register"
+    },
+    "native_agenda_application": {
+      "disposition": "REVISED_FORWARD_ARCHITECTURE; individual gates remain in archived source",
+      "route": "continuity/S7NS_Season3_Revised_Outline_20261023.md"
+    },
+    "duel_ledger": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/duel_ledger"
+    },
+    "darkin_owner": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/darkin_owner"
+    },
+    "household_owner": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/household_owner"
+    },
+    "rules": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/rules"
+    },
+    "legacy_outline": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/legacy_outline"
+    },
+    "story_days_advanced": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/story_days_advanced"
+    },
+    "new_events": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/new_events"
+    },
+    "opening_detail_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/opening_detail_owner"
+    },
+    "full_opening_owner_routes": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/full_opening_owner_routes"
+    },
+    "current_cursor": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "pre_solo_schedule_provenance": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/pre_solo_schedule_provenance"
+    },
+    "focus_mode": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "romance_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/romance_owner"
+    },
+    "KAZE_ROMANCE_ENABLED": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "solo_schedule": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/solo_schedule"
+    },
+    "ensemble_hold": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "female_life_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/female_life_override"
+    },
+    "female_roster_audit": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/female_roster_audit"
+    },
+    "current_author_boundaries": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "adult_character_pins": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/adult_character_pins"
+    },
+    "solo_opening": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/solo_opening"
+    },
+    "champion_region_owner": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/champion_region_owner"
+    },
+    "noxus_research_owner": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/noxus_research_owner"
+    },
+    "briar_first_meeting_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/briar_first_meeting_override"
+    },
+    "authority_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/authority_override"
+    },
+    "concise_outline": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/concise_outline"
+    },
+    "editorial_feedback": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/editorial_feedback"
+    },
+    "provenance": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/provenance"
+    },
+    "next_episode_direction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/next_episode_direction"
+    },
+    "authority_overrides": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/authority_overrides"
+    },
+    "encounter_register": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/encounter_register"
+    },
+    "encounter_register_sha256": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/encounter_register_sha256"
+    },
+    "cross_movement_women_slots": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/cross_movement_women_slots"
+    },
+    "prepared_episode": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "playback_control": {
+      "disposition": "SUPERSEDED_CURRENT_CONTROL",
+      "route": "current_control"
+    },
+    "historical_prior_to_E30_cursor": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/historical_prior_to_E30_cursor"
+    },
+    "delivered_evidence_after_original_cursor": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/delivered_evidence_after_original_cursor"
+    },
+    "current_author_world_serpent_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_author_world_serpent_override"
+    },
+    "current_roster_agency_policy": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_roster_agency_policy"
+    },
+    "post_E31_next_direction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/post_E31_next_direction"
+    },
+    "prepared_episode_historical_label": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prepared_episode_historical_label"
+    },
+    "recurring_living_encounter_authority": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/recurring_living_encounter_authority"
+    },
+    "recurring_living_encounter_rule": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/recurring_living_encounter_rule"
+    },
+    "prepared_episode_after_E31": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prepared_episode_after_E31"
+    },
+    "dana_mana_reinstatement_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/dana_mana_reinstatement_owner"
+    },
+    "dana_mana_full_owner_routes": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/dana_mana_full_owner_routes"
+    },
+    "sins_current_membership_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/sins_current_membership_override"
+    },
+    "current_plan_after_E32": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_plan_after_E32"
+    },
+    "actor_driven_outline_revision": {
+      "disposition": "REVISED_FORWARD_ARCHITECTURE; individual gates remain in archived source",
+      "route": "continuity/S7NS_Season3_Revised_Outline_20261023.md"
+    },
+    "conditional_actor_intersections_examples": {
+      "disposition": "REVISED_FORWARD_ARCHITECTURE; individual gates remain in archived source",
+      "route": "continuity/S7NS_Season3_Revised_Outline_20261023.md"
+    },
+    "outline_semantic_coverage_note": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/outline_semantic_coverage_note"
+    },
+    "latest_author_TPP_and_romance": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_TPP_and_romance"
+    },
+    "TPP_Tracy_identity": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/TPP_Tracy_identity"
+    },
+    "Clifford_upcoming_reconstruction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/Clifford_upcoming_reconstruction"
+    },
+    "last_author_before_current_tracy_reveal": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/last_author_before_current_tracy_reveal"
+    },
+    "author_current_tpp_tracy_correction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_current_tpp_tracy_correction"
+    },
+    "current_tpp_tracy_route": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_tpp_tracy_route"
+    },
+    "current_tracy_speech_fidelity": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_tracy_speech_fidelity"
+    },
+    "current_john_jack_voice_fidelity": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_john_jack_voice_fidelity"
+    },
+    "current_tpp_comedy_fidelity": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_tpp_comedy_fidelity"
+    },
+    "current_WTF_optional_candidates": {
+      "disposition": "RETAIN_NONCONFLICTING_SELECTIONS_WITH_EXPLICIT_CURRENT_DISPOSITIONS",
+      "route": "selection_dispositions plus continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_WTF_optional_candidates"
+    },
+    "current_post_E32_character_decisions": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_post_E32_character_decisions"
+    },
+    "current_character_agency_matrix_library": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_character_agency_matrix_library"
+    },
+    "latest_comedic_research_authority": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_comedic_research_authority"
+    },
+    "current_comedy_and_crude_language_source": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_comedy_and_crude_language_source"
+    },
+    "new_tpp_roster_source": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/new_tpp_roster_source"
+    },
+    "TPP_author_selected_new_members": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/TPP_author_selected_new_members"
+    },
+    "season3_WTF_crossover_additions": {
+      "disposition": "RETAIN_NONCONFLICTING_SELECTIONS_WITH_EXPLICIT_CURRENT_DISPOSITIONS",
+      "route": "selection_dispositions plus continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/season3_WTF_crossover_additions"
+    },
+    "author_current_absurd_comedy_repair": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_current_absurd_comedy_repair"
+    },
+    "current_TPP_Clifford_surgery": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_TPP_Clifford_surgery"
+    },
+    "BELLY_absurd_roommates_authority": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/BELLY_absurd_roommates_authority"
+    },
+    "current_comedy_research": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_comedy_research"
+    },
+    "BELLY_roommate_future": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/BELLY_roommate_future"
+    },
+    "primary_narrator": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/primary_narrator"
+    },
+    "narration_current_owner": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/narration_current_owner"
+    },
+    "narrator_full_speech_research": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/narrator_full_speech_research"
+    },
+    "deadpool_rick_style": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/deadpool_rick_style"
+    },
+    "black_mimir_role_current": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/black_mimir_role_current"
+    },
+    "existing_narration_catalog": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/existing_narration_catalog"
+    },
+    "author_selected_deadpool_narrator_change": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/author_selected_deadpool_narrator_change"
+    },
+    "tpp_all_roster_intersection_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/tpp_all_roster_intersection_owner"
+    },
+    "TPP_cross_roster_agency_policy": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/TPP_cross_roster_agency_policy"
+    },
+    "zid_TPP_betrayal_and_plan_activation": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/zid_TPP_betrayal_and_plan_activation"
+    },
+    "current_tone_author_reaffirmed": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_tone_author_reaffirmed"
+    },
+    "latest_deadpool_narrator_only_dana_chris_authority": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_deadpool_narrator_only_dana_chris_authority"
+    },
+    "deadpool_current_deployment": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/deadpool_current_deployment"
+    },
+    "dana_chris_shared_RDR2_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/dana_chris_shared_RDR2_owner"
+    },
+    "dana_chris_RDR2_portrayal": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/dana_chris_RDR2_portrayal"
+    },
+    "latest_oct19_serpent_crossovers_combat_game_canon": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_oct19_serpent_crossovers_combat_game_canon"
+    },
+    "latest_active_full_owner_route": {
+      "disposition": "RETAINED_SOURCE_ROUTE",
+      "route": "source_routes/latest_active_full_owner_route"
+    },
+    "current_world_serpent_identity": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/current_world_serpent_identity"
+    },
+    "all_living_rosters_can_encounter_each_other": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/all_living_rosters_can_encounter_each_other"
+    },
+    "clifford_sith_parody_future": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/clifford_sith_parody_future"
+    },
+    "teemo_character_erasure": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/teemo_character_erasure"
+    },
+    "billy_kancho_and_chris_moose_author_lock": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/billy_kancho_and_chris_moose_author_lock"
+    },
+    "latest_author_Mimir_stash_Clifford_QAPX": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_Mimir_stash_Clifford_QAPX"
+    },
+    "mimir_kratos_after_valhalla": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/mimir_kratos_after_valhalla"
+    },
+    "chris_BELLY_food_stash": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/chris_BELLY_food_stash"
+    },
+    "clifford_Marston_live_visual": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/clifford_Marston_live_visual"
+    },
+    "QAPX_cutover_stage": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/QAPX_cutover_stage"
+    },
+    "latest_scoped_author_override": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_scoped_author_override"
+    },
+    "future_scope_correction_20261019": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/future_scope_correction_20261019"
+    },
+    "latest_author_revision_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_revision_20261021"
+    },
+    "latest_Dr_Evil_author_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_Dr_Evil_author_owner"
+    },
+    "latest_delivered_and_prepared_override_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_delivered_and_prepared_override_20261021"
+    },
+    "historical_next_episode_direction_before_E41": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/historical_next_episode_direction_before_E41"
+    },
+    "mana_shoplifting_integration": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/mana_shoplifting_integration"
+    },
+    "latest_outline_work": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_outline_work"
+    },
+    "latest_E49_author_direction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_E49_author_direction"
+    },
+    "BELLY_current_played_roster_reconciliation": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/BELLY_current_played_roster_reconciliation"
+    },
+    "prepared_E49_Public_Facing_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prepared_E49_Public_Facing_20261021"
+    },
+    "latest_E50_author_direction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_E50_author_direction"
+    },
+    "Brian_sleeping_stages_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/Brian_sleeping_stages_20261021"
+    },
+    "Mahnuh_gambling_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/Mahnuh_gambling_20261021"
+    },
+    "prepared_E50_All_In_20261021": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prepared_E50_All_In_20261021"
+    },
+    "historical_outline_fields_before_post_E50_reconciliation": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/historical_outline_fields_before_post_E50_reconciliation"
+    },
+    "historical_TPP_fields_before_post_E50": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/historical_TPP_fields_before_post_E50"
+    },
+    "latest_author_post_E50": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_post_E50"
+    },
+    "actual_after_E50": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/actual_after_E50"
+    },
+    "latest_author_relationship_TTS_correction": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_relationship_TTS_correction"
+    },
+    "latest_post_E50_selected_owner": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_post_E50_selected_owner"
+    },
+    "latest_author_approvals_and_corrections": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_approvals_and_corrections"
+    },
+    "latest_author_mask_meta_vehicle": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_mask_meta_vehicle"
+    },
+    "latest_author_Mahnah_Daynah_Chris_contribution": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_author_Mahnah_Daynah_Chris_contribution"
+    },
+    "prior_outline_work_before_crucifix": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prior_outline_work_before_crucifix"
+    },
+    "latest_restaurant_Daynah_Brian_application": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_restaurant_Daynah_Brian_application"
+    },
+    "prior_outline_work_before_restaurant_consequences": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prior_outline_work_before_restaurant_consequences"
+    },
+    "latest_TPP_fanlove_application": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_TPP_fanlove_application"
+    },
+    "prior_outline_work_before_TPP_fanlove": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prior_outline_work_before_TPP_fanlove"
+    },
+    "prior_outline_work_before_TPP_fanlove_R2": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prior_outline_work_before_TPP_fanlove_R2"
+    },
+    "latest_Brian_slipper_longcon_application": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/latest_Brian_slipper_longcon_application"
+    },
+    "prior_outline_work_before_slipper_longcon": {
+      "disposition": "ARCHIVED_PROVENANCE; nonconflicting source detail remains retrievable, never treat historical cursor/status as current",
+      "route": "continuity/archive/SEASON3_ACTIVE_OUTLINE_before_humor_20261023.json#/prior_outline_work_before_slipper_longcon"
+    },

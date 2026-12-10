@@ -1,0 +1,1846 @@
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Medusa",
+      "key": "inhumans__medusa",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#inhumans__medusa",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "inhumans",
+        "display_name": "Inhumans",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Explicit group slot; exact member expansion and overlap with separately named Black Bolt unresolved.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "inhumans",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Inhumans"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "black_bolt",
+          "inhumans__medusa",
+          "inhumans__crystal",
+          "inhumans__karnak",
+          "inhumans__gorgon",
+          "inhumans__triton",
+          "inhumans__lockjaw"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Princess Peach",
+      "key": "princess_peach",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#princess_peach",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "princess_peach",
+        "display_name": "Princess Peach",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "Nintendo Super Mario; Mushroom Kingdom political/heroic center; exact snapshot activation-gated.",
+        "slot_type": "individual",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "princess_peach",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Samus Aran",
+      "key": "samus_aran",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#samus_aran",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "samus_aran",
+        "display_name": "Samus Aran",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "Nintendo Metroid; post-Metroid Dread direction accepted; exact extraction instant activation-gated.",
+        "slot_type": "individual",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "samus_aran",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Captain Carter / Peggy Carter — Earth-838",
+      "key": "earth_838_illuminati__captain_carter_peggy_carter_earth_838",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#earth_838_illuminati__captain_carter_peggy_carter_earth_838",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "earth_838_illuminati",
+        "display_name": "Earth-838 Illuminati",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": "Functioning Illuminati immediately before Wanda attacks headquarters; all six listed members alive; executed Earth-838 Strange excluded.",
+        "legacy_detail": "MCU Doctor Strange in the Multiverse of Madness group; functioning Earth-838 Illuminati immediately before Wanda attack; Earth-838 Doctor Strange already dead and excluded.",
+        "slot_type": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "earth_838_illuminati",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mcu_earth_838",
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [
+          "earth_838_illuminati__professor_charles_xavier_earth_838",
+          "earth_838_illuminati__captain_carter_peggy_carter_earth_838",
+          "earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838",
+          "earth_838_illuminati__captain_marvel_maria_rambeau_earth_838",
+          "earth_838_illuminati__reed_richards_mister_fantastic_earth_838",
+          "earth_838_illuminati__karl_mordo_baron_mordo_earth_838"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Captain Marvel / Maria Rambeau — Earth-838",
+      "key": "earth_838_illuminati__captain_marvel_maria_rambeau_earth_838",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#earth_838_illuminati__captain_marvel_maria_rambeau_earth_838",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "earth_838_illuminati",
+        "display_name": "Earth-838 Illuminati",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": "Functioning Illuminati immediately before Wanda attacks headquarters; all six listed members alive; executed Earth-838 Strange excluded.",
+        "legacy_detail": "MCU Doctor Strange in the Multiverse of Madness group; functioning Earth-838 Illuminati immediately before Wanda attack; Earth-838 Doctor Strange already dead and excluded.",
+        "slot_type": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "earth_838_illuminati",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mcu_earth_838",
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [
+          "earth_838_illuminati__professor_charles_xavier_earth_838",
+          "earth_838_illuminati__captain_carter_peggy_carter_earth_838",
+          "earth_838_illuminati__black_bolt_blackagar_boltagon_earth_838",
+          "earth_838_illuminati__captain_marvel_maria_rambeau_earth_838",
+          "earth_838_illuminati__reed_richards_mister_fantastic_earth_838",
+          "earth_838_illuminati__karl_mordo_baron_mordo_earth_838"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Tigress",
+      "key": "furious_five__tigress",
+      "group": "Adult nonhuman crossover women",
+      "source": "event/roster.yaml#furious_five__tigress",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "furious_five",
+        "display_name": "Furious Five",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Kung Fu Panda; member snapshots unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "furious_five",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Furious Five"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "furious_five__tigress",
+          "furious_five__monkey",
+          "furious_five__crane",
+          "furious_five__viper",
+          "furious_five__mantis"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Viper",
+      "key": "furious_five__viper",
+      "group": "Adult nonhuman crossover women",
+      "source": "event/roster.yaml#furious_five__viper",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "furious_five",
+        "display_name": "Furious Five",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Kung Fu Panda; member snapshots unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "furious_five",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Furious Five"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "furious_five__tigress",
+          "furious_five__monkey",
+          "furious_five__crane",
+          "furious_five__viper",
+          "furious_five__mantis"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Minnie Mouse",
+      "key": "mickey_mouse_clubhouse__minnie_mouse",
+      "group": "Adult nonhuman crossover women",
+      "source": "event/roster.yaml#mickey_mouse_clubhouse__minnie_mouse",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mickey_mouse_clubhouse",
+        "display_name": "Mickey Mouse Clubhouse",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "mickey_mouse_clubhouse",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Mickey Mouse Clubhouse core six",
+            "Mickey Mouse Clubhouse"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "mickey_mouse_clubhouse__mickey_mouse",
+          "mickey_mouse_clubhouse__minnie_mouse",
+          "mickey_mouse_clubhouse__donald_duck",
+          "mickey_mouse_clubhouse__daisy_duck",
+          "mickey_mouse_clubhouse__goofy",
+          "mickey_mouse_clubhouse__pluto"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Daisy Duck",
+      "key": "mickey_mouse_clubhouse__daisy_duck",
+      "group": "Adult nonhuman crossover women",
+      "source": "event/roster.yaml#mickey_mouse_clubhouse__daisy_duck",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mickey_mouse_clubhouse",
+        "display_name": "Mickey Mouse Clubhouse",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "mickey_mouse_clubhouse",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Mickey Mouse Clubhouse core six",
+            "Mickey Mouse Clubhouse"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "mickey_mouse_clubhouse__mickey_mouse",
+          "mickey_mouse_clubhouse__minnie_mouse",
+          "mickey_mouse_clubhouse__donald_duck",
+          "mickey_mouse_clubhouse__daisy_duck",
+          "mickey_mouse_clubhouse__goofy",
+          "mickey_mouse_clubhouse__pluto"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Ashrah",
+      "key": "mk_ashrah",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_ashrah",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_ashrah",
+        "display_name": "Ashrah — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of Ashrah's ending, after Sareena is freed and the Order of Light is founded. Use the demonstrated purification kit; no future complete purification assumed.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_ashrah",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Ashrah"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Frost",
+      "key": "mk_frost",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_frost",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_frost",
+        "display_name": "Frost — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK11 cybernetic Frost — Immediately before her fight with Raiden during the Sea of Blood assault, before defeat shuts down the linked cyber army. Her own body and demonstrated systems; no free imported army.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_frost",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_netherrealm_pre_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Frost"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Jade",
+      "key": "mk_jade",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_jade",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_jade",
+        "display_name": "Jade — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK11 living time-displaced Jade — After Kitana's accession and before the Aftermath confrontation with Sindel and Shao Kahn. Living body and its actual memories; not a fusion with revenant Jade.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_jade",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_netherrealm_pre_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Jade"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Khameleon",
+      "key": "mk_khameleon",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_khameleon",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_khameleon",
+        "display_name": "Khameleon — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — Established active Umgadi/Kameo baseline associated with Tanya during the MK1 story. Body, allegiance and demonstrated techniques selected; unshown personal history and exact off-screen instant remain unasserted.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_khameleon",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Khameleon"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Kira",
+      "key": "mk_kira",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_kira",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_kira",
+        "display_name": "Kira — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "Armageddon, independent Kira — Published Armageddon fighter/bio baseline, before any arcade victory ending. Ghostface accomplice evidence retained separately; it is too thin for a full standalone replacement biography.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_kira",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_classic_midway",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Kira"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Kitana",
+      "key": "mk_kitana",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_kitana",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_kitana",
+        "display_name": "Kitana — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of her ending, with her command under Mileena and the new specialist warrior unit established. Her actual royal and military position; not automatically Empress.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_kitana",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Kitana"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Li Mei",
+      "key": "mk_li_mei",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_li_mei",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_li_mei",
+        "display_name": "Li Mei — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of her ending, after resigning the central police appointment and resuming work as Sun Do's First Constable. No continued bureaucratic office after her stated resignation.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_li_mei",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Li Mei"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Mileena",
+      "key": "mk_mileena",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_mileena",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_mileena",
+        "display_name": "Mileena — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of her own ending, after revealing her Tarkat condition and surviving the resulting public controversy. Empress and born twin; illness and its management remain real.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_mileena",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Mileena"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Nitara",
+      "key": "mk_nitara",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_nitara",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_nitara",
+        "display_name": "Nitara — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of her own ending, when she adopts the captive-breeding plan for Vaeternus. A source-world plan does not import captives, establish facilities or complete that plan in KAZE.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_nitara",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Nitara"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Sareena",
+      "key": "mk_sareena",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_sareena",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_sareena",
+        "display_name": "Sareena — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of Ashrah's ending, after Liu Kang breaks Quan Chi's hold and Sareena joins the Order of Light. Freed agency; later source-world liberation is not a new KAZE scene or extra actor admission.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_sareena",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Sareena"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Sheeva",
+      "key": "mk_sheeva",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_sheeva",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_sheeva",
+        "display_name": "Sheeva — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK11 Aftermath — At the dungeon confrontation with Sindel, immediately before their fight. Active queen who objects to Sindel's betrayal; later defeat not yet incurred.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_sheeva",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_netherrealm_pre_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Sheeva"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Sindel",
+      "key": "mk_sindel",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_sindel",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_sindel",
+        "display_name": "Sindel — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 living Empress — Chapter 12, immediately before Dark Sindel inflicts the fatal wound. Living mother and ruler; paired with pre-absorption Ermac, not a recreated body or a soul copied out of him.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_sindel",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Sindel"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Sonya",
+      "key": "mk_sonya",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_sonya",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_sonya",
+        "display_name": "Sonya — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK11 present-day General Sonya Blade — During the Netherrealm cathedral operation, before the collapse traps and fatally injures her. Mature command profile and its actual knowledge; no younger-self merger.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_sonya",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_netherrealm_pre_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Sonya"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Tanya",
+      "key": "mk_tanya",
+      "group": "Mortal Kombat adult women",
+      "source": "event/roster.yaml#mk_tanya",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "mk_tanya",
+        "display_name": "Tanya — Mortal Kombat",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "MK1 New Era — End of her own ending, after exposing the Matrons Superior's responsibility and being appointed to reform the Umgadi. Loyalty and institutional reform; old habitual treachery is not imported.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "mk_tanya",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "mk_new_era",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "S29 MK Tanya"
+          ],
+          "verification": "USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group",
+        "s29_roster_membership": "Armageddon Wii named roster; identity-specific active-version policy"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Abigail Roberts / Marston",
+      "key": "entire_van_der_linde_gang__abigail_roberts_marston",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__abigail_roberts_marston",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Susan Grimshaw",
+      "key": "entire_van_der_linde_gang__susan_grimshaw",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__susan_grimshaw",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Sadie Adler",
+      "key": "entire_van_der_linde_gang__sadie_adler",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__sadie_adler",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Karen Jones",
+      "key": "entire_van_der_linde_gang__karen_jones",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__karen_jones",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Mary-Beth Gaskill",
+      "key": "entire_van_der_linde_gang__mary_beth_gaskill",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__mary_beth_gaskill",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Tilly Jackson",
+      "key": "entire_van_der_linde_gang__tilly_jackson",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__tilly_jackson",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Molly O’Shea",
+      "key": "entire_van_der_linde_gang__molly_oshea",
+      "group": "Adult RDR women, explicitly inactive supporting tracks",
+      "source": "event/roster.yaml#entire_van_der_linde_gang__molly_oshea",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "entire_van_der_linde_gang",
+        "display_name": "Entire Van Der Linde Gang",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "source_point_selected_bounded_profile",
+        "legacy_detail": "group_slot; Red Dead Redemption 2 late Chapter 3 after Friends in Very Low Places and before Blessed are the Peacemakers. Exact approved 23 names include existing Arthur, hence 22 newcomers; child Jack is not transported. No duplicate Arthur or later Guarma/Beaver Hollow memories.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "entire_van_der_linde_gang",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Arthur Morgan / Van der Linde group",
+            "Entire Van der Linde Gang"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "entire_van_der_linde_gang__dutch_van_der_linde",
+          "entire_van_der_linde_gang__hosea_matthews",
+          "arthur_morgan",
+          "entire_van_der_linde_gang__john_marston",
+          "entire_van_der_linde_gang__abigail_roberts_marston",
+          "entire_van_der_linde_gang__susan_grimshaw",
+          "entire_van_der_linde_gang__bill_williamson",
+          "entire_van_der_linde_gang__javier_escuella",
+          "entire_van_der_linde_gang__charles_smith",
+          "entire_van_der_linde_gang__sadie_adler",
+          "entire_van_der_linde_gang__micah_bell",
+          "entire_van_der_linde_gang__lenny_summers",
+          "entire_van_der_linde_gang__sean_macguire",
+          "entire_van_der_linde_gang__karen_jones",
+          "entire_van_der_linde_gang__mary_beth_gaskill",
+          "entire_van_der_linde_gang__tilly_jackson",
+          "entire_van_der_linde_gang__leopold_strauss",
+          "entire_van_der_linde_gang__simon_pearson",
+          "entire_van_der_linde_gang__reverend_swanson",
+          "entire_van_der_linde_gang__uncle",
+          "entire_van_der_linde_gang__molly_oshea",
+          "entire_van_der_linde_gang__kieran_duffy",
+          "entire_van_der_linde_gang__josiah_trelawny"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "INACTIVE_NOT_RESTORED_BY_FEMALE_REVIVAL_ORDER"
+    },
+    {
+      "name": "Dark Phoenix",
+      "key": "dark_phoenix",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#dark_phoenix",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "dark_phoenix",
+        "display_name": "Dark Phoenix",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "legacy_detail": "Marvel Comics Jean Grey / Phoenix-linked Dark Phoenix state; exact snapshot and Phoenix/Jean relationship at extraction unresolved.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "dark_phoenix",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Crystal",
+      "key": "inhumans__crystal",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#inhumans__crystal",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "inhumans",
+        "display_name": "Inhumans",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Explicit group slot; exact member expansion and overlap with separately named Black Bolt unresolved.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "inhumans",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Inhumans"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "black_bolt",
+          "inhumans__medusa",
+          "inhumans__crystal",
+          "inhumans__karnak",
+          "inhumans__gorgon",
+          "inhumans__triton",
+          "inhumans__lockjaw"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Shuri",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Princess Zelda",
+      "key": "princess_zelda",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#princess_zelda",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "princess_zelda",
+        "display_name": "Princess Zelda",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "Nintendo The Legend of Zelda; exact incarnation/timeline paired to selected Hyrule continuity; protected until selected.",
+        "slot_type": "individual",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "princess_zelda",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "The Ancient One",
+      "key": "the_ancient_one",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#the_ancient_one",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "the_ancient_one",
+        "display_name": "The Ancient One",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "Ancient One accepted; exact MCU vs comics incarnation remains protected until selected.",
+        "slot_type": "individual",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "the_ancient_one",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Watchmen",
+      "key": "watchmen",
+      "group": "Crossover identity, age or group-scope clarification",
+      "source": "event/roster.yaml#watchmen",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "watchmen",
+        "display_name": "Watchmen",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "Watchmen group slot; exact adaptation/timeline/member scope protected until selected.",
+        "slot_type": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "watchmen",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "protected_unresolved"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Betty white(80yrs old)",
+      "key": "betty_white_80yrs_old",
+      "group": "Real adult roster figure; not a fictional sexual partner",
+      "source": "event/roster.yaml#betty_white_80yrs_old",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "betty_white_80yrs_old",
+        "display_name": "Betty white(80yrs old)",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": null,
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "betty_white_80yrs_old",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Betty White (80yrs old)"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Violet Parr",
+      "key": "parr_family_block__violet_parr",
+      "group": "Excluded child portrayals",
+      "source": "event/roster.yaml#parr_family_block__violet_parr",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "parr_family_block",
+        "display_name": "Parr family block",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; The Incredibles; exact film snapshot unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "parr_family_block",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Parr family",
+            "Parr family block"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "parr_family_block__mr_incredible_bob_parr",
+          "parr_family_block__elastigirl_helen_parr",
+          "parr_family_block__violet_parr",
+          "parr_family_block__dash_parr"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "America Chavez — MCU",
+      "key": "america_chavez_mcu",
+      "group": "Excluded child portrayals",
+      "source": "event/roster.yaml#america_chavez_mcu",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "america_chavez_mcu",
+        "display_name": "America Chavez — MCU",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "activation_gated",
+        "snapshot": null,
+        "legacy_detail": "MCU Multiverse of Madness America Chavez; multiversal traveler; exact scene snapshot activation-gated.",
+        "slot_type": "individual",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "identity_key": "america_chavez_mcu",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": null,
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Laa-Laa",
+      "key": "telatubbies__laa_laa",
+      "group": "Excluded child portrayals",
+      "source": "event/roster.yaml#telatubbies__laa_laa",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "telatubbies",
+        "display_name": "Telatubbies",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "telatubbies",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Teletubbies"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "telatubbies__tinky_winky",
+          "telatubbies__dipsy",
+          "telatubbies__laa_laa",
+          "telatubbies__po_teletubbies"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Po (Teletubbies)",
+      "key": "telatubbies__po_teletubbies",
+      "group": "Excluded child portrayals",
+      "source": "event/roster.yaml#telatubbies__po_teletubbies",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "telatubbies",
+        "display_name": "Telatubbies",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "telatubbies",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Teletubbies"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "telatubbies__tinky_winky",
+          "telatubbies__dipsy",
+          "telatubbies__laa_laa",
+          "telatubbies__po_teletubbies"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Peppa Pig",
+      "key": "peppa_pig",
+      "group": "Excluded child portrayals",
+      "source": "event/roster.yaml#peppa_pig",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "peppa_pig",
+        "display_name": "Peppa Pig",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": null,
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "peppa_pig",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Peppa Pig"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Xenomorph Queen",
+      "key": "xenomorph_queen",
+      "group": "Female creature, not an adult-woman romance clearance",
+      "source": "event/roster.yaml#xenomorph_queen",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "xenomorph_queen",
+        "display_name": "Xenomorph Queen",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "Alien franchise; exact continuity/snapshot unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "xenomorph_queen",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Xenomorph Queen"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Dorothy",
+      "key": "elmo_s_world__dorothy",
+      "group": "Female creature, not an adult-woman romance clearance",
+      "source": "event/roster.yaml#elmo_s_world__dorothy",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "elmo_s_world",
+        "display_name": "Elmo's world",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Program/group label explicitly accepted; exact participating cast not recovered.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "elmo_s_world",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Elmo's World"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "elmo_s_world__elmo",
+          "elmo_s_world__dorothy",
+          "elmo_s_world__mr_noodle_bill_irwin",
+          "elmo_s_world__mr_noodle_s_brother_mr_noodle_michael_jeter"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Horazi",
+      "group": "Female Darkin adult consciousness; vessel/release gates remain",
+      "source": "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt",
+      "status": "No automatic free body, host consent, modern location or sexual eligibility"
+    },
+    {
+      "name": "Naganeka of Zuretta",
+      "group": "Female Darkin adult consciousness; vessel/release gates remain",
+      "source": "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt",
+      "status": "No automatic free body, host consent, modern location or sexual eligibility"
+    },
+    {
+      "name": "Anaakca",
+      "group": "Female Darkin adult consciousness; vessel/release gates remain",
+      "source": "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt",
+      "status": "No automatic free body, host consent, modern location or sexual eligibility"
+    },
+    {
+      "name": "Styraatu",
+      "group": "Female Darkin adult consciousness; vessel/release gates remain",
+      "source": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "status": "No automatic free body, host consent, modern location or sexual eligibility"
+    },
+    {
+      "name": "Valeeva",
+      "group": "Female Darkin adult consciousness; vessel/release gates remain",
+      "source": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "status": "No automatic free body, host consent, modern location or sexual eligibility"
+    },
+    {
+      "name": "Dessa",
+      "group": "Branch-original adult women",
+      "source": "state/Post_Chris_Restart.json / matching episode evidence",
+      "status": "Actual independent supporting actor; no automatic romance or new location"
+    },
+    {
+      "name": "Nessa",
+      "group": "Branch supporting identity clarification",
+      "source": "event/current_roster.json#conditional_carryover",
+      "status": "Carryover name found; age and full identity not recovered. Not cleared as an adult romantic actor."
+    }
+  ],
+  "clarifications": {
+    "Lux, Taliyah, Zeri, Seraphine": "Select/verify adult current phase before romance; youth-era and later portrayals cannot be silently mixed.",
+    "Orianna": "Adult personhood/age and the chosen clockwork/Arcane synthesis need a clear current pin; not a new body or assumed human sexual physiology.",
+    "Lillia, Neeko": "Do not equate supernatural origin, naivety or unknown chronology with adulthood; use an established adult portrayal before romantic application.",
+    "Invetia, Ayelia, Ava, Jun, Camille’s grand-niece, Inessa, Mhyra, Gert": "Thin age/phase evidence in the retained record; do not guess. Minor or youthful depiction stays nonsexual.",
+    "Dark Phoenix": "Choose the actual Jean/Phoenix relationship and extraction phase; roster itself calls it activation-gated.",
+    "Princess Zelda": "Choose incarnation/timeline; some versions are children. No automatic adult assumption.",
+    "Crystal and Shuri": "Verify adult source phase in the Royal Family / Endgame selection; do not assume a numerical age from the group label.",
+    "The Ancient One": "MCU female vs comics male remains expressly unresolved; not certified as a woman from the ambiguous name.",
+    "Watchmen": "Adaptation and member scope unresolved; Laurie Juspeczyk and/or Sally Jupiter are candidates only, not silently admitted members.",
+    "Inactive RDR women": "Their adult identities are settled, but current Dutch-only selection retired their supporting tracks. Revival does not reactivate those tracks; bringing them into S3 needs an explicit roster change.",
+    "Female Darkin, Kalista, Kindred/Lamb, spirit/monster/animal entries": "Roster identity is not a human body grant. Bound consciousness is not death; living undead is not a missing actor. Resolve only relevant incarnation/capacity details before use; no automatic release, humanization or sexual access."
+  },
+  "restoration": {
+    "status": "AUTHOR_APPROVED_CURRENT_LIFE_OVERRIDE_SAVED_NOT_PROJECT_INSTALLED",
+    "mode": "WORK_NO_PLAY",
+    "effective_boundary": "After delivered S3 E20; no elapsed story time or new scene",
+    "instruction": "Restore deceased female roster characters except Grayson, Sky Young and Cassandra Kiramman, who remain dead by latest explicit author instruction.",
+    "scope": "Named/individually identified women in the retained project rosters and living-world reference catalog. Broad rule also covers a later-verified female roster death; it does not invent missing people, unrecorded deaths, unnamed family membership, extra imports or an inactive actor’s S3 selection.",
+    "confirmed_current_branch_dead_now_living": [
+      "Samira",
+      "Vi",
+      "Jinx",
+      "Caitlyn Kiramman",
+      "Ambessa Medarda"
+    ],
+    "additional_explicit_living_pins": [
+      "Isolde",
+      "Norra",
+      "Tristana"
+    ],
+    "additional_pin_explanation": "Isolde’s standing dead lock is superseded. Norra/Tristana have conflicting historical-branch death material: set living now without asserting those obsolete deaths occurred in this reset. Tristana’s age18 is retained separately.",
+    "source_historical_or_phase_dependent_returns": [
+      "Felicia",
+      "Quilletta Varn",
+      "Catherine",
+      "Grena",
+      "Kalkia",
+      "Avarosa",
+      "Serylda",
+      "Setaka",
+      "Shadya",
+      "Kassadin’s wife",
+      "Renni",
+      "Maddie Nolen",
+      "Amara",
+      "Elora"
+    ],
+    "conditional_rule": "These source-history/phase-dependent women are available living under the author override if a death would otherwise remove them. This does not falsely certify every source death as a played event in the branch. Disappearance/uncertain fate is not rewritten into a confirmed death.",
+    "mechanism": "Author-level continuity amendment, not a power performed by Kaze or another actor. No resurrection scene, ritual, new ability, source-world history rewrite or secret mastermind is established.",
+    "presentation": "Living return approved, offstage placement unassigned. PLAY remains forbidden until requested. Before staging any return, use the individual source and select a physically coherent point of entry; do not materialize a crowd in BELLY.",
+    "memory": "Returnees retain memories actually acquired before their last confirmed consciousness in this branch. No old S3 outcomes, superseded romances, death-gap surveillance or E20 knowledge granted.",
+    "relationships": "Preserve confirmed retained S1-S2 and current S3 relationships. Do not restore an erased partner ledger or pregnancy. No default forgiveness, attraction, allegiance, membership or consensual intimacy is granted by revival.",
+    "property": "Keep actual custody and consequences. In particular Samira returns without duplicating guns or sword held as Sins loot. No second copy of any unique item, new money, healing technique or earned upgrade.",
+    "body": "A return removes fatal incapacitation sufficiently to be alive, not all lasting scars, disabilities or source body traits. Already-active undead/spirits/Darkin are not automatically humanized, unbound or replaced.",
+    "world": "Past deaths and surviving witnesses’ grief, fear, anger, institutions and crimes remain historical. Knowledge of return requires actual contact or credible transmission; no automatic office restoration. No source mother’s return erases her child’s upbringing.",
+    "pregnancy": "Isolde’s erased pregnancy and old Kaze relationship remain absent. No restoration creates pregnancy.",
+    "male_and_erased_characters": "No male death/identity removal superseded; latest character-removal owner remains controlling outside this female-life override.",
+    "future": "One current restoration instruction, not permanent immortality or an automatic future respawn rule.",
+    "evidence": {
+      "Vi_Jinx_Caitlyn_Ambessa": "state/Post_Chris_Restart.json retained_world.deaths; topic_sources/Season_3_Continuity_and_Crossover_Source.txt retained XV.3 accounting",
+      "Samira": "E14 death; E19 matching clerk report body moved, destination unknown",
+      "Grayson_Sky_Cassandra": "state/evidence/pre_update_selected_state.yaml native_actors records; state/evidence/s37_delivered_continuation.md; retained II.1/II.2 and repaired VII.2 / later Council amendment",
+      "Isolde": "reference/runeterra/core.md explicit dead lock; champion_appendix isolde record",
+      "Norra_Tristana": "Older archive deaths are provenance; no forced import of obsolete branch killings"
+    },
+    "explicit_exceptions_remain_dead": [
+      "Grayson",
+      "Sky Young",
+      "Cassandra Kiramman"
+    ],
+    "exception_precedence": "The three named exceptions override the earlier blanket restoration everywhere. They are not candidates for a living return, clone or replacement body."
+  },
+  "romance_history_evidence": {
+    "Gwen": "Prior-conversation recovered account Sep11: disagreement over freeing Viego, specific banter and laughter, direct invitation, her voluntary choice; warmth does not erase disagreement. Recovered account, not complete transcript readback.",
+    "Tristana": "Prior-conversation recovered account Sep10 04:08:06Z: limited private invitation, return to Bandle duties, continuing hostility toward Billy. Later contrary verification claim noted. This is not complete transcript readback. No old spatial fold or unnoticed transport restored.",
+    "Camille": "Full relevant retained checkpoint passages read: first confrontation over stolen damaged cable/reel, continued constrained pursuit, arranged tea, voluntary return of property, dinner with boundaries, consensual fade-to-black, Ferros duties intact. Exact continuous dialogue manuscript not recovered.",
+    "confidence": "Analysis distinguishes recovered accounts/checkpoints from a full episode reread; no claim to have retrieved every line of the remembered scenes."
+  },
+  "current_primary_scope": "Female Runeterra CHAMPIONS by lore region, plus actual crossover women. Earlier supporting-NPC inventory is retained reference only, not the requested champion list or selected encounters.",
+  "champion_region_owner": "reference/Female_Champion_Regions_20261018.json"
+}

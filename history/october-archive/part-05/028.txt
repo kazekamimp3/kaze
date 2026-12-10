@@ -1,0 +1,856 @@
+    repair selection and exact X.1/X.2. Count 29 records selected delivery coverage, not recovery of 29 exact transcripts.
+    Accepted count remains zero.
+  selected_evidence: S37_X_2
+  next_episode_prose_generated: false
+pending_event:
+  event_id: S37-REBOOT-DELIVERED-THROUGH-X2
+  status: VERIFIED_DELIVERED_PROVISIONAL_CONTINUATION
+  record_domain: DELIVERED_PROVISIONAL_NOT_ACCEPTED
+  accepted_base: S33-SEASON2-REBOOT-PRE-PLAY
+  verified_endpoint: Complete selected Act X Episode 2; Vi and Jinx outside Billy waiting for Warwick visit
+  next_unwritten:
+    act: 10
+    episode: 3
+  selected_by: Existing user continuation and preserved delivered checkpoint; current ESKETIT QAPX reconciles source
+    configuration only, not story acceptance
+  state_projection: top-level current_state actor/world fields; accepted snapshot isolated under accepted_story
+  evidence_archive: state/evidence/s37_delivered_continuation.md
+  rejected_or_superseded_editions_supply_current_state: false
+presentation:
+  active_narrator: Black Mimir
+  narrator_rotation: false
+  first_presentation_kit_orientation: true
+  new_viewer_orientation: true
+  episode_header_required: false
+  production_labels_in_play: false
+  delivery_contract_owner: canon/presentation/PRESENTATION.md#act-delivery-contract
+  camera_mode: one primary + one materially affecting secondary + at most one smaller seed/payoff; no cast rotation
+  orientation_records: []
+  delivered_prose_records:
+  - id: DRIVE_VI_3_REVISED_V2
+    status: DELIVERED_PROVISIONAL
+    sha256: 9e29eff304a00c9258f5743c821f0aee6e945ad8e9d7b4c37bf16b8dfbf0f3cd
+  - id: DRIVE_VI_2
+    status: DELIVERED_PROVISIONAL
+    sha256: 053fca2a10f45bc121a09127171bc2f8d5f5fe940cdecd3ca81836b39697cbb2
+  - id: DRIVE_VI_1
+    status: DELIVERED_PROVISIONAL
+    sha256: d0062380f03d6d824bf066eec3911f2bba897f08db332503130ce76ee1d295b2
+  - id: DRIVE_IV_3_REVISED
+    status: DELIVERED_PROVISIONAL
+    sha256: e519b0033ef3762127b9b5b4896727875bf618ece51acd0df3411b680e4c20f1
+  - id: DRIVE_IV_2_REVISED
+    status: DELIVERED_PROVISIONAL
+    sha256: 6cb4d037bf50a896846202caedf52623a49a41f6fc342d93a2d2a60812cb1bbf
+  - id: DRIVE_IV_1
+    status: DELIVERED_PROVISIONAL
+    sha256: 5e436c3a4c8fa09c2b0ae19fce47e5ce61fc9c8ef00a7967e81bb1f8046b012b
+  - id: DRIVE_III_3
+    status: DELIVERED_PROVISIONAL
+    sha256: c07e2d33ce5950f94713b9f71fa52a129e2f256acef261cf893f9edd58b9a1ec
+  - id: DRIVE_III_2
+    status: DELIVERED_PROVISIONAL
+    sha256: 3650af9223e9b3af342e6fad73ceb3668d1791e3e7e68c259d134548d870b8ec
+  - id: DRIVE_III_1
+    status: DELIVERED_PROVISIONAL
+    sha256: c02134d3c10895619e67dd26d295914238404779bc9010955afb21858cd99b87
+  - id: DRIVE_II_3_REVISED
+    status: DELIVERED_PROVISIONAL
+    sha256: 861e7883c61d2154d214f8b83f47c1c80ee3e8230a6546324efd8bf9b247c251
+  - id: DRIVE_II_2
+    status: DELIVERED_PROVISIONAL
+    sha256: b23ab0dd808b1391edb2b66ef1507b2d9b3df4cff547032bfdf6e2adf2a456e9
+  - id: DRIVE_II_1
+    status: DELIVERED_PROVISIONAL
+    sha256: f9550456be1ff9e0ed725ba811d85b53c5fa41e66188466d2eb2ffeb003902e3
+  - id: S37_REPAIR_VII_VIII
+    status: DELIVERED_PROVISIONAL
+    sha256: b673f825d3b008dbfe096f12f05ae122b34d7be2ab6f330e555cc3b91924c200
+    evidence_granularity: 'Replacement delivery edition: exact VIII.2–3, explicit VII scene patch, retained-history
+      summary, and a separately prospective IX plan. The IX plan is NOT evidence that its choreography happened.'
+  - id: S37_X_1
+    status: DELIVERED_PROVISIONAL
+    sha256: 4f0e1ca6eaa71b19caa71b5d74203a6087966ecdf75dd274591008f1cd7e46b5
+    evidence_granularity: Complete selected delivered-provisional X.1 text; not accepted story.
+  - id: S37_X_2
+    status: DELIVERED_PROVISIONAL
+    sha256: 84e584331b1595971a7e3b02ef6a160b0a3b32a1547c02c1109222acf44f4c16
+    evidence_granularity: Complete selected delivered-provisional X.2 text; not accepted story.
+  main_group_season_screen_time_target: approximately 55–70% as presentation preference only; never protagonist
+    gravity, forced presence or survival armor
+  pilot_cold_open: HISTORICAL_NOT_FORWARD_DELIVERY
+  mimir_hypercharge_knowledge: No discarded-route reveal imported; prior ordinary full-charge history preserved;
+    Hypercharge awareness requires legitimate supported reveal.
+event:
+  host_world: Second Temporal Relaunch — explicit mixed-era Arcane reboot branch
+  status: DELIVERED_PROVISIONAL_AFTER_X_2
+  global_onset_complete: null
+  later_knockturnal_displacement_waves_allowed: false
+  ordinary_imported_population_onset_status: Original displacement/onset established by delivered foreign participants;
+    no second arrival wave or invented later arrivals
+  reconciliation_aftereffects_active: false
+  fixed_part_ceiling: null
+  hard_18_part_ceiling: false
+  returning_developed_travelers:
+  - Kaze
+  - Chris/Catfish Billy
+  - Arthur
+  - Daniel
+  returning_self_rule: The developed returning versions occupy their own pilot-point continuity positions; do not
+instantiate duplicate pilot copies of Kaze, Chris/Catfish Billy, Arthur or Daniel.
+  explicit_nonreturner_note: Jinx is not in the returning main-traveler set; any current Jinx presence must come
+    from restored roster/source-state causality.
+  active_originals:
+  - Kaze
+  - Chris/Catfish Billy
+  - Daniel
+  not_auto_present_originals:
+  - Zion
+  - Brian
+  - Sergio
+  daniel_second_relaunch_rule: Daniel travels back with the returning group; no rediscovery/asleep rejoin route
+    in the current branch.
+  carryover_rule: Returning developed travelers keep legitimately earned permanent progression, memories and owned
+    signature equipment from the accepted pre-reset Paragon branch. Known departure form state carries where explicitly
+    established; temporary injury/fatigue persistence across the reset and incidental pre-reset custody/resources
+    remain unknown unless independently established.
+  duplicate_reward_rule: Repeating a historical trigger never creates a second copy/stack of an already carried
+    earned reward unless that mechanic independently supports stacking.
+  translation_rule: Ordinary successful spoken translation is silent unless failure/ambiguity/material communication
+    matters; writing/codes/secret languages/animal cognition/encryption/telepathy/magic restrictions do not auto-translate.
+  source_causal_future_entries: []
+  s37_cohort_onset_configuration:
+    owner: event/roster.yaml#/s37_season3_selected_cohort
+    rule: Selected Noxian crossover cohort is displaced around Season 2 onset; no later wave or compulsory joint Jörmungandr arrival. This is authorized onset configuration, not a fabricated account of unseen actions or current coordinates.
+  autonomous_offscreen_life: active; materially active actors/factions continue from own motives off-camera; tiered
+    simulation for efficiency; no protagonist gravity
+  independent_conflict_origin: enabled; conflicts may begin/end without main group and need not start as encounter->fight
+  cooperative_combat: enabled from actual familiarity/communication/compatible mechanics; no fake power equalization
+  catfish_penitentiary_progression: cumulative living inmate ecosystem may develop on-camera from legitimate Billy
+    captures; no capture quota or future-season narration
+  regional_plan_owner: event/objectives.yaml#/regional_plan
+  pilot_present_order: Historical opening only; never replay from accepted root while selected delivered continuation
+    exists.
+  global_onset_evidence_status: Original onset is established for observed imported participants. Full onset completion
+    not independently verified without Act I text; no new displacement wave inferred or authorized.
+KAZE_ROMANCE_ENABLED: false
+relationships:
+  caitlyn_vi:
+    status: relationship_retained
+    authority: explicit user preservation of independent relationship
+    current_strain: X.1 disagreement over Enforcer conduct/Kaze violence; X.2 Vi leaves bridge to join Jinx visit
+    evidence:
+    - S37_X_1
+    - S37_X_2
+  kaze_romance_history: []
+  discarded_route_romance_imported: false
+  caitlyn_to_kaze:
+    cooperation: WITHDRAWN
+    trust: Damaged by Light killing, X.1 checkpoint killings and X.2 wage theft; no easy reset
+    evidence:
+    - VI.3 Revised v2
+    - S37_X_1
+    - S37_X_2
+    reset_allowed: false
+  daniel_to_caitlyn:
+    cooperation: offered independently and assisted notebook recovery
+    evidence: VI.3 Revised v2
+  daniel_to_kaze:
+    independence: Refused to disclose investigation details; Kaze acknowledged Fair; no betrayal invented
+    evidence: VI.3 Revised v2
+  walter_chris:
+    control_conflict: Competing authority at workbench; bill removed and nailed back; no reconciliation or ownership
+      transfer
+    evidence: VI.2/VI.3
+  vi_singed:
+    boundary: Vi demanded he not move Vander again without telling her; Singed acknowledged; no trust restoration
+    evidence: V.2
+  walter_billy:
+    control: Billy explicitly rejects Walter deciding route operation; no service agreement
+    evidence: S37_X_2
+history_policy:
+  predecessor_current_state: archive/full_history_and_provenance.md#s33-predecessor-state
+  discarded_playback: historical/reference evidence only; no cursor, event, dialogue, romance, injury, custody or
+    knowledge automatically applied
+  retained: earned returning traveler progression, signature equipment and legitimate pre-reset memories, plus explicitly
+    selected earlier-history facts
+  selected_earlier_history:
+  - Teemo corpse preserved roughly nine months; historical corpse-check; Kaze soul prank; permanent THE CRITIC binding
+  - Authentic 1987 Jungle Hunter encounter/kill and Kaze mask retention; compact historical dramatization required
+    in Act I Episode 2
+  - Separate project-pinned classic Savage Hulk encounter; eventual separation; compact historical dramatization
+    required
+  - Marek Venn already proved Death Note works to experienced Light
+  excluded_romance: Discarded-route Jinx hookups and Vi/Caitlyn/Camille Kaze pursuit supply no active reboot relationship,
+    memory or backfill requirement.
+  selected_delivered_continuation: S33 reboot selected through X.2 with retained VII early serum and repaired VIII.2–3.
+    Missing exact VII/IX text remains a coverage gap; no reset, replay or acceptance.
+  prior_source_configuration: archive/full_history_and_provenance.md#s34-superseded-owner-evidence
+  superseded_editions: Retain originals/revisions as history. Only selected revised editions control the delivered
+    continuation; missing originals remain unavailable, never reconstructed.
+  s37_evidence_archive: state/evidence/s37_delivered_continuation.md
+native_actors:
+  vander:
+    life: HISTORICAL_HUMAN_IDENTITY_OF_CURRENT_WARWICK
+    body_phase: ONE_LIVING_WARWICK_PHASE_BODY
+    body_identity: VANDER_BODY
+    role: Historical identity record, not a separate dead or living actor
+    location: Same body tracked under native_actors.warwick
+    death_evidence: V.1
+    death_cause: close gunshot below jaw into base of skull
+    historical_death_not_current_body_status: true
+    current_display_name: Warwick
+  warwick:
+    active: true
+    life_phase: LIVING_WARWICK_PHASE
+    body_identity: VANDER_BODY
+    gate: Activation completed in retained VII history; later Viktor alteration remains future
+    life: ALIVE_LAST_OBSERVED
+    location: MEAT CANYON inside persistent BELLY OF THE BILLY
+    custodian: Billy; no release occurred
+    condition: Alive, restless, recognition in pieces; not cured, domesticated or already receiving Viktor treatment
+    evidence:
+    - state/evidence/s37_delivered_continuation.md#repair-vii-viii
+    - state/evidence/s37_delivered_continuation.md#x2
+  benzo:
+    life: DEAD
+    role: shopkeeper; Ekko mentor/community anchor
+    death_evidence: II.1/II.2
+    death_cause: Deckard attack
+  grayson:
+    life: DEAD
+    role: senior Enforcer; pragmatic equilibrium with Vander
+    death_evidence: II.1/II.2
+    death_cause: Deckard attack
+  marcus:
+    life: DEAD
+    rank: deceased official; former command disruptions persist
+    sheriff: No current office; dead
+    death_evidence: V.2
+    death_cause: Agent 47 suppressed shot in service passage
+  silco:
+    life: DEAD
+    role: Deceased criminal patriarch; organizational succession not automatic
+    bounties_on_group: DELIVERED_PRIOR_PRESSURE; present exact terms unknown
+    bullseye_contract: HISTORICAL; Bullseye dead IV.3
+    production_condition: Former organization disrupted after death; no automatic Heisenberg acquisition
+    death_evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii; retained VII.3 result
+  deckard:
+    life: DEAD
+    role: Silco street operative
+    shimmer_brute_deployment: HISTORICAL_DELIVERED; Deckard deployment/death already recorded in II.1/II.2; no repeat gate
+    death_evidence: II.2
+    death_cause: Kaze killed captive Shimmer brute
+  jinx:
+    life: ALIVE
+    adult: true
+    shimmer_treatment: POST_SINGED
+    father_relationship: Silco dead VII.3; Warwick alive inside Billy with fragmented recognition
+    later_s2_history_preloaded: false
+    weapons:
+    - Pow-Pow
+    - electrical Hextech sidearm Zapper
+    last_known_injury: Earlier wounded arm historical; no new exact X.2 injury/healing detail supplied
+    council_attack_occurred: true
+    location: Outside Billy at freight turn, beside Vi waiting for visit
+    current_status: Wanted in Council-attack investigation; not presently detained
+    last_observation: Corrected blue chalk portrait then asked to see Warwick; invitation granted, admission not
+      yet happened
+    council_attack_evidence: state/evidence/s37_delivered_continuation.md#x2; Caitlyn explicitly confirms attack
+  ekko:
+    life: ALIVE
+    adult: true
+    role: Firelight leader
+    firelights_autonomous: true
+    z_drive_current: true
+  jayce:
+    life: ALIVE
+    political_status: COUNCILLOR; appointment enacted in repaired VIII.2
+    role: Hextech co-inventor
+    mercury_hammer_available: true
+    last_observation: Accepted Hextech oversight and supported Heimerdinger removal; later exact microposition unknown
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  viktor:
+    life: ALIVE
+    body_phase: ALTERED_AFTER_SINGLE_HEXCORE_SHIMMER_EXPERIMENT
+    role: Hextech co-inventor
+    hexcore_shimmer_body_transformation: true
+    sky_death_occurred: true
+    commune_active: false
+    last_observation: Altered body after repaired VII.2; subsequent isolated Hexcore carried by repair. Exact X.2
+      position unknown.
+    illness: Alteration does not prove complete cure; no commune healing or coercive network instantiated
+    singed_visits: Repeated delivered visits; witnessed preserved Vander muscle contract
+    hexcore_status: Isolated, not destroyed; no future re-contact already enacted
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  heimerdinger:
+    life: ALIVE
+    role: Former councillor; scientist doing practical Zaun work
+    political_removal_occurred: true
+    last_observation: Public water-point repair in Zaun after VIII.2 removal; exact X.2 address unknown
+    firelight_partnership: Not established by inspected delivered text
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  singed:
+    life: ALIVE
+    role: Independent scientist; prior Silco partnership ended by patron death; daughter motive persists
+    vander_experimentation_occurred: true
+    orianna_reunion_from_discarded_route: false
+    experiment_status: Warwick activated but currently inside Billy; no present physical access or pre-exchange
+      material assumed
+    restricted_kaze_sample: One voluntarily collected sealed sample from VI.2; no distribution, no ownership of
+      Kaze/Chris/project; separate from Chris materials; no automatic serum use
+    chris_serum_collaboration: Delivered prior collaboration; does not grant ownership of Chris or his work
+  mel:
+    life: ALIVE
+    role: political councillor/patron
+    awakened_magic: UNKNOWN_FROM_RECOVERED_EXACT_POST_VIII_TEXT
+    conscious_magic_mastery: false
+    awakening_coverage: VIII.3 pre-awakening is historical. IX protective response appears in prior plan but exact
+      IX transcript unavailable here; do not invent choreography or reset any separately recovered delivered awakening.
+  ambessa:
+    life: ALIVE
+    role: Noxian general/Medarda matriarch
+    piltover_arrival: DELIVERED_REPAIRED_VIII_3
+    commands_all_noxus: false
+    local_authority: Advisory influence, bounded escort; not automatic command of Piltover arrests or all Noxian
+      institutions
+    known_contacts: Met Mel and gang in repaired VIII.3; exact later private knowledge not automatically supplied
+    evidence:
+    - state/evidence/s37_delivered_continuation.md#repair-vii-viii
+    - state/evidence/s37_delivered_continuation.md#recovered-current-anchor-summary
+  sky:
+    life: DEAD
+    role: scientist/colleague with personal attachment to Viktor
+    last_observation: Killed once during repaired VII.2 fatal experiment
+    scientific_agency: Insisted they measure behavior without continuing powered intervention
+    death_evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  cassandra:
+    life: DEAD
+    death_evidence: state/evidence/s37_delivered_continuation.md#recovered-current-anchor-summary
+    evidence_granularity: Previously reconciled current-result summary, not recovered exact IX death scene; no detailed
+      method/geometry reconstructed
+  caitlyn:
+    life: ALIVE
+    role: Council-authorized Enforcer investigation commander; independent judgment and restricted mandate
+    authoritarian_phase_preloaded: false
+    death_note_fragment_contact: true
+    ryuk_direct_perception: true
+    notebook_custody: Recovered Death Note, watch and fragment in restricted evidence storage under Caitlyn custody
+    hextech_rifle: Built, tested and used VI.2; no acquisition reset
+    cooperation_with_kaze: WITHDRAWN after he killed detained Light against her instruction
+    location: Service bridge with injured and officers at X.2 endpoint
+    current_orders: Cargo-purpose checks; gang personal-weapon seizures require direct authorization; usable pedestrian
+      route checked on foot; upper observer must not engage
+    last_observation: Collected forged toll notice, records bridge violence without erasing Council attack; Vi went
+      uphill separately
+    notebook_human_ownership: Unspecified in surviving delivered evidence; selected future clarification belongs
+      to prospective blueprint, not a recovered VI.3 pickup fact
+  vi:
+    life: ALIVE
+    atlas_gauntlets_available: true
+    death_note_fragment_contact: true
+    ryuk_direct_perception: true
+    last_observation: Accepted Jinx invitation; not yet inside Billy
+    location: Outside Billy at freight turn with Jinx, awaiting Warwick visit
+    evidence: state/evidence/s37_delivered_continuation.md#x2
+  orianna:
+    body_profile: ball-equipped clockwork person retained as equipment/profile pin
+    ball_available: true
+    custody: UNKNOWN; discarded-route imprisonment/release not imported
+    current_location: UNKNOWN
+    singed_daughter_connection: retained; exact current condition known to Singed is protected
+  isha:
+    activation: FUTURE_GATED
+    history_with_jinx: NOT_PRELOADED
+  jinxers:
+    activation: LOCAL_EMERGENCE_DELIVERED_X_2
+    movement_exists_in_reboot: true
+    organization: Blue-cloth witnesses and chalk-name emergence; no appointed army or blanket Jinx command
+    evidence: state/evidence/s37_delivered_continuation.md#x2
+  urgot:
+    life: DEAD
+    death_evidence: V.3
+body and aftermath established; followers not collectively erased
+  jhin:
+    life: DEAD
+    death_evidence: IV.2 Revised
+    cause: Arthur full-charge THE COUNT theatre confrontation; masked body in pieces; theatre collapse
+  smeech:
+    life: DEAD
+    death_evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii; retained VII.3 47 contract result
+    organizational_succession: Unknown, not automatically transferred
+  rictus:
+    life: ALIVE_LAST_OBSERVED
+    role: Ambessa lieutenant; named with ship/escort in repaired VIII.3
+    deployment: Bounded existing escort; later exact position/order unknown
+    evidence: state/evidence/s37_delivered_continuation.md#repair-vii-viii
+  sevika:
+    life: ALIVE_LAST_OBSERVED
+    location: Freight turn last observed X.2
+    last_observation: Recovered medicine, objected to payroll theft, negotiated directly with Billy for discretionary
+      delivery access
+    allegiance: Independent; no gang membership or guaranteed route contract
+    evidence: state/evidence/s37_delivered_continuation.md#x2
+light_ryuk:
+  snapshot: experienced post-Higuchi/Yotsuba-memory-return Kira
+  venn_proof_established: true
+  current_detention: false
+  current_newest_written_name: Latest specifically established name Osric Pell; other notebook entries not exhaustively
+    catalogued
+  bathhouse_death_in_reboot: true
+  bathhouse_sequence: 'DELIVERED: Osric Pell prescheduled night before for 06:20; died during Light detention; not
+    exoneration'
+  ryuk_knowledge: witnessed/heard/told facts only; Venn communication not assumed unless supported in enacted/retained
+    evidence
+  fragment_contacts_in_reboot:
+  - Caitlyn
+  - Vi
+  - Kaze
+  - Daniel
+  precontact_sight:
+  - Kaze
+  - Arthur
+  - Daniel
+  precontact_hearing_granted: false
+  light_life: DEAD
+  killer: Kaze
+  death_evidence: VI.3 Revised v2; against Caitlyn instruction after secured detention
+  notebook_custodian: Caitlyn
+  retrieval_complete: true
+  ryuk_current_location: UNKNOWN after last VI.3 observation; no new intelligence-service role
+  notebook_human_ownership: Unspecified in delivered history; custody remains Caitlyn. Future blueprint clarification
+    is not current observed evidence.
+independent_centers:
+  MURDER_INVESTIGATION:
+    activation: eligible through own motives/access; no invented scene/time/knowledge
+    owner: event/objectives.yaml#/subplot_highways/MURDER_INVESTIGATION
+  SHIMMER_CRIME:
+    activation: eligible through own motives/access; no invented scene/time/knowledge
+    owner: event/objectives.yaml#/subplot_highways/SHIMMER_CRIME
+  TECHNOLOGY:
+    activation: eligible through own motives/access; no invented scene/time/knowledge
+    owner: event/objectives.yaml#/subplot_highways/TECHNOLOGY
+  FAMILY_MONSTER:
+    activation: eligible through own motives/access; no invented scene/time/knowledge
+    owner: event/objectives.yaml#/subplot_highways/FAMILY_MONSTER
+  CROSS_REGION:
+    activation: eligible through own motives/access; no invented scene/time/knowledge
+    owner: event/objectives.yaml#/subplot_highways/CROSS_REGION
+configuration:
+  transaction_id: S37-SEASONS-2-3-INTEGRATION-ESKETIT-QAPX-20261005
+  status: COMMITTED_CONFIGURATION
+  authorized_by: Explicit esketit qapx + update google drive, 2026-10-05 Pacific/Honolulu
+  source_master: S37 integrated owners; state migration only reconciles existing delivered continuation
+  story_events_generated: 0
+  story_events_accepted: 0
+  elapsed_story_seconds_added: 0
+  live_project_ui_installation: NOT_CLAIMED
+  scope_note: Commit selected authoring configuration and reconcile delivered X.2 continuation. No new PLAY, accepted
+    event or elapsed time.
+  group_owner: canon/characters/global_originals.md#s36-seven-sins
+mcu_endgame:
+  activation: SOURCE_HISTORY_OR_LATER_CAUSAL_USE_ONLY; no recap or opening scene obligation
+  owner: event/roster.yaml
+  current_branch_snap_completed: false
+  no_duplicate_reward: true
+record_domain: DELIVERED_PROVISIONAL_NOT_ACCEPTED
+accepted_story:
+  status: NO_NEW_EXPLICIT_ACCEPTANCE_EVIDENCE
+  accepted_endpoint: PRE-PART-1
+  accepted_reboot_episodes: 0
+  accepted_reboot_parts: 0
+  accepted_reboot_acts: 0
+  baseline_snapshot:
+    schema_version: 4
+    source_id: SRC-05
+    module_id: current_state
+    cutover: KAZE-CUTOVER-2026-10-03-GENII-s33-SEASON2-REBOOT
+    as_of: '2026-10-03'
+    authority: sole_mutable_checkpoint_truth
+    clocks:
+      host_clock:
+        anchor: Season 2 / Second Temporal Relaunch / PRE-PART-1 / reboot PRE-PLAY
+        endpoint: PRE-PLAY
+        elapsed_seconds: 0
+        rule: Only actual PLAY continuation advances a legitimate interval. WORK, QA, planning, flashback disclosure,
+          waiting and TTS duration add no current elapsed time.
+      local_domains:
+        belly_of_the_billy: Concurrent with exterior while Billy is active unless a later explicit mechanic changes
+          it.
+    kaze:
+      location: Returning with developed group at pilot opening; exact micro-position uninstantiated
+      condition: Transient injury/fatigue/activation at second-reset insertion UNKNOWN unless persistent owner establishes
+        it
+      current_sword: The Black Marrow — permanent internal/living weapon architecture; not visibly carried at baseline;
+        manifests from/reintegrates into Kaze by owner rule
+      blood_color: BLACK
+      lung_smoke_ability: CURRENT; deliberate deep breath can exhale large dense physically dispersible smoke; base
+        smoke is not automatically toxic/explosive/magical
+      normal_eyes: Right red Sasuke Eternal Mangekyō Sharingan; left purple Sasuke Six-Tomoe Rinnegan — approved
+        s30 visual patterns; existing eye mechanics unchanged
+      naruto_derived_ocular_package: S29_REPLACEMENT_CURRENT; old Kamui/Kokugan remains retired
+      earned_current:
+      - permanent Darkin nature
+      - Fear Nature
+      - Soul Harvest
+      - Divine Nature
+      - mutable biology/regeneration
+      - escalation and near-death growth
+      - energy predation/absorption
+      - Negative Energy Nature
+      - BLACKLIGHT NATURE
+      - The Black Marrow
+      - Soul Architecture / Hybrid Core
+      - Portals
+      - Predator Senses / Chimeric Recovery
+      - BLACKCURRENT
+      - SHINIGAMI SHRINE / complete Sukuna assimilation
+      - Ashlesh erased-branch assimilation retained
+      - Nocturne erased-branch assimilation retained
+      - Tahm Kench erased-branch assimilation retained
+      - Raum erased-branch assimilation retained
+      - Viego erased-branch assimilation retained
+      - s29 replacement eye/perception/Black Fire/Swap kit by explicit author configuration
+      - Portals including saved endpoints; retired free space-bending/grappling removed
+      - BLACKCURRENT Lightning Blade and compatible sword applications
+      - deliberate lung-smoke generation / field-control utility
+      offscreen_acquisition_choreography:
+        BLACK_CURRENT: uninstantiated; earned result accepted and carried
+        SHINIGAMI_SHRINE: uninstantiated; earned result accepted and carried
+      outstanding_runeterra_assimilation_targets:
+      - Atakhan
+      - Camphor
+      - Aurelion Sol
+      - Bel'Veth
+      - Evelynn
+      - Shaco
+      later_assimilation_destinations:
+      - Knull
+      - Parallax
+      - Shang Tsung
+      - Phoenix architecture through Dark Phoenix
+      knowledge:
+      - retained legitimate memories/intelligence from the accepted pre-reset Paragon branch, including first-relaunch
+        and later accepted events
+      old_branch_intelligence_rule: usable as erased-branch evidence/inference, not guaranteed current-world truth
+      impatience_pattern_interruptions: active; legitimate recognition of stalling/repeated motifs/setup can interrupt
+        speeches, rituals, transformations or planned choreography
+      norra_disrespect_threshold: near-zero; genuine perceived disrespect may trigger immediate gut/kill intent
+        subject to actual mechanics
+      current_visual_spec: canon/characters/kaze_current.md#s32-current-blacklight--black-marrow-baseline-correction
+      supernatural_sight: Ryuk visible without Death Note touch via left Six-Tomoe Rinnegan plus existing soul perception;
+        no automatic other interactions
+      blacklight_visible_baseline: Asymmetrical anatomical RIGHT shoulder/arm/pec/upper torso; Kaze may consciously
+        suppress to zero visible or expand through full-body armor + full mask without changing BLACKLIGHT ownership
+      removed_capability: Yasuo-derived/Kaze-owned wind technique removed from current and future availability;
+        archive provenance retained
+      predator_mask:
+        artifact: Authentic 1987 Jungle Hunter mask
+        custodian: Kaze
+        transfer_to_chris: NOT_OCCURRED_IN_REBOOT; required Act I Episode 2
+        integration_started: false
+      reboot_romance_history: []
+    chris_catfish_billy:
+      billy_blood_color: GREEN
+      chris_blood_color: ordinary human color unless separately changed; Billy green does not transfer automatically
+      location: Returning with developed group at pilot opening; Chris/Billy active manifestation state at insertion
+        UNKNOWN
+      belly_of_the_billy_earned: true
+      belly_of_the_billy_egress: Billy-controlled only; no occupant independent escape
+      mini_billy_stable_coexistence_with_exterior_chris: false
+      rapid_bond_switch: Near-instant inside-out jaw/body switch; one exterior body; no mini-Billy/defecation sequence;
+        no teleportation, immunity or injury reset.
+      exterior_state_routing: zero incumbency; current exterior manifestation has no persistence preference; switch
+        from actual motive/utility/timing/agency with no quota
+      return_control_authority: while Billy is active, Billy alone authorizes reversion; Chris may request but cannot
+        force it
+      teemo_relationship: One ordinary post-ASU Teemo consciousness bound only to THE CRITIC. Omega/mask binding
+        future gated.
+      chris_teemo_dynamic: Chris resents Teemo inside THE CRITIC, shits on him and blames Kaze; Teemo may scout/comment/follow
+        combat banter in Teemo voice; Kaze finds it hilarious
+      hazard_swallowing: Billy may swallow explosives/dangerous/absurd-scale physical objects after legitimate access;
+        swallowed explosions do not injure Billy or BELLY occupants; exotic nonphysical interactions remain case-by-case
+      penitentiary_thread: MEAT CANYON may grow causally into CATFISH PENITENTIARY with persistent inmate society/history;
+        exact roster/count unknown
+      pre_second_relaunch_incidental_custody: not carried by default; explicitly persistent owned/character-integrated
+        state is retained, otherwise exact exception requires independent authority
+      chris_current_appearance: Scavenger-gunslinger armor and amber headlamp; mask not yet transferred or integrated
+        in reboot
+      chris_current_earned:
+      - completed Arthur firearms mentorship
+      - Dead Eye
+      - 'two-revolver default: CHOW MAIN / HAMMER TIME'
+      - core THE CRITIC
+      - THE CRITIC accepted Teemo-eye-derived optic/sensor revision
+      - THE CRITIC accepted Teemo-derived toxic/poison area-denial ammunition architecture; actual carried specialized
+        rounds/feedstock remain inventory-bounded
+      - Teemo soul-consciousness permanently bound to THE CRITIC; current irreversibility established
+      separately_gated_future_projects:
+      - right underside forearm/wrist Hextech hidden blade — unbuilt
+      - VIOLET ASCENDANCY SERUM — unearned; legitimate Singed/Walter/Jesse collaboration and successful administration
+        required
+      rdr2_inside_belly_of_the_billy: available/ongoing as ordinary game software
+      dual_monitor_station:
+        status: CURRENT_BY_EXPLICIT_S23_CONFIGURATION_CORRECTION
+        owner: canon/characters/chris_catfish_billy_current.md
+        section: CHRIS — DUAL-MONITOR RDR2 / THE FLESHLIGHT STATION
+        current_equipment:
+        - Monitor 1 — existing RDR2 gaming display
+        - Monitor 2 — THE FLESHLIGHT exterior visual display
+        - local short replay buffer and freeze/return-to-live controls
+        - Chris-built foot-operated local video control
+        - manually selected silent clip storage
+        live_feed_and_game_availability: Inside-only station active with either exterior partner; Billy hat aperture
+          or Chris headlamp supplies current exterior view. No outside RDR2.
+        display_mode_at_insertion: UNKNOWN_UNTIL_SCENE_INSTANTIATION
+        saved_clip_inventory: UNKNOWN_NOT_INSTANTIATED; no prior recording inferred from accepted history
+        installation_chronology: uninstantiated; current equipment correction adds no elapsed story time or installation
+          scene
+      arthur_games_completed:
+        RDR2_main_story_and_John_epilogues: true
+        RDR1_through_adult_Jack_consequences: true
+        hundred_percent_optional_completion_implied: false
+      arthur_still_1899_gang_reunion_gate: SATISFIED_NOT_FORCED
+      teemo_preservation:
+        reveal_status: Established earlier history; Act I Episode 1 re-presents the historical reveal, not a new
+          acquisition.
+        body_status: preserved dead body/remains remain an explicitly established BELLY OF THE BILLY thread; soul
+          is no longer in the body
+        actor_knowledge: Chris and Kaze know through the completed reveal/bind sequence; any additional exact witnesses
+          remain evidence-bounded
+        soul_status: Permanently bound to THE CRITIC at current boundary. Future first completed Predator-mask test
+          will add a second irreversible mask binding and Omega transition only when played on-screen.
+      loot_rule: explicitly established carried/owned salvage cannot vanish on camera change; incidental pre-reset
+        salvage is not presumed carried unless accepted custody evidence establishes persistence.
+      inactive_partner_location: Full-size inactive Chris or Billy inside the same persistent BELLY OF THE BILLY;
+        interior remains active in both exterior states.
+      project_priority: Act I Predator-mask build after handoff; hidden blade and VIOLET ASCENDANCY remain future/unearned
+        priorities with no invented completion.
+      current_exterior_loadout_rule: 'When Chris is exterior: CHOW MAIN right, HAMMER TIME left, BONER rear-left
+        and THE CRITIC unless physically removed through an actual event.'
+      predator_mask_project:
+        status: NOT_STARTED_IN_REBOOT
+        custodian: Kaze
+        handoff_gate: Act I Episode 2 actual transfer
+        engineering_gate: Act I Episode 3 inspection -> modification -> testing -> failure/success -> iteration
+        omega_teemo: false
+        mask_link_active: false
+        arthur_link_functional: false
+        design_owner: canon/characters/chris_catfish_billy_current.md#s32-current-chris-kit--jungle-hunter-mask-build
+      chris_age_years: 41
+      billy_age_years_approximate: 1200
+      billy_origin: bayou region later known as Louisiana
+      hoodrat_loot:
+        Charles: NOT_ACQUIRED_IN_REBOOT
+        bronze_bell: NOT_ACQUIRED_IN_REBOOT
+        Piltover_sign: NOT_ACQUIRED_IN_REBOOT
+        vandalized_portrait: NOT_ACQUIRED_IN_REBOOT
+      billy_cannot_die: true
+      billy_cannot_lose_consciousness: true
+      billy_ability_announcements: VOLUNTARY_FOR_ANY_ABILITY
+      chris_knows_serum_will_affect_billy: false
+    daniel:
+      status: active_returning_main_traveler
+      location: Returning with developed group at pilot opening; exact micro-position uninstantiated
+      current_form: UNKNOWN_AT_SECOND_RESET_INSERTION
+      permanent_byakugan_both_eyes: true
+      alcohol_baseline_at_insertion: UNKNOWN; prior intoxication is transient and not inferred across reset
+      bottle_upgrade_completed: false
+      bottle_liquor: Wukong-like magic replenishes Daniel's own exceptionally potent, very flammable magical alcohol;
+        exact ABV/chemistry/flood rate unresolved
+      local_alcohol_purchase_rule: May buy/taste local alcohol by choice, never required to maintain his replenishing
+        supply
+      second_relaunch_rule: travels back with the group; no asleep-in-Runeterra rediscovery route
+      current_rework:
+        weapons:
+        - spear
+        - chain blade
+        - shurikens
+        no_footwear: true
+        monkey_tail: true
+        verbal_focus: sharp; forgetting sentences only as deliberate deception
+        supernatural_sight: Ryuk and supported supernatural presences; no omniscience
+        mythic_applications:
+        - shape-changing
+        - hair tools/scouts/decoys
+        - size-changing spear
+        - magical lock opening
+        - immobilization spell
+        - spear-drawn protective circle
+        - cloud somersault
+      forms_available:
+      - Base
+      - Super Saiyan
+      - Super Saiyan 2
+      - Super Saiyan 3
+      - Super Saiyan 4
+      - Super Saiyan God
+      - Super Saiyan Blue
+      - Beast
+      - Cryo Beast
+      - Black-Ice Beast
+      - Absolute Beast
+      form_availability_authority: 'Explicit post-s29 correction: established forms unlocked; no acquisition event
+        invented'
+      bottle_upgrade_status: RETIRED_FUTURE_PROJECT; current bottle unchanged and breakable
+      age_years: 38
+      height_inches: 68
+      weight_lb: 170
+    arthur:
+      status: active_returning_cyber_arthur
+      location: Returning with developed group at pilot opening; exact micro-position uninstantiated
+      identity: Same Arthur Morgan, maximum low-honor speech/behavior; retained memories/cyber history, autonomy
+        and real loyalties
+      tuberculosis: cured
+      firearms_mentorship_of_chris: COMPLETED
+      rdr2_completed: true
+      rdr1_completed: true
+      still_1899_gang_reunion_gate: SATISFIED_NOT_FORCED
+      catastrophic_blast_rescue_death_vision_rebuild: FULFILLED_IN_ERASED_PRE_SECOND_RELAUNCH_HISTORY
+      cyber_arthur_current: true
+      the_count_current: true
+      earned_current:
+      - full Cyber-Arthur physical body
+      - permanent compatible BLACKLIGHT integration
+      - red cyber-eye and established sensor package
+      - AllSpark machine-life coordination without independent consciousness
+      - IDC-sourced Power Stone integration/resource contribution
+      - UNSHAKEN — pair of catastrophic precision revolvers / heavy hand cannons
+      - HIGH NOON — dedicated catastrophic shotgun; one transforming primary platform with THE COUNT
+      - THE COUNT — catastrophic long-range penetrator/artillery rifle with safety switch + Hypercharge
+      - shared feedstock-bounded generated ammunition / charge / BLACKLIGHT regeneration / authorization architecture
+        across Arthur weapon system
+      first_fully_charged_THE_COUNT_showcase: Historical ordinary full-charge showcase retained; new consequential
+        fully charged Piltover/Zaun use required in Act I Episode 2, not executed during cutover.
+      count_ammunition_rule: shared generated-ammunition architecture is feedstock/energy bounded; no impossible
+        convenience rounds; exact opening feedstock inventory remains UNKNOWN unless established
+      later_fever_vision_repeat: frame-for-frame through WHITE then UNKNOWN after WHITE
+      field_participation: combat/field active by default when Arthur would reasonably participate; BELLY OF THE
+        BILLY is not automatic parking/hiding
+      weapon_architecture: UNSHAKEN pair of separate revolvers; HIGH NOON <-> THE COUNT one transforming primary
+        platform; shared high-end body/weapon support architecture without duplicate unique cores
+      dead_mans_hand: DELETED; no current/future/latent/legacy active ammunition mechanic or unresolved material
+        dependency
+      the_count_hypercharge: current capability; deliberate mode; each trigger pull = full-charge-equivalent shot
+        without fresh hold; not above-full-charge multiplier; real cycling/feedstock/aim/recoil remain
+      weapon_regeneration: BLACKLIGHT keeps pace with normal supported self-damage including THE COUNT Hypercharge;
+        external/critical-core/material-energy failure can exceed it
+      mimir_hypercharge_knowledge: unaware until first on-screen Hypercharge activation; ordinary full-charge reaction
+        already completed historically
+      body_scale:
+        height_inches: 73
+        weight_lb_including_cybernetics_before_gear: 350
+      s29_current_rework:
+      - boxing/frontier brawling + Snake-inspired CQC
+      - conditional arm/hand bullet blocking
+      - direct neural cyber-eye analysis; vitals/internal/supernatural sensing
+      - reachable public/encrypted record access with actual evidence/capability
+      - frequent thick cigars
+      chris_teemo_link: COMMITTED_DESIGN_DESTINATION_GATED_BY_MASK_BUILD; unique unlimited-range/cross-dimensional
+        encrypted bidirectional voice/video/data link once actually functional through Chris headgear/mask and Arthur
+        cyber-eye; no remote motor/weapon control.
+      age_years_approximate: 36
+    brian:
+      status: PERMANENTLY_DEAD
+      killer: Kaze
+      exact accepted death part/method: unresolved
+    zion:
+      status: whereabouts_unknown
+      auto_present: false
+    sergio:
+      status: whereabouts_unknown
+      auto_present: false
+    technology_custody_rule: Broken/abandoned technology remains in-world and must track holder/location/access;
+      erased-branch incidental custody does not transfer merely because it once existed.
+    roster_default_state:
+      rule: For accepted roster participants not otherwise overridden here, membership/onset comes from event/roster;
+        exact location, injury, form, possession, knowledge and activation remain unrecorded/unknown until accepted
+        evidence binds them. Omission from this compact mutable state is never death/removal.
+    progression_participation_rule: Earned progression must affect feasible participation/choices; no convenience
+      benching or passive parking; actor choice/position/injury still controls actual involvement.
+    checkpoint:
+      event: 'KNOCKTURNAL: ELSEWHERED — Second Temporal Relaunch'
+      season_number: 2
+      season_name: Runeterra
+      checkpoint_id: S33-SEASON2-REBOOT-PRE-PLAY
+      accepted_endpoint: PRE-PART-1
+      status: PRE_PLAY
+      accepted_parts_in_current_relaunch: 0
+      accepted_reboot_episodes: 0
+      accepted_reboot_acts: 0
+      next_part: 1
+      present_scene_instantiated: false
+      story_time_advanced_by_cutover: false
+      configuration_transaction: S33-SEASON2-REBOOT-ESKETIT-QAPX-20261003
+    playback:
+      branch_id: S33-SEASON2-REBOOT
+      active_act: null
+      delivered_episode_in_act: 0
+      next_act: 1
+      next_episode: 1
+      delivered_reboot_episodes: 0
+      completed_acts: 0
+      accepted_reboot_episodes: 0
+      act_plan: null
+      pending_delivery: null
+      completed_delivery_ids: []
+      status: PRE_PLAY
+      command_contract_owner: canon/presentation/PRESENTATION.md#act-delivery-contract
+      acceptance_separate_from_delivery: true
+    pending_event: null
+    presentation:
+      active_narrator: Black Mimir
+      narrator_rotation: false
+      first_presentation_kit_orientation: true
+      new_viewer_orientation: true
+      episode_header_required: false
+      production_labels_in_play: false
+      delivery_contract_owner: canon/presentation/PRESENTATION.md#act-delivery-contract
+      camera_mode: world-first autonomous centers; no rotation/cameo quota
+      orientation_records: []
+      delivered_prose_records: []
+      main_group_season_screen_time_target: approximately 55–70% as presentation preference only; never protagonist
+        gravity, forced presence or survival armor
+      pilot_cold_open: historical Teemo-preservation/corpse-check flashback at its historical knowledge state
+      mimir_hypercharge_knowledge: No discarded-route reveal imported; prior ordinary full-charge history preserved;
+        Hypercharge awareness requires legitimate supported reveal.
+    event:
+      host_world: Second Temporal Relaunch — explicit mixed-era Arcane reboot branch
+      status: SEASON2_REBOOT_PRE_PLAY
+      global_onset_complete: false
+      later_knockturnal_displacement_waves_allowed: false
+      ordinary_imported_population_onset_status: pending pilot/global-onset causality; roster onset_presence controls
+      reconciliation_aftereffects_active: false
+      fixed_part_ceiling: null
+      hard_18_part_ceiling: false
+      returning_developed_travelers:
+      - Kaze
+      - Chris/Catfish Billy
+      - Arthur
+      - Daniel
+      returning_self_rule: The developed returning versions occupy their own pilot-point continuity positions; do
+not instantiate duplicate pilot copies of Kaze, Chris/Catfish Billy, Arthur or Daniel.
+      explicit_nonreturner_note: Jinx is not in the returning main-traveler set; any current Jinx presence must
+        come from restored roster/source-state causality.
+      active_originals:
+      - Kaze
+      - Chris/Catfish Billy
+      - Daniel
+      not_auto_present_originals:
+      - Zion
+      - Brian
+      - Sergio
+      daniel_second_relaunch_rule: Daniel travels back with the returning group; no rediscovery/asleep rejoin route
+        in the current branch.
+      carryover_rule: Returning developed travelers keep legitimately earned permanent progression, memories and
+        owned signature equipment from the accepted pre-reset Paragon branch. Known departure form state carries
+        where explicitly established; temporary injury/fatigue persistence across the reset and incidental pre-reset
+        custody/resources remain unknown unless independently established.
+      duplicate_reward_rule: Repeating a historical trigger never creates a second copy/stack of an already carried
+        earned reward unless that mechanic independently supports stacking.
+      translation_rule: Ordinary successful spoken translation is silent unless failure/ambiguity/material communication
+        matters; writing/codes/secret languages/animal cognition/encryption/telepathy/magic restrictions do not
+        auto-translate.
+      source_causal_future_entries:
+      - GoW Ragnarök Thor + GoW Ragnarök Jörmungandr through their own fight/Yggdrasil rupture; not a Knockturnal
+        wave.

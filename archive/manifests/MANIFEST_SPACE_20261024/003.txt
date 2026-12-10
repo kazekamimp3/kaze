@@ -1,0 +1,461 @@
+  continuity/author/S7NS_Brian_Rap_Raw_TTS_Notes_R6_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1545179
+    byte_length: 11111
+    sha256: 0558ce2de7e38b1d2383d48e7bded7423111e7cd094c936769c2019ff9b2d109
+    role: current
+  continuity/author/S7NS_Locked_Batch_R6_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1556557
+    byte_length: 25101
+    sha256: 11717c563c7867fa92466449fae17856559b6c6c9cafa6ddacafd7bc50962acb
+    role: current
+  continuity/author/S7NS_Condensed_Weave_R7_20261023.md: &id006
+    module: continuity/author/S7NS_Condensed_Weave_R7_20261023.md
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 2629394
+    byte_length: 43903
+    sha256: 071862c29f54d78415a929563448c4515cd706e86a02e55416628039f7af5ac5
+    role: current
+    retrieval_role: full_owner_latest_scoped
+  continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1599503
+    byte_length: 2761
+    sha256: 08a072db04f2d8e050f36f50f22684bbc464c99ae390f8f53ca4079a28b130cf
+    role: current
+  continuity/author/S7NS_Reunion_Approval_Trakata_TTS_R13_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1602558
+    byte_length: 3396
+    sha256: 85d73fb31e917ae603a303647a9840919e51a3ef37fbd53be45dfc9ab278b705
+    role: current
+  continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1656067
+    byte_length: 7794
+    sha256: d3311c3896715566a33c2bc9ac82f3fc59370d92e8101d907c7af2d6461df7aa
+    role: current
+  continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1664026
+    byte_length: 43429
+    sha256: f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7
+    role: reference_evidence
+  continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1707614
+    byte_length: 41777
+    sha256: 8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20
+    role: reference_evidence
+  continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1749534
+    byte_length: 18043
+    sha256: ddeb573353aee4e0c286f40c801c8e3700dfd590933e10cb1f23c0e07ec89602
+    role: current
+  continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1767737
+    byte_length: 7312
+    sha256: 105a97d4cc350f522fa4207e3545b66ca49e1a2dd0e609cc69f5d0bfed0cf948
+    role: current
+  continuity/author/S7NS_StarWars_Roster_Current_R20_20261024.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1935883
+    byte_length: 417
+    sha256: 668c7343fac107376b85c5eb36be5409a4cca9f676e82cdab6bbe514f4129769
+    role: current
+  skills/s7ns-kaze-voice-creative-fidelity/SKILL.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 608915
+    byte_length: 7448
+    sha256: 6ecb01f53c656402d104afbd7e200fda69bde28e5189eabf40ca9b3ef424acc3
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/approved-references.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 616657
+    byte_length: 10976
+    sha256: 914f71105e1652309a509742037549bc11c6a02a82ece29e6db6e9dbf89ff003
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/author-directions.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 627950
+    byte_length: 3003
+    sha256: 786e6a25a55d5b3f8f201c2833171e209d0a960986129139f977f753d3818be6
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/discovery-candidates.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 631271
+    byte_length: 14941
+    sha256: 29f2d3f333231eefe33c130c4eefbfd012eea39e1fe88c5a53cc7cc576c535c2
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/learning-and-tests.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 646531
+    byte_length: 3761
+    sha256: ce19330422c78937cfd041acce4b2d1375eb302540e197183e1c9e92a2f674cc
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/source-register.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 650606
+    byte_length: 6567
+    sha256: 4104bb18177171e1d3e14ad72054e4a0f8ae5abb61b05ece78941930d90bbaa4
+    role: presentation_reference
+  continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 2042534
+    byte_length: 3307
+    sha256: 4d749962325593595677cb3cd04a839cd215f123a28df9365f43216e75a28825
+    role: current
+  project_install/20261024_R21/PROJECT_INSTRUCTIONS_BEFORE.txt:
+    physical_source: 01_BOOT_AUTHORITY_SPACE_20261024.md
+    byte_offset: 490363
+    byte_length: 8015
+    sha256: eff831b8cdc7125bc10fe9da5f7e506952a2a39990a40b78e6c19bdb4b3be8da
+    role: current
+  project_install/20261024_R21/PROJECT_INSTRUCTIONS_READY.txt:
+    physical_source: 01_BOOT_AUTHORITY_SPACE_20261024.md
+    byte_offset: 498576
+    byte_length: 8037
+    sha256: 4dbcb61d83767f29e4e092f33d2b9ec784003bfb9888e8b0474a2bcce99ca7cf
+    role: current
+  continuity/work/S7NS_R21_Installation_20261024.json:
+    physical_source: 02_CURRENT_STATE_SPACE_20261024.md
+    byte_offset: 1605072
+    byte_length: 1822
+    sha256: f8b1fd408f14983edd92e51cff7cf39882a594d1322ef380835bcae92643da37
+    role: current
+r20_locators:
+  KAZE_READ_FIRST.txt:
+    physical_source: 01_BOOT_AUTHORITY_SPACE_20261024.md
+    byte_offset: 474413
+    byte_length: 7085
+    sha256: 63581fc7c4c2e9d3c8360bf0ea3fbfd2d5366a7b7ccd1ff670cb6bfc637d86ca
+    role: current
+  continuity/CURRENT.json:
+    physical_source: 02_CURRENT_STATE_SPACE_20261024.md
+    byte_offset: 1035800
+    byte_length: 223699
+    sha256: 5a0eba62e3c5b59f652af828ed304a7006d6e5a29bb2db2c306e0a80df34261f
+    role: current
+  continuity/DELIVERY_LEDGER.json:
+    physical_source: 02_CURRENT_STATE_SPACE_20261024.md
+    byte_offset: 1259709
+    byte_length: 117549
+    sha256: b7751d006fb9e2a426c03df9028604964a526df902c60a3df2618adcc1249c1d
+    role: current
+  continuity/author/S7NS_Cast_Focus_R8_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1233746
+    byte_length: 45771
+    sha256: 0b1a1efbede1d96a8bfc27409d5f3a9b48a28828383c23144548afb165ceedcc
+    role: current
+  continuity/SEASON3_ACTIVE_OUTLINE.json:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1279759
+    byte_length: 194717
+    sha256: cb96daa0b3687da1343ffa774af45cd1c0839b0001dd98b2a0f36eb82b667635
+    role: current
+  research/StarWars_New_Roster_Fidelity_R19_20261023.md:
+    physical_source: 19_RESEARCH(1)_R20_20261024.md
+    byte_offset: 311515
+    byte_length: 17215
+    sha256: 48302662cee3d9294a09a549799f0197f572bd0b8604bd4c36e3921d5bb12c31
+    role: current
+  research/StarWars_E64_E65_Speech_Behavior_Fidelity_20261023.md:
+    physical_source: 19_RESEARCH(1)_R20_20261024.md
+    byte_offset: 329001
+    byte_length: 15730
+    sha256: 9829fd26317262de6dc2a663729fe5a43d6c913a0d12fc43a248e2c63a901e8c
+    role: current
+  canon/presentation/S7NS_Four_Connector_Integrated_Brainstorm_PLAY_Workflow_20261019.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 578648
+    byte_length: 7869
+    sha256: 87bcfc8aa71696a1e64b9e0e1aeb05b6cc2beacb82733087929710df25e6b695
+    role: current
+  canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 586821
+    byte_length: 21812
+    sha256: 94c945e76ca65d7af08cd2b727781dc968c1f2ae1978067f977313fca97ffe02
+    role: current
+  canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1652505
+    byte_length: 3396
+    sha256: 56f56540156e430d7d3c7413267d26a2159d755e69580ecb79059b1c72f508aa
+    role: current
+  continuity/editorial/S7NS_Staged_Critique_Brainstorm_R18_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1474738
+    byte_length: 10354
+    sha256: 947c9d9f8e62a4cb31180d173955f6b9de80b81c2a455d74e9d55263e144be07
+    role: current
+  continuity/editorial/S7NS_R11_Force_Training_Billy_Loyalty_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1485386
+    byte_length: 13946
+    sha256: df4dd04003b9f06df12f9604810829e00d5e4529eb607521498558c439fec984
+    role: current
+  continuity/editorial/E63_First_Revision_Comedy_Action_And_Rap_Ideas_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1499637
+    byte_length: 15216
+    sha256: cfa3daf1bfb6bceefd7d3060c95ec01aa51a793677e78251bbe157363128c2d0
+    role: current
+  continuity/editorial/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1515168
+    byte_length: 15011
+    sha256: 8423f261fbf56b4d4eb7933db9c0c04ae1a0635563bd890dfba091a99080e04c
+    role: current
+  continuity/editorial/S7NS_Staged_Review_R17_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1530470
+    byte_length: 14437
+    sha256: 9fdf43bce3f481c3b2fccc79237e679a946944b030a933c5d84d9c898714f4ca
+    role: current
+  continuity/author/S7NS_Brian_Rap_Raw_TTS_Notes_R6_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1545179
+    byte_length: 11111
+    sha256: 0558ce2de7e38b1d2383d48e7bded7423111e7cd094c936769c2019ff9b2d109
+    role: current
+  continuity/author/S7NS_Locked_Batch_R6_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1556557
+    byte_length: 25101
+    sha256: 11717c563c7867fa92466449fae17856559b6c6c9cafa6ddacafd7bc50962acb
+    role: current
+  continuity/author/S7NS_Condensed_Weave_R7_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1581917
+    byte_length: 17306
+    sha256: 9ff6317731fa916e45b572d7cdfbea08e83be9e3db74394094fb6c57d60adcd7
+    role: current
+  continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1599503
+    byte_length: 2761
+    sha256: 08a072db04f2d8e050f36f50f22684bbc464c99ae390f8f53ca4079a28b130cf
+    role: current
+  continuity/author/S7NS_Reunion_Approval_Trakata_TTS_R13_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1602558
+    byte_length: 3396
+    sha256: 85d73fb31e917ae603a303647a9840919e51a3ef37fbd53be45dfc9ab278b705
+    role: current
+  continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1656067
+    byte_length: 7794
+    sha256: d3311c3896715566a33c2bc9ac82f3fc59370d92e8101d907c7af2d6461df7aa
+    role: current
+  continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1664026
+    byte_length: 43429
+    sha256: f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7
+    role: reference_evidence
+  continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1707614
+    byte_length: 41777
+    sha256: 8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20
+    role: reference_evidence
+  continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1749534
+    byte_length: 18043
+    sha256: ddeb573353aee4e0c286f40c801c8e3700dfd590933e10cb1f23c0e07ec89602
+    role: current
+  continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1767737
+    byte_length: 7312
+    sha256: 105a97d4cc350f522fa4207e3545b66ca49e1a2dd0e609cc69f5d0bfed0cf948
+    role: current
+  character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1775209
+    byte_length: 20816
+    sha256: 59d18910f42668740d978aa8695bf9bacb3bf273e29bf04df35e0d9bfb7328cf
+    role: current
+  character_sources/season3/Lord_Starkiller_Character_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1796164
+    byte_length: 8049
+    sha256: cd08b2cf748a305270d111edaf2f6d5de907ec1a59fd1ad6226d237b9517633a
+    role: current
+  character_sources/Chris_Character_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1804334
+    byte_length: 51962
+    sha256: f255d8cc53375580335d1ec2c3a6a67a2108efbb962c09158e07f88ded27df98
+    role: current
+  character_sources/Billy_Character_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1856417
+    byte_length: 51529
+    sha256: 1d696946784a9da11be51e406c238ebe51c49fd2396f1b22674de4977275aa1c
+    role: current
+  character_sources/season3/Van_der_Linde_Dutch_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1908079
+    byte_length: 17179
+    sha256: 2e91c33cfe23bf457ad26580dc189033a574b056983a332e57b0e0d5b6ad57f5
+    role: current
+  character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1925416
+    byte_length: 10328
+    sha256: 3fca2e7f92c93145b5965270930b00b52b662fd02225cce5525d152056578c54
+    role: current
+  canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1606241
+    byte_length: 46055
+    sha256: 0091b2310947495913376e73763de48a3bc2fa7779ba8b4fd27129007bfe13c7
+    role: current
+  continuity/author/S7NS_StarWars_Roster_Current_R20_20261024.md:
+    physical_source: 15_SEASON3_PLOTS_SPACE_20261024.md
+    byte_offset: 1935883
+    byte_length: 417
+    sha256: 668c7343fac107376b85c5eb36be5409a4cca9f676e82cdab6bbe514f4129769
+    role: current
+  skills/s7ns-kaze-voice-creative-fidelity/SKILL.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 608915
+    byte_length: 7448
+    sha256: 6ecb01f53c656402d104afbd7e200fda69bde28e5189eabf40ca9b3ef424acc3
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/approved-references.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 616657
+    byte_length: 10976
+    sha256: 914f71105e1652309a509742037549bc11c6a02a82ece29e6db6e9dbf89ff003
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/author-directions.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 627950
+    byte_length: 3003
+    sha256: 786e6a25a55d5b3f8f201c2833171e209d0a960986129139f977f753d3818be6
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/discovery-candidates.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 631271
+    byte_length: 14941
+    sha256: 29f2d3f333231eefe33c130c4eefbfd012eea39e1fe88c5a53cc7cc576c535c2
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/learning-and-tests.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 646531
+    byte_length: 3761
+    sha256: ce19330422c78937cfd041acce4b2d1375eb302540e197183e1c9e92a2f674cc
+    role: presentation_reference
+  skills/s7ns-kaze-voice-creative-fidelity/references/source-register.md:
+    physical_source: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+    byte_offset: 650606
+    byte_length: 6567
+    sha256: 4104bb18177171e1d3e14ad72054e4a0f8ae5abb61b05ece78941930d90bbaa4
+    role: presentation_reference
+  routing/MASTER_SOURCE_INDEX.json:
+    physical_source: 03_INDEX_ROUTING_SPACE_20261024.md
+    byte_offset: 3015434
+    byte_length: 241354
+    sha256: 1f57d8bc221480589989f141f6d6ad7312a7796d825ee55ab00f4f1c39cdb504
+    role: current
+r20_approved_items:
+- 3
+- 4
+- 6
+- 7
+- 8
+story_time_advanced: 0
+active_manifest: MANIFEST_SPACE_20261024.yaml
+installation_method: Seven R20 controlling replacements; older attached sources retained
+  as rollback. Updated complete character/roster owners consolidated into15_SEASON3_PLOTS_R20_20261024.md
+  and precisely routed. No new source content lost.
+physical_upload_aliases:
+  11_RUNETERRA_A_M.md: 11_RUNETERRA_A_M.md
+  12_RUNETERRA_N_Z.md: 12_RUNETERRA_N_Z.md
+  20_RESEARCH_SUPPORT.md: 20_RESEARCH_SUPPORT.md
+  10_RUNETERRA_CORE.md: 10_RUNETERRA_CORE.md
+  24_HISTORY_ARCHIVE_PART_03.md: 24_HISTORY_ARCHIVE_PART_03.md
+  09_RUNETERRA_APPENDIX.md: 09_RUNETERRA_APPENDIX.md
+  26_HISTORY_ARCHIVE_PART_05.md: 26_HISTORY_ARCHIVE_PART_05.md
+  21_HISTORICAL_STATE.md: 21_HISTORICAL_STATE.md
+  22_HISTORY_ARCHIVE_PART_01.md: 22_HISTORY_ARCHIVE_PART_01.md
+  27_HISTORY_ARCHIVE_PART_06.md: 27_HISTORY_ARCHIVE_PART_06.md
+  23_HISTORY_ARCHIVE_PART_02.md: 23_HISTORY_ARCHIVE_PART_02.md
+  25_HISTORY_ARCHIVE_PART_04.md: 25_HISTORY_ARCHIVE_PART_04.md
+  14_BILLY_SPECIALS(3).md: 14_BILLY_SPECIALS(3).md
+  07_CROSSOVER_CAST(3).md: 07_CROSSOVER_CAST(3).md
+  08_CROSSOVER_EXTENDED(4).md: 08_CROSSOVER_EXTENDED(4)(1).md
+  17_BELLY_COMBAT.md: 17_BELLY_COMBAT.md
+  18_WORLD_PRESENTATION.md: 18_WORLD_PRESENTATION(1).md
+  ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt: ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.md
+  16_ROSTER_DUELS_TRAVEL.md: 16_ROSTER_DUELS_TRAVEL.md
+  01_BOOT_AUTHORITY.md: 01_BOOT_AUTHORITY_SPACE_20261024.md
+  02_CURRENT_STATE.md: 02_CURRENT_STATE(1).md
+  03_INDEX_ROUTING.md: 03_INDEX_ROUTING_SPACE_20261024.md
+  04_KAZE_SINS.md: 04_KAZE_SINS.md
+  05_CHRIS_BILLY.md: 05_CHRIS_BILLY(1).md
+  06_OTHER_MAIN_CAST.md: 06_OTHER_MAIN_CAST(1).md
+  13_SEASON3_CURRENT.md: 13_SEASON3_CURRENT.md
+  15_SEASON3_PLOTS.md: 15_SEASON3_PLOTS_SPACE_20261024.md
+  19_RESEARCH.md: 19_RESEARCH(1).md
+  19_RESEARCH(1).md: 19_RESEARCH(1)_R20_20261024.md
+  MANIFEST.yaml: MANIFEST_SPACE_20261024.yaml
+  05_CHRIS_BILLY(1).md: 05_CHRIS_BILLY(1).md
+  08_CROSSOVER_EXTENDED(4)(1).md: 08_CROSSOVER_EXTENDED(4)(1).md
+  18_WORLD_PRESENTATION(1).md: 18_WORLD_PRESENTATION(1)_R21_20261024.md
+  02_CURRENT_STATE(1).md: 02_CURRENT_STATE_SPACE_20261024.md
+  06_OTHER_MAIN_CAST(1).md: 06_OTHER_MAIN_CAST(1).md
+  01_BOOT_AUTHORITY_R21_20261024.md: 01_BOOT_AUTHORITY_SPACE_20261024.md
+  02_CURRENT_STATE(1)_R21_20261024.md: 02_CURRENT_STATE_SPACE_20261024.md
+  15_SEASON3_PLOTS_R21_20261024.md: 15_SEASON3_PLOTS_SPACE_20261024.md
+  03_INDEX_ROUTING_R21_20261024.md: 03_INDEX_ROUTING_SPACE_20261024.md
+  Dana_Character_Source 2.txt: Dana_Character_Source_2.md
+  Mana_Character_Source 2.txt: Mana_Character_Source_2.md
+  MANIFEST_R21_20261024.yaml: MANIFEST_SPACE_20261024.yaml
+installation_status: PENDING
+next_new_episode: 68
+revision_priority: R23 separate not accepted/replacement; no draft or PLAY
+logical_module_count: 564
+r21_changed_files:
+- continuity/author/S7NS_Cast_Focus_R8_20261023.md
+- continuity/author/S7NS_Condensed_Weave_R7_20261023.md
+- continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt
+- canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md
+- canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md
+- canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+- continuity/CURRENT.json
+- continuity/SEASON3_ACTIVE_OUTLINE.json
+- KAZE_READ_FIRST.txt
+- routing/MASTER_SOURCE_INDEX.json
+- project_install/20261024_R21/PROJECT_INSTRUCTIONS_BEFORE.txt
+- project_install/20261024_R21/PROJECT_INSTRUCTIONS_READY.txt
+- continuity/work/S7NS_R21_Installation_20261024.json
+r21_current_author: continuity/author/S7NS_Cast_Focus_R8_20261023.md
+r21_original_bytes_retained: true
+r20_locators_status: Historical R20 locator snapshot; logical_modules contains current
+  R21 locators.
+current_space_locators:
+  KAZE_READ_FIRST.txt: *id001
+  continuity/CURRENT.json: *id002
+  continuity/DELIVERY_LEDGER.json: *id003
+  continuity/author/S7NS_Cast_Focus_R8_20261023.md: *id004
+  continuity/SEASON3_ACTIVE_OUTLINE.json: *id005
+  continuity/author/S7NS_Condensed_Weave_R7_20261023.md: *id006
+filename_aliases_space:
+  01_BOOT_AUTHORITY_R21_20261024.md: 01_BOOT_AUTHORITY_SPACE_20261024.md
+  02_CURRENT_STATE(1)_R21_20261024.md: 02_CURRENT_STATE_SPACE_20261024.md
+  15_SEASON3_PLOTS_R21_20261024.md: 15_SEASON3_PLOTS_SPACE_20261024.md
+  03_INDEX_ROUTING_R21_20261024.md: 03_INDEX_ROUTING_SPACE_20261024.md
+  Dana_Character_Source 2.txt: Dana_Character_Source_2.md
+  Mana_Character_Source 2.txt: Mana_Character_Source_2.md
+  ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt: ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.md
+  MANIFEST_R21_20261024.yaml: MANIFEST_SPACE_20261024.yaml

@@ -1,0 +1,70 @@
+current_scope: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+current_state: continuity/CURRENT.json
+current_actual_delivered_episode: 50
+installation: NOT_PERFORMED
+# Earlier route fields below are inherited; latest scope above controls.
+status: QAPX_PREPARED_FOR_PHYSICAL_PROJECT_INSTALL
+workflow_owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+authority_register: authority/Resolution_Register.json
+state_owner: state/E32_Current_QAPX_20261019.json
+source_index: routing/MASTER_SOURCE_INDEX.json
+complete_access_index: complete_sources/ACCESS_INDEX.json
+dependency_graph: routing/DEPENDENCY_GRAPH.json
+current_plan_owner: topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json
+next_episode: 33
+rule: Current E19 reconciliation and newest matching-branch delivery evidence control; packaged opening snapshots
+  are historical. No reset, replay, restoration or automatic PLAY.
+s39_routes:
+  record_type: COMPATIBILITY_NAVIGATION_ONLY
+  scope: Full current speech, psychology, group rules and retained mechanics; the old route name is not a cursor
+    or new engine.
+  application_owner: topic_sources/Character_Application_Routes.txt
+  current_group_owner: character_sources/Sins_Group_and_Reputation_Source.txt
+  pairwise_owner: topic_sources/Group_Relationships.txt
+  full_owner_index: complete_sources/ACCESS_INDEX.json
+  material_overrides: topic_sources/Capability_and_Speech_Overrides.txt
+  resolution: Read complete material owners. Resolve their current dated author locks before older embedded states
+    and examples; a route is not their substitute.
+branch_id: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+opening_detail_owner: state/Post_Chris_Restart.json#/opening_detail_register
+capability_repair_20261017:
+  navigation: canon/characters/s37_kit_application.md#current-capability-retrieval
+  sword_override: canon/characters/kaze_future_progression.md
+  workflow: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+  scope: Configuration only; newest delivered matching-branch evidence controls cursor.
+current_outline_reconciliation_20261018:
+  current_state: state/Post_Chris_Restart.json#/current_reconciliation_20261018
+  outline: topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json
+  roster: topic_sources/Season3_Current_Roster_Register_20261018.json
+  new_matchup_research: research/GOW_Baldur_Kratos_Fidelity_20261018.md
+  rule: Read current overlay before historical reset-opening fields; no PLAY advanced.
+  cursor_owner: state/Post_Chris_Restart.json; no duplicated nested episode number
+approved_portrayal_patch_20261018:
+  owner: canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md
+  applies_to: Chris and Daniel recovery; Chris repairs; craft teaching; BELLY mockumentary; TPP
+  story_delta: false
+character_removal_owner: authority/Character_Removal_Teemo_20261019.json
+projectwide_retrieval: routing/MASTER_SOURCE_INDEX.json#/responsibility_routes
+current_character_kit_owner: canon/characters/s37_kit_application.md
+current_work_configuration: state/work/Kaze_Solo_Romance_20261018.json
+current_checkpoint: GITHUB:continuity/episodes/E32/S3_Episode_32_Checkpoint.json
+romance_owner: canon/relationships/Kaze_Adult_Romance_20261018.md
+active_focus: ENSEMBLE
+current_female_life_owner: state/work/Female_Roster_Restoration_20261018.json
+female_roster_audit: reference/Female_Roster_Audit_20261018.json
+mode: WORK_NO_PLAY
+KAZE_ROMANCE_ENABLED: false
+solo_opening_region: Noxus
+champion_region_owner: reference/Female_Champion_Regions_20261018.json
+noxus_research_owner: research/Noxus_Women_20261018.md
+ensemble_focus_rule: Focus pause only; world time and Sins consequences continue.
+explicit_female_dead_exceptions:
+- Grayson
+- Sky Young
+- Cassandra Kiramman
+briar_first_meeting_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+latest_author_owner: authority/QAPX_After_E32_Author_Override_20261019.md
+restored_characters_owner: authority/Dana_Mana_Reinstated_20261019.json
+narrator_owner: canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md
+qapx_status: LOCAL_FILES_PREPARED_NOT_PROJECT_UI_INSTALLED
+

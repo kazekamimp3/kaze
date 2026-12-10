@@ -1,0 +1,374 @@
+{
+  "scope": "37 operative character identities plus Black Mimir; only Dutch van der Linde is imported, existing Arthur remains.",
+  "story_state_advanced": false,
+  "rows": [
+    {
+      "identity": "Kaze",
+      "group": "continuing Sin",
+      "source": "character_sources/Kaze_Character_Source.txt",
+      "appearance_evidence": "Approved original reference bytes recovered from complete s39 cutover; hash matches supplied manifest. No new visual-fidelity/performance certification.",
+      "combat_evidence": "Full current custom kit preserved; latest removals applied",
+      "voice_personality_evidence": "Dedicated author correction/research retained",
+      "remaining_gap": "No missing-byte visual dependency; any separately recorded performance/motion gap remains."
+    },
+    {
+      "identity": "Daniel",
+      "group": "continuing Sin",
+      "source": "character_sources/Daniel_Character_Source.txt",
+      "appearance_evidence": "Approved original reference bytes recovered from complete s39 cutover; hash matches supplied manifest. No new visual-fidelity/performance certification.",
+      "combat_evidence": "Full current custom kit preserved; latest removals applied",
+      "voice_personality_evidence": "Dedicated author correction/research retained",
+      "remaining_gap": "No missing-byte visual dependency; any separately recorded performance/motion gap remains."
+    },
+    {
+      "identity": "Chris",
+      "group": "continuing Sin",
+      "source": "character_sources/Chris_Character_Source.txt",
+      "appearance_evidence": "Approved original reference bytes recovered from complete s39 cutover; hash matches supplied manifest. No new visual-fidelity/performance certification.",
+      "combat_evidence": "Full current custom kit preserved; latest removals applied",
+      "voice_personality_evidence": "Dedicated author correction/research retained",
+      "remaining_gap": "No missing-byte visual dependency; any separately recorded performance/motion gap remains."
+    },
+    {
+      "identity": "Billy",
+      "group": "continuing Sin",
+      "source": "character_sources/Billy_Character_Source.txt",
+      "appearance_evidence": "Approved original reference bytes recovered from complete s39 cutover; hash matches supplied manifest. No new visual-fidelity/performance certification.",
+      "combat_evidence": "Full current custom kit preserved; latest removals applied",
+      "voice_personality_evidence": "Dedicated author correction/research retained",
+      "remaining_gap": "No missing-byte visual dependency; any separately recorded performance/motion gap remains."
+    },
+    {
+      "identity": "Teemo",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Teemo_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Frank Castle",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Frank_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Heisenberg",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Heisenberg_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Matt Murdock",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Matt_Murdock_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Jesse Pinkman",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Jesse_Pinkman_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Agent 47",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Agent_47_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Ryuk",
+      "group": "continuing ally/adversary",
+      "source": "character_sources/Ryuk_Character_Source.txt",
+      "appearance_evidence": "Selected identity and retained textual visual evidence",
+      "combat_evidence": "Current owner and branch development; no general downgrade",
+      "voice_personality_evidence": "Retained scene/performance-text evidence; dedicated owner",
+      "remaining_gap": "Exact new scene gear, current position and cross-system outcome remain event-dependent; no fresh audio audition"
+    },
+    {
+      "identity": "Thor",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/Thor_Character_Source.txt",
+      "appearance_evidence": "Official guide/artist testimony retained",
+      "combat_evidence": "Game scene/production evidence retained; hammer, close force, lightning",
+      "voice_personality_evidence": "Selected battle snapshot, family/shame/coercion",
+      "remaining_gap": "Exact crossover response; no fresh audio"
+    },
+    {
+      "identity": "Heimdall",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/Heimdall_GOW_Character_Source.txt",
+      "appearance_evidence": "Official guide pages 4–5 inspected",
+      "combat_evidence": "Intact-body anticipation, physical evasion, sword/Bifrost/Realm Shift",
+      "voice_personality_evidence": "Scene text plus production testimony, loyalty and contempt",
+      "remaining_gap": "Continuous footage/audio not auditioned; foreign-power counter not pre-certified"
+    },
+    {
+      "identity": "Jörmungandr",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/Jormungandr_Character_Source.txt",
+      "appearance_evidence": "Prior scoped game/design evidence",
+      "combat_evidence": "Selected younger battle serpent; scale and actions bounded",
+      "voice_personality_evidence": "Intelligent individual, ancient language; no automatic English",
+      "remaining_gap": "No invented dimensions or universal poison rule"
+    },
+    {
+      "identity": "Deadpool",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Deadpool_Character_Source.txt",
+      "appearance_evidence": "Retained screenplay/design baseline",
+      "combat_evidence": "Script/stunt testimony; regeneration with pain and restraint",
+      "voice_personality_evidence": "Selected scenes and director testimony",
+      "remaining_gap": "Exact reunion-carried inventory; final-film/audio comparison open"
+    },
+    {
+      "identity": "Tai Lung",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "appearance_evidence": "2008 design baseline, not a new frame audit",
+      "combat_evidence": "Final-draft prison escape and confrontation text",
+      "voice_personality_evidence": "Recognition/Shifu grievance; script evidence",
+      "remaining_gap": "Exact extraction clothes, continuous choreography/audio"
+    },
+    {
+      "identity": "Maul",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Maul_Character_Source.txt",
+      "appearance_evidence": "Clone Wars S7 identity, retained official scenes",
+      "combat_evidence": "Selected duel context, saber/Force baseline and production evidence",
+      "voice_personality_evidence": "Complete episode transcript and performer commentary",
+      "remaining_gap": "Final continuous movement/audio not auditioned"
+    },
+    {
+      "identity": "Shang Tsung",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "appearance_evidence": "MK1 New Era; young/old forms distinguished",
+      "combat_evidence": "Developer-cast reporting and retained game assets",
+      "voice_personality_evidence": "Bio, ending and opening-scene dialogue read",
+      "remaining_gap": "Not all intro/story dialogue or all transformations verified"
+    },
+    {
+      "identity": "Riddick",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Riddick_Character_Source.txt",
+      "appearance_evidence": "2013 source identity; goggles/eye context in owner",
+      "combat_evidence": "Selected transcript action and survival context",
+      "voice_personality_evidence": "Mercenary/captivity/Johns scene text",
+      "remaining_gap": "Continuous final-film movement/audio and exact arrival inventory"
+    },
+    {
+      "identity": "Magneto",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Magneto_Character_Source.txt",
+      "appearance_evidence": "Three issue-preview interiors inspected previously",
+      "combat_evidence": "Unamped selected baseline; no later exceptional feats",
+      "voice_personality_evidence": "Issue-specific creator interview and preview",
+      "remaining_gap": "Full X-Men Red (2022) #1 remains unavailable"
+    },
+    {
+      "identity": "Lord Starkiller",
+      "group": "solo import / serpent continuation",
+      "source": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "appearance_evidence": "Sith Stalker; custom black sabers are author adaptation",
+      "combat_evidence": "Dark ending/reconstruction source and game baseline",
+      "voice_personality_evidence": "Dark-ending dialogue and performer testimony",
+      "remaining_gap": "No full audiovisual proof or invented medical/voice-processing rules"
+    },
+    {
+      "identity": "Swain",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Swain_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "LeBlanc",
+      "group": "Noxian native",
+      "source": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Darius",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Darius_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Draven",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Draven_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Katarina",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Katarina_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Talon",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Talon_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Riven",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Riven_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Samira",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Samira_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Vladimir",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Vladimir_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Elise",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Elise_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Sion",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Sion_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Briar",
+      "group": "Noxian native",
+      "source": "character_sources/season3/Briar_Character_Source.txt",
+      "appearance_evidence": "Official current base splash inspected in 12-character contact sheet",
+      "combat_evidence": "Official champion ability descriptors plus retained lore/scene evidence; no numerical game rules",
+      "voice_personality_evidence": "Retained individual comic/story/biography evidence, with each original limit preserved",
+      "remaining_gap": "Exact branch chronology for changed designs, fresh final voice performance and continuous choreography are not fully certified"
+    },
+    {
+      "identity": "Dutch",
+      "group": "solo Van der Linde newcomer",
+      "source": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "appearance_evidence": "Retained textual Dutch baseline; exact extraction frame open",
+      "combat_evidence": "Practiced armed outlaw; actual held firearms and grounded physical action, no superhuman parity",
+      "voice_personality_evidence": "Retained Arthur/Dutch relationship ledger and publisher-distributed promotional profile",
+      "remaining_gap": "Dutch’s exact selected-interval outfit/loadout and continuous audiovisual performance remain partial"
+    },
+    {
+      "identity": "Arthur",
+      "group": "continuing Sin",
+      "source": "character_sources/Arthur_Character_Source.txt",
+      "appearance_evidence": "Current custom Arthur owner",
+      "combat_evidence": "Full current custom kit",
+      "voice_personality_evidence": "Arthur completed speech source",
+      "remaining_gap": "No duplicate or reset to 1899 body"
+    }
+  ],
+  "narrator": {
+    "identity": "Black Mimir",
+    "group": "narrator, not an instantiated body",
+    "source": "character_sources/Black_Mimir_Narration_Source.txt",
+    "evidence": "Completed dedicated text/production audit retained",
+    "remaining_gap": "Actual vocal delivery not auditioned"
+  },
+  "conditional_carryover": [
+    "Caitlyn",
+    "Vi",
+    "Jinx",
+    "Warwick",
+    "Singed",
+    "Viktor",
+    "Ambessa",
+    "Jayce",
+    "Mel",
+    "Ekko",
+    "Heimerdinger",
+    "Huck",
+    "Nessa",
+    "other surviving Zaun/Piltover actors already admitted"
+  ],
+  "completion": "Roster review and retrieval coverage complete for this defined scope; research evidence remains partial in the explicitly open fields. No universal full-fidelity certification.",
+  "dutch_only_correction": {
+    "explicit_user_rule": "only Van der Linde, not the entire gang",
+    "interpretation": "Dutch van der Linde only",
+    "removed_supporting_identities": [
+      "Hosea",
+      "John",
+      "Abigail",
+      "Bill",
+      "Javier",
+      "Micah",
+      "Sadie",
+      "Charles",
+      "Lenny",
+      "Sean",
+      "Kieran",
+      "Susan",
+      "Karen",
+      "Mary-Beth",
+      "Tilly",
+      "Uncle",
+      "Swanson",
+      "Pearson",
+      "Strauss",
+      "Molly",
+      "Trelawny"
+    ],
+    "historical_matrix": "research_sources/history/Season_3_Roster_Before_Dutch_Only.json"
+  },
+  "visual_recovery": "All eight supplied-manifest approved assets recovered by exact SHA-256; six failed scratch paths are not used as evidence of inspection."
+}

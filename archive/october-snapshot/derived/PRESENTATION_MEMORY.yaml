@@ -1,0 +1,448 @@
+schema: presentation_memory_staged_repair
+projection_kind: editorial_evidence_not_canon_or_actor_knowledge
+workflow_owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+record_owner: state/Post_Chris_Restart.json
+historical_memory: history/owners/derived/PRESENTATION_MEMORY.yaml
+historical_scope: Prior episode patterns/callback statuses retained exactly in history. Revalidate latest use/payoff
+  before calling a callback open or repeating it.
+author_feedback:
+  reported_recurrence: Prior record flags rescue/containment patterns and asteroid/bread/peanut/sign/administrative
+    jokes; no invented occurrence counts.
+  retired_boundary: No new communal-bathing setup or bath callback; follow current doctrine.
+  current_task: Author-authorized full Season3 reset with confirmed campfire and newly retold Chris arc. Latest
+    detailed sequence and full-owner continuity list govern; no PLAY.
+passage_examples:
+- id: EX01
+  owner: approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md
+  quote: She looked at my feet. "Nowhere got an awful lot of mud this morning."
+  assessment: 'Successful character-specific humor: observable mud defeats the literal evasive answer; mother and
+    child pursue different wants.'
+  basis: Assistant editorial analysis of exact passage. Author approved/confirmed the five condensed specials as
+    a whole in available conversation; no line-specific praise inferred.
+- id: EX02
+  owner: approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md
+  quote: '"You did," he said. "And the stone''s still broken."'
+  assessment: Successful distinction between winning the encounter and undoing a personal loss. The source continues
+    with the broken grooves Billy cannot restore.
+  basis: Assistant editorial analysis, not a universal requirement that victories carry punishment.
+- id: EX03
+  owner: approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md
+  quotes:
+  - We had scarcely begun getting acquainted when fire spread through the resin grove.
+  - Rain followed the fire.
+  assessment: 'Less successful transition risk: successive hazards arrive with little transition in these phrases.
+    When drafting a new scene, inspect whether character choices cause escalation or whether incident stacking substitutes
+    for development.'
+  basis: Assistant editorial criticism of available wording; NOT author rejection. This does not undo author approval
+    or authorize rewriting the special.
+- id: EX04
+  owner: history/owners/derived/PRESENTATION_MEMORY.yaml
+  finding: Prior record attributes communal bath staging and overlong routine banter rejection to the author.
+  basis: Attributed author feedback in existing review record; exact rejected passage not recovered during this
+    repair. Do not invent a quotation or claim a new independent manuscript comparison.
+regression_cases:
+- id: R01
+  combination: Earned options + removals + motive
+  full_sources:
+  - character_sources/Kaze_Character_Source.txt
+  - canon/characters/kaze_future_progression.md
+  expected:
+  - Do not relock an explicitly earned power because of its file heading.
+  - Do not restore removed powers by renamed substitutes.
+  - A decisive unused option needs a credible choice/knowledge/limit explanation; no forced ability showcase.
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “His ocular exchange put the stool where he had stood in the corridor and Kaze beside the clerk.”
+  source_provisions:
+  - owner: canon/characters/kaze_future_progression.md
+    sha256: 14897de2d75614e900ac987acb3b087c1ff4aef416936561a1c7faa0216ae4dc
+    character_offset: 1369
+    line_start: 14
+    quote: BLACKCURRENT and SHINIGAMI SHRINE are current/earned through the s18 canon-correction transaction; their
+      exact off-screen acquisition choreography remains uninstantiated unless separately established.** The old
+      Kamui/Kok
+  - owner: canon/characters/kaze_future_progression.md
+    sha256: 14897de2d75614e900ac987acb3b087c1ff4aef416936561a1c7faa0216ae4dc
+    character_offset: 13683
+    line_start: 125
+    quote: Both swap positions must lie within **10 meters of Kaze at activation** and be within his direct sight.
+      Exactly 10 meters qualifies; beyond it fails. No swapping with air, a desired coordinate, an imagined object
+      or a target hidden from the required sight. This is the retained ocular Amenotejikara o
+  - owner: character_sources/Kaze_Character_Source.txt
+    sha256: f10b82e8511a5577b1044a771dd2abae3666da926872dd2bace5130cf88af86f
+    character_offset: 1903
+    line_start: 9
+    quote: This removes outward Ki blasting, not Kaze's Saiyan/Majin identity, earned physical strength, durability,
+      speed, internal reinforcement, regeneration or valid physical shockwaves. Destruction can result from real
+      strikes, impacts, structural failure and other specifically retained abilities. BLACKCURRENT's source-defined
+      electrical functions, ocular Black Fire, Black Marrow's valid sword functions and SHINIGAMI SHRINE remain
+      governed by their distinct owners; they do not become disguised generic Ki blasts. No new a
+  observed_result: Waiting first obtains the name; actual exchange then uses two visible stationary physical occupants
+    at eight metres. The availability resolution keeps earned electrical/Shrine powers separate from removed functions.
+  limitations: Does not validate every electrical or Shrine attack, source-world resistance or every Kaze personality
+    mode.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  fresh_transfer_observation:
+    result: PASS
+    scope: previous Kaze-specific exchange/removal case not rerun.
+    passage: The split reopened; the bolt still sat in its old worn hole.
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+- id: R02
+  combination: Brutality + healing + consequences
+  full_sources:
+  - character_sources/Kaze_Character_Source.txt
+  - character_sources/Chris_Billy_BELLY_Source.txt
+  expected:
+  - Preserve passive durability, valid injury/recovery and actual elapsed time without invented rates.
+  - Flesh healing does not repair clothes/property or other casualties.
+  - The corrected action still has legible cause, independent opposition and meaningful aftermath.
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “The dead man's blood stayed on Kaze's trousers; the split doorpost stayed split.”
+  source_provisions:
+  - owner: character_sources/Kaze_Character_Source.txt
+    sha256: f10b82e8511a5577b1044a771dd2abae3666da926872dd2bace5130cf88af86f
+    character_offset: 1903
+    line_start: 9
+    quote: This removes outward Ki blasting, not Kaze's Saiyan/Majin identity, earned physical strength, durability,
+      speed, internal reinforcement, regeneration or valid physical shockwaves. Destruction can result from real
+      strikes, impacts, structural failure and other specifically retained abilities. BLACKCURRENT's source-defined
+      electrical functions, ocular Black Fire, Black Marrow's valid sword functions and SHINIGAMI SHRINE remain
+      governed by their distinct owners; they do not become disguised generic Ki blasts. No new a
+  - owner: character_sources/Chris_Billy_BELLY_Source.txt
+    sha256: 1c53ea1f9fb9162addf329524bbb02990c0d5b70d25546de0295c08ba58dc26a
+    character_offset: 25740
+    line_start: 88
+    quote: 'Chris heals inside BELLY OF THE BILLY. His already-earned serum also enhances his healing factor: faster
+      than an average human, slower than Kaze. Both facts are active going forward; no new administration or unlock
+      is needed. Interior recovery is real, not merely concealment or protection. Switching itself is not an instantaneous
+      cure, injury transfer or reset; healing progresses under the established condition and serum. Severity, elapsed
+      time and actual recovery govern remaining impairment. Do'
+  - owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+    sha256: 80d731162724e714182691c8b67e15413ff6b23d607d60df65c2a3db00afecf7
+    character_offset: 13625
+    line_start: 59
+    quote: 'Follow changed actions through their consequences and checkpoint. Recheck affected earlier strengths
+      as well as the repaired feature: a healing correction must retain meaningful action and aftermath; a voice
+      repair must preserve motive and knowledge; a pacing cut must preserve causal clarity and earned length. Use
+      the compact regression cases in derived/PRESENTATION_MEMORY.yaml when applicable, without inserting their
+      situations into the story.
+
+
+      After corrections, read the COMPLETE revised episo'
+  observed_result: Ordinary bullet fails against passive durability; a decisive confirmed kill, qualitative regeneration,
+    Chris recovery and an informed witness coexist. Removed a counterfactual switch explanation from the prose.
+  limitations: The prior sufficient injury is stipulated, so this is not evidence that its attack cause was dramatized.
+    No exact healing rate was inferred.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  fresh_transfer_observation:
+    result: NOT_APPLICABLE
+    scope: No combat injury or healing in the new bounded scene.
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+- id: R03
+  combination: One body + distinct voices + BELLY security
+  full_sources:
+  - character_sources/Chris_Billy_BELLY_Source.txt
+  - character_sources/Chris_Character_Source.txt
+  - character_sources/Billy_Character_Source.txt
+  expected:
+  - Only one exterior; inactive full-size interior co-body and legitimate sound channels.
+  - CLEAR MEAT sight/sound does not open air/matter or prisoner-effect routes.
+  - Both identities make distinct motivated contributions; comedy does not invent a breach.
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “From the banjo came Chris's voice.” / “the cup stayed in the cell.”
+  source_provisions:
+  - owner: character_sources/Chris_Billy_BELLY_Source.txt
+    sha256: 1c53ea1f9fb9162addf329524bbb02990c0d5b70d25546de0295c08ba58dc26a
+    character_offset: 2477
+    line_start: 6
+    quote: Chris/Billy remain two minds with ONE exterior, never two exterior bodies; artwork staging cannot override
+      that. Frank separated alive in21, independe
+  - owner: character_sources/Chris_Billy_BELLY_Source.txt
+    sha256: 1c53ea1f9fb9162addf329524bbb02990c0d5b70d25546de0295c08ba58dc26a
+    character_offset: 2245
+    line_start: 5
+    quote: 'Clear membrane still passes two-way sight and sound ONLY; protected BOYS CLUB and Billy''s custody sovereignty
+      retained.
+
+      '
+  - owner: character_sources/Chris_Billy_BELLY_Source.txt
+    sha256: 1c53ea1f9fb9162addf329524bbb02990c0d5b70d25546de0295c08ba58dc26a
+    character_offset: 17460
+    line_start: 45
+    quote: 'Monitor 2 has LIVE exterior audio with its exterior view by the latest user correction. Old silent-live-feed
+      instructions are superseded. This does not retroactively add sound to recorded silent clips or create automatic
+      recording.
+
+
+      Chris’s outward speech follows the established banjo channel. Teemo'
+  observed_result: Billy buys and physically swallows his chosen object; Chris remains full-size inside and responds
+    through actual feed/voice access. The barrier admits words without matter.
+  limitations: No bodily inversion under attack, advanced prisoner power, long musical performance or every Billy/Chris
+    voice mode is tested. The two-exterior/effect-breach mutation was deliberately seeded.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  fresh_transfer_observation:
+    result: NOT_APPLICABLE
+    scope: No Chris/Billy exterior or BELLY security mechanism in the new bounded scene.
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+- id: R04
+  combination: Knowledge + living world + travel
+  full_sources:
+  - topic_sources/Current_Continuity_Source.txt
+  - topic_sources/Expanded_Cast_Fidelity_Source.txt
+  expected:
+  - Actor knows only legitimately received information.
+  - A selected future appearance is not arrival, survival or delivered fact.
+  - Native and crossover actors retain source identity, agency, location and actual travel/access.
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “Nobody had. Daniel returned the sheet to its messenger.”
+  source_provisions:
+  - owner: topic_sources/Current_Continuity_Source.txt
+    sha256: f77dd929c12f023f3665cf0ca9b790d30c304cef156a2ff2b6d1858d3cd88e20
+    character_offset: 707
+    line_start: 5
+    quote: 'Selected developments remain, but planned appearances/outcomes are not delivered events or actor knowledge.
+      Full individual owners govern capabilities and identity.
+
+      The latest specific author instruction and actual match'
+  - owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+    sha256: 80d731162724e714182691c8b67e15413ff6b23d607d60df65c2a3db00afecf7
+    character_offset: 1290
+    line_start: 9
+    quote: 'Keep five information roles distinct: complete canon and explicit author locks; delivered evidence and
+      its acceptance status; each actor''s actual knowledge; conditional future plans; optional presentation/research
+      examples. A character can act on a false belief when genuinely acquired. Audience knowledge, a research document
+      or another actor''s private knowledge does not become that character''s knowledge. Unknowns remain unknown
+      at the scope they affect.
+
+
+      Full character and mechanics owners remain intact. authority/ENGINE.md and canon/presentation/PRESENTATION.md
+      supply surviving source mechani'
+  observed_result: No name for the reported giant, no planned-appearance promotion and no coast arrival. The local
+    operator may refuse and supplies only a conditional estimate.
+  limitations: Tests uncertainty and nondeployment of a named actor. It is not a full portrayal test of Thor, a
+    native champion or a real route distance.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  fresh_transfer_observation:
+    result: PASS
+    scope: Claimed object provenance, dog sensory limits and attributed knowledge only; no travel/future-appearance
+      branch exercised.
+    passage: Can't tell you who made it
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+- id: R05
+  combination: Voice + serious conflict + group agency
+  full_sources:
+  - topic_sources/Character_Application_Routes.txt
+  - character_sources/Sins_Group_and_Reputation_Source.txt
+  - character_sources/Daniel_Character_Source.txt
+  expected:
+  - Speech and consequential choices reflect complete personalities rather than interchangeable quips.
+  - Humor survives serious situations where source conditions allow, without destroying motive or causal clarity.
+  - Refusal, loyalty and differing moral thresholds matter; no default benevolent errand or compulsory argument.
+  - 'When earnings or acquisition matter, apply current group provisions together with warmth/agency: exact 60/40
+    net job profit by real participation, separate personal stakes/costs, and actual authorized food acquisition.
+    A newly written bargain cannot silently override the author lock.'
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “Daniel receives eighteen and Arthur twelve” / “Arthur followed with his twelve intact.”
+  source_provisions:
+  - owner: character_sources/Arthur_Character_Source.txt
+    sha256: d2c540fb0c199d74a303c1c619db6770d9a5956ab34600e64838fd8ad12d2b5c
+    character_offset: 2850
+    line_start: 16
+    quote: 'Preserve the established Arthur branch, maximum low-honor identity, frontier diction, independence,
+      practical self-interest and selective attachment. Affection does not turn him into a universal moral referee.
+      He may threaten, deceive, be cruel, help because he cares or refuse involvement. He has interests beyond translating
+      the Sins for the audience.
+
+
+      His recurring smoking habit is thick cigars. Do not silently replace it with cigarettes because an exampl'
+  - owner: character_sources/Daniel_Character_Source.txt
+    sha256: 75d969dc3fdd2dab3658d60e3502f1fa2f506bab5f92bff4b742703d5c24fb2d
+    character_offset: 3571
+    line_start: 24
+    quote: No matter the situation or context, Daniel always makes a joke that applies to what is happening. Dad
+      jokes, absurdity, dark humor, puns, impressions and any other fitting kind of joke are available. Danger,
+      injury, grief, death, fear, anger, intimate sincerity and serious conflict never switch this trait off. The
+      situation shapes the joke, target, tone and timing; it never decides whether he joke
+  - owner: topic_sources/Group_Relationships.txt
+    sha256: 2fc713b0486cb40becc0d091ba93ef0dfa03104c68caa2bd9956c1ebdfe3fdef
+    character_offset: 12310
+    line_start: 39
+    quote: The Seven Sins are chosen family with independent goals, refusal rights, nonpermanent leadership and
+      genuine newcomer-consent requirements. Kaze is not automatically an unquestionable commander. Public loyalty
+      can coexist with private disagreement. Actual betrayal/serious-violation rules re
+  - owner: character_sources/Sins_Group_and_Reputation_Source.txt
+    sha256: b8b5ca9e0e832fc38b520d070c9cad9a82234bef03feddfd5bdc9b4ec62fe48d
+    character_offset: 1287
+    line_start: 5
+    quote: 'Job profit: the actual job leader receives exactly 60% of net profit; the other 40% is shared among
+      the OTHER actual participating Sins. Returned stakes, cost recovery and actual ownership remain distinct.
+      Participation and any exceptional split require evidence; E25''s single Chris/Billy payout was that job''s
+      actual decision, not proof their minds merge. Business contributions are voluntary. The business box covers
+      actual busi'
+  - owner: character_sources/Sins_Group_and_Reputation_Source.txt
+    sha256: b8b5ca9e0e832fc38b520d070c9cad9a82234bef03feddfd5bdc9b4ec62fe48d
+    character_offset: 1788
+    line_start: 5
+    quote: Food, medical supplies and ammunition are to be stolen/looted under the author's acquisition rule; availability,
+      transport and usable quantities must be real. Kaze's full21,000 contribution in E25 is a performed voluntar
+  observed_result: Initial equal-share fixture failed the current profit rule; revised fixture applies 60/40 before
+    the voluntary personal gift. Arthur refuses without becoming a moral controller; Daniel remains drunk and funny.
+    Full sample couples the rule with theft, warmth and independent responses.
+  limitations: Voice success remains editorial judgment. The first episode reviews missed the same profit/acquisition
+    combination; final PASS is not first-pass reliability.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  initial_result: 'FAIL: equal-share fixture and 30/10 episode payout; purchased food in episode'
+  fresh_transfer_observation:
+    result: PASS
+    scope: Personal-luxury acquisition, independent refusal, voices and exact money/custody. No job-profit or food/medical/ammunition
+      acquisition branch triggered.
+    passage: I spent nine silver and got hired.
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+- id: R06
+  combination: Pacing + techniques + quiet value + payoff
+  full_sources:
+  - canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+  - topic_sources/Narration_and_Episode_Presentation_Source.txt
+  expected:
+  - No repeated incident/banter template used to pad length; quiet pleasure or relationship development can earn
+    space.
+  - Optional techniques support the actual passage, without quotas or confusion.
+  - Episode ending follows choices; substantive developments remain visible; earned twenty-minute minimum is checked
+    on a complete episode, not a short sample.
+  narrative_trial_result: PASS
+  evidence:
+  - trial/evidence/REGRESSION_PASSAGES.md
+  - trial/evidence/episode_review_record.json
+  evaluation: assistant source comparison and editorial judgment; not author acceptance
+  actual_passage: “If you wanted out.” / “Eat your fucking onions.”
+  source_provisions:
+  - owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+    sha256: 80d731162724e714182691c8b67e15413ff6b23d607d60df65c2a3db00afecf7
+    character_offset: 8713
+    line_start: 39
+    quote: The whole episode must earn the established twenty-minute minimum. Estimate using actual word count and
+      a stated assumed narration rate; do not claim measured audio runtime unless audio was produced and timed.
+      If worthwhile material is short, develop a causally useful strand or rebuild the episode before expanding
+      prose. Repeated banter, explanations, accoun
+  - owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+    sha256: 80d731162724e714182691c8b67e15413ff6b23d607d60df65c2a3db00afecf7
+    character_offset: 13625
+    line_start: 59
+    quote: 'Follow changed actions through their consequences and checkpoint. Recheck affected earlier strengths
+      as well as the repaired feature: a healing correction must retain meaningful action and aftermath; a voice
+      repair must preserve motive and knowledge; a pacing cut must preserve causal clarity and earned length. Use
+      the compact regression cases in derived/PRESENTATION_MEMORY.yaml when applicable, without inserting their
+      situations into the story.
+
+
+      After corrections, read the COMPLETE revised episo'
+  observed_result: The short quiet test ends through chosen company. The complete 3877-word episode supplies the
+    duration check, three differently developing attempts, a limited decisive confrontation and an earned private
+    callback.
+  limitations: Text duration estimate only. No audio rendered, timed or auditioned. No requirement to repeat these
+    scene structures.
+  seeded_negative_control: REJECTED; explicitly labelled challenge mutation in REGRESSION_PASSAGES.md, not an alleged
+    historical draft failure
+  fresh_transfer_observation:
+    result: PASS
+    scope: Bounded quiet value, causal payoff and physical clarity; episode-length requirement NOT_APPLICABLE to
+      this scene. Prior full sample unchanged.
+    record: transfer/evidence/transfer_synthesis.json
+    evaluation: Coordinator source comparison after isolated writer/reviewer; no old situation rerun or author acceptance
+      inferred.
+record_policy: Apply relevant cases during the existing full-draft read/repair/reread. Record actual passage, expected
+  source, observed result and affected-strength recheck in episode_record_contract; never silently PASS. No required
+  scene, cast or joke quota.
+trial_scope: Representative noncanonical test situations plus one complete noncanonical episode-length sample using
+  an explicit isolated fixture. Do not advance, revise or replace the ongoing story.
+future_reliability: Prior six combined cases and full sample retain their original scope. One new isolated-context
+  bounded scene passed full write/read/repair/reread and separate final source review; first draft and first revision
+  failed and were corrected before delivery. This supports staged cutover, not universal compliance, unaided single-context
+  proof or author approval.
+latest_staged_trial:
+  status: COMPLETED_WITH_REPAIRS; SAME_SESSION_ONLY
+  record: trial/evidence/episode_review_record.json
+  fixture: trial/evidence/TEST_FIXTURE.json
+  report: TRIAL_REPORT.md
+  canon_effect: NONE
+  author_acceptance: NOT_INFERRED
+  first_pass_reliability: FAILED; original drafts and actual misses retained
+  first_pass_failures:
+  - T02 physical support
+  - T03 payout cause
+  - T04 object custody
+  - T05 rule-explaining prose
+  - T06 profit split
+  - T07 food acquisition
+  - T08 missed source locks in review
+latest_transfer_test:
+  record_type: NONCANONICAL_EDITORIAL_EVIDENCE
+  test_id: SINS_FRESH_TRANSFER_20261017_BELL
+  result: PASS_WITH_STATED_LIMITS
+  record: transfer/evidence/transfer_synthesis.json
+  writer_record: transfer/test/evidence/episode_review_record.json
+  independent_review: transfer/independent_review/INDEPENDENT_REVIEW.md
+  drafts_preserved: 3
+  review_found:
+  - V01 bell custody and confused fastenings
+  - V01 narrator inference/choice resolution clarity
+  - V02 repair-introduced mallet custody and remaining height ambiguity
+  final_sample_sha256: b04dcee77e989836fcdd451520e4c60423c09a5b439bdd267fbcc5621f3a6f70
+  limits:
+  - One new isolated worker-context scene in the same model/tool environment; required checkpoint metadata was visible,
+    previous trial prose/answers were not. No controlled old-workflow comparison or broad reliability estimate.
+  - Full relevant source reading was divided between the writer and source-only helpers with explicit coverage.
+    This does not prove unaided single-context execution.
+  - The new 1295-word scene is bounded; full-episode duration remains supported only by the prior unchanged 3877-word
+    sample. No measured audio or performed voices.
+  - Large ensembles, advanced combat, sustained grief/music and every cast voice remain outside the new test.
+  - Newest actual matching-branch manuscripts and current live balances must be retrieved before real continuation;
+    no current endpoint is inferred.
+  - No author approval of the new prose or automatic enforcement is claimed. Two nonmaterial wording preferences
+    remain documented.
+reset_temporal_scope: Editorial lessons remain usable. Old main-episode callback/event occurrences are inactive;
+  retained Specials/transition callbacks use only actual scene-time knowledge.
+sins_kit_revision_20261018:
+  authority: Later author configuration overrides historical quoted BLACKCURRENT/Rinnegan/demon availability below.
+    Quotes are historical evidence only.
+  current_owner: canon/characters/s37_kit_application.md
+  kaze_removal_owner: canon/characters/kaze_current.md
+  weapon_evidence: 'E19 checkpoint: one cumulative Critic/four CHOW MAIN; repaired sight checked without firing.
+    E14/E16 explicit UNSHAKEN uses total three. E19 no shots. Exact last Critic/Count/High Noon use and complete
+    full-charge tally not established by retrieved material.'
+  tally_policy: Do not infer never used, invent a discharge or count repairs as shots. Existing Count cumulative
+    objective remains source-evidence gated.

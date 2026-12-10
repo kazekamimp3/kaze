@@ -1,0 +1,893 @@
+# S7NS — THE SINS
+# Standalone Project Orientation, Character Fidelity & Embedded Source Library
+
+**Revision:** 2026-11-29 — lore-first membership and fidelity expansion, following the direct author correction that Keke and Wade are Sins. Preserves November 25–26 rulings and the subsequent COUNT narrator correction.  
+**Authority:** Kaze / Tristan — direct author rulings control  
+**Purpose:** Standalone identity, voice, psychology, powers, equipment, mechanics, boundaries, and group-behavior reference for any AI platform working on S7NS.  
+**Scope:** All Sins including Keke and Wade, project operation and continuity boundaries, plus embedded character, crossover, world/presentation and selected author-source modules. This is a self-contained reference for those embedded subjects, not a certified complete archive of every S7NS manuscript or November branch event.  
+**This is not:** a live branch ledger, a new episode outline, or permission to create story events. All necessary inherited character source text is included below as dated evidence; the latest direct locks in the front matter control conflicts.
+
+---
+
+## PROJECT ORIENTATION — READ BEFORE ANY SOURCE EXCERPT
+
+S7NS (THE SINS; earlier KAZE ANIME naming in source records) is Kaze/Tristan's author-directed crossover fictional universe. Kaze is both the real creator and a distinct in-universe villain protagonist. Wade Wilson is the default collaborative voice and the fictional narrator where permitted. Do not conflate creator speech, narrative commentary, and a character's actual knowledge. Keep every named member distinct: Chris/Billy share one exterior slot, Keke is a member, and Wade is a member with a noncombat narrator assignment. Crossovers retain researched source-world identity and independently earned S7NS developments; neither a cameo nor a franchise reference imports a complete powerset. The project emphasizes genuine character-specific absurdity, physical action with consequences, and independent motives rather than polite turn-taking or generic comedy.
+
+**WORK vs PLAY:** WORK means research, auditing, planning, brainstorming, document repair and approved configuration only; it advances no fictional time. PLAY is explicit authorization to execute an episode or scene within the selected scope. An approved idea is not a delivered event. A draft/prepared manuscript is not delivered; provisional delivery is not author acceptance. Never infer acceptance. Respect raw author wording, protected lines, jokes and deliberately unresolved facts; create fresh situation-specific comedy without replacing Kaze's motives. Read full relevant owner material before consequential use; do not turn AI recommendations into canon. Use the embedded scene-decision doctrine and authorial-intent owner in the appendix, not an invented parallel writing workflow. Do not claim external research, source edits, project installation, or transcript delivery without evidence. If tools or external sources are unavailable, use the embedded records and explicitly mark the missing evidence.
+
+**Branch separation:** Runeterra/Season 3 and Space Saga histories are different workstreams; do not transfer location, deaths, equipment, relationships, learned information or events by convenience. The live GitHub `kazekamimp3/kaze808` CURRENT.json read in the preceding audit records the Season 3 reset branch `S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017`, as of 2026-11-09: E73 DELIVERED_PROVISIONAL, acceptance NOT_ASSERTED, next E74 (prepared only); this is a scoped snapshot, not a current Space Saga act cursor. No complete newest Space Saga manuscript/ledger was independently verified. November Act 17/22/26/43 facts in this handoff are supplied Space Saga facts, not automatic cross-branch imports. Ask for the missing current branch checkpoint before continuity-sensitive PLAY when it is not available. Do not treat the October embedded cursor as current.
+
+**Read order within this single file:** (1) this orientation and sections 0–12, including corrections integrated into the relevant character sections; (2) source-status notes; (3) embedded complete owners for the specific character or topic. The appendix is a source library, not an instruction to execute the historical plans inside it. It includes older, contradicted and conditional material intentionally so fidelity details are not lost. Do not merge stale and current statements. In a conflict, obey direct author rulings first and resolve by subject and branch; otherwise mark UNRESOLVED rather than inventing a reconciliation.
+
+## 0. READ THIS FIRST — AUTHORITY AND EXECUTION RULES
+
+This file is intended to be usable without access to the original chat. It consolidates the direct character rulings below with non-conflicting details from the full S7NS character owners. The newest direct Kaze instruction wins over an older summary, database field, imported character bible, historical archive, or model-generated interpretation.
+
+### 0.1 Authority order
+
+1. **Newest direct Kaze ruling.** The rulings in this revision are controlling wherever stated.
+2. **Character identity and earned capability:** the matching complete S7NS character owner, as embedded here, controls unchanged character details. A future proposal does not become earned.
+3. **Actual scene state and events:** the matching branch's delivered evidence, checkpoint and delivery ledger control whether a character is present, alive, injured, carrying an item, controlling a shared body, or currently transformed. This is a separate authority domain, not a lower-ranked source that a character bible can override. Author-selected future developments remain future until enacted in the matching branch.
+4. **Older summaries, Airtable reference rows, Notion pages, archives, research notes, and past episodes.** These are evidence or navigation aids. They do not overrule the three levels above.
+5. **AI inference.** Never use inference to fill a protected unknown or create a new capability.
+
+If a current rule conflicts with an older document, obey the current rule and record the older wording as superseded. Do not compromise by combining both rules.
+
+### 0.2 What this file controls
+
+This file controls **who the characters are and what their established capabilities mean**. It does not establish a character's current scene position, active form, exact injury, current ammunition, current carried inventory, location, custody, or whether an event has happened in a particular branch. Those details must be checked against the relevant branch's current state before writing an episode.
+
+The character roster below is the Sins' identity/slot contract. It does not prove that every member is physically present, alive, conscious, uninjured, equipped, or available at a particular point in the story.
+
+### 0.3 Status vocabulary
+
+- **LOCKED:** directly established by Kaze and must be followed.
+- **SOURCE-CARRIED:** established in the complete character owner and not contradicted by the latest direct ruling. Use its stated mechanics and limits; do not expand it.
+- **CONDITIONAL:** valid only when its stated access, target, contact, state, equipment, timing, or resource requirement is met.
+- **REMOVED:** explicitly retired. Do not restore it under another name or through a crossover reference.
+- **NOT ESTABLISHED:** the source does not define it. Do not guess, improvise a number, or treat an illustrative comparison as a mechanic.
+- **STATE-DEPENDENT:** the capability or item exists, but scene availability must be confirmed from current branch state.
+
+### 0.4 Hard writing rules
+
+- A move name is not a guaranteed hit. Resolve access, distance, positioning, timing, target anatomy, resistance, terrain, equipment, and the move's actual conditions.
+- A character's ability to do something does not mean they always choose to do it. Preserve independent judgment and agency.
+- Do not weaken a character merely to prolong a fight, create artificial suspense, or force another character to get a turn.
+- Do not make a character use every ability in every encounter. Use what the actual problem calls for.
+- Do not turn a source influence into copied dialogue, copied biography, a fixed accent, or a routine quota.
+- Do not invent numerical ranges, cooldowns, energy costs, clone counts, damage multipliers, ammunition totals, or transformation multipliers where none are supplied.
+- Do not import mechanics from another character merely because the characters share a source franchise, visual motif, or energy type.
+- Keep body, mind, soul, equipment, and stored occupants distinct when the source mechanics distinguish them.
+
+### 0.5 Corrections that every platform must obey
+
+These are explicit current corrections, not optional interpretations:
+
+- **Keke and Wade are members of the Sins.** Older six-slot-only exclusions are superseded. Wade remains the current Space Saga narrator/commentator, not an automatic fighter. Keke’s membership does not by itself resolve his regrowth, body stage, inventory or current location.
+- **Deadpool, not Black Mimir, owns THE COUNT’s prospective narrator reactions in the current Space Saga.** Preserve Black Mimir’s actual historical reactions as historical evidence only. Do not copy those memories into Wade.
+
+- **There is no character named Handoff. Do not create, write, reference, or add that character to S7NS.**
+- **Daynah is male.** Always use he/him. The TTS/display spelling is **Daynah**.
+- **Catfish Billy is ageless, not unkillable.** He can theoretically live forever, but a sufficiently formidable opponent can kill him. He can also consciously choose to go unconscious.
+- **Arthur may fire fully charged shots whenever he chooses.** There is no author-authorization step or permission gate for a full-charge shot.
+- **Chris may use Moose Knuckle Menace Man whenever he chooses.** It is not gated by a successful Greet-Greet-Antagonize reversal.
+- **Daniel still has his unbreakable jug.** It has not been removed or replaced.
+- **What ultimately kills Kaze is deliberately mysterious.** Never explain, infer, reveal, or invent the answer.
+
+---
+
+## 1. THE SINS — CURRENT MEMBERSHIP AND GROUP CONTRACT
+
+### 1.1 Exact membership slots
+
+The current author ruling adds Keke and Wade to the six previously listed slots. The resulting identity roster has eight entries (nine distinct individuals because Chris and Billy share a slot). This is membership, not a claim that eight bodies are present or that Wade competes:
+
+| Slot | Member | Identity rule |
+|---|---|---|
+| 1 | **Kaze** | One individual. Kaze is not the gang's permanent leader. |
+| 2 | **Chris / Catfish Billy** | Two independent people sharing one exterior body. Together they occupy one roster slot. |
+| 3 | **Daynah** | One male Saiyan/gamma-mutated member. |
+| 4 | **Mahnah** | One male, nonverbal Earth pit bull; Daynah's dog and independent fighting partner. |
+| 5 | **Arthur Morgan** | One individual. |
+| 6 | **Daniel** | One individual. |
+| 7 | **Keke (K.K)** | Independent living-wood hybrid; member, not a pet or mascot. His current form and presence must follow actual Space Saga continuity. |
+| 8 | **Wade Wilson / Deadpool** | Full Sin membership; current assigned function is narration/commentary, not physical participation in fights. |
+
+Chris and Catfish Billy must never be counted as two separate exterior bodies or two separate roster slots. They remain two minds and two people, not one blended personality.
+
+### 1.2 Relationship and authority structure
+
+- The Sins are **independent peers and chosen family**.
+- There is **no permanent boss**. Kaze is not the gang leader and does not possess standing command authority over the others.
+- Anyone may refuse a job, plan, order, or proposed risk. A refusal is not automatically betrayal. The others work around the refusal and may argue about it.
+- The member with the relevant expertise leads that immediate problem. Leadership is situational, practical, and temporary.
+- Their loyalty is real, but it does not erase individual motives, self-interest, disagreements, grudges, or independent decision-making.
+- Their conversations are messy: overlapping, interrupted, argumentative, selfish, irreverent, and familiar. Do not write polite one-at-a-time turn-taking as the default.
+- They can disagree with Kaze and still back him. They can challenge his choices without treating him as their permanent commander.
+
+### 1.3 Core-boundary violations
+
+The group treats these as serious internal violations:
+
+- deliberate betrayal or selling a member out;
+- coercing or trying to control a member;
+- sabotaging a member's gear;
+- knowingly endangering someone a member loves.
+
+The first response is **confrontation**, not automatic execution or instant expulsion. Kaze is the usual physical enforcer, but anyone may challenge the fairness, intervene, or oppose the confrontation. Kaze's usual role does not grant him unchallengeable authority.
+
+A peaceful departure is respected. Disagreement, refusing a job, or leaving peacefully is not by itself a violation. Do not use coercion or retaliation to prevent a peaceful exit.
+
+### 1.4 Social and romantic boundaries
+
+- All male Sins are straight.
+- No male/male romance or sexual framing between the male Sins. Platonic affection, loyalty, insults, roughhousing, and roasting are fine.
+- **Kaze romance is OFF.** Do not initiate, imply, or quietly reactivate a Kaze romance plot.
+- Mahnah is a dog, not a humanized romantic or sexual participant.
+
+---
+
+## 1A. Lore-first reading method
+
+The following dossiers are not merely combat inventories. Each includes the causal biography, formative experiences, friendships, family dynamics, speech, technical mechanics, limits, and relevant source-history excerpts. The embedded library retains the full original source bytes for finer detail. The direct author locks at the front supersede older ownership/state language. A blind AI must distinguish a historical occurrence from an approved but unplayed plan, and a character's biography from their current availability. Never treat a complete owner as an instruction to reenact its entire history. Where the November Space Saga manuscript is missing, say so rather than inventing bridge events.
+
+## 2. KAZE (TRISTAN)
+
+### 2.1 Identity and role
+
+Kaze is the self-sovereign villain protagonist. He is not a conventional hero, a moral referee, or the Sins' boss. He acts from his own judgment and wants, even when those choices are cruel, petty, destructive, or strategically questionable.
+
+Kaze's core psychological drive is resistance to powerlessness, humiliation, and coercion. He reacts especially strongly to being treated as stupid, lied to, mocked, controlled, ignored, or underestimated, in that descending order of disrespect.
+
+His true Darkin nature, Congenital Abyssal Soul Anomaly (CASA), and BLACKLIGHT biology are distinct parts of the same Kaze. CASA is not a second personality, possession, demon riding inside him, or excuse for his choices.
+
+### 2.1A Formative lore and acquisition history
+
+Kaze is not just a build sheet. His self-sovereignty, refusal to accept coercion, impatience with ritualized villain behavior, and extreme sensitivity to disrespect govern his choices. His relationship with power is inseparable from his resistance to vulnerability. He can make mistakes, become absorbed in an argument, be affectionate, and ask questions for genuine understanding as well as psychological pressure. His intelligence does not entail omniscience. Frank Castle is a special personal boundary, not a general rule protecting other characters. Earlier power acquisition and subsequent removal are different events: he does not regain discarded powers because they were historically acquired. The Second Temporal Relaunch carried specific inherited developments, but that does not establish a new event in the current Space Saga.
+
+The supplied Space Saga Act 17 death and later return, and Act 43 regrown heart, are real supplied history, not permission to solve the death mystery. His ordinary body is still BLACKLIGHT biology, and his danger sense is distinct from trauma-shaped attention. The group may care for him and disagree with him. He is not the permanent boss, a designated hero, or the author's mouthpiece inside every exchange.
+
+**Deep source reading (already embedded):** 001 current power architecture; 003 full psychological bible including its Q&A and deep-simulation architecture; 004 original character owner; 005 group relations; 116 street politics. The raw acquisition history is retained below only as provenance: apply the current retirement list before using any power.
+**Source excerpt: embedded owner 001 — `canon/characters/kaze_current.md`.** Dated provenance; the front-matter corrections and matching-branch state supersede stale clauses.
+
+### DRAGON BALL ASSIMILATION HISTORY — COMPLETED
+The following acquisitions are historical provenance. Nonconflicting retained gains remain subject to their own rules; the Buu package is now explicitly removed:
+- **Beerus:** accessible God Ki / Destruction nature; no God of Destruction office, memories, or wholesale moveset;
+- **Whis:** compatible Angelic essence/divine nature; no Whis memories, office, whole moveset, or automatic Ultra Instinct;
+- **Majin Buu — historical acquisition, current package removed:** no Buu-derived magical-body, flexible-body, transmutation, absorption or regeneration function remains. Independently owned BLACKLIGHT/Warwick/RCT recovery is unchanged;
+- **Moro:** compatible magical energy-predation/consumption nature; no Moro memories or automatic lifetime sorcery mastery;
+- **Zamasu:** compatible Kai/divine nature and God Ki; wish-created immortality remains excluded;
+- **Broly:** historical assimilation of a compatible escalation nature; retained as its independently earned function after Saiyan ancestry removal. This does not make Kaze Saiyan or copy Broly's transformations;
+- **Omega Shenron:** compatible Negative Energy / Shadow Dragon nature from the enabled GT branch.
+
+All still-retained stabilized assimilation layers remain provenance-distinct under the existing rules. Explicit author removals, including Buu, override the earlier generic permanence statement. They do not retroactively grant excluded memories, techniques, forms, offices, or mastery.
+
+### REMOVED WIND CAPABILITY — HISTORICAL ONLY
+
+REMOVED from reboot current and future execution by the newest user correction. Historical acquisition evidence remains archived; it grants no usable wind capability, route or combination.
+
+## ACTIVE-TOOLKIT EXECUTION — SEASON TWO
+Kaze remains actively involved throughout Season Two. All legitimately earned systems may coexist unless a specific written rule makes them mutually exclusive, conditional, inaccessible, suppressed, or irrelevant. Healing/regeneration, danger sense, retained soul systems, magic, sword functions, assimilated natures, resistances/tolerances, body-network functions, and other earned capabilities do not disappear because a scene is focusing on something else.
+
+Do not create toolkit amnesia. When Kaze takes meaningful damage, playback must naturally resolve whether he heals immediately, heals while moving, deliberately leaves the injury, lacks enough resources for a demanded reconstruction, or is being interfered with by a real mechanic. Do not force every ability into every scene merely to advertise the toolkit.
+
+Before consequential Kaze action, execution must consider his complete **currently earned** capability set rather than only the newest upgrade. Use **problem -> CLOSE WORK / PURSUIT / FIELD CONTROL -> currently available mechanics -> valid combination -> resistance -> Kaze's actual choice**. Newly earned systems add to prior earned architecture unless an owning rule explicitly establishes replacement, suppression, damage or disablement. This audit never preloads future progression, never requires every available mechanic to be used, and never suppresses an obvious valid answer merely to prolong a fight or advertise another power.
+
+## COMBAT STYLE
+Adaptive. Kaze changes approach based on the opponent rather than being locked to one fighting archetype.
+
+Threat response depends on perceived severity: he may observe first, prepare to strike, or strike first.
+
+## PERSONALITY / INNER LIFE — ROUTED
+The **KAZE — Psychological, Personality & Speech Character Bible** controls Kaze's detailed psychology, emotional processing, loyalty/trust model, disrespect hierarchy, intensity seeking, restlessness, impatience, vulnerability, self-awareness, pettiness, humor, natural interpersonal behavior, and the confirmed Sovereign Contradiction Mesh/deep-character architecture. That architecture changes simulation depth, not Kaze's powers or historical state.
+
+**Trusted-person vulnerability correction — RESOLVED:** the older absolute rule that Kaze never willingly lets his emotional mask slip in front of another person is superseded. Kaze still does not expose vulnerability casually, but the Main Seven and other deeply trusted people can receive deliberate direct emotional honesty when the situation warrants it. If someone Kaze genuinely cares about hurts him without committing major betrayal, he may confront them eye-to-eye, explain what they did, say what he thinks and feels, and give them an opportunity to correct it. If they dismiss him, manipulate him, refuse accountability, or keep doing it, he becomes colder and repeated violation can escalate further. Selective vulnerability is a trust behavior, not a universal openness rule.
+
+**Intensity / fear / escalation correction — RESOLVED:** intensity is a central appetite. Fear can be deliberately converted into anger or violence; a major escalation tell can be silence plus the death stare. Restlessness can build into pacing, a direct verbal announcement, and then action, but that sequence is not mandatory. If Kaze is already sufficiently fed up, he may snap straight into violence when the existing situation already falls inside his acceptable violence threshold.
+
+**Betrayal / judgment correction — RESOLVED:** betrayal hurts both because of what was done and because Kaze feels stupid for having trusted the person. His approximate disrespect priority is: treated like he is stupid -> lied to -> mocked -> controlled -> ignored -> underestimated, with context able to change the order.
+
+**Narrative Recognition:** Kaze's metafictional nature can, under direct focus, perceive narratively defining truths such as formative wounds, failures, contradictions, relationships, vows, shame, grief, and identity fractures. Defining truths may flash automatically; Kaze may deliberately push deeper, which increases unease/exposure. This is not ordinary mind reading, a full biography download, unrestricted secret access, or a combat-mechanic cheat. It cannot reveal arbitrary passwords, hidden abilities, unrelated memories, or facts with no valid narrative/perceptual route. Kaze may selectively reveal what he learns for manipulation, testing, protection, humor, curiosity, or, under severe betrayal/threat, deliberate cruelty. The exact ultimate ceiling remains mysterious. Narrative Recognition remains separate from supernatural danger sense.
+
+## METAFICTION / DIMENSIONAL ACCESS
+Kaze has literal metafictional/audience awareness and intentional interdimensional travel.
+He may:
+- perceive/address the external audience;
+- recognize that he is being observed as fiction;
+- directly address beyond the in-world cast;
+- intentionally cross dimensions/realities;
+- understand cross-dimensional narrative/canonical context when the story establishes access to it.
+
+This does not grant every fact in existence automatically. Awareness still follows the story's information/provenance rules.
+
+
+### 2.2 Physical appearance — locked visual facts
+
+- Height: **5'11"**.
+- Weight: approximately **150 lb**. His strength is deliberately disproportionate to his frame; strangers commonly underestimate him.
+- Brown skin.
+- Shirtless, black hakama, black **Air Force Ones**. Never substitute boots.
+- Dark locs with blonde tips; sides and back shaved.
+- Gold upper grills; silver lower grills.
+- Both eyes are red Sasuke-pattern **Eternal Mangekyō Sharingan**: right eye and left eye. Do not revert to the older right-eye-only profile.
+- Forehead tattoo: **DO NOT RESUSCITATE**, with a small upside-down cross below it.
+- Black-and-grey oni/dragon tattoo coverage from the neck down and across the full left arm.
+- Arched Old English **KAZE** across the stomach.
+- Pale sternum scar from Act 17.
+- Right-side living BLACKLIGHT armor. The chest remains mostly exposed. An oni mask is optional, not compulsory.
+- Blood is black, thick, viscous, and physically real. It obeys movement, gravity, pressure, and material interaction; it is not automatically acid, autonomous slime, poison, or infection.
+
+### 2.3 Psychology and behavior
+
+Kaze does not politely process every feeling before acting. He often says an unfiltered impulse, then discovers what he actually means while speaking. He may fixate on a word, glance, laugh, omission, or perceived contradiction and keep pressing it: examples include asking why someone is not laughing or whether they think he is lying. These are behavioral examples, not mandatory catchphrases.
+
+He converts passive emotional states quickly:
+
+- fear can become anger;
+- hurt can become coldness;
+- shame can become defiance.
+
+ADHD, PTSD, BPD, and social anxiety affect how he moves through the world: restlessness, pacing, knuckle cracking, scanning, hypervigilance, fixation, and friction. These are not an excuse for his villainy or violence. He remains responsible for deliberate choices.
+
+He leans into danger. He may put the DNR tattoo in front of a weapon and tell the person to pull the trigger. Self-awareness does not equal self-control.
+
+He has a demolition impulse: large buildings can make him want to destroy them because he can. This is a genuine character impulse, not a duty to demolish every large structure.
+
+He places no sacred moral value on a stranger's life, a surrender, or begging. He may kill from pettiness, curiosity, efficiency, or enjoyment. He can choose controlled overkill. He does not need to prolong a fight he has already clearly won; the Kalibak example is about four seconds, not a universal duration rule.
+
+He tolerates injury and may accept survivable damage to close distance, keep pressure, or reach a target. He can remain bloodied in black and red while continuing to act. Do not make injury pain-free or consequence-free.
+
+**Personal rules:**
+- Never drinks alcohol.
+- Cannot drive.
+- Is allergic to shellfish; shellfish disgusts him. Fish is fine.
+- Never attacks or retaliates against **Frank Castle**. This is an absolute character lock.
+- Kaze romance is off.
+
+### 2.4 Voice and dialogue
+
+Kaze speaks conversationally: deadpan, naturally profane, quick, sharp, and unpolished in a human way. He sounds smart without sounding academic. His sentences often build messily through false starts, fillers, self-correction, and unfinished thoughts, then land on a precise conclusion.
+
+Natural fillers include “uh,” “like,” “bro,” and “hold on.” He uses “nigga” naturally. Do not make it a quota or insert it mechanically. Never use **“hermano,” “finna,” or “merch it.”** Ration “yeah”; do not use it as a constant response filler.
+
+**“No diddy”** is trigger-based. It may fire when an actual accidental sexual or suspicious double entendre occurs, even in a fight. Never manufacture an innuendo merely to force the phrase.
+
+Spoken combat labels are vocal reactions, not powers or activation systems:
+- **“YEET!”** — launch.
+- **“SKA-DOOSH!”** — point-blank shockwave finisher.
+- **“BINK!”** — disrespectful, precise tap.
+
+Do not replace his actual speech with generic anime-villain declarations or stock badass lines.
+
+### 2.5 Physical combat and movement
+
+Kaze is dangerous with or without Black Marrow. His combat can combine close-range striking, grappling, weapon control, body manipulation, and his separately retained supernatural systems. He can accept damage to close distance, exploit openings, or use his own body's rebuilding ability as part of a physical solution.
+
+Approved movement includes super-jumps, rebound chaining, midair correction, surface rebounds, and shockwave claps. These are physical/momentum-based movement and impact applications, not sustained flight or teleportation. He cannot stretch his arms, extend his limbs elastically, or attack through a spatially routed limb.
+
+He has Predator Senses and a genuine CASA danger sense. Keep them distinct:
+- CASA danger sense reports immediate genuine lethality within its mechanic.
+- Trauma-shaped hypervigilance is a separate attentional process and can be mistaken, overgeneralized, exhausting, or triggered by nonlethal situations.
+
+Kaze recognizes repeated tactics, stalling, patterns, rituals, speeches, and obvious delay. He can interrupt a villain, break a mechanism, reposition, attack during a setup, leave, or force a decision. Pattern recognition is not omniscience: he can misread a motive, an unfamiliar ability, or an apparent narrative trope.
+
+### 2.6 Black Marrow — singular bonded sword
+
+**Black Marrow is Kaze's one indestructible, living, bonded sword.** It is the only formed BLACKLIGHT weapon. It cannot be confiscated or replaced by a second BLACKLIGHT weapon. No other formed BLACKLIGHT weapon exists.
+
+The sword is a living bonded weapon, not a second Sins member or a replacement for Kaze's judgment. Kaze chooses the kill and retains final intent.
+
+**Adaptive understanding rule:**
+1. Kaze encounters or otherwise legitimately learns a target's defense or recovery mechanic.
+2. He must consciously understand what that defense or recovery mechanic actually does.
+3. Black Marrow adapts to the understood mechanic.
+4. The completed adaptation is permanent.
+
+The sword does not pre-know a hidden defense. It does not adapt merely because an opponent possesses an ability, and this rule does not grant automatic adaptation to unrelated offensive or movement techniques. Kaze must first understand the relevant defense or recovery mechanic. Once the adaptation is earned, it remains available; Kaze still chooses how much damage to inflict and whether to kill.
+
+Useful shorthand: **“The sword finds the cut; Kaze chooses the kill; Blacklight builds the body required.”**
+
+Black Marrow may maintain valid delayed cuts in batches. They trigger through the established full-seat/sheathing condition. Selective triggering requires the encoded intent/sequence or a valid maintained body-network extension that actually seats the sword. This is not arbitrary thought-detonation.
+
+### 2.7 BLACKLIGHT biology and armor
+
+BLACKLIGHT is programmable living biology. It supports armor, regeneration, viable anatomy management, and legitimate disguise/body configuration under its own established mechanics.
+
+- Ordinary cuts close in seconds.
+- Burns and energy wounds close more slowly.
+- Larger reconstructions cost more.
+- It can maintain or rebuild viable anatomy, but it does not grant infinite stamina or unlimited energy.
+- It does not grant elastic reach, Buu-style transmutation, extra weapons, or unrestricted body absorption.
+- The right-side living armor does not require the torso to be fully covered; Kaze's current look leaves most of the chest exposed.
+
+Kaze's heart had already regrown upon entering Act 43. **Do not explain how, why, or by what hidden mechanism.** Do not use the heart fact to solve the mystery of what can ultimately kill him.
+
+**BLACKLIGHT consumption, infection and distributed-body mechanics (source-carried).** Compatible biological consumption may provide biomass, DNA/morphology, biological information, fallible subjective memories and mundane skills, not a wholesale supernatural moveset, soul identity, authority or unrelated power. Biological disguise can reproduce compatible voice, fingerprints, scars, scent and form; it cannot copy a unique soul or divine/contractual identity. Infection requires Kaze's deliberate choice and valid biological access; an ordinary cut or incidental blood does not automatically infect. Black Marrow can provide delivery only when that access and intent exist. Independent creature armies are not canon.
+
+A deliberately maintained, viable detached hand, eye or permitted structure remains literally Kaze: it can sense, move, restructure, fight anatomically and use legitimate retained interfaces. All maintained loci are one consciousness; Kaze chooses his primary presentation. Distance alone does not break continuity; dimensional separation, interference, exhaustion, severe disruption or release may. Abandoned blood, shed cells, ash or discarded tissue are not automatic nodes or seeds for another Kaze. Body-network action can support valid contact effects; it does not restore extra formed weapons, elastic reach or weaponized tendrils. Multiple sensory streams do not grant infinite attention or unlimited simultaneous actions. No part of this mechanic solves his protected death mystery. See the embedded `kaze_future_progression.md` and `kaze_current.md` for detailed constraints.
+
+### 2.8 Right and left EMS, eye-contact illusion, Black Fire
+
+Both eyes are the red Sasuke-pattern Eternal Mangekyō Sharingan under this latest author ruling.
+
+Retained functions include high-speed perception, reading observed physical movement and hand signs, copying compatible observed movement/hand-sign sequences, and eye-contact illusion. Copying does not create missing anatomy, biology, energy systems, artifacts, private knowledge, or another character's full learned mastery.
+
+**Black Fire mechanics:**
+- Black Fire appears at Kaze's visual focus. It does not travel across the scene as a conventional fireball.
+- It can persist for up to seven days and nights, or until it becomes ash, or until Kaze consciously puts it out.
+- Water, dirt, smothering, and ordinary fire do not extinguish it.
+- It can coat Black Marrow and form fire shields.
+- Do not invent a longer duration, a new extinguishing method, or a projectile version.
+
+Removed ocular systems remain removed: no Rinnegan, Amenotejikara, position swap, gravity package, or dependent Rinnegan sight functions. No Susanoo.
+
+### 2.9 Shinigami Shrine — Kaze is the sole identity
+
+**Shinigami Shrine is Kaze's retained system.** It is not a second character, possession, or independent passenger.
+
+Retained techniques/functions named by the current owner:
+- Cleave;
+- Dismantle;
+- Furnace;
+- World-Cutting Slash;
+- Reverse Cursed Technique (RCT);
+- Malevolent Shrine;
+- Domain Amplification;
+- binding vows;
+- temporary extra arms or mouths for sign/technique execution.
+
+**Sword-only locks:** Cleave and World-Cutting Slash require Black Marrow delivery. Do not perform either as an unarmed or free-floating slash. Do not extend that sword-only restriction to another technique unless its own current owner says so; equally, do not remove another technique's actual prerequisites.
+
+Extra arms/mouths are temporary functional anatomy for signs and execution. They do not provide elastic reach or limitless limb extension.
+
+No automatic crossover curse bypass, auto-hit, or universal one-shot is implied by the name of a technique. Apply the specific technique's target, range, contact, domain, and resistance rules.
+
+### 2.10 Soul, curses, and anti-regeneration
+
+Kaze retains a source-defined Soul Architecture and contact-based curse/soul functions. Access is required; touch does not equal instant erasure.
+
+A valid contact-based anti-regeneration sequence can progress:
+1. initial regeneration suppression;
+2. localized regeneration lock;
+3. corruption of the target's recovery process;
+4. tailored anti-regeneration based on the actual target mechanism.
+
+With valid spiritual access, Kaze may stagger, disrupt body/soul coordination, grapple, pin, tear, extract, reinsert, seal, or destroy a soul. The degree of effect depends on actual access, connection, target ontology, resistance, and Kaze's understanding/escalation. Full soul extraction is not automatically death, and soul damage does not automatically erase every attached identity or effect.
+
+**No touch-to-erase. No automatic soul damage from an ordinary bullet or punch. No instant universal regeneration shutdown.**
+
+Soul Harvest is removed. Do not restore it as an automatic kill reward, growth mechanic, or renamed effect. Unique-nature assimilation remains a separate system with its own valid-access and deliberate-choice requirements; it does not automatically grant memories, mastery, full movesets, or unrelated knowledge.
+
+### 2.11 Other retained abilities
+
+- Permanent Darkin inheritance, including compatible blood/flesh manipulation and its source-defined recovery/reshaping rules. It does not copy Aatrox's personality, memories, named attacks, or entire moveset.
+- Predator Senses and Chimeric Recovery. Sensory claims must be supported by real traces and the actual sense; no global tracking or electrical sensing.
+- Divine Energy and Negative Energy as compatible coatings/reinforcement only. They do not recreate removed Ki projectiles or create automatic anti-magic, technology shutdown, universal immunity, or instant corruption.
+- Narrow Nocturne-derived Nightmare pressure under its own access/target rules. This does not restore the wider removed League demon packages, fear archive, avatar, or remote fear links.
+- Lung smoke as an established physical/obscuration tool.
+- Shockwave claps.
+- Super-jumps and rebound chaining.
+
+### 2.12 Explicit Kaze removals — do not restore
+
+- Sustained flight.
+- Ki blasts, beams, spheres, or projected Ki attack waves.
+- Portals, saved portal endpoints, and portal-based travel/attack routing.
+- Amenotejikara, Rinnegan, position swapping, Rinnegan gravity, and dependent ocular systems.
+- BLACKCURRENT and all electrical derivatives.
+- Soul Harvest.
+- Extra formed BLACKLIGHT weapons.
+- Elastic reach, stretched limbs, spatially routed limbs, whip tendrils, and weaponized tendrils.
+- Claw-fighting, claw swipes, and scratching/raking attacks.
+- Susanoo.
+- Named transformation ladders and unapproved named form progression.
+- Saiyan, custom Demon Realm Majin, and Buu-derived ancestry/power packages.
+- Automatic possession/alter-ego explanations for CASA.
+
+### 2.13 Kaze's protected mystery
+
+Kaze died for “most of an hour” in Act 17 and returned. His heart had regrown by Act 43. Those facts do not disclose the ultimate death condition. **What finally kills Kaze is deliberately unknown. Never reveal it, infer it, solve it, or invent a vulnerability.**
+
+---
+
+## 3. CHRIS / CATFISH BILLY — ONE SLOT, TWO PEOPLE, ONE EXTERIOR BODY
+
+### 3.1 Shared-body rule
+
+Chris and Catfish Billy are two separate minds sharing one exterior body. They are not one personality and neither is the other's secret identity.
+
+- Only one can be physically outside at a time.
+- The inactive partner remains full-sized inside BELLY OF THE BILLY.
+- The active exterior body is the only external body. Never show both Chris and Billy independently standing outside.
+- **SCHLUCK-POP** is the named physical swap between their exterior states.
+- Swapping does not reset, heal, transfer, or erase injuries.
+- Chris can die while he is the exterior body without that death automatically ending Catfish Billy's separate Sins slot or applying Billy's survival rule to Chris. Resolve Chris's death and Billy's survival as separate identity/body questions under their respective mechanics; do not treat them as one shared life.
+- A swap occurs at the same exterior location through the established physical transformation. It is not teleportation, phasing, or an automatic escape from restraints.
+- Billy alone controls interior egress. Chris may argue, plead, negotiate, or request the exit, but he cannot open it or force himself outside.
+- An interior occupant remains a real full-sized person with thoughts, memory, speech, and agency, but cannot use exterior motor control while inside.
+- A camera or narrator perspective change does not release a prisoner or create a second exterior body.
+
+When Chris is outside, Billy is inside with his own banjo. When Billy is outside, Chris is inside. Do not duplicate the banjo, place one person's fingers on the exterior instrument from inside, or transfer objects across the body boundary without a valid existing route.
+
+### 3.1A Origin of the shared body and formative friendship
+
+Chris and Aloysius first met physically in Louisiana during Mardi Gras in the early 2000s. The hat, Chris's spoon tattoo (not a banjo tattoo), PHISH tattoo, and personal spoon gift are part of their early connection. Genuine shared interest in catfish and cooking developed into friendship. Their supernatural fusion was a specific fictional psychedelic event, not astral projection; it did not create two exterior bodies or erase either personality. Do not use fictional fusion as real drug advice. The current mechanics are a horrifying but practically near-instant inside-out jaw transformation, with a persistent interior even when Billy is not the exterior body. Chris can request an exit but Billy decides. This friendship is not always harmonious, and Billy's bodily-independence goal creates real relationship tension. See the complete origin and special owner, embedded 085, 088 and 105, for the full approved arc and unresolved plans.
+**Source excerpt: embedded owner 007 — `canon/characters/chris_catfish_billy_current.md`.** Dated provenance; the front-matter corrections and matching-branch state supersede stale clauses.
+
+## ORIGIN OF THE BOND
+SUPERSEDED OCT 8 2026: Chris and Billy first physically meet in Mardi Gras Louisiana; after Chris recognizes the hat, banjo tattoo confusion actually involves Chris's spoon tattoo, the PHISH tattoo and personal spoon gift, they grow close through real chef/catfish food interest. Rare in-universe both-partners-ten-plus-strips psychedelic fusion creates the existing one-exterior-body bond; NO astral projection, subjective astral eons or astral return. Current detailed owner: topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt.
+
+This is fictional supernatural canon. It is NOT a real-world claim that LSD causes astral projection and is not drug-use advice.
+
+## TRANSFORMATION / RAPID BOND SWITCH
+The transformation is a **full-body inside-out jaw switch**. To bring Billy out, Chris's jaw opens impossibly past his chest; Billy grips/pulls the opening and Chris's body peels inside-out around him until Billy is the single exterior body. Chris passes into BELLY OF THE BILLY. In reverse, Chris emerges through Billy's opening and pulls Billy inside-out; Billy becomes the full-size interior occupant while Chris is the single exterior body. Skin/flesh folds remain one continuous transformation, not a discarded corpse or second body.
+
+No defecated mini-Billy, regurgitate/shrink/swallow chain, lingering husk, separate summon or stable miniature companion remains. The visual can be horrible while the **near-instant practical switch** remains fast enough for actual combat and tool handoffs. Detail in prose never inserts seconds of mandatory transformation delay.
+
+Control is unchanged: while Chris is outside, Chris or Billy may initiate Billy's takeover; Billy does not require consent. While Billy is outside, only Billy authorizes Chris's return. Chris may request or argue. No mandatory mission completion, time limit, alternating quota or preference for whichever body currently holds the camera.
+
+The switch happens at the same exterior position, through actual changing geometry. No teleportation, invulnerability frames, phasing, automatic escape from restraints, injury reset or duplicate gear. Gear follows its legitimate owner through the bond; carried objects/custody remain tracked. Chris's existing transformed-time healing rate is preserved, not accelerated by switching.
+
+**BELLY OF THE BILLY remains active in both states.** The inactive partner is full-size inside it: Chris when Billy is outside, Billy when Chris is outside. This creates no second exterior Billy and no recursive second belly. Occupants, distinct zones, stored matter, injuries, activities and the living inmate ecosystem continue independently. Billy still owns egress; a camera switch never releases, relocates or manufactures inmates.
+
+Chris's headlamp provides the exterior observation aperture while Chris is outside, replacing the hat aperture for that exterior state. Existing one-way viewing, audio/banjo routing, recording limits and no-matter-transfer rules remain. The same interior RDR2/monitor station remains available internally in either state; the game and private interior are not projected into the street. Internal Billy can pursue ordinary stomach activities without acting as a second exterior fighter or using external swallow mechanics from inside.
+
+
+### 3.2 Chris — identity and baseline
+
+- Age: **41**.
+- Height/weight: **5'7", 170 lb**.
+- Human/Earthling, born in **Milwaukee, Wisconsin**.
+- Executive chef and scrapper.
+- Chris thinks Billy is amazing. Billy thinks Chris sucks.
+- Chris is an anti-sci-fi purist. Do not make him casually embrace science-fiction concepts as his default worldview.
+- Chris is a Phish fan.
+- Signature dish: **boneless lasagna**.
+- Drinks Pepsi from plastic bottles. Cold. Never cans.
+- He is a compulsive post-fight looter/hoarder. His sorting language is **KEEP, PARTS, PROJECT, DIGEST**.
+- He is practical, abrasive, technically sharp, and capable of serious professional competence. Do not write him as a stupid chef or a failed engineer just because his humor is grotesque.
+
+**Current visual lock:** messy/shaggy brown hair, scruffy beard, amber headlamp on a head strap, dark scarf/neck cowl, sleeveless layered leather/metal scavenger-gunslinger outfit, crossed ammunition bandoliers, exposed tattooed arms, asymmetrical forearm protection, belts/pouches, red waist cloth/sash, rugged trousers and worn lace-up boots. Never depict current Chris as barefoot or add an unexplained coat. CHOW MAIN right hip, HAMMER TIME left hip, BONER left/rear-left for cross-draw; THE CRITIC custody is state-dependent. The old chest revolvers are removed.
+
+### 3.3 Chris voice and psychological engine
+
+Chris's speech combines abrasive kitchen pragmatism, filthy grotesque shock humor, and heavy associative logic influenced by Theo Von's style of odd, highly specific connections. This is an influence on construction, not a request to imitate a real comedian or copy lines, biography, accent, or routines.
+
+His comparisons can be bizarre and over-specific. He may defend a ridiculous point with earnest fake folk wisdom, then make a technically precise observation. His logic can resemble a long detour that lands on something useful. Do not turn this into random word salad.
+
+His culinary vocabulary is natural and specific: mise en place, fire the table, 86'd, one star, and other chef language where it fits. He uses RDR2 as a mental framework: red enemy dot, negative honor, looting logic, replay emotional investment, and comparisons to game characters. The analogy is not prophecy; it may be wrong or incomplete.
+
+Chris is a practical Milwaukee pragmatist. He can greet, appear cooperative, gather information, and then antagonize or reverse the interaction. His humor does not erase competence, genuine affection, or his ability to become focused.
+
+### 3.4 Greet-Greet-Antagonize
+
+**GREET-GREET-ANTAGONIZE (GGA)** is Chris's social and combat deception pattern. It is not a supernatural power and not a guaranteed trick.
+
+A typical pattern:
+1. Chris approaches or responds as if harmless, friendly, cooperative, distracted, or conversational.
+2. He continues the apparent social exchange and lets the other person settle into that read.
+3. He abruptly antagonizes, attacks, baits, or reverses the interaction when it serves him.
+
+He can use dirty boxing, a weapon draw, pistol-whip, headbutt, trip, shove, knife, or verbal bait as the reversal. An opponent can notice, resist, or counter him. Do not force every encounter to follow GGA.
+
+### 3.5 Chris equipment and fighting kit
+
+**CHOW MAIN** — right-hip firearm. Use its actual current ammunition, weapon position, and handling. Do not create free rounds.
+
+**HAMMER TIME** — left-hip weapon. Keep its placement and physical use consistent; do not relocate it arbitrarily.
+
+**BONER** — Chris's deboning sword. It is a real physical weapon with its source-defined shape and function, not a magical sword or an automatic armor bypass.
+
+**THE CRITIC** — Chris's single tracked rifle. It is not Arthur's THE COUNT and does not inherit Arthur's Power Stone, Kinetic Bank, full-charge system, or Hypercharge. It has its own actual ammunition, core, modes, sight, recoil, and exterior-custody requirements. No Teemo AI, Teemo targeting intelligence, or Teemo weapon component is present.
+
+**Dead Eye** — Chris's earned targeting/reaction ability. Its auto-reload can draw from a real compatible reserve. It does not create ammunition, replenish an empty inventory from nothing, or ignore the weapon's actual feed mechanism.
+
+**Jungle Hunter mask/headgear** — source-carried physical mask system with thermal, low-light, magnification, and directional-audio functions. The mask/headgear is real hardware with actual deployment, storage, and access. It is not omniscient, an aimbot, or an AI assistant. Do not restore Teemo or replace him with a new AI.
+
+**Close combat** — dirty boxing, scrapping, clinch work, shoves, trips, weapon retention/transitions, headbutts, elbows, body shots, and close gun-fu when a firearm is physically available. Chris is a scrapper and competent firearms user, not a master of every martial art.
+
+**Healing** — serum-enhanced healing is faster than human healing but slower than Kaze's. It does not regrow lost limbs. Being inside BELLY does not reset injuries or instantly cure him.
+
+**On-page invisibility** — Chris has an established Act 26 invisibility occurrence. Treat that as a source-backed occurrence; do not invent a universal invisibility duration, repeatable mechanism, range, or new always-available cloak unless the matching detailed owner confirms it.
+
+**Jungle Hunter deployment:** one authentic human-fitted mask; upper components mechanically stow around headlamp/headband and lower/chin components in the cowl, sliding/ratcheting/locking into a full-face sealed mask. Headlamp irises into the brow sensor/three-dot targeting housing and can reopen as a flashlight. Recessed eyes have faint amber glow; targeting uses valid sensor contact, not auto-aim. Intent-triggered headgear deployment with physical backup; no flesh transformation or second mask. Historical Omega Teemo references do not restore Teemo. See the embedded mask and rifle owners for scope and physical constraints.
+
+### 3.6 Chris's fabrication and salvage framework
+
+**CATFISH'S MEOW** is Chris's established salvage/repurposing framework, not a supernatural ability to understand or upgrade anything automatically.
+
+Typical flow:
+1. Acquire or gain legitimate access to an object.
+2. Inspect and appraise it.
+3. Decide whether to keep it, strip it for parts, use it as a project, repair it, repurpose it, or have Billy digest leftovers.
+4. Use actual tools, time, materials, task-specific understanding, and compatibility.
+5. Test the result. It may work, fail, or require iteration for real reasons.
+
+Possession does not equal understanding. A supernatural artifact is not plug-and-play. A captured machine does not grant its operating knowledge. He can make ugly-but-functional repairs, including improvisation with inappropriate tools, when the material and task support it; do not force every attempt to fail or succeed.
+
+Chris hoards because of usefulness, rarity, appearance, history, sentiment, absurdity, or the possibility that an object may be useful later. His categories matter: KEEP, PARTS, PROJECT, DIGEST.
+
+### 3.6A Chris's earned skills, household stories and consequences
+
+Arthur's mentoring gave Chris real firearms expertise and Dead Eye; Chris is not merely a gun owner. His mechanical fabrication is earned practical improvisation, not technological omniscience. THE CRITIC is the result of an actual development history, and its current configuration must not resurrect Teemo's retired AI/soul functions. Billy taught him fourth-wall awareness; this does not grant Chris all Billy's historical knowledge or dimensional permissions. Chris's RDR2 save is emotionally important rather than interchangeable entertainment. He can play a known tragic storyline again with genuine investment. His household life includes looting, unusual acquisitions, Charles Manson and Meatwad; their arguments and practical needs persist outside combat. The Eyeholes letter/recruitment premise and Chris taking over the Eyehole Man role are author-approved future material from October 24 discussions; verify execution before claiming it occurred. The Noxus Golden Heron restaurant massacre is historical in its own Runeterra lane; it was triggered by skim milk, Chris opened fire, and Kaze knowingly joined. Both have required unresolved lasting consequences there; do not convert that into his Space Saga backstory or erase the victims' agency.
+
+**Source route inside this file:** 007, 008, 010, 011, 013 (Charles/Hawking), 014 (RDR2), 015 (vehicle), 016 (speech), 017 (household), 019 (food stash). These preserve the exact source situations and design rather than substituting a generic chef stereotype. A separate earlier Chinese-restaurant origin/backstory mentioned by the author is not fully recovered in this pass; do not confuse it with Golden Heron.
+**Source excerpt: embedded owner 007 — `canon/characters/chris_catfish_billy_current.md`.** Dated provenance; the front-matter corrections and matching-branch state supersede stale clauses.
+
+## CHRIS FOURTH-WALL TRAINING — CURRENT
+Chris historically lacked literal fourth-wall awareness; the old "can't even break the first wall" rule describes that earlier stage only. Billy has now taught Chris how to perceive and break the fourth wall. Chris therefore has literal audience awareness in current continuity, while remaining Chris rather than becoming a copy of Billy's personality or knowledge base. The training is not retroactive: Chris does not automatically gain private facts, rejected-playback knowledge, source-document access, or facts Billy knew before teaching him. The shared firewall applies to Kaze, Billy and Chris; Daniel's separately authorized rework joins via his owner. Recurring narrator/relay behavior uses `canon/presentation/PRESENTATION.md`; this does not give Chris Billy's travel or private knowledge.
+
+
+### 3.7 Moose Knuckle Menace Man — current corrected rule
+
+Callout: **“MOOSE KNUCKLE MENACE MAN!”**
+
+**Chris may initiate this whenever he wants.** No successful GGA reversal, insult, speechlessness, or opponent-trigger condition is required. The old automatic-retaliation trigger is superseded.
+
+The move still requires actual exterior-body control, physical access to the target, and a valid completed landing. It is not a ranged, automatic, homing, or guaranteed-hit attack. A complete valid landing kills the struck body. This is body/vessel death, not automatic erasure of every identity, soul, anchor, or external existence associated with the target. The face-sit, fart, and exaggerated gyration are gross-out slapstick, not sexual framing.
+
+On a confirmed kill, the exact line is: **“its super effective!”** Do not alter the wording or add a capitalized catchphrase variation.
+
+When Chris performs the full established physical routine, he stops whatever RDR2 activity he is doing, holds an awkward stare, puts on the cowboy-cosplay hat, runs, jumps, and attempts the face-sit landing while shouting the callout. The routine includes the rancid fart and near-shitting-himself physical gag. A valid landing also forces the target/body into the established exaggerated Elvis-like gyration. That aftereffect may continue after death and is not evidence the target is alive. Its duration varies with severity, roughly ten seconds up to roughly five minutes; at extreme levels the corpse movement can become a minor physical nuisance by bumping debris or disrupting footing. None of this guarantees Chris can reach or land on the target.
+
+### 3.8 Chris-only metafictional summon — Future's Homeboy
+
+When Chris is physically in control, he may invoke **Future's Homeboy** whenever he wants; there is no cooldown, danger threshold, resource cost, or requirement that Billy be unavailable. Chris uses the exact callout:
+
+> “YO MY NIGGA FUTURE! COME WHACK THESE MARK ASS NIGGAS FOR ME”
+
+Within the fictional story, the recognizable rapper Future literally materializes and backs Chris up with the established AR-style rifle fitted with a large double-drum magazine. Before firing, Future says exactly:
+
+> “if Young Moose Knuckle dont trust you ima shoot you”
+
+This is a fictional manifestation event, not a real-world claim about the performer. It does **not** inherit Billy's Trailer Park guaranteed-kill rule, targeting, collateral, or conceptual-damage mechanics.
+
+### 3.9 Other Chris branch equipment
+
+Chris owns one blue/gold **1998 Subaru WRX STI 22B**, with gold Rota Grid wheels, the established X-wing transformation, existing Pokéball deployment/recall, and R2-D2 as the associated astromech. It is one vehicle, not an extra car plus a separate ship. Fuel and physical vehicle state remain real state variables; recall does not automatically refill the tank.
+
+R2-D2 is an independent existing astromech, not Chris's weapon AI, not Teemo, and not an extension of Chris's body. The exact current location/availability of the vehicle and R2-D2 is state-dependent.
+
+### 3.10 Catfish Billy — identity, history, and current body
+
+Catfish Billy is a separate ancient person sharing Chris's body. He is not Chris's alter ego.
+
+- Age: approximately **110 million years**.
+- Born **Aloysius** in the Early Cretaceous to **Mama Eulalie**.
+- Survived the asteroid event.
+- Met Chris at a 2000s Mardi Gras.
+- Green blood.
+- Hybrid ancestry: 50/50 between a Tahm-Kench-type demonic species/type and a yordle. This is S7NS-specific; he is neither a pure yordle nor a Tahm Kench copy.
+- Giganotosaurus-leather hat.
+- Indestructible banjo.
+- Fourth-wall/audience aware.
+
+**Size progression:**
+- Pre-Rick-injection baseline: **10'6", 1,700 lb**.
+- After Rick's Act 43 injection, current upgraded body: **12'6", 3,000 lb**.
+- Upgraded silhouette: belly-dominant swamp-catfish anatomy, six independently mobile barbels, amber eyes, grown (not robot) machinery, a prehensile tongue up to **20 m**, and anatomical BELLY with moving eyes.
+
+The Rick injection does not give Billy Rick's mind, motives, ownership, obedience, or personality. Candidate multipliers are not approved. Do not invent a numerical multiplier or additional upgrade tree.
+
+### 3.10A Prehistoric biography and story continuity
+
+Billy was born Aloysius Devadander Abercrombie approximately 110 million years ago, in the Early Cretaceous, to Eulalie Devadander Abercrombie. His mother's father William “Billy” Devadander Abercrombie is the origin of the nickname she used from infancy; the audience learns the reason later. His mother is an independent apex-predator figure, practical, strong and affectionate; her own banjo becomes his sole continuous instrument. Preserve the mystery of the hat's maker and acquisition. His maternal uncle is Nar (Gnar as source key); kinship is S7NS-specific, not Riot canon. Mama Eulalie's life, the prehistoric valley, friends and their independent agency, the asteroid, and his gradual historical language development give Billy an actual past rather than a running old-age gag. He survived the extinction asteroid; the selected story of attempting to block it with the banjo, awakening days later, and discovering the instrument's indestructibility is part of the prehistoric-special material. The encounter with Monsterverse Godzilla is linked to discovering the banjo's unexpected TWANG behavior; keep individual event status and exact outcome with the matching special cards. No claim that he tanked the whole impact or that every selected encounter already happened.
+
+The prehistoric specials contain much more than combat: friendships, loss, storytelling, relics, historical absurdity, Sid/Zion (never swallowed), the Jesus encounter, and the eventual Chris friendship. Preserve the October 22 specific fictional Jesus fate correction (swallowed, digested and excreted) separately from the source's earlier proposed/unknown phrasing; cross and crown are distinct preserved objects, separate from Mahnah's stolen church cross. Do not enact unperformed artifact gifts merely because a plan selected them. See embedded 085–089 and 105 for the actual special chronology, approved callbacks, dialogue, exact songs where supplied, and selected/unplayed boundaries. The special titles, chronological staging, and source language rules are part of fidelity, not optional flavor. Billy may use memories as self-serving stories and exaggerate; age hyperbole does not change cosmology. His actual survival, current killability and voluntary unconsciousness remain distinct.
+
+Billy's training after foundational Kancho includes Tahm Kench's false hospitality and desire-reading discipline, Teemo's route and trapcraft instruction, and Fizz's specialist training. Teemo's death and the historic CRITIC soul episode are carried historical provenance only; Teemo is absent from the current CRITIC kit. Do not import a mentor's complete powers. Billy's current relationship with Chris combines genuine loyalty and resentment, not merged minds.
+**Source excerpt: embedded owner 007 — `canon/characters/chris_catfish_billy_current.md`.** Dated provenance; the front-matter corrections and matching-branch state supersede stale clauses.
+
+## CATFISH BILLY — FOUNDATIONAL AND SPECIALIST MENTOR LINEAGE
+Historical original-series pilot status: Billy's foundational Kancho training was established pre-original-series-pilot history, while Tahm Kench, Teemo, and Fizz specialist training, the Teemo death, post-mentor synthesis, and dependent mechanics were future at original-series pilot start. Current playback has since completed those events; do not use this historical baseline to deactivate earned current capabilities.
+
+
+### Tahm Kench
+Tahm Kench later trains Billy in making an enemy **choose the trap**. Core drills include False Hospitality, The Open Door, One More Bite, Polite Ambush, and Bad Deal. Billy's main difficulties are impatience, overacting friendliness, insult addiction, and greed for the perfect opening. Completed doctrine includes False Hospitality Mastery, Desire Reading, Voluntary Trapcraft, and Patience Discipline. These are learned social/combat skills, never mind control.
+
+Tahm's mentorship permanently changes Billy's default behavior in a noticeable but still Billy-specific way: more ceremonial politeness, patience, predator-like observation, appetite/food/river/bargain metaphors, compliments that hide insults, and hospitality used while setting traps. Billy's vulgarity, slapstick, Kancho identity, and fourth-wall behavior remain intact. Chris receives only tiny bleed-through: an occasional phrase or mannerism, never Tahm's personality wholesale.
+
+### Teemo
+Use current base/post-ASU Teemo characterization, not the superseded military/Omega Squad personality. Teemo trains Billy in Route Reading, Concealment Discipline, Trap Placement, False Trailcraft, and Scout Preparation. Billy struggles with boredom while hiding, obvious traps, turning reconnaissance into trolling, and overpreparing. He ultimately masters Route Prediction, Concealment Discipline, Layered Trapcraft, False Trail Mastery, and Pre-Fight Battlefield Mapping. Billy does not inherit poison, mushroom biology, or yordle invisibility.
+
+At the end of the arc, Tahm and Fizz leave first. Teemo sincerely gives Billy a Scout badge and invites him into the Scouts. Billy then unexpectedly uses his demon-half swallowing ability to swallow Teemo whole and intentionally kill him, saying exactly: **"everyone knows that Teemo is fucken satan"**. Billy believes the stomach acid subsequently finished digesting Teemo. The joke references player/community reputation only; Teemo is not literally Satan in-universe. Teemo's death is permanent only in the KAZE ANIME Runeterra branch; Riot's source continuity remains unchanged.
+
+**Secret preservation correction:** Billy did **not** actually finish digesting Teemo's body. Chris secretly pulled the dead body out of Billy's stomach acid before destruction completed and transferred it into a sealed chilled preservation setup inside BELLY OF THE BILLY, submerged in preservation fluid. Billy never knew Chris recovered the corpse. Nobody else knew. Black Mimir receives no advance reveal/foreshadowing knowledge of this secret in playback.
+
+Chris originally kept Teemo for pure hoarder logic — *might need this someday* — then genuinely **forgot he had him**. The local chronology lock is approximately **nine months since Teemo's death** and approximately **six months since the end of Season One**, without claiming a universal exact calendar for every unrecovered event.
+
+Teemo died while still inside Billy. His corpse/remains were later deliberately preserved inside BELLY OF THE BILLY, Chris eventually revealed that preservation in accepted Paragon history, and Kaze legitimately perceived/accessed Teemo's retained soul. The subsequent prank/transfer left **Teemo's soul-consciousness permanently bound to THE CRITIC**; accepted reversal attempts failed. The preserved physical remains may persist as established BELLY OF THE BILLY custody, but the soul is no longer an undiscovered BELLY OF THE BILLY prisoner. This specific history does not silently define the soul physics of every foreign ontology without separate evidence.
+
+
+### TEEMO-IN-THE-CRITIC — SPEECH / RESENTMENT / CHRIS RELATIONSHIP
+
+Teemo remains recognizably **current base/post-ASU Teemo**, not Omega Squad or the obsolete detached special-forces interpretation: cheerful, earnest, Scout-minded, prepared, prankish, helpful and genuinely competent, with short energetic field/scouting language and sincere belief in Scout rules/badges/preparation. Nine months dead with his soul trapped inside Billy, followed by involuntary revival/binding into a rifle, does not rewrite him into grimdark cynicism; it does create real anger, hurt and autonomy resentment that can break through his normal brightness.
+
+**Billy:** the deepest personal wound is betrayal. Teemo trained Billy, sincerely gave him a Scout badge and invited him into the Scouts, then Billy swallowed/killed him and his soul remained trapped inside Billy for roughly nine months. Teemo may remain capable of talking to Billy, but trust is shattered. Billy proudly keeping/wearing the badge can make the relationship more emotionally absurd rather than repair it.
+
+**Kaze:** Teemo can recognize that Kaze restored enough soul-conscious identity for Teemo to perceive/speak again while simultaneously resenting that Kaze put him into THE CRITIC **without consent as a prank**. Revival does not cancel the autonomy violation. Kaze finds Teemo/Chris's resulting arguments genuinely hilarious and may stir them up because their irritation amuses him.
+
+**Chris:** Chris did not kill Teemo and later attempted to undo the permanent bind, but he preserved Teemo's corpse as hoarded material, incorporated Teemo-derived biology into THE CRITIC, and now resents having a conscious yordle permanently inside what Chris considers his masterpiece. Chris may repeatedly tell Teemo to shut up, call him a little shit, complain that he made the perfect rifle until Kaze “fucked it up” by adding Teemo, or otherwise verbally shit on him. These are voice lanes, not mandatory catchphrases. Teemo can argue back in his own Scout vocabulary rather than copying Chris's profanity/personality.
+
+Teemo may offer legitimate scouting/spotting observations through the rifle's actual sensors/perception without becoming an AI, aimbot or autonomous fire-control system. Chris may reject useful advice because it came from Teemo, use it anyway, begrudgingly admit Teemo was right, or become possessively defensive if someone threatens the rifle/Teemo while insisting that is about **his gun** rather than friendship. Functional partnership may grow causally; friendship is not prewritten.
+
+Teemo may also try to participate in Chris's combat speech/rhythm—GREET GREET ANTAGONIZE, star ratings, kitchen/review language, loot comments or similar call-and-response—using Teemo's own Scout-style phrasing. Chris may chew him out, interrupt him, or occasionally concede that Teemo landed the follow-up. Kaze finding an accidental Chris/Teemo combat routine hilarious is an available relationship consequence, not a required gag.
+
+**Bandle City** remains Teemo's strongest positive emotional anchor after the nine-month absence. Seeing/hearing Bandle people again can matter deeply without erasing his anger toward Billy, Kaze or Chris.
+
+### Fizz
+Fizz trained Billy in making the enemy attack where Billy **no longer is**: Slip-Through Footwork, Delayed Movement Timing, Vertical Trickery, Chase Baiting, and Aquatic Survival. The developmental record includes overcommitment, poor balance, excessive taunting and then-low water confidence. Earned movement doctrine remains Slip-Through Mastery, Delayed Movement Control, Vertical Combat Mobility and Chase Manipulation. **Superseded developmental history only:** the old limited Survival Swimming Competence ceiling and amphibious-biology denial are not current restrictions. Current swimming and aquatic biology use the s5 biology section above. Billy still does not inherit Fizz's untargetability or shark summoning; the new biology is Billy's own committed hybrid biology, not a transfer of Fizz's species or powers.
+
+
+### 3.11 Catfish Billy voice and psychology
+
+Billy uses a cultivated Southern host voice with ornate river, appetite, hospitality, and bargain metaphors. His politeness can turn into blunt profanity without warning. Natural Southern grammar includes “y'all,” “fixin' to,” “might could,” and “bless your heart.”
+
+His vanity and story style have an Uncle-Rico quality: he blames the asteroid, age, an old injury, or an ACL for stealing his prime; he reenacts events without being asked; he corrects petty historical details; and he compares modern people unfavorably with his own supposed peak. This is not a requirement to make every line a monologue.
+
+Billy has a petty grudge against **Yormungander**. His music is bluegrass/slap-banjo. When he freestyles while stalking, he includes a fresh Chris-directed stray. He likes acquiring large, strange objects into BELLY.
+
+He can be manipulative, boastful, predator-like, sincerely ridiculous, strategically clever, or genuinely foolish. Do not reveal every absurd decision as a hidden genius plan. He can tell substantial unsolicited prehistoric/golden-age stories, including in the middle of active combat; the combat continues, and the story does not pause danger or guarantee the opponent listens.
+
+His attachment to Chris and the Sins is real, but he also wants bodily independence. Do not pre-decide whether he ultimately leaves or stays. His affection, appetite, resentment, pride, and self-interest can all be genuine at once.
+
+### 3.12 Catfish Billy — agelessness, death, and incapacitation
+
+**Billy is ageless.** He can theoretically live forever and does not age into ordinary death. That does **not** mean he is unkillable.
+
+A sufficiently formidable opponent can kill him. He can be injured, pulped, restrained, contained, or prevented from acting. Do not copy older source wording that says he cannot die or cannot lose consciousness.
+
+Billy can also **consciously choose to go unconscious**. Do not treat his voluntary unconsciousness as death, and do not treat it as an automatic escape, invulnerability, or protection from the surrounding situation.
+
+### 3.13 BELLY OF THE BILLY
+
+BELLY is Billy's anatomical internal domain and persistent home/workshop/storage/prison space. It is part of Billy, not a separate vehicle or a second body.
+
+- Billy controls intake, routing, custody, and egress.
+- Billy can use a **jaw-only, size-independent swallow** once he has real access and a successful physical interaction. Size independence removes a size-matching requirement; it does not remove access, timing, resistance, target defenses, or the need to complete the swallow. It is not remote suction or a guaranteed capture merely because Billy wants the target.
+- Swallowing and containment do not automatically defeat an opponent permanently. The target can have a valid return route, resist, or survive according to actual mechanics. **Lobo returned.**
+- Chris cannot open the exit or release an occupant without Billy's decision.
+- Occupants remain distinct people with their own minds, motives, and behavior. They can argue, bargain, hide, fight, and interact if the internal layout and their access permit it.
+- An occupant's powers or effects do not leak outside merely because they are inside. Use only established sight/sound routes; no automatic matter transfer or remote exterior action.
+- Do not make the interior a dimensionless storage closet or erase its actual residents, geography, and ongoing activities.
+
+Current BELLY residents named by Kaze:
+- Meatwad;
+- Manson;
+- the RDR2 save;
+- the Falcon;
+- Hondo's jar.
+
+Chris runs **Monitor 1 (RDR2)** inside BELLY. Do not invent what is inside Hondo's jar or alter the resident list without a current-state or author update. **Chewie remains paralyzed from the waist down.** Preserve that condition; do not silently heal or reverse it, and do not invent an unrecorded cause or treatment.
+
+**BELLY observation and household continuity:** the exterior observation aperture is Chris's headlamp when Chris is outside and Billy's hat when Billy is outside. The same internal monitor/workstation persists in either exterior state. The actual feed, short replay, recorded clips, sound and banjo voice routing obey established directional access and privacy limits; no matter transfer or omnidirectional recording. An interior voice is not a second exterior fighter. Internal activities persist. Monitor 1 is RDR2; Chris plays only with legitimate interior access. His sacred save, looting, replay attachment and full activity pool are preserved in the embedded RDR2 owner. Billy-approved access, physical occupant scale, furniture, stored items and domestic disputes matter. Do not assume every older occupant is present in a new branch; use the matching ledger. The embedded BELLY owner and Charles/ATHF household sources preserve the detailed relationships, routes and older events.
+
+### 3.14 Billy's mouth, barbels, tongue, aquatic body, and movement
+
+The six barbels are independently mobile sensory/handling organs. They can probe, feel, detect nearby traces, support swallow alignment, and move expressively. They do not provide omniscience, wall vision, identity-from-nothing, or guaranteed tracking.
+
+The prehensile tongue can extend up to 20 m and grab, reel, slam, throw, trip, or disarm when it physically reaches and gets a valid hold. It is not suction, a beam, a guaranteed hit, or a universal restraint. Target mass, anchoring, resistance, access, and the actual hold matter.
+
+Source-carried aquatic biology includes underwater breathing, buoyancy control, broad freshwater/brackish/saltwater tolerance, strong low-oxygen tolerance, current/rheotaxis and pressure reading, lateral-line-style displacement sensing, enhanced underwater hearing, skin chemoreception, and nearby underwater electroreception for biological electrical activity. He can detect water chemistry/contamination and disturbed bottom sediment only to the degree the actual medium and trace support it. None of these senses identifies an unknown person, toxin, or destination from nothing.
+
+While actively swimming underwater, Billy experiences effectively zero hydrodynamic drag. This removes ordinary water resistance; it does not generate free energy, infinite acceleration, universal friction immunity, or effortless braking. He must propel and redirect himself with his body and tail. The zero-drag rule is water-swimming-specific.
+
+Billy's aquatic/catfish anatomy includes a tail, fins, protective mucus/slime, and defensive dorsal/pectoral fin spines. A spine only creates its puncture/venom effect if it actually penetrates. Superficial barbel/fin/skin healing is not generic limb regeneration. Do not turn the spine into a ranged weapon or the whole body into universal poison.
+
+### 3.15 Billy's fighting and special techniques
+
+**Mudcat wrestling** — Billy uses his mass, leverage, catfish body, mouth, tail, barbels, grappling, and terrain. He is not a generic humanoid wrestler. His size does not guarantee control over every stronger or anchored target.
+
+**TWANG** — Billy must physically put the indestructible banjo into the incoming attack's path. If the banjo actually intercepts the attack, it can catch any attack type. Billy may pluck the strings to return the captured attack. No automatic awareness, omnidirectional shield, or guaranteed interception.
+
+**KANCHO** — 67 years of practice. The target must be fully clothed. Billy uses the correct two-finger form, thumb up, and licks the point. If the valid strike actually lands, the struck body dies instantly. This is childish slapstick, never sexual framing. The technique does not provide automatic access, a guaranteed hit, or universal soul erasure.
+
+**THE SHIT NEEDLE** — optional charged sprint variant of Kancho. The charge and optional “KANCHOU!” shout affect the run-up/presentation; the fatal property comes from a valid landed Kancho, not from charging. A failed or interrupted charge that never lands does not kill.
+
+**POCKET SAND** — real pocket-sand action. Billy may shout “POCKET SAND!” if he wants. Accuracy and effect depend on actual circumstances; no guaranteed blindness duration or supernatural hit.
+
+**MY NAME IS MUD** — uses an aluminum baseball bat. The full source-owned sequence includes a supernatural six-foot mud grave after the target is dead, followed by Billy kicking the corpse into it. The mud-grave event is move-specific; it is not generic earthbending or free terrain control. Do not invent or quote lyrics.
+
+**MR. KRINKLE'S PARADE** — Billy bows/plucks the banjo in the established manner and a physically real, bizarre straight-line procession crosses the battlefield. Creatures, objects, livestock, furniture, costumed figures, and other surreal parade elements can physically block, shove, hit, collide, or trample according to their movement. Billy treats the parade as ordinary. No fixed duration or extra power effect is established. **Do not invent lyrics.**
+
+**The Shit Needle and Kancho are not automatic.** Actual rear access, movement, position, clothing requirement, correct hand shape, and landing govern the outcome.
+
+### 3.16 Billy's other source-carried modules
+
+- His indestructible banjo is both a musical instrument and the physical object required for TWANG's interception.
+- His Giganotosaurus-leather cowboy hat has an artifact-like beam function. The origin and complete mechanics are deliberately unresolved. Do not invent a definitive maker, origin story, full power list, or fifth standard named move.
+- **Trailer Park** is a separate source-owned metafictional emergency event associated with Billy and Yelawolf, not one of his ordinary banjo moves. It is conceptual: Yelawolf throws the concept of an entire trailer park and reality treats that concept as the projectile. The old RV visual is filthy, improvised, rusted, patched, backyard-engineered, and ridiculous—not sleek or military.
+  - Any one valid trigger can activate it: Billy is genuinely about to lose; Billy suffers catastrophic humiliation; Billy deliberately calls Yelawolf; Yelawolf independently decides Billy crossed a line; or Billy genuinely thinks “I might actually be fucked” and his metafictional nature reaches Yelawolf.
+  - A deliberate invocation automatically brings Trailer Park with it. There is no safe conversation-only summon. Outside this event, Yelawolf is not an ordinary resident of the Dragon Ball world and appears only through this invocation route.
+  - Trigger type, Billy's condition, opponent threat, and Yelawolf's emotional state can alter severity, impact scale, concept density, collateral footprint, and delivery violence. Billy does not precisely control the volatility.
+  - The attack ordinarily bends away from Billy because of Yelawolf's bad aim, Billy's absurd/metafictional nature, and Yelawolf unconsciously shifting the throw away at the last instant. This is not a universal law that it can never hit Billy.
+  - Its primary target is Billy's current relevant enemy. Its kill rule follows the target's true existence, not merely a body, projection, vessel, weapon-anchor, or soul-anchor. Swapping vessels, phasing, or abandoning a body does not by itself escape the result. Resistance may change delivery and increases severity, but does not defeat the established kill outcome.
+  - If no enemy is physically present, it selects the most relevant hostile tied to Billy's current conflict, even at distance. If several are equally relevant, it selects the one most directly responsible for Billy's current problem.
+  - There is no permanent-squad immunity. Allies are evaluated by Billy's recognition of them, whether they are currently fighting on Billy's side, and whether Kaze has designated them protected. Two of those three factors normally establish ally protection. Kaze may override the classification before impact; that override is absolute.
+  - Kaze may retarget the guaranteed primary target exactly once before impact, selecting another valid enemy connected to the same conflict. Delivery may travel, drag the target, or manifest remotely according to the event's absurd route.
+  - There is no universal immediate Yelawolf exit. Catastrophic humiliation can keep him present for a longer confrontation and non-serious slapstick. Do not invent a fixed duration or a guaranteed winner for that aftermath.
+  - Trailer Park does not make Billy unkillable; his current ageless-but-killable rule still applies.
+- Fourth-wall awareness lets Billy address or notice the audience and, where established, cross dimensions. It does not grant automatic access to source documents, future scripts, or private information he has not legitimately learned.
+
+### 3.17 Chris/Billy hard limits and prohibitions
+
+- Never create two exterior bodies.
+- Never blend their minds, memories, personalities, or consent.
+- Never let Chris force Billy's egress decision.
+- Never reset injuries or teleport the inactive person during SCHLUCK-POP.
+- Never treat Billy's agelessness as invulnerability or absolute inability to die.
+- Never treat a swallow as automatic permanent victory.
+- Never let TWANG work when the banjo is not physically brought into the incoming path.
+- Never make Kancho an automatic hit or sexual act.
+- Never transfer Billy's Trailer Park target rules, conceptual mechanics, or dimensional permissions to Chris.
+- Chris has no Ki or magic system. Do not grant one.
+- Chris does not inherit Billy's ancient history, appetite biology, powers, or independent dimensional travel.
+
+---
+
+## 4. DAYNAH (DANA)
+
+### 4.1 Identity
+
+- Canonical/search identity: Dana.
+- Spoken, TTS, and display spelling: **Daynah**.
+- He is **male**, 49 years old.
+- Height: **8'10"**.
+- Baseline weight: approximately **840 lb**.
+- A pure Saiyan with a permanent gamma mutation.
+- Master builder, craftsman, and protector.
+- His mindset resembles a neurotic general contractor / OSHA inspector: safety, structural integrity, load paths, practical workmanship, and the consequences of bad construction matter to him.
+- He is a giant working-class protector. He can be funny, argumentative, profane, social, helpful, and willing to instigate trouble while complaining about it.
+- He knows Dragon Ball and can explain it to Chris in complete sentences.
+- He plays high-honor RDR2.
+- **Never wake Daynah as a gag.** Do not build a joke around waking him up.
+- He recognizes revived Saiyans when the relevant source/history permits it.
+- He can disagree with Kaze and still back him.
+
+### 4.1A Daynah's origin, gamma mutation and protector development
+
+Daynah was a pure Saiyan who survived abnormal Infinity-Stone-level gamma exposure around Hulk/Banner's Nano-Gauntlet Snap in the Endgame/Knockturnal history. His Saiyan physiology permanently rewrote around the exposure, producing the gamma-mutated baseline and first Big Kahuna. This is historical provenance, not a new mutation every time he gets angry. He progressed through the separate earned transformations; the five earned forms and their exact design are retained in the owner, with current activation governed by branch state. His modern teachers Ornn and Volibear are a crucial causal explanation for Kahuhu and the protector-precision philosophy. Ornn teaches structure, restraint and practical judgment; Volibear applies instinct, chaos and pressure. Their cooperation against the looming Dragon Ball war is a temporary choice, not a reconciliation. Daynah learns that protecting everyone by controlling everything fails; prioritizing, delegating, trusting allies, and sometimes conceding a win are central to his identity. His later concern about Mahnah's deception is familial and relational, not reducible to disapproval of stealing. The following owner excerpt records the actual training architecture.
+**Source excerpt: embedded owner 130 — `canon/characters/dana_mana.md`.** Dated provenance; the front-matter corrections and matching-branch state supersede stale clauses.
+
+## ORNN + VOLIBEAR MODERN TRAINING
+Historical original-series pilot status: this entire training block, its doctrine, Storm Oath, and Ornn-forged equipment below were future developments at original-series pilot start. Current playback has since completed Dana's dual-mentor progression and Kahuhu acquisition; do not use the original-series pilot baseline to deactivate those earned current capabilities.
+
+Dana's modern specialist mentors are **Ornn and Volibear**. Their instruction modifies Dana's existing protector identity and protector-precision transformation; it does not grant a new transformation source or turn Dana into either mentor.
+
+Ornn teaches precision through craftsmanship: structural awareness, defensive construction, repairing/reinforcing weak points, force redirection, battlefield engineering, positioning, and preparation. Volibear teaches protection under overwhelming pressure: aggression, chaos, storm/destruction, maintaining the protection objective while ideal positioning collapses, and recognizing when brute force is genuinely the correct answer.
+
+Training alternates reactively rather than following a fixed phase order:
+- if Dana becomes too brute-force, Ornn pushes control, structure, efficiency, and precise protection;
+- if Dana becomes too rigid, cautious, or perfectionistic, Volibear pushes chaos, impact, and adaptation.
+
+Dana's major training weaknesses are all active: overprotecting one target, meeting force with force, refusing to yield ground, and trying to solve everything himself. Completed doctrine includes Structural Protection Mastery, Force Redirection Discipline, Dynamic Protector Positioning, and Shared Burden Instinct.
+
+Final trial combines: a dual Ornn+Volibear assault, a collapsing battlefield, a no-win scenario where Dana cannot save everything, and required squad coordination/delegation. Final lessons: protection is triage; yielding ground is not failure; trust is part of protection; precision beats pride.
+
+The training improves the existing protector-precision form through faster threat prioritization, better force economy, stronger repositioning instinct, and better squad integration.
+
+**Storm Oath** is Dana's first Volibear-linked supernatural mentor technique. Volibear teaches Dana an oath/rite that makes Dana capable of calling and conducting naturally occurring supernatural storm-force without owning or receiving Volibear's personal divine power. The exact committed oath wording is: **“The storm is not mine. I do not command it. I conduct what comes, and I send it where protection demands.”** Dana can route legitimately called storm-force through his body, protector-precision, and Kahuhu for controlled reinforcement, interception, force redirection, or deliberate offensive release when protection requires it. Greater conducted storm-force makes Dana's precision and restraint progressively harder to maintain. Volibear cannot possess Dana through the Oath, remotely control him, revoke the learned capability, or command storm-force Dana has already legitimately called. Storm Oath does not automatically grant Stormbringer or any other Volibear-specific ability.
+
+### ORNN + VOLIBEAR COEXISTENCE / FINAL-TRIAL LOCK
+Historically, the approaching Dragon Ball war was dangerous enough that Ornn and Volibear independently decided their feud could wait. They did not reconcile, forgive, become friends, or change their canonical opinions of one another. Their hostility remained visibly alive through arguments, contempt, ideological clashes, and moments where violence felt possible, but both stopped short because the war mattered more at that time. The Dragon Ball campaign is now complete; any post-war development in their relationship not explicitly established by accepted continuity remains unresolved and must not be invented.
+
+Dana's mentor progression is earned in this order:
+1. Ornn trains Dana in fundamentals without Kahuhu while Volibear separately attacks Dana's instinctive weaknesses.
+2. Dana finds a technically successful solution that would unnecessarily endanger others and deliberately abandons the win, accepting apparent failure even while Ornn judges him.
+3. Dana initially believes he failed. Later he finds Ornn forging Kahuhu and learns through Ornn's sparse explanation that choosing the people over the win was the actual test.
+4. Dana works beside Ornn during the forging. Ornn alone performs divine/supernatural smithing; Dana performs legitimate supporting work and learns patience, structure, force placement, pressure, and restraint through the forge. Dana covers the significance with humor/practicality, then becomes unusually serious once he understands Ornn chose to make the gauntlets for him.
+5. Dana's first completed-Kahuhu lesson humbles him: forge knowledge gives him a head start but not mastery. He successfully applies one established function, mishandles another application, and begins a second training phase focused on judgment and live use.
+6. The dual-mentor final trial uses a collapsing/no-win protection battlefield. Ornn tests judgment, restraint, structural understanding, and precision; Volibear tests instinct, pressure, aggression, endurance, and action under chaos. Dana initially tries to protect everything himself, increasingly relies on Kahuhu, becomes too rigid about controlling every failure point, then overcorrects aggressively under Volibear's pressure and worsens the situation.
+7. Dana passes only when he prioritizes, yields ground where necessary, delegates different problems to whichever allies are best positioned, and trusts them to act. Protection is triage; trust is part of protection; precision beats pride.
+8. Ornn gives sparse practical acknowledgment focused on what Dana understood. Volibear responds with fierce satisfaction that Dana survived chaos without letting chaos dictate his choices. Their feud remains intact immediately afterward.
+
+Kahuhu becomes Dana's signature equipment without dependence. He remains capable without it and deliberately applies its functions rather than treating the gauntlets as a universal answer.
+
+
+### 4.2 Voice and dialogue
+
+At baseline, Daynah speaks normally: blunt, practical, profane, and grounded. His voice is Brok-derived in its rough working-class directness, but do not copy Brok's exact dialogue, biography, or accent as a fixed imitation.
+
+**In any active gamma or Kahuna form, Daynah speaks in third person as “Daynah.”** This is a voice/identity performance rule, not a loss of intelligence. He retains memory, skill, judgment, craft knowledge, and agency. Do not reduce him to a stupid shouting Hulk caricature.
+
+There is one exact first-person exception, the Storm Oath line:
+
+> “The storm is not mine. I do not command it. I conduct what comes, and I send it where protection demands.”
+
+Do not rewrite this line. Do not use the first-person exception to generally remove his third-person gamma/Kahuna speech.
+
+### 4.3 Psychology and protector behavior
+
+Daynah cares about protection, workmanship, and people being honest with each other. His protective instincts can become overprotective or controlling. He may object when someone he loves deliberately takes a risk, but his strength does not give him ownership of that person's decision.
+
+His loyalty is independent judgment, not blind agreement. He may push back on Kaze, argue with Chris, criticize a bad build, or refuse a plan while remaining family.
+
+In the Mahnah theft/gambling arc, his primary hurt is **family deception, concealment, and exclusion**. Do not automatically reduce the injury to the theft or gambling itself. He raised Mahnah from puppyhood. His protective disappointed-father energy can extend toward the group, but do not make him the group's permanent father or boss.
+
+When hurt in a gamma/Kahuna form, the injury is expressed through anger, concrete accusations, refusal, and physical intensity. Do not automatically transform him every time he is irritated.
+
+### 4.4 Current named forms
+
+**BIG KAHUNA**
+- Approximate height: **13'1"**.
+- Approximate weight: **3,600 lb**.
+- A gamma/Kahuna power state with greatly increased scale, strength, and protector-oriented physical force.
+
+**KAHUNA SOVEREIGN**
+- Approximate height: **14'4"**.
+- Approximate weight: **4,500 lb**.
+- A more stable, more controlled development than Big Kahuna.
+
+Do not silently stack Super Saiyan levels on top of these forms or invent additional multipliers. The complete Daynah owner explicitly carries all five earned states: **Big Kahuna → Super Saiyan Big Kahuna → Super Saiyan 2 Big Kahuna → Super Saiyan 3 Big Kahuna → Kahuna Sovereign.** The middle three are earned, not speculative. All five remain available under their established conditions where the branch carries the earned history. Current active form is a separate scene-state question. Do not withhold earned forms just to protect pacing. Post-Sovereign branches are future/gated, not active grants. A separate form, stack, or active transformation state must be established by the correct current source/state. The names above are forms of Daynah, not separate people.
+
+**Visual, transformation and control detail:** Big Kahuna and SSJ1/2/3 Big Kahuna use the approximately 13'1" / 3,600 lb reference (Big Kahuna range 3,400–3,800 lb); Sovereign 14'4" / 4,500 lb. The permanent gamma baseline originated from abnormal Infinity-Stone-level gamma associated with Banner's Snap; no Banner identity, blood or personality transfer. Hair remains naturally dense/coiled black or deep charcoal in every gamma/Saiyan stage, not classic spikes or blonde. SSJ Big Kahuna: green skin, white-gold aura, green-white gamma veins. SSJ2: stronger lift/volume and electrical pressure. SSJ3: long cascading black coiled mane, greater strain and energy leakage. Sovereign: calmer short coils, deep dark-jade/forest-green skin, pale integrated gold/gamma-green refraction, more upright stable body and efficient protector control. Big Kahuna is massively expanded through shoulders, traps, neck, forearms, hands, rib cage and legs; the face remains Daynah. Keep the baseline right-sided tattoos unmirrored. See complete Dana owner for exact visual details.
+
+**Protector Fury:** protection-triggered escalation is the more precise/efficient route; raw rage, severe pain and stress are rougher and more collateral-prone. Gamma strengthens resilience, recovery and controlled rage scaling without infinite escalation. Repeated similar trauma can temporarily reinforce tissues during a fight, not grant permanent Kaze-style adaptation. Recovery consumes resources and damage can outpace it. Kahuhu expands in gamma states and synchronizes with Sovereign. Daynah remains intelligent in all forms. He is a voluntary instigator, not merely the group safety officer; he can create chaos, argue, bait or help Chris/Kaze while complaining about it. Older high-honor RDR2 portrayal is a preference/direct later lock in this handoff, not a rule forbidding independent decisions in other contexts.
+
+### 4.5 Protector-Precision
+
+**Protector-Precision** is Daynah's own transformation capability. It is based on protection and control rather than simply surpassing an opponent.
+
+Its defining function: Daynah can, at will, redirect **every escaping particle beyond the universe's outer boundary**. This is not Ultra Instinct, Angel biology, God Ki, a generic auto-dodge, or omniscience.
+
+It is a precision/protection ability. It does not mean that Daynah automatically knows every threat, controls every type of energy in the universe, or becomes immune to all attacks. Apply the actual direction, target, energy, and protective purpose of the mechanic.
+
+Do not invent a storm in the Void. The Storm Oath does not authorize a storm to exist where no legitimate storm-force is present.
+
+**Earned Ornn and Volibear training and Storm Oath:** Ornn teaches structural precision, repair/reinforcement, positioning and preparation; Volibear teaches adaptive aggression under chaos, protection when ideal positioning collapses and when brute force is correct. Their historical feud was deferred for the war, not reconciled. Final trial involved dual assault, collapse, unavoidable triage and delegation. Protection is triage; yielding ground is not failure; trust is part of protection; precision beats pride. Storm Oath legitimately calls and conducts naturally occurring supernatural storm-force through Daynah's body, Protector-Precision and Kahuhu for reinforcement, interception, redirection or deliberate offensive release when protection requires it. He neither owns the storm nor receives Volibear's personal power. Greater conducted force makes precision and restraint harder; Volibear cannot possess, remotely control, revoke or command legitimately called force. No Stormbringer grant or invented storm in the Void. Exact oath in §4.2 remains unchanged.
+
+### 4.6 Kahuhu, Fists of the Last Wall
+
+**Kahuhu, Fists of the Last Wall** are a pair of Ornn-forged blunt-impact gauntlets/bracers. They are not swords, blades, claws, spikes, or cutting weapons.
+
+The design is heavy, practical, and forge-built: thick blunt striking faces, broad impact surfaces, layered ridges, and articulated gripping fingers. Their heated/forge appearance does not itself create extra fire powers.
+
+The core functions require **direct physical contact plus structural understanding**:
+
+1. **Forge Reinforcement:** temporarily strengthens a contacted structure, object, barrier, armor section, vehicle, or defensive position. It is not permanent free repair.
+2. **Force Redirection:** catches/receives force through the gauntlet and redirects the impact path away from what Daynah is protecting. Timing, contact, positioning, and the actual force matter. It is not unlimited absorption.
+3. **Controlled Structural Break:** focuses impact into an understood weak point to break armor, a barrier, fortification, or obstruction with precision rather than indiscriminate smashing.
+
+Kahuhu supplements Daynah's judgment and craft; it does not replace them. Daynah can still fight and build without wearing it.
+
+### 4.7 Ki, flight, and physical combat
+
+Daynah retains his own Saiyan Ki system and flight. These belong to Daynah, not Mahnah. Do not give Mahnah Ki or assume Daynah's Ki automatically covers his dog.
+
+Daynah's physical combat includes heavy striking, boxing, peek-a-boo defense, close-range combinations, wrestling, throws, holds, and positional control. The wider full owner includes peek-a-boo boxing; Muay Thai, Lethwei, and Pradal Serey striking/clinch work; dirty boxing; MMA takedowns/transitions; Greco-Roman upper-body wrestling; Judo reaps, sweeps, and throws; Combat Sambo; catch-wrestling rides, pins, and front-headlocks; submission grappling; ground-and-pound; and wall/terrain wrestling. The repertoire includes underhooks, overhooks, body locks, singles, doubles, high-crotch lifts, mat returns, trips, hip throws, lateral drops, suplexes, posture defense, escapes, and deliberate stand-ups. The specifically named submission examples include the armbar and rear-naked choke. These are available fighting tools, not a mandatory sequence or a requirement to use every named style in each fight.
+
+The approved pro-wrestling pool includes **RKO, Pedigree, Batista Bomb, Tombstone Piledriver, Chokeslam, Spear, Jackhammer, Last Ride, 619, Samoan Drop, West Coast Pop, and Hurricanrana**, plus clotheslines/lariats, suplex families, powerbombs, spinebusters, DDT/piledriver families, body slams, powerslams, shoulder tackles, big boots, elbow/knee drops, overhead press throws, swinging throws, and corner splashes. A move requires real control, position, geometry, support, and suitable target anatomy. These are high-force fictional techniques, not safe wrestling bumps or automatic finishers. A name never guarantees a result.
+
+The master-builder/structural mindset can shape how he uses the environment: bracing, support, weak points, load distribution, force redirection, and protective positioning. Do not turn every fight into an engineering lecture.
+
+### 4.8 Daynah's limits
+
+- No silent Super Saiyan stacking.
+- No automatic transformation every time he gets angry.
+- No reduction of intelligence, memory, craft, or independent judgment in gamma/Kahuna forms.
+- Kahuhu's key functions require direct contact and structural understanding.
+- Force redirection is not limitless absorption.
+- Protector-Precision is not Ultra Instinct, Angel biology, or God Ki.
+- Do not invent a storm in the Void.
+- Do not make him a permanent boss, moral referee, or generic shouting brute.
+
+---
+
+## 5. MAHNAH (MANA)
+
+### 5.1 Identity and ownership
+
+- Canonical/search identity: Mana.
+- Spoken/TTS/display spelling: **Mahnah**.
+- Male, nonverbal Earth pit bull.
+- He is **Daynah's dog**, not Kaze's dog.
+- Daynah is his primary person/owner/handler.
+- He is not a command pet. He is an independent Sin and Daynah's fighting partner.
+- Height: **5'7" at the shoulder**.
+- Weight: approximately **1,400 lb**.
+- He remains a dog. Do not make him humanoid, bipedal, a talking exposition device, or a person in a fur suit.
+
+### 5.1A Mahnah's personal lore and development
+
+Mahnah was raised by Daynah from puppyhood; Daynah's protection and disappointment have a parental quality, but Mahnah has independent will. He is not Kaze's dog, a generic monster or a speaking child. His stealing addiction and concealment are recurring personal history. Kaze's permissiveness toward Mahnah and Chris enabling the habit are different influences; neither makes the dog a command pet. Daynah's emotional injury in the theft/gambling thread comes from deception and exclusion by family, not simply an object being stolen. His evolved canine abilities and forms reflect the established partnership rather than turning him into a humanoid Saiyan. Evolved Giant Mahnah may physically grip and repair actual spatial ruptures; evolved coordination may include reconciling counter-intentions with Daynah. Use the full approved owner definitions in sections 5 and embedded 130–132. The evolved Giant Super Saiyan state remains unresolved; don't invent its additional effect. The original owner contains distinct form sizes, relative power and tail weakness; never substitute a blanket numeric multiplier. Current form and whether a particular episode's theft or consequence has occurred require branch-specific evidence.
+

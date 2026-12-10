@@ -1,0 +1,948 @@
+    "elapsed_time": "Several days of Brian crossing/caravan travel; exact day number not fabricated. Sins coastal strand need not share identical clock time.",
+    "locations": {
+      "Brian": "Conscious, walking on caravan ruts around the dune near the northern Shurima salvage yard; no collapse or Jabba/Jar Jar meeting yet",
+      "Starkiller": "Walking north toward the landing; has actual old coastal lead and Brian's vehicle sketch/map; no arrival at Chris or vehicle transfer",
+      "Sins": "Last verified pre-Easter coastal positions; revised63 depicts no household switch or Meatwad exterior egg hunt; no replacement domestic scene",
+      "TPP": "Submarine at export depot; Jack saber missing, Shake remains aboard pending handling"
+    },
+    "life": {
+      "Daniel": "departed59",
+      "Shake": "deliberately murdered by Brian62; no resurrection",
+      "Frylock": "alive, France per current author",
+      "Keke": "dead; regrowth still gated",
+      "Jesus": "No new63 resurrection/camp appearance in revised63; earlier Jesus history retained"
+    },
+    "funds": {
+      "Sins_common": 2491,
+      "Daniel_separate": 110,
+      "Kaze_personal": 0,
+      "TPP_common": 166,
+      "TPP_separate_receipt": 5,
+      "Brian_cash": "No new fixed balance; passage/provisions earned through shown work"
+    },
+    "custody": {
+      "Clifford_saber": "Brian; same single theft used for murder, carried through travel/audition/shove",
+      "journal": "Brian; complete authored rap, signed positive endorsement by Starkiller, Shake encouraging note with torn corner",
+      "research": "Brian surviving sheets; torn Dutch page provenance exposed",
+      "Busta_poster": "Brian, folded; breakup remains64 future",
+      "headset_console": "both original equipment inside Billy; safe fishing completed; Chris campaign untouched, no whole-game completion",
+      "Daniel_spear": "Kaze custody stored inside Billy; no transfer",
+      "cross_and_crown": "Chris keeps originals inside Billy; not returned. Nails uninspected; church replica separate",
+      "water": "Brian container ruptured on landing; remaining supplies not magically replenished",
+      "cargo": "same as61 excluding no further sales; no chests opened"
+    },
+    "operation": "Fourth instrument stolen, all delivered Sella. Launch deduction30 and spirit balance30 settled; signal tower down; patrol obstructed. Merrit released alive with knowledge.",
+    "injuries": "Brian sore wrist from disarm and shoulder/body from dune landing; no fracture depicted, no instant healing; original downstream dehydration remains reachable Dutch prior head injury unchanged.",
+    "knowledge": "Jack links observed death damage, missing saber and departure evidence; tells Sins actual observations, no omniscient eyewitness. Starkiller knows Chris vehicle configuration/old depot contact/intended inland direction only. Wade has no mystery answers.",
+    "pending": "Desert collapse/discovery/mid-thrust wake/Jabba/Jar Jar64; imitation and Busta breakup not yet occurred; Kratos/Mimir and later strands unchanged",
+    "skills": {
+      "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+      "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+    },
+    "revision_reconciliation": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+  },
+  "play_authorized": true,
+  "latest_cast_focus_R8": {
+    "owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "status": "AUTHOR_SELECTED_WORK_ONLY",
+    "future_drafts": "64–69 pending; apply R8 before use"
+  },
+  "latest_direct_author_scope": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+  "story_days_advanced_by_work": 0,
+  "prepared_E64_E65_A_Little_Feeling_R8": {
+    "episode_span": [
+      64,
+      65
+    ],
+    "title": "A Little Feeling",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+    "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+    "drive_manuscript_id": "1tq994IA13fdwaMuwvsyBpuqL_qZZI8-y",
+    "drive_checkpoint_id": "1uIPWwajYZzlgRZRPoZR_FLgx9AEieSac",
+    "played": true,
+    "author_acceptance": "NOT_ASSERTED",
+    "revision_owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "delivery_reconciliation": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json"
+  },
+  "next_after_prepared_feature": 66,
+  "work_status": "Revised63–65 DELIVERED_PROVISIONAL; NEW66–67 reviewed/saved for explicit PLAY, delivery pending.",
+  "current_actual_after_E65": {
+    "candidate_only": false,
+    "elapsed": "Brian strand: three mornings since64 poster burning; leaves water stop with Jar Jar/northbound travelers at noon. Coastal strand separate; no exact synchronization/day number invented.",
+    "locations": {
+      "Brian": "Walking north from northern Shurima water stop toward landing with Jar Jar and northbound travelers; not at landing or Kratos/Mimir yet",
+      "Jar_Jar": "Same route, independent objective to seek homeward information",
+      "Jabba": "Water stop; no palace, fleet or newly acquired saber",
+      "Dr_Evil": "Damaged demonstration shelter at coastal export-depot berth",
+      "Baldur": "Left shelter on foot by nearby road; destination unresolved",
+      "Shang_Tsung": "Dead, body at shelter's stone foundation",
+      "others": "Last observed63 positions retained as last observed, no assertion time freezes offstage"
+    },
+    "custody": {
+      "saber": "Same stolen Clifford saber wrapped with Brian; no new65 combat use or upgrade",
+      "journal": "Brian; Starkiller signature intact; Jar Jar insult crossed out, replacement crossed out; new fame notes; Shake encouraging note retained",
+      "poster": "Burned64; empty place in bag acknowledged; no replacement",
+      "Brian_coins": "Three silver received from Jabba, retained; previous loose cash unspecified",
+      "supplies": "Brian and Jar Jar carry actual provisions for next walk; no unlimited replenishment",
+      "Baldur_purse": "Paid to Shang, then Evil took from corpse and returned it to Baldur; amount uncounted",
+      "TPP_funds": "Prior166+separate5 baseline. New service receipts, venue arrangement and damage unquantified; do not assert exact new total",
+      "other_funds": "Sins2491 from revised63 (no two-silver Easter purchase); Daniel110 separate; Kaze0. Original65 makes no new change to these funds."
+    },
+    "life": {
+      "Shake": "Remains dead",
+      "Shang_Tsung": "Killed65 by Baldur skull impacts; compact fatal selection resolved",
+      "Baldur": "Alive; intact enchantment, no sensation restored",
+      "Brian": "Alive; gradual recovery with food/water/rest. Limited psychometry and novice Trakata inherited from delivered revised63; no additional power or talent theft in original64–65."
+    },
+    "knowledge": {
+      "Jabba": "Brian directly identifies Dr Evil, submarine and old coastal depot; no murder knowledge",
+      "Jar_Jar": "Heard actual TPP lyric excerpt and Brian founding/departure claim, sees successful musical collaboration; sees Shake note, hears evasive creative differences and false All me credit; no murder knowledge or new reading of covered insult",
+      "Baldur": "Saw minor treatment success; experienced failed trial; heard sales reframing; no new mistletoe/future lore",
+      "Dr_Evil": "Witnesses Baldur sensation complaint, failed treatment and killing, direction of road departure and appearance; no spoken name acquired, no omniscient next destination/Brian location",
+      "others": "No report to Sins/Kratos/Mimir yet"
+    },
+    "developments": [
+      "Shang effective minor treatment and exploitative relief pitch preserved; actual65 death remains decisive",
+      "Broken slab halves, posts, roof, rear wall, platform and sign have continuous physical damage; no rebuilt props",
+      "Evil saves box, attempts corpse-purse theft then returns it to Baldur; orders immediate salvage, shelter closed; body remains at foundation",
+      "Adult local imitation spreads over actual days; hip/knee movements, cloth routine, ass-cheek flashes retained; some keep working",
+      "Brian genuinely interprets imitation as fandom, succeeds at live rhythm collaboration then disrupts it for credit",
+      "Jabba gets blocked trade entrance cleared; Jar Jar chooses departure; Brian knowingly chooses to join",
+      "Brian writes fame claims, preserves Shake note and falsely claims practiced cadence as his own"
+    ],
+    "pending": "Revised63–65 delivered provisionally. Next NEW66 authorized with67 by current request; this reconciliation does not enact them. Baldur lead/reunion and all other unperformed threads remain pending.",
+    "inherited_revised63_state": {
+      "skills": {
+        "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+        "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+      },
+      "Jesus": "No new63 resurrection/camp appearance inherited; earlier history retained",
+      "coastal_positions": "No63 egg-hunt switch/release inherited; other offstage positions not fabricated",
+      "reconciliation": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+      "original65_outcomes_preserved": true
+    },
+    "inherited_revised64_state": {
+      "reconciliation": "continuity/episodes/E64/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+      "poster": "Burned64, not replaced",
+      "journal": "Insult and replacement crossed out; original lyrics source/signature preserved",
+      "physical_consequences": "Cart fitting repaired; gate corner chipped; Brian sore fingers/wrist/shoulder and Jar Jar scraped palms follow normal recovery through three mornings",
+      "knowledge": "Jar Jar saw limited rap excerpt and authentic signature, not insult; Jabba has real old coastal lead, no murder knowledge",
+      "original65_outcomes_preserved": true
+    },
+    "injuries": {
+      "Brian": "Prior wrist/shoulder and64 fingers still tender but functional after rest; no miraculous healing",
+      "Jar_Jar": "64 scraped palms healing, functional; no new injury",
+      "Shang": "Hand crushed, fatal skull impacts; dead",
+      "Baldur": "Enchantment intact, no sensation restored; displaced by actual force; no new elemental charge or universal soul immunity asserted"
+    }
+  },
+  "latest_comedy_core_R9": {
+    "owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "change_id": "S7NS_COMEDY_CORE_SIGNED_RAP_R9_20261023",
+    "status": "AUTHOR_SELECTED_STANDARD_AND_RECURRING_RAP",
+    "scene_ideas": "PROPOSED_ONLY; four options in owner",
+    "source": "Kaze raw writing strongest reference; failures attributed to AI execution"
+  },
+  "active_revision_request": {
+    "status": "REVISED63_64_65_DELIVERED_PROVISIONAL; AUTHOR_ACCEPTANCE_NOT_ASSERTED",
+    "completed_revision63": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+    "completed_revision64": "continuity/episodes/E64/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+    "completed_revision65": "continuity/episodes/E65/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+    "no_replacement_authorization_implied_by_new_play": true
+  },
+  "prior_active_revision_before_R10": {
+    "episode_span": [
+      64,
+      65
+    ],
+    "original": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "review": "continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md",
+    "status": "FULL_ORIGINAL_REVIEWED_REPLACEMENT_NOT_WRITTEN",
+    "play_authorized": false,
+    "author_scope": "R9 applies to revised64–65; nextnew66 separate"
+  },
+  "latest_R11_author_confirmation": {
+    "change_id": "S7NS_REVISION_CONFIRMATION_FORCE_LOYALTY_R11_20261023",
+    "brief": "continuity/editorial/S7NS_R11_Force_Training_Billy_Loyalty_20261023.md",
+    "status": "AUTHOR_SELECTED_DIRECTION; NEW_OPTIONS_PROPOSED",
+    "play_authorized": false,
+    "story_time_advanced": 0,
+    "replacement_written": false
+  },
+  "latest_Brian_Force_Rap_Reunion_R12": {
+    "change_id": "S7NS_BRIAN_FORCE_RAP_REUNION_R12_20261023",
+    "brief": "continuity/editorial/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.md",
+    "raw_lyrics": "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt",
+    "status": "AUTHOR_SELECTED_TRAINING_AND_ENCOUNTER_REQUIREMENTS; NEW_CONSTRUCTION_PROPOSED; NO_EPISODE_DRAFT",
+    "training": {
+      "status": "AUTHOR_SELECTED_FOR_REVISION",
+      "ability": "Latent psychometry; initial sound/emotion echo emphasis",
+      "scope": "Compact genuine lesson and surprising discovery, not full mastery or new training arc",
+      "occurred": false
+    },
+    "performance": {
+      "status": "AUTHOR_SELECTED_FUTURE",
+      "participants": [
+        "Brian",
+        "Kratos",
+        "same physical Mimir",
+        "Jar Jar"
+      ],
+      "bargain": "Actionable Baldur lead for complete song, honest constructive feedback from each Kratos/Mimir, both autographs",
+      "reunion": true,
+      "exact_destination": "OPEN",
+      "acquisition": "PROPOSED brief Baldur/art meeting; not occurred or selected",
+      "outcome": "OPEN"
+    },
+    "lyrics": {
+      "author": "Kaze",
+      "title": "meesa, thyself & boy.",
+      "sha256": "08a072db04f2d8e050f36f50f22684bbc464c99ae390f8f53ca4079a28b130cf",
+      "ending": "scientific fact that um..",
+      "tts_adaptation": "NOT_PERFORMED_NOT_APPROVED_FOR_THIS_EDITION"
+    },
+    "play_authorized": false,
+    "episode_draft_written": false,
+    "story_time_advanced": 0
+  },
+  "latest_reunion_Trakata_R13": {
+    "change_id": "S7NS_REUNION_APPROVAL_TRAKATA_TTS_R13_20261023",
+    "authority": "continuity/author/S7NS_Reunion_Approval_Trakata_TTS_R13_20261023.md",
+    "reunion_items_1_to_7": "AUTHOR_SELECTED_FUTURE",
+    "Trakata": {
+      "status": "AUTHOR_SELECTED_FOR_LEARNING_NOT_ENACTED",
+      "spoken_spelling": "Trah-kah-tah",
+      "pronunciation_cue": "trah-KAH-tah",
+      "audio_tested": false
+    },
+    "raw_ending_preserved": true,
+    "play_authorized": false,
+    "episode_draft_written": false
+  },
+  "prepared_E63_Force_Fed_R21_20261024": {
+    "change_id": "S7NS_E63_FORCE_FED_R21_PLAY_20261024",
+    "episode_span": [
+      63
+    ],
+    "title": "Force-Fed",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024.txt",
+    "checkpoint": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024_Checkpoint.json",
+    "manuscript_sha256": "33a8f5bff8ae51d8d215e5d172a536ba8816b1e8090b8abfaa148a19f9623444",
+    "receipt": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024_Receipt.json",
+    "author_acceptance": "NOT_ASSERTED",
+    "original_preserved": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+    "next_new_episode": 66,
+    "delivery_reconciliation": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+  },
+  "historical_original_actual_after_E63_before_R21": {
+    "candidate_only": false,
+    "elapsed_time": "Several days of Brian crossing/caravan travel; exact day number not fabricated. Sins coastal strand need not share identical clock time.",
+    "locations": {
+      "Brian": "Nearby dunes outside northern Shurima salvage yard, conscious and beginning walk after shove; NOT collapsed/found/woken yet",
+      "Starkiller": "Leaving yard toward northern landing with old contact lead, no return trip completed",
+      "Sins": "Coastal camp; Chris exterior/Billy interior; Meatwad outside for hunt, Charles inside",
+      "TPP": "Submarine at export depot; Jack saber missing, Shake remains aboard pending handling"
+    },
+    "life": {
+      "Daniel": "departed59",
+      "Shake": "deliberately murdered by Brian62; no resurrection",
+      "Frylock": "alive, France per current author",
+      "Keke": "dead; regrowth still gated",
+      "Jesus": "new resurrection63, alive at camp at close; no gang membership"
+    },
+    "funds": {
+      "Sins_common": 2489,
+      "Daniel_separate": 110,
+      "Kaze_personal": 0,
+      "TPP_common": 166,
+      "TPP_separate_receipt": 5,
+      "Brian_cash": "No new fixed balance; passage/provisions earned through shown work"
+    },
+    "custody": {
+      "Clifford_saber": "Brian; same single theft used for murder, carried through travel/audition/shove",
+      "journal": "Brian; complete authored rap, signed positive endorsement by Starkiller, Shake encouraging note with torn corner",
+      "research": "Brian surviving sheets; torn Dutch page provenance exposed",
+      "Busta_poster": "Brian, folded; breakup remains64 future",
+      "headset_console": "both original equipment inside Billy; safe fishing completed; Chris campaign untouched, no whole-game completion",
+      "Daniel_spear": "Kaze custody stored inside Billy; no transfer",
+      "cross_and_crown": "Chris keeps originals inside Billy; not returned. Nails uninspected; church replica separate",
+      "water": "Brian container ruptured on landing; remaining supplies not magically replenished",
+      "cargo": "same as61 excluding no further sales; no chests opened"
+    },
+    "operation": "Fourth instrument stolen, all delivered Sella. Launch deduction30 and spirit balance30 settled; signal tower down; patrol obstructed. Merrit released alive with knowledge.",
+    "injuries": "Dutch head wound/headache ongoing, chart obsession escalates; no diagnostic certainty. Brian rough dune landing, no invented catastrophic injury or instant healing.",
+    "knowledge": "Jack links observed death damage, missing saber and departure evidence; tells Sins actual observations, no omniscient eyewitness. Starkiller knows Chris vehicle configuration/old depot contact/intended inland direction only. Jesus learns priest inspection from Chris's spoken remark; Wade has no mystery answers.",
+    "pending": "Desert collapse/discovery/mid-thrust wake/Jabba/Jar Jar64; imitation and Busta breakup not yet occurred; Kratos/Mimir and later strands unchanged"
+  },
+  "historical_original_actual_after_E65_before_R21": {
+    "candidate_only": false,
+    "elapsed": "Brian collapse/recovery day64, then three mornings through65. Coastal events distinct strand, no exact synchronized day-number invention.",
+    "locations": {
+      "Brian": "Walking north from northern Shurima water stop toward landing with Jar Jar and northbound travelers; not at landing or Kratos/Mimir yet",
+      "Jar_Jar": "Same route, independent objective to seek homeward information",
+      "Jabba": "Water stop; no palace, fleet or newly acquired saber",
+      "Dr_Evil": "Damaged demonstration shelter at coastal export-depot berth",
+      "Baldur": "Left shelter on foot by nearby road; destination unresolved",
+      "Shang_Tsung": "Dead, body at shelter's stone foundation",
+      "others": "Last observed63 positions retained as last observed, no assertion time freezes offstage"
+    },
+    "custody": {
+      "saber": "Same stolen Clifford laser saber, retained Brian; controlled iron-cutting demonstration only",
+      "journal": "Brian; Starkiller signature intact; Jar Jar insult crossed out, replacement crossed out; new fame notes; Shake encouraging note retained",
+      "poster": "Original Busta poster kissed and burned64, no replacement",
+      "Brian_coins": "Three silver received from Jabba, retained; previous loose cash unspecified",
+      "supplies": "Brian and Jar Jar carry actual provisions for next walk; no unlimited replenishment",
+      "Baldur_purse": "Paid to Shang, then Evil took from corpse and returned it to Baldur; amount uncounted",
+      "TPP_funds": "Prior166+separate5 baseline. New service receipts, venue arrangement and damage unquantified; do not assert exact new total",
+      "other_funds": "Sins2489,Daniel110 separate,Kaze0 unchanged by narrated events"
+    },
+    "life": {
+      "Shake": "Remains dead",
+      "Shang_Tsung": "Killed65 by Baldur skull impacts; compact fatal selection resolved",
+      "Baldur": "Alive; intact enchantment, no sensation restored",
+      "Brian": "Alive, gradual recovery with food/water/rest; no new powers or talent theft"
+    },
+    "knowledge": {
+      "Jabba": "Brian directly identifies Dr Evil, submarine and old coastal depot; no murder knowledge",
+      "Jar_Jar": "Knows Brian musical/status claims, old landing route, former collaborator; no murder knowledge, no demonstrated reading of covered insult",
+      "Baldur": "Saw minor treatment success; experienced failed trial; heard sales reframing; no new mistletoe/future lore",
+      "Dr_Evil": "Witnesses trial, failure and killing; no omniscient Brian whereabouts",
+      "others": "No report to Sins/Kratos/Mimir yet"
+    },
+    "developments": [
+      "Adult local imitation spreads across actual days; Brian calls it fandom and disrupts activity attempting credit/control",
+      "Brian briefly collaborates rhythmically then derails it for personal billing",
+      "Brian learns small piece of Shake's cadence through practice and falsely claims original credit",
+      "Shang's independent treatment business ends in fatal confrontation; any future ordinary live Shang conflict displaced"
+    ],
+    "pending": "Starkiller actual return/Chris vehicle; actual Brian route toward Kratos/Mimir; any report of Baldur requires carrier; remaining66–69 unwritten."
+  },
+  "revised_E63_R21_delivery": {
+    "change_id": "S7NS_E63_R21_CHAT_DELIVERY_RECONCILIATION_20261024",
+    "episode": 63,
+    "title": "Force-Fed",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024.txt",
+    "manuscript_sha256": "33a8f5bff8ae51d8d215e5d172a536ba8816b1e8090b8abfaa148a19f9623444",
+    "frozen_preparation_checkpoint": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024_Checkpoint.json",
+    "evidence": "Immediately preceding assistant final visibly delivered complete revised63 from its title to the caravan-rut departure; user now requests play ep64. This is delivery evidence, not author acceptance or a machine-exported chat byte comparison. Saved manuscript/Drive copy verified.",
+    "actual_latest_chronological_episode_preserved": 65,
+    "next_new_episode": 66,
+    "reconciled_delta": {
+      "candidate_only": false,
+      "effective_only_after": "Complete actual63 delivery observed in preceding turn",
+      "episode": 63,
+      "Brian": "Conscious, walking on caravan ruts around the dune near the northern Shurima salvage yard; no collapse or Jabba/Jar Jar meeting yet",
+      "Starkiller": "Walking north toward the landing; has actual old coastal lead and Brian's vehicle sketch/map; no arrival at Chris or vehicle transfer",
+      "skills": {
+        "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+        "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+      },
+      "injuries": "Brian sore wrist from disarm and shoulder/body from dune landing; no fracture depicted, no instant healing; original downstream dehydration remains reachable",
+      "custody": {
+        "Clifford_actual_saber": "Brian; one theft in62 retained; hilt intact",
+        "journal": "Brian; full original FORCE-FED, signed To B. Moo / I loved the wordplay, audience note, Shake note retained",
+        "poster": "Brian, unburned;64 breakup remains subsequent",
+        "water": "Container ruptured against stone during shove; contents lost; no replenishment",
+        "map_and_sketch": "Starkiller; supplied voluntarily after the agreed performance, feedback, actual lesson and requested signature"
+      },
+      "knowledge": "Brian hears narrow echo Not back there, cannot infer its destination/hidden history. Starkiller knows Brian has a rare limited object-echo response and novice saber instruction; no automatic Shake-murder knowledge. Wade narrates seeded current action and known history only; Brian cannot hear him.",
+      "preserved62": "Original deliberate Shake murder, collaboration motive, single saber theft, departure, safe Jack fishing and actual report remain; no62 manuscript rewritten",
+      "easter_removal": {
+        "status": "APPLIED_IN_THIS_REVISION_CANDIDATE",
+        "Jesus": "No new63 resurrection or camp entrance; earlier Jesus history preserved. Original63 remains immutable history of prior delivered cut.",
+        "relics": "Existing cross/crown custody unchanged; no new request, transfer or inspection",
+        "Sins_common_purse": 2491,
+        "reason": "Original62 balance2491; original63 two-silver Easter purchase omitted. No new expenditure in this63 revision."
+      },
+      "unchanged_other_funds": {
+        "Daniel_separate": 110,
+        "Kaze_personal": 0,
+        "TPP_common": 166,
+        "TPP_separate_receipt": 5
+      },
+      "coastal_staging": "No new household switch or Meatwad exterior egg-hunt release; preserve last actual pre-Easter positions. Brief Kaze gossip quote retained; no fabricated domestic replacement.",
+      "post65_dependency_projection": {
+        "original65_manuscript_unchanged": true,
+        "Shang_Tsung": "Remains killed by Baldur65; no living restoration",
+        "Brian_JarJar_Jabba_poster_outcomes": "Preserved",
+        "required_future_reconciliation": [
+          "Carry limited psychometry/novice Trakata acquisition into revised64–65 checkpoints without adding unperformed use",
+          "Carry revised Sins purse2491 rather than old2489",
+          "Remove original63 resurrection/camp-presence inheritance; preserve earlier Jesus history",
+          "Preserve Brian original65 present location and nextNEW66; do not rewind current delivery cursor to63"
+        ]
+      }
+    },
+    "originals_preserved": true
+  },
+  "preserved_prior_episode_records": [
+    {
+      "episode": 63,
+      "title": "A Better Picture",
+      "feature_span": [
+        62,
+        63
+      ],
+      "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7",
+      "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E62_E63/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 64,
+      "title": "A Little Feeling",
+      "feature_span": [
+        64,
+        65
+      ],
+      "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+      "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+      "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 65,
+      "title": "A Little Feeling",
+      "feature_span": [
+        64,
+        65
+      ],
+      "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+      "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+      "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED"
+    }
+  ],
+  "prepared_E64_A_Little_Feeling_R21_20261024": {
+    "change_id": "S7NS_E64_A_LITTLE_FEELING_R21_PLAY_20261024",
+    "episode_span": [
+      64
+    ],
+    "title": "A Little Feeling",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024.txt",
+    "checkpoint": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Checkpoint.json",
+    "receipt": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Receipt.json",
+    "manuscript_sha256": "a4da9c7f1858cda7cf0e1bf42bbe255d313d3ca6343733a34676edb9fbb195a6",
+    "author_acceptance": "NOT_ASSERTED",
+    "original_preserved": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "next_new_episode": 66,
+    "delivery_reconciliation": "continuity/episodes/E64/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+  },
+  "prior_active_revision_request_before_E64_R21": {
+    "episode_span": [
+      63
+    ],
+    "dependent_departure_episode": 62,
+    "original": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+    "brief": "continuity/editorial/E63_First_Revision_Comedy_Action_And_Rap_Ideas_20261023.md",
+    "status": "SEVEN_POINT_DIRECTION_AUTHOR_SELECTED_WITH_R11_ADDITIONS; RESEARCH_AND_NEW_OPTIONS_SAVED; REPLACEMENT_NOT_WRITTEN",
+    "change_id": "S7NS_REVISION_CONFIRMATION_FORCE_LOYALTY_R11_20261023",
+    "play_authorized": false,
+    "author_scope": "Seven items confirmed; real Brian Force lesson reveals rare potential (exact power open); remove Jesus/Easter; Chris negotiates and Billy protects him if bullied; approved new rap awaits author lyric edits; apply project voice now",
+    "deferred_revision": {
+      "episode_span": [
+        64,
+        65
+      ],
+      "original": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+      "review": "continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md",
+      "status": "SOURCE_COMPARISON_AND_FOUR_CHARACTER_RESEARCH_COMPLETE_REPLACEMENT_NOT_WRITTEN",
+      "play_authorized": false,
+      "author_scope": "R9 applies to revised64–65; nextnew66 separate",
+      "research": "research/StarWars_E64_E65_Speech_Behavior_Fidelity_20261023.md",
+      "review_change_id": "S7NS_E64_E65_SOURCE_COMEDY_FIDELITY_20261023",
+      "research_status": "FOCUSED_PRIMARY_TEXT_SPEECH_AND_BEHAVIOR_PASS_COMPLETE; REPLACEMENT_APPLICATION_PENDING",
+      "source_review_service_readback": {
+        "change_id": "S7NS_E64_E65_SOURCE_COMEDY_FIDELITY_20261023",
+        "github": {
+          "status": "READBACK_EXACT",
+          "research_blob_sha1": "76482f885810f8029ca921d11599c6191e769eee",
+          "review_blob_sha1": "78100319a0faf268be0293fd7a2d233cdc9b4d85",
+          "author_blob_sha1": "eb4e9a0a2320cc504fac462b4ec1e21f8fb870e1"
+        },
+        "airtable": {
+          "status": "READBACK_EXACT_AFFECTED_SCOPE",
+          "base_id": "appKCCr9zg0rsfbOI",
+          "table_id": "tbl5dFC7den6PyDSw",
+          "record_id": "reccW8tbgjVA9SBfb"
+        },
+        "notion": {
+          "status": "READBACK_CONTENT_VERIFIED_MARKDOWN_ESCAPES_NORMALIZED",
+          "page_id": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a"
+        },
+        "drive": {
+          "status": "READBACK_EXACT_TEXT",
+          "file_id": "1NFGd9tfbl7TTGHGvbl5e3qGTnp9P1Bk7"
+        },
+        "original_manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+        "story_time_advanced": 0,
+        "replacement_written": false,
+        "play_authorized": false
+      }
+    },
+    "downstream_reconciliation": "Check actual63 Jesus/custody/funds and64–65 dependencies only when replacement exists; original history unchanged by brainstorm",
+    "latest_additions": "continuity/editorial/S7NS_R11_Force_Training_Billy_Loyalty_20261023.md",
+    "new_proposals": [
+      "Group portrait replacement for Easter",
+      "Specific limited transport deal and lesson details"
+    ],
+    "latest_author_addition": "continuity/author/S7NS_Reunion_Approval_Trakata_TTS_R13_20261023.md",
+    "training_selection": "AUTHOR_SELECTED_COMPACT_PSYCHOMETRY_FOR_REVISION; NOT_YET_ENACTED"
+  },
+  "revised_E64_R21_delivery": {
+    "change_id": "S7NS_E64_R21_CHAT_DELIVERY_RECONCILIATION_20261024",
+    "episode": 64,
+    "title": "A Little Feeling",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024.txt",
+    "manuscript_sha256": "a4da9c7f1858cda7cf0e1bf42bbe255d313d3ca6343733a34676edb9fbb195a6",
+    "frozen_preparation_checkpoint": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Checkpoint.json",
+    "evidence": "Complete preceding assistant final visible from Episode64 title through The fire bent in the wind, and the last corner burned. Current user requests play ep65. Frozen local manuscript matches fresh Drive text exactly. Chat visibility is not a machine-exported byte comparison or author acceptance.",
+    "actual_latest_chronological_episode_preserved": 65,
+    "next_new_episode": 66,
+    "reconciled_end_state": {
+      "candidate_only": false,
+      "episode": 64,
+      "location": "Northern Shurima water stop, same recovery night; Brian by poster fire, Jar Jar and Jabba remain at stop",
+      "Brian": "Conscious, recovering; sore wrist/shoulder inherited63 and sore but moving fingers from cart wheel; no fracture depicted or instant cure",
+      "Jar_Jar": "Scraped palms and shoulder impact from stopping cart; independently negotiating supplies and northbound route",
+      "custody": {
+        "saber": "Single Clifford saber retained Brian; two controlled iron cuts, no transfer or combat upgrade",
+        "journal": "Starkiller signature and Shake note retained; original Jar Jar insult and attempted replacement crossed out physically; raw source lyrics unchanged",
+        "poster": "Kissed, dropped into fire, completely burned; no replacement",
+        "Brian_coins": "Three silver paid by Jabba, retained; no assertion of earlier total",
+        "supplies": "Food/water/lodging bargained by Brian; Jar Jar has conditional work-for-supplies agreement, no departure completed"
+      },
+      "knowledge": {
+        "Jabba": "Useful old coastal Dr Evil/submarine/depot lead; heard opening of actual rap; no Shake murder knowledge or compulsory future contract",
+        "Jar_Jar": "Brian claims old northern route and unusual prior head history in rap; sees authentic compliment, not covered insult; no murder knowledge",
+        "Brian": "Recognizes Jabba/Jar Jar, not fluent Huttese/Jawa/Tusken; accepts Jar Jar route invitation",
+        "Wade": "Only legitimately narrated/observed information; Brian cannot hear him"
+      },
+      "physical_consequences": [
+        "Iron strap cut and cart fitting repaired",
+        "Gate stone corner chipped",
+        "Cart/load saved without destroyed water jars",
+        "Jar Jar palms sore, Brian fingers sore"
+      ],
+      "skills_inherited": {
+        "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+        "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+      },
+      "imitation": "Initial adult discoverer copying/retelling only; later multi-day spread/strip/ass-flash/fandom remains65",
+      "offstage": "Revised63 Sins2491/no newJesus/no egg-hunt switch carry; original65 actual Shang death and all other outcomes retained as later timeline; no new synchronization",
+      "next_revision": 65,
+      "next_new_episode": 66
+    },
+    "originals_preserved": true
+  },
+  "current_actual_after_E64": {
+    "candidate_only": false,
+    "episode": 64,
+    "location": "Northern Shurima water stop, same recovery night; Brian by poster fire, Jar Jar and Jabba remain at stop",
+    "Brian": "Conscious, recovering; sore wrist/shoulder inherited63 and sore but moving fingers from cart wheel; no fracture depicted or instant cure",
+    "Jar_Jar": "Scraped palms and shoulder impact from stopping cart; independently negotiating supplies and northbound route",
+    "custody": {
+      "saber": "Single Clifford saber retained Brian; two controlled iron cuts, no transfer or combat upgrade",
+      "journal": "Starkiller signature and Shake note retained; original Jar Jar insult and attempted replacement crossed out physically; raw source lyrics unchanged",
+      "poster": "Kissed, dropped into fire, completely burned; no replacement",
+      "Brian_coins": "Three silver paid by Jabba, retained; no assertion of earlier total",
+      "supplies": "Food/water/lodging bargained by Brian; Jar Jar has conditional work-for-supplies agreement, no departure completed"
+    },
+    "knowledge": {
+      "Jabba": "Useful old coastal Dr Evil/submarine/depot lead; heard opening of actual rap; no Shake murder knowledge or compulsory future contract",
+      "Jar_Jar": "Brian claims old northern route and unusual prior head history in rap; sees authentic compliment, not covered insult; no murder knowledge",
+      "Brian": "Recognizes Jabba/Jar Jar, not fluent Huttese/Jawa/Tusken; accepts Jar Jar route invitation",
+      "Wade": "Only legitimately narrated/observed information; Brian cannot hear him"
+    },
+    "physical_consequences": [
+      "Iron strap cut and cart fitting repaired",
+      "Gate stone corner chipped",
+      "Cart/load saved without destroyed water jars",
+      "Jar Jar palms sore, Brian fingers sore"
+    ],
+    "skills_inherited": {
+      "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+      "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+    },
+    "imitation": "Initial adult discoverer copying/retelling only; later multi-day spread/strip/ass-flash/fandom remains65",
+    "offstage": "Revised63 Sins2491/no newJesus/no egg-hunt switch carry; original65 actual Shang death and all other outcomes retained as later timeline; no new synchronization",
+    "next_revision": 65,
+    "next_new_episode": 66
+  },
+  "prepared_E65_A_Little_Feeling_R21_20261024": {
+    "change_id": "S7NS_E65_A_LITTLE_FEELING_R21_PLAY_20261024",
+    "episode_span": [
+      65
+    ],
+    "title": "A Little Feeling",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024.txt",
+    "checkpoint": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024_Checkpoint.json",
+    "receipt": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024_Receipt.json",
+    "manuscript_sha256": "494a70e0aeb9e00296184453499ad610a6b26950610f016375a7b11ff3464437",
+    "author_acceptance": "NOT_ASSERTED",
+    "original_preserved": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "next_new_episode": 66,
+    "delivery_reconciliation": "continuity/episodes/E65/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+  },
+  "prior_active_revision_request_before_E65_R21": {
+    "episode_span": [
+      64,
+      65
+    ],
+    "original": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "brief": "continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md",
+    "status": "REVISED64_PREPARED_PENDING_DELIVERY; REVISED65_UNWRITTEN",
+    "play_authorized_episode_span": [
+      64
+    ],
+    "play_authorized": true,
+    "prepared_replacement": {
+      "change_id": "S7NS_E64_A_LITTLE_FEELING_R21_PLAY_20261024",
+      "episode_span": [
+        64
+      ],
+      "title": "A Little Feeling",
+      "status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "manuscript": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024.txt",
+      "checkpoint": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Checkpoint.json",
+      "receipt": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Receipt.json",
+      "manuscript_sha256": "a4da9c7f1858cda7cf0e1bf42bbe255d313d3ca6343733a34676edb9fbb195a6",
+      "author_acceptance": "NOT_ASSERTED",
+      "original_preserved": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+      "next_new_episode": 66
+    },
+    "completed_revision63": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+    "dependent62": "Original preserved; no replacement62 authorized or needed for delivered63",
+    "training_selection": "Limited psychometry/novice Trakata actually acquired in revised63; no new use in64",
+    "author_scope": "Single64 request; preserve all actual65 outcomes; no66 construction/PLAY"
+  },
+  "revised_E65_R21_delivery": {
+    "change_id": "S7NS_E65_R21_CHAT_DELIVERY_RECONCILIATION_20261024",
+    "episode": 65,
+    "title": "A Little Feeling",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024.txt",
+    "manuscript_sha256": "494a70e0aeb9e00296184453499ad610a6b26950610f016375a7b11ff3464437",
+    "frozen_preparation_checkpoint": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024_Checkpoint.json",
+    "evidence": "Complete preceding Episode65 assistant final observed, ending with Brian claiming All me; current request play ep66-67. Fresh Drive65 text retrieved; saved final is unchanged. This is conversational delivery evidence, not a machine-exported chat byte comparison or author acceptance.",
+    "reconciled_end_state": {
+      "candidate_only": false,
+      "elapsed": "Brian strand: three mornings since64 poster burning; leaves water stop with Jar Jar/northbound travelers at noon. Coastal strand separate; no exact synchronization/day number invented.",
+      "locations": {
+        "Brian": "Walking north from northern Shurima water stop toward landing with Jar Jar and northbound travelers; not at landing or Kratos/Mimir yet",
+        "Jar_Jar": "Same route, independent objective to seek homeward information",
+        "Jabba": "Water stop; no palace, fleet or newly acquired saber",
+        "Dr_Evil": "Damaged demonstration shelter at coastal export-depot berth",
+        "Baldur": "Left shelter on foot by nearby road; destination unresolved",
+        "Shang_Tsung": "Dead, body at shelter's stone foundation",
+        "others": "Last observed63 positions retained as last observed, no assertion time freezes offstage"
+      },
+      "custody": {
+        "saber": "Same stolen Clifford saber wrapped with Brian; no new65 combat use or upgrade",
+        "journal": "Brian; Starkiller signature intact; Jar Jar insult crossed out, replacement crossed out; new fame notes; Shake encouraging note retained",
+        "poster": "Burned64; empty place in bag acknowledged; no replacement",
+        "Brian_coins": "Three silver received from Jabba, retained; previous loose cash unspecified",
+        "supplies": "Brian and Jar Jar carry actual provisions for next walk; no unlimited replenishment",
+        "Baldur_purse": "Paid to Shang, then Evil took from corpse and returned it to Baldur; amount uncounted",
+        "TPP_funds": "Prior166+separate5 baseline. New service receipts, venue arrangement and damage unquantified; do not assert exact new total",
+        "other_funds": "Sins2491 from revised63 (no two-silver Easter purchase); Daniel110 separate; Kaze0. Original65 makes no new change to these funds."
+      },
+      "life": {
+        "Shake": "Remains dead",
+        "Shang_Tsung": "Killed65 by Baldur skull impacts; compact fatal selection resolved",
+        "Baldur": "Alive; intact enchantment, no sensation restored",
+        "Brian": "Alive; gradual recovery with food/water/rest. Limited psychometry and novice Trakata inherited from delivered revised63; no additional power or talent theft in original64–65."
+      },
+      "knowledge": {
+        "Jabba": "Brian directly identifies Dr Evil, submarine and old coastal depot; no murder knowledge",
+        "Jar_Jar": "Heard actual TPP lyric excerpt and Brian founding/departure claim, sees successful musical collaboration; sees Shake note, hears evasive creative differences and false All me credit; no murder knowledge or new reading of covered insult",
+        "Baldur": "Saw minor treatment success; experienced failed trial; heard sales reframing; no new mistletoe/future lore",
+        "Dr_Evil": "Witnesses Baldur sensation complaint, failed treatment and killing, direction of road departure and appearance; no spoken name acquired, no omniscient next destination/Brian location",
+        "others": "No report to Sins/Kratos/Mimir yet"
+      },
+      "developments": [
+        "Shang effective minor treatment and exploitative relief pitch preserved; actual65 death remains decisive",
+        "Broken slab halves, posts, roof, rear wall, platform and sign have continuous physical damage; no rebuilt props",
+        "Evil saves box, attempts corpse-purse theft then returns it to Baldur; orders immediate salvage, shelter closed; body remains at foundation",
+        "Adult local imitation spreads over actual days; hip/knee movements, cloth routine, ass-cheek flashes retained; some keep working",
+        "Brian genuinely interprets imitation as fandom, succeeds at live rhythm collaboration then disrupts it for credit",
+        "Jabba gets blocked trade entrance cleared; Jar Jar chooses departure; Brian knowingly chooses to join",
+        "Brian writes fame claims, preserves Shake note and falsely claims practiced cadence as his own"
+      ],
+      "pending": "Revised63–65 delivered provisionally. Next NEW66 authorized with67 by current request; this reconciliation does not enact them. Baldur lead/reunion and all other unperformed threads remain pending.",
+      "inherited_revised63_state": {
+        "skills": {
+          "psychometry": "First involuntary object sound/emotion echo, locally seeded handle event; limited repeat emotional impression, not reliable playback, mind reading, combat download or telekinesis mastery",
+          "Trakata": "One controlled static-target success after correction; novice timing, distance and loss-of-guard lesson; no mastery or guaranteed bypass"
+        },
+        "Jesus": "No new63 resurrection/camp appearance inherited; earlier history retained",
+        "coastal_positions": "No63 egg-hunt switch/release inherited; other offstage positions not fabricated",
+        "reconciliation": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+        "original65_outcomes_preserved": true
+      },
+      "inherited_revised64_state": {
+        "reconciliation": "continuity/episodes/E64/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+        "poster": "Burned64, not replaced",
+        "journal": "Insult and replacement crossed out; original lyrics source/signature preserved",
+        "physical_consequences": "Cart fitting repaired; gate corner chipped; Brian sore fingers/wrist/shoulder and Jar Jar scraped palms follow normal recovery through three mornings",
+        "knowledge": "Jar Jar saw limited rap excerpt and authentic signature, not insult; Jabba has real old coastal lead, no murder knowledge",
+        "original65_outcomes_preserved": true
+      },
+      "injuries": {
+        "Brian": "Prior wrist/shoulder and64 fingers still tender but functional after rest; no miraculous healing",
+        "Jar_Jar": "64 scraped palms healing, functional; no new injury",
+        "Shang": "Hand crushed, fatal skull impacts; dead",
+        "Baldur": "Enchantment intact, no sensation restored; displaced by actual force; no new elemental charge or universal soul immunity asserted"
+      }
+    },
+    "originals_preserved": true
+  },
+  "prepared_E66_E67_Professional_Courtesy_R21_20261024": {
+    "change_id": "S7NS_E66_E67_PROFESSIONAL_COURTESY_R21_PLAY_20261024",
+    "episode_span": [
+      66,
+      67
+    ],
+    "title": "Professional Courtesy",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024.txt",
+    "manuscript_sha256": "4bcb86f3b376f782878edbf80e9a229e8baec0f0f04f1adbf7eb1754a5ec0f02",
+    "checkpoint": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Checkpoint.json",
+    "receipt": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Receipt.json",
+    "author_acceptance": "NOT_ASSERTED",
+    "candidate_next_after_delivery": 68,
+    "pre_delivery_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+    "reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+  },
+  "prepared_E66_E67_candidate_next_state": {
+    "candidate_only": true,
+    "after_episode": 67,
+    "elapsed": "One coastal afternoon; several days have elapsed since62. Starkiller real landing/crossing/depot travel completed before encounter. No exact synchronized Brian/coastal day-number invented.",
+    "locations": {
+      "Sins": "Coastal export-depot ropewalk apron; Kaze/Arthur/Daynah/Mahnah exterior, Chris exterior beside deployed Subaru, Billy interior",
+      "R2_D2": "Physically at ropewalk, chose to assist maintenance and decline road trips; outside vehicle",
+      "Starkiller": "Left car at upper-road fork above harbor; continuing on foot, next destination not established",
+      "TPP": "Dr Evil/Dutch/Clifford and one surviving participating crewman at damaged pavilion/service boat; submarine remains outer berth",
+      "Brian_Jar_Jar_Baldur": "Last observed revised65 positions/knowledge retained; no new scene relocates them"
+    },
+    "funds": {
+      "Sins_common": 2851,
+      "Sins_delta": 360,
+      "Daniel_separate": 110,
+      "Kaze_personal": 0,
+      "TPP_job_fee_earned_and_received": 360,
+      "TPP_job_fee_stolen": 360,
+      "TPP_prior_balance": "Prior166 plus separate5, subsequent65 receipts/damage unquantified; no invented exact new total or contract payment"
+    },
+    "custody": {
+      "vehicle": "Same Chris blue/gold Subaru, deployed road form; functional after shot driver mirror, starred ballistic driver glazing, torn front wing and barrier collision. Protected glass held; run-flat tires not defeated. Mount secured/wire isolated with R2; replacement mirror/glazing still needed. Fuel consumed, no numeric reserve invented; no flight/laser/overdrive/nitrous discharge. Ball retained Chris.",
+      "chart": "Starkiller original coastal chart traded to Chris for completed road trip; glove compartment. Brian vehicle sketch retained Starkiller.",
+      "cash": "All three120-silver bags taken, physically swallowed/released by Billy then counted into common purse by Arthur; no duplicated money.",
+      "guard_gun": "Daynah picked up Vessa guard short gun; no firing or later disposal shown; retained unless later evidence changes it.",
+      "TPP_new_weapons": "Dr Evil took captured occupier pistol, fired once, retained. Clifford handed gallery dead man rifle to crew; exact post-raid holder/location not newly certified.",
+      "receipt": "Vessa signed360 fee receipt, retained Dr Evil.",
+      "unchanged": "Single stolen Clifford saber remains Brian with journal/signature/Shake note and3silver; Busta poster burned. Existing Maul hilt Arthur and Daniel spear Kaze custody insideBilly, separatepurse110, other protected inventories preserved."
+    },
+    "injuries": {
+      "Kaze": "Clifford shoulder shot closed by ending under existing recovery; thick black blood and stone dust remain on skin/clothes; no new armor, flight or power",
+      "Arthur": "Dutch punched/split lip, almost closed at end; no gunshot injury",
+      "Dutch": "Upper-arm graze66, bandaged/bleeding, reknotted67; gun-hand impact against desk, no invented fracture; earlier head injury not reset",
+      "Clifford": "Small cheek splinter cut66, crooked neck unchanged, walking; no new Force powers or lost saber replacement",
+      "Dr_Evil": "Punched ribs66 remain sore; no specified fracture",
+      "others": "No new injury asserted"
+    },
+    "shots": {
+      "Clifford": {
+        "66": 4,
+        "67": 4,
+        "reloads": "Four spent replaced after66 operation and four after67; real carried supplies reduced; no numeric reserve invented"
+      },
+      "Dutch": {
+        "66": 4,
+        "67": 1,
+        "reload": "After66 shown; no invented reserve"
+      },
+      "Dr_Evil": 1,
+      "Chris": 0,
+      "Arthur": 0,
+      "opponents": "Finite shots portrayed, no global total certified"
+    },
+    "outcomes": [
+      "TPP genuinely clears occupied pavilion while preserving cashroom/building usability; fee earned and received before Sins take it during collection",
+      "Arthur initiates robbery for money and Dutch grievance; refuses killing Dutch while forcibly disarming him; permits exit, no reconciliation",
+      "Daynah chooses upper-room strike, tears wall/frame, braces sagging lintel on desk; Mahnah independently tackles/drags/pins armed guard, releases on Daynah cue",
+      "Chris taunt draws Clifford mirror/glass shots; attempts vehicular interception, damages barrier and blocks passage; loses mirror/panel integrity, protection remains useful",
+      "Kaze takes water-route bag, kills crewman, deliberately destroys separate outboard pier to deny bypass, kills guard after knife reach; no righteous victim retrofit",
+      "Billy independently shields Chris by legitimate exterior takeover; Clifford challenges incompatibility of sincere fishing refuge and robbery; no retroactive joke/cure/forgiveness",
+      "TPP chooses withdrawal against disparity; Dutch names own enemies, Dr Evil keeps receipt and orders recovery of dead crewman; no new revenge contract enacted"
+    ],
+    "casualties_custody": {
+      "operation66": "Six occupiers killed; one captured/bound and handed to Vessa guard; two flee by skiff; no pursuit closure fabricated",
+      "robbery67": "Kaze kills one existing unnamed TPP crewman and one Vessa guard; dead crewman caught under broken pier, retrieval ordered but not completed. Vessa, Dutch, Clifford, Dr Evil survive. No aggregate collateral casualty total asserted.",
+      "held_occupier": "Still Vessa custody, not automatically the same guard killed later; no Billy prisoner intake",
+      "prior_deaths": "Shang65, Shake62 and all established deaths preserved; Daniel departure59 retained"
+    },
+    "damage": "Pavilion gallery/table/bullet damage66 remained usable. Daynah tears office wall and terrace railing67; desk braces lintel. Kaze destroys adjacent three-span outer pier/arches/capstan/railings; rubble changes access and harbor obstruction. Service boat capsized, righted by Dutch/survivingcrew; not certified repaired. Road barrier shattered; no instant repair.",
+    "knowledge": {
+      "Starkiller": "Met Chris/Arthur/Billy voice, recognized existing Kaze acquaintance; sees authentic vehicle transform and R2, no personal R2 memory/translation or offworld specification. Chart trade and trip completed; no membership, theft or fight.",
+      "Arthur": "First automobile encounter and ride now occurred; horsepower explanation retained; no repeated first discovery later.",
+      "TPP_Vessa_witnesses": "Actual Sins attack/identities seen, cash theft and pier destruction known locally; no automatic global broadcast",
+      "R2": "No literal English dialogue/Chris translation; choices independent",
+      "Wade": "Sole ordinary narrator; only authorized Kaze/Chris address him; Brian absent and still cannot hear him"
+    },
+    "pending": "Next68 only after complete66–67 delivery reconciliation and a new PLAY authorization. Brian/Baldur art lead/Kratos song, R21 future Bane contract, newer roster and later outline units remain unperformed; no money from stolen360 available to TPP contract."
+  },
+  "preserved_pre_E66_E67_delivery_router": {
+    "last_delivered_episode": 65,
+    "current_delivered_episode": 65,
+    "latest_chat_delivered_episode": 65,
+    "next_episode": 66,
+    "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+    "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+    "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+    "delivery_reconciliation": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+    "state_owner": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+    "state_rule": "Actual delivered through65; R9 comedy-core/signed-rap direction in current scoped owner controls forward work. Playback held.",
+    "prepared_episode": {
+      "episode_span": [
+        60,
+        61
+      ],
+      "title": "Customer Service",
+      "status": "PRESERVED_R6_DRAFT_R7_REVISION_REQUIRED_BEFORE_DELIVERY",
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023.txt",
+      "manuscript_sha256": "530dd2c24a7da5f26566f049ddabcdc0ef50674897f75a68cfdef357d5a79d04",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023_Checkpoint.json",
+      "drive_manuscript_id": "19FwW5sLC_-Ld8BqdCEQrJpZx4BR7_Fhy",
+      "drive_checkpoint_id": "12CmwEtviJpcxRgujZ_-VDBtGHZfhAxfk",
+      "airtable_record_ids": [
+        "rec8cj5veGRSW2owr",
+        "recATksnDNbPYkMZz"
+      ],
+      "author_acceptance": "NOT_ASSERTED",
+      "played": false,
+      "pre_R7_status": "DRAFT_COMPLETE_REVIEWED_NOT_PLAYED"
+    },
+    "current_playback_request": {
+      "author_text": "play ep66-67",
+      "episode_span": [
+        66,
+        67
+      ],
+      "revision": false,
+      "status": "AUTHORIZED_PREPARED_DELIVERY_PENDING",
+      "extends_to_other_episodes": false
+    },
+    "current_prepared_episode_count": 2
+  },
+  "as_of": "2026-10-24",
+  "current_actual_after_E67": {
+    "candidate_only": false,
+    "after_episode": 67,
+    "elapsed": "One coastal afternoon; several days have elapsed since62. Starkiller real landing/crossing/depot travel completed before encounter. No exact synchronized Brian/coastal day-number invented.",
+    "locations": {
+      "Sins": "Coastal export-depot ropewalk apron; Kaze/Arthur/Daynah/Mahnah exterior, Chris exterior beside deployed Subaru, Billy interior",
+      "R2_D2": "Physically at ropewalk, chose to assist maintenance and decline road trips; outside vehicle",
+      "Starkiller": "Left car at upper-road fork above harbor; continuing on foot, next destination not established",
+      "TPP": "Dr Evil/Dutch/Clifford and one surviving participating crewman at damaged pavilion/service boat; submarine remains outer berth",
+      "Brian_Jar_Jar_Baldur": "Last observed revised65 positions/knowledge retained; no new scene relocates them"
+    },
+    "funds": {
+      "Sins_common": 2851,
+      "Sins_delta": 360,
+      "Daniel_separate": 110,
+      "Kaze_personal": 0,
+      "TPP_job_fee_earned_and_received": 360,
+      "TPP_job_fee_stolen": 360,
+      "TPP_prior_balance": "Prior166 plus separate5, subsequent65 receipts/damage unquantified; no invented exact new total or contract payment"
+    },
+    "custody": {
+      "vehicle": "Same Chris blue/gold Subaru, deployed road form; functional after shot driver mirror, starred ballistic driver glazing, torn front wing and barrier collision. Protected glass held; run-flat tires not defeated. Mount secured/wire isolated with R2; replacement mirror/glazing still needed. Fuel consumed, no numeric reserve invented; no flight/laser/overdrive/nitrous discharge. Ball retained Chris.",
+      "chart": "Starkiller original coastal chart traded to Chris for completed road trip; glove compartment. Brian vehicle sketch retained Starkiller.",
+      "cash": "All three120-silver bags taken, physically swallowed/released by Billy then counted into common purse by Arthur; no duplicated money.",
+      "guard_gun": "Daynah picked up Vessa guard short gun; no firing or later disposal shown; retained unless later evidence changes it.",
+      "TPP_new_weapons": "Dr Evil took captured occupier pistol, fired once, retained. Clifford handed gallery dead man rifle to crew; exact post-raid holder/location not newly certified.",
+      "receipt": "Vessa signed360 fee receipt, retained Dr Evil.",
+      "unchanged": "Single stolen Clifford saber remains Brian with journal/signature/Shake note and3silver; Busta poster burned. Existing Maul hilt Arthur and Daniel spear Kaze custody insideBilly, separatepurse110, other protected inventories preserved."
+    },
+    "injuries": {
+      "Kaze": "Clifford shoulder shot closed by ending under existing recovery; thick black blood and stone dust remain on skin/clothes; no new armor, flight or power",
+      "Arthur": "Dutch punched/split lip, almost closed at end; no gunshot injury",
+      "Dutch": "Upper-arm graze66, bandaged/bleeding, reknotted67; gun-hand impact against desk, no invented fracture; earlier head injury not reset",
+      "Clifford": "Small cheek splinter cut66, crooked neck unchanged, walking; no new Force powers or lost saber replacement",
+      "Dr_Evil": "Punched ribs66 remain sore; no specified fracture",
+      "others": "No new injury asserted"
+    },
+    "shots": {
+      "Clifford": {
+        "66": 4,
+        "67": 4,
+        "reloads": "Four spent replaced after66 operation and four after67; real carried supplies reduced; no numeric reserve invented"
+      },
+      "Dutch": {
+        "66": 4,
+        "67": 1,
+        "reload": "After66 shown; no invented reserve"
+      },
+      "Dr_Evil": 1,
+      "Chris": 0,
+      "Arthur": 0,
+      "opponents": "Finite shots portrayed, no global total certified"
+    },
+    "outcomes": [
+      "TPP genuinely clears occupied pavilion while preserving cashroom/building usability; fee earned and received before Sins take it during collection",
+      "Arthur initiates robbery for money and Dutch grievance; refuses killing Dutch while forcibly disarming him; permits exit, no reconciliation",
+      "Daynah chooses upper-room strike, tears wall/frame, braces sagging lintel on desk; Mahnah independently tackles/drags/pins armed guard, releases on Daynah cue",
+      "Chris taunt draws Clifford mirror/glass shots; attempts vehicular interception, damages barrier and blocks passage; loses mirror/panel integrity, protection remains useful",
+      "Kaze takes water-route bag, kills crewman, deliberately destroys separate outboard pier to deny bypass, kills guard after knife reach; no righteous victim retrofit",
+      "Billy independently shields Chris by legitimate exterior takeover; Clifford challenges incompatibility of sincere fishing refuge and robbery; no retroactive joke/cure/forgiveness",
+      "TPP chooses withdrawal against disparity; Dutch names own enemies, Dr Evil keeps receipt and orders recovery of dead crewman; no new revenge contract enacted"
+    ],
+    "casualties_custody": {
+      "operation66": "Six occupiers killed; one captured/bound and handed to Vessa guard; two flee by skiff; no pursuit closure fabricated",
+      "robbery67": "Kaze kills one existing unnamed TPP crewman and one Vessa guard; dead crewman caught under broken pier, retrieval ordered but not completed. Vessa, Dutch, Clifford, Dr Evil survive. No aggregate collateral casualty total asserted.",
+      "held_occupier": "Still Vessa custody, not automatically the same guard killed later; no Billy prisoner intake",
+      "prior_deaths": "Shang65, Shake62 and all established deaths preserved; Daniel departure59 retained"
+    },
+    "damage": "Pavilion gallery/table/bullet damage66 remained usable. Daynah tears office wall and terrace railing67; desk braces lintel. Kaze destroys adjacent three-span outer pier/arches/capstan/railings; rubble changes access and harbor obstruction. Service boat capsized, righted by Dutch/survivingcrew; not certified repaired. Road barrier shattered; no instant repair.",
+    "knowledge": {
+      "Starkiller": "Met Chris/Arthur/Billy voice, recognized existing Kaze acquaintance; sees authentic vehicle transform and R2, no personal R2 memory/translation or offworld specification. Chart trade and trip completed; no membership, theft or fight.",
+      "Arthur": "First automobile encounter and ride now occurred; horsepower explanation retained; no repeated first discovery later.",
+      "TPP_Vessa_witnesses": "Actual Sins attack/identities seen, cash theft and pier destruction known locally; no automatic global broadcast",
+      "R2": "No literal English dialogue/Chris translation; choices independent",
+      "Wade": "Sole ordinary narrator; only authorized Kaze/Chris address him; Brian absent and still cannot hear him"
+    },
+    "pending": "Next NEW68 requires explicit PLAY authorization. Current request repeats66–67 as replay, zero additional fictional time. Brian/Baldur lead/Kratos song and other unperformed outline developments remain pending; TPP cannot fund a contract from the stolen360.",
+    "delivery_status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED"
+  },
+  "delivered_E66_E67_R21": {
+    "episode_span": [
+      66,
+      67
+    ],
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+    "manuscript": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024.txt",
+    "manuscript_sha256": "4bcb86f3b376f782878edbf80e9a229e8baec0f0f04f1adbf7eb1754a5ec0f02",
+    "checkpoint": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Checkpoint.json"
+  }
+}
+

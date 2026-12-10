@@ -1,0 +1,1548 @@
+{
+  "status": "SUPERSEDED_SCHEDULE_HISTORICAL_DESIGN_ONLY",
+  "authority": "Explicit latest author approval of finalized main Episodes 18–33 and all latest amendments; approval is not play or installation.",
+  "completed_main_episodes_unchanged": 17,
+  "remaining_source_cards": 26,
+  "proposed_remaining_episodes": 16,
+  "projected_main_total": 33,
+  "billy_specials_counted_separately": 5,
+  "count_rule": "16 is the reviewed assembly result, not a quota. Preserve legible major action; do not invent filler to meet a count or omit a gated encounter to fit one.",
+  "cursor": {
+    "episode": 17,
+    "day": 293,
+    "relative_day": 145
+  },
+  "calendar_rule": "Do not copy old per-card durations as episode-length requirements. Ordinary travel may be compressed in narration while actual geography, elapsed time and resources remain consistent. No time passes from staging.",
+  "presentation": "One opening episode title; no internal scene labels or mini-titles in eventual narration.",
+  "episodes": [
+    {
+      "proposed_public_episode": 18,
+      "title": "What the Label Hides",
+      "source_cards": [
+        "VI.3",
+        "VI.4"
+      ],
+      "story": "The PURPLE PAIN sale creates the maritime obligation. Show its victims, quality pressure and notebook consequence, then follow the paid buyer into the toll confrontation. Billy and Nami resolve their collision; cargo and a genuine grievance carry into Bilgewater.",
+      "compression": "Combine sale, buyer negotiation and departure into one causal sequence. Compress ordinary sea travel; retain actual elapsed days and the guarded harp’s separate custody.",
+      "vecna_integration": "A damaged harbor survey travels with the paid maritime lead. It is a discrepancy to investigate, not knowledge of people currently trapped or a rescue countdown. Neither Nami nor the buyer supplies automatic realm expertise.",
+      "preserved_source_cards": [
+        {
+          "number": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "title": "WHAT THE LABEL HIDES",
+          "cast": [
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Heisenberg",
+            "Jesse Pinkman",
+            "Agent 47",
+            "Ryuk",
+            "Styraatu",
+            "Singed"
+          ],
+          "duels": [],
+          "causal_input": "White's counterfeit investigation intersects the seized line's buyer. A deep-salvage crew has also uncovered Styraatu's harp and mistakes it for a saleable instrument.",
+          "main_beats": [
+            "A verified PURPLE PAIN customer receives the expected temporary enhancement and suffers a loss when it fades. Another receives falsely labeled stock. Their different experiences, receipts and surviving samples establish the distinction; color alone never does.",
+            "47 finds the individually responsible counterfeiter through ordinary reconnaissance. White obtains a real eligible name and face where the source rules permit, then actually uses the Death Note rather than ignoring it for convenience. A named maker's death does not transfer all customers or erase the quality scandal.",
+            "At the shaft, a Chirean salvager begins to respond to the harp's imprisoned presence. Styraatu wants a vessel and access, not to decorate Chris's shelf. The gang stops the transfer by separating the accessible weapon from the endangered bearer; this is interruption of contact, not proof of universal possession immunity.",
+            "Chris refuses a lucrative sale of a sentient weapon he cannot certify safe, partly because he hates being fooled by another living collectible. Billy can physically contain the quarantined harp but no psychic/soul immunity is inferred from invulnerable storage. Competent outside custodians must be physically reached before a transfer.",
+            "Singed offers genuinely useful identification within his surviving freedom/custody state, verified before scene placement. If unavailable, an existing qualified witness carries the bounded comparison; do not silently free him. White and the Sins make a limited paid bargain over the industrial line and separate afterward."
+          ],
+          "planned_exit": "PURPLE PAIN is visibly an established empire with actual victims, quality pressure and a notebook consequence. The harp stays a guarded individual prisoner, not an assimilated upgrade. A paid maritime buyer links the gang's sale to Bilgewater.",
+          "consequential_secondary": "A funded Noxian patron orders replacements through Bilgewater. That keeps the original grievance alive without making every ship part of the Black Rose.",
+          "new_viewer_orientation": "Hemomancy is blood magic; a Darkin weapon contains a person. Chireans are small batlike Zaunites, not automatically villains.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "A qualified keeper is physically reached in Zaun before departure; the Chirean carries Styraatu’s separately isolated harp there under actual handling. It is accepted for a concrete paid obligation, not vaguely stored forever."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 22,
+          "episode": "VI.4",
+          "r": [
+            152,
+            169
+          ],
+          "d": [
+            300,
+            317
+          ],
+          "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+          "title": "THE WATER IS NOT YOURS",
+          "cast": [
+            "Billy",
+            "Chris",
+            "Kaze",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Nami"
+          ],
+          "duels": [
+            "Billy / Nami"
+          ],
+          "causal_input": "The gang sails with the paid sale and its own cargo. Near the destination, the merchant claims rights over a Marai passage-marker and nets used across a ceremonial channel; Nami opposes the physical obstruction.",
+          "main_beats": [
+            "The sea voyage has real elapsed days. Nami is already traveling for her people; no specific new moonstone theft or solved Targon pact is invented.",
+            "Billy values a profitable tow and dislikes being ordered away from water. Nami demands the marker and channel be restored. Their disagreement becomes a genuine aquatic fight when Billy refuses to yield the actual obstructing barge.",
+            "Use Nami's staff, moving water and mobility against Billy's deliberate swimming, banjo, weight and swallowing access. No universal charm, fish-command over Billy or cancellation of his bayou without a valid interaction.",
+            "The outcome is not a required death: Billy deliberately swallows the obstructing nonliving hull for his own salvage value, leaving the passage clear while denying the merchant the levy. Nami gets the immediate safe channel but not ownership of Billy.",
+            "They part with mutual irritation and observed limits. Nami keeps her unresolved search, and the Sins keep the salvaged hull rather than become a permanent rescue crew."
+          ],
+          "planned_exit": "The maritime buyer loses a toll, the gang gains cargo and a credible local grievance. Nami remains an autonomous traveler.",
+          "consequential_secondary": "Ibaaros's harpoon is identified in an actual shipboard record, not already present in the gang's hands.",
+          "new_viewer_orientation": "Nami is a sea-dwelling Marai tidecaller trying to protect her people; Billy is an independent aquatic predator, not her summoned animal.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "An actual deckhand describes an Ibaaros harpoon shipment he handled and gives its recipient/receipt without claiming a known host species."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Lead",
+          "proposed_action": "A maritime buyer brings a damaged harbor survey with a warehouse entrance drawn where there is a solid seawall. Keep the discrepancy attached to a real cargo transaction. It is a lead to investigate, not proof of Vecna; PURPLE PAIN and the guarded harp remain the principal business.",
+          "continuity_and_exit": "Survey stays with its named carrier until an on-page handover.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Corroboration",
+          "proposed_action": "At the reachable coastal destination, verify the survey against the occupied waterfront. A surviving dockworker identifies people trapped beyond the missing entrance. A witnessed opening supplies the first evidence of a second landscape; nobody diagnoses the whole realm from a drawing.",
+          "continuity_and_exit": "Witness testimony and physical observation establish a local rescue need. No instant detour across the world.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Billy / Nami"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VI.3",
+          "exact_source_exit": "PURPLE PAIN is visibly an established empire with actual victims, quality pressure and a notebook consequence. The harp stays a guarded individual prisoner, not an assimilated upgrade. A paid maritime buyer links the gang's sale to Bilgewater."
+        },
+        {
+          "source_card": "VI.4",
+          "exact_source_exit": "The maritime buyer loses a toll, the gang gains cargo and a credible local grievance. Nami remains an autonomous traveler."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 19,
+      "title": "The Other Man’s Winnings",
+      "source_cards": [
+        "VII.1"
+      ],
+      "story": "Arthur’s separate Graves and Twisted Fate duels resolve the single robbery. The gang keeps its due money; the thieves’ grievance changes whom they will work for. The dispute produces the actual armed-cargo approach to Fortune’s gate.",
+      "compression": "One robbery setup and one accounting of the proceeds. Distinct opponents and duels; no repeated introduction or recruitment joke.",
+      "vecna_integration": "No rescue countdown or mandatory cameo. Keep the existing harbor survey with its actual carrier until the destination is reached.",
+      "preserved_source_cards": [
+        {
+          "number": 23,
+          "episode": "VII.1",
+          "r": [
+            170,
+            172
+          ],
+          "d": [
+            318,
+            320
+          ],
+          "location": "Bilgewater, auction wharf and cramped freight lanes",
+          "title": "THE OTHER MAN’S WINNINGS",
+          "cast": [
+            "Arthur",
+            "Graves",
+            "Twisted Fate",
+            "Chris",
+            "Billy",
+            "Kaze",
+            "Daniel",
+            "Briar"
+          ],
+          "duels": [
+            "Arthur / Graves",
+            "Arthur / Twisted Fate"
+          ],
+          "causal_input": "Graves and Twisted Fate steal the gang's actual sale receipt and deposit after a legitimate auction. Arthur follows them because the money is his share too, not because they received a random bounty.",
+          "main_beats": [
+            "Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+            "Arthur forces Graves out of the lane by a material disarm/wound and captures the deposit bag. Graves's survival, if achieved, rests on cover and the changed cash objective; Arthur does not promise a fair rematch.",
+            "Twisted Fate then confronts Arthur separately to recover his partner's stake, using actual cards, deception and bounded transport rather than mind-reading every cybernetic trick. The second duel is its own principal exchange within the same theft pursuit.",
+            "Arthur trades neither his freedom nor the entire haul: he keeps the verified gang money and leaves a physically wounded/disarmed partner accessible to Twisted Fate. The thieves choose recovery over an already-lost second attempt.",
+            "The stolen paperwork exposes the auction's naval backer. Chris does not take either named weapon as an automatic trophy."
+          ],
+          "planned_exit": "Two distinct duels resolve one robbery. The gang keeps its due money, the thieves retain an actual grievance, and their relationship changes who they are willing to work for next.",
+          "consequential_secondary": "A dock witness sells a partial report to Miss Fortune; it contains real acts, not automatic private BELLY knowledge.",
+          "new_viewer_orientation": "Graves is an explosive-tempered outlaw with a shotgun. Twisted Fate is his magical-card-playing partner, not another ordinary gunslinger.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.1",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Resolve the two robbery duels and money grievance without a Vecna interruption. The waterfront emergency has a responsible local response while the gang handles its immediate collision.",
+          "continuity_and_exit": "Do not imply trapped people wait indefinitely for the protagonists; track elapsed time in eventual drafting.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Arthur / Graves",
+        "Arthur / Twisted Fate"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VII.1",
+          "exact_source_exit": "Two distinct duels resolve one robbery. The gang keeps its due money, the thieves retain an actual grievance, and their relationship changes who they are willing to work for next."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "title": "The Harbor That Wasn’t There",
+      "source_cards": [
+        "VII.2"
+      ],
+      "story": "Fortune and Arthur resolve the actual armed-cargo gate through fighting, bounded payment and a verified sale outside her disputed quay. Her chosen disclosure links the theft to Gangplank’s buyer. At that reachable waterfront, investigate the survey discrepancy, witness an actual existing gate and discover missing workers. Rescue those physically reachable through the opening while established creatures pursue. A specific inventory loss carries forward. End the immediate chase by defeating or evading those actual defenders and securing the ordinary approach; no invented magical gate-closure device.",
+      "compression": "Fortune’s refusal changes where the gang can trade and leads to the witnessed anomaly; no separate rescue briefing. Give the incursion and retreat sustained action instead of compressing the rescue to an end tag. The Sins choose their involvement through their actual interests and relationships; no automatic hired-rescuer identity.",
+      "vecna_integration": "First substantial exterior collision: local evidence distinguishes psychic visions from an actual opening. A demonstrated, limited Demogorgon/Demodog presence supplies physical danger, with no army spawned by narration. A connected witness can alert Vecna; his response follows actual hive contact. Do not turn reflected scenery into proof he moved a whole building or created the local realm. Discovery and rescue remain in one continuous interval.",
+      "proposed_public_episode": 20,
+      "preserved_source_cards": [
+        {
+          "number": 24,
+          "episode": "VII.2",
+          "r": [
+            173,
+            176
+          ],
+          "d": [
+            321,
+            324
+          ],
+          "location": "Bilgewater harbor defenses",
+          "title": "WHO GETS TO TAX A THIEF?",
+          "cast": [
+            "Arthur",
+            "Miss Fortune",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Briar"
+          ],
+          "duels": [
+            "Arthur / Miss Fortune"
+          ],
+          "causal_input": "Miss Fortune demands a share and inspection of armed cargo entering territory she is trying to keep from Gangplank. Arthur refuses confiscation under a claim the gang never agreed to.",
+          "main_beats": [
+            "Miss Fortune is neither a random bounty hunter nor automatically a friendly anti-pirate hero. Her control and revenge are at stake; the gang's unregistered weapons are a real risk to her.",
+            "The confrontation begins with terms and becomes an armed contest over the actual cargo gate. Arthur and Fortune use movement, cover, their distinct firearms and firing angles; neither receives bullet immunity from reputation.",
+            "Arthur removes the immediate block without gaining rule of the harbor. Fortune can cut off their profitable market rather than endlessly duel an overwhelmingly augmented opponent.",
+            "They settle on a verified sale outside her contested quay and a bounded payment for the service actually used. It is a costly resolution of a real fight, not the Sins hired to kill every pirate.",
+            "Her information identifies Gangplank's buyer as the backer of the deposit theft. She supplies only what she wants them to know and retains her own plans."
+          ],
+          "planned_exit": "The Sins retain cargo but lose easy access and pay a real cost. Fortune remains independent, and the Gangplank link comes from actual evidence.",
+          "consequential_secondary": "A captured crooked auction broker discovers his wealthy employer will not pay for him; prepare the ransom consequence with an actual person and custody.",
+          "new_viewer_orientation": "Miss Fortune is a Bilgewater power broker and gunslinger with a personal history of revenge against Gangplank.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "One independently dated Bandle-side seed shows a caretaker detecting the buyer’s graft at Baalkux’s staff. Removing the contacting root and refusing a bearer changes local custody; the gang has not received the refusal yet."
+          ],
+          "cast_scope": {},
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.2",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "First major incursion",
+          "proposed_action": "After the access dispute, give the waterfront rescue sustained dramatic space. Cross only the observed threshold, mark the way back, find the living workers and bring them out. One piece of transport equipment is lost during the retreat; choose it from the actual inventory. Sever the local connection through a physically established mechanism.",
+          "continuity_and_exit": "The rescue changes harbor access and costs material resources. Fortune keeps her own motives. Recover evidence of another maintained foothold, not a conveniently complete enemy map.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Arthur / Miss Fortune"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VII.2",
+          "exact_source_exit": "The Sins retain cargo but lose easy access and pay a real cost. Fortune remains independent, and the Gangplank link comes from actual evidence."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 21,
+      "title": "What the Water Keeps",
+      "source_cards": [
+        "VII.3",
+        "VII.4"
+      ],
+      "story": "Resolve the reachable pirate ship operation and the two different Billy obligations on the departure route. Retained cargo, lost access and harpoon custody have separate consequences.",
+      "compression": "One reachable support-vessel operation flows into the departure-channel grievances. Gangplank, Pyke and Nautilus keep distinct motives and resolutions. Begin each next collision from the preceding physical outcome rather than a fresh briefing. Allow source-supported decisive finishes; no equal-length battle quota.",
+      "vecna_integration": "Carry the rescue’s actual equipment and access consequences into the operation. No return to the harbor or duplicate rescue. Gangplank remains independent; his accessible support vessel and Noxian procurement cargo remain the cause of this confrontation.",
+      "preserved_source_cards": [
+        {
+          "number": 25,
+          "episode": "VII.3",
+          "r": [
+            177,
+            180
+          ],
+          "d": [
+            325,
+            328
+          ],
+          "location": "Gangplank’s reachable support vessel and supply anchorage",
+          "title": "TAKE THE SHIP, NOT THE STORY",
+          "cast": [
+            "Arthur",
+            "Gangplank",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Briar"
+          ],
+          "duels": [
+            "Arthur / Gangplank"
+          ],
+          "causal_input": "The broker and shipping records establish the exact support vessel holding payment and replacement arms for the Noxian patron. Gangplank personally intervenes because the cargo belongs to his recovery effort.",
+          "main_beats": [
+            "The gang boards through real maritime access. Gangplank directs an independent crew using firearms, blade work, explosives and a captain's knowledge of his own ship.",
+            "Arthur faces him in the confined deck lanes while the other Sins fight for their chosen cargo. The Count's actual charge, firing lane and collateral cost govern use; barrels are physical explosives, not magical infinite game respawns.",
+            "Gangplank attempts to destroy a valuable load rather than lose it. Arthur's decisive counter ends his control of the deck. If the actual fight is lethal, do not preserve him for a future pirate arc; otherwise escape requires a real boat, passage and surviving body.",
+            "Billy swallows accessible secured cargo and an intact portion only after its living occupants are routed by the established intake rules. The sea, crew and ammunition do not vanish for convenience.",
+            "The seized amount materially cripples the Noxian buyer's planned replacement. Billy's prisoner can identify a harpoon shrine account, but he does not know every Darkin in the world."
+          ],
+          "planned_exit": "The pirate operation loses a specific ship/cargo and access. The Sins profit while workers, crews and rival captains react through real knowledge.",
+          "consequential_secondary": "The unpaid broker is released after a finite bargain for truthful shipping information, or remains under an actual alternative disposition. Wealth alone never made him a target.",
+          "new_viewer_orientation": "Gangplank is a ruthless pirate trying to rebuild his power, not a generic arena boss.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "After legitimate capture Billy holds an actual quartermaster. A released carrier conveys a bounded ransom demand. The employer rejects it to deny complicity and treats him as replaceable. Through secure clear meat he later offers a shrine account for a negotiated release after verification. This particular action does not commit separate SBU rules."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "title": "WHO GETS PAID BELOW?",
+          "cast": [
+            "Billy",
+            "Chris",
+            "Kaze",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Pyke",
+            "Nautilus",
+            "Ibaaros"
+          ],
+          "duels": [
+            "Billy / Pyke",
+            "Billy / Nautilus"
+          ],
+          "causal_input": "The seized ship belonged to people on Pyke's murderous list, while its captain deliberately skipped a sea tithe. Two separate maritime obligations catch up with the gang in successive phases.",
+          "main_beats": [
+            "Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+            "Billy fights the revenant in flooded wreckage using genuine aquatic perception, banjo offense and swallowing access. Pyke's reappearance/physical condition obey his own mechanics; a wound or swallow is not automatically a final death or free escape from BELLY.",
+            "End Pyke's immediate hunt by a real defeat or loss of access to the list's relevant target. Then Nautilus rises at the unpaid route, independently demanding the concrete obligation instead of acting as Pyke's boss.",
+            "Billy and Nautilus clash over the vessel and tithe. The enormous anchor changes geography while Billy's movement and strength change the leverage. The Sins can satisfy an actual debt while fighting off an attempt to take more; no unlimited ocean command is bestowed on either.",
+            "Ibaaros's harpoon is recovered from its independently established local custody, not Nautilus secretly being a Darkin. A would-be bearer is stopped before a body claim completes. It remains separately isolated, not fused into Billy or the anchor."
+          ],
+          "planned_exit": "Two principal Billy confrontations close different obligations; the retained harpoon creates a custody decision, not a new weapon bonus.",
+          "consequential_secondary": "A legitimate sea-custodian carries the history of Taarosh's halberd on the Shadow Isles. The gang does not automatically sail into a second apocalypse.",
+          "new_viewer_orientation": "Pyke is a drowned avenger. Nautilus is an immense armored figure bound to a sea-tithe grievance. Neither is an ordinary pirate.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "That shrine account reaches a maritime custodian’s actual Taarosh request. One dated Isles seed shows refusal of living-bearer contact; the guarded halberd remains local and a signed refusal travels back by sea."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Independent antagonist action",
+          "proposed_action": "A short exterior scene gives Vecna a decision after he receives a report of the lost foothold through a demonstrated contact: abandon that site and protect the remaining access. Establish what the messenger actually knows. His identity can be clear to the reader before the Sins can name him.",
+          "continuity_and_exit": "Gangplank’s ship and cargo operation proceeds for its own reasons; no secret Vecna ownership of the pirates.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Give both Billy confrontations their full causal conclusions. Do not add a third fight or recast the retained harpoon as a breach-closing artifact.",
+          "continuity_and_exit": "Harpoon custody remains an ordinary consequential choice under its source rules.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Arthur / Gangplank",
+        "Billy / Pyke",
+        "Billy / Nautilus"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VII.3",
+          "exact_source_exit": "The pirate operation loses a specific ship/cargo and access. The Sins profit while workers, crews and rival captains react through real knowledge."
+        },
+        {
+          "source_card": "VII.4",
+          "exact_source_exit": "Two principal Billy confrontations close different obligations; the retained harpoon creates a custody decision, not a new weapon bonus."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 22,
+      "title": "Hospitality with Teeth",
+      "source_cards": [
+        "VII.5"
+      ],
+      "story": "At the physically reached Serpent Isles landing, Billy’s Illaoi test and Tahm Kench predation resolve two distinct coastal obligations. His chosen commitments persist; neither opponent supplies a free god or harvested power.",
+      "compression": "Open at the next consequential coastal action after honestly compressed ordinary travel. Two different confrontations, no harbor detour or second arrival explanation.",
+      "vecna_integration": "The completed harbor rescue remains completed. Retain only its actual carried evidence or losses; no repeat breach, rescue or warning scene.",
+      "preserved_source_cards": [
+        {
+          "number": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "title": "HOSPITALITY WITH TEETH",
+          "cast": [
+            "Billy",
+            "Illaoi",
+            "Tahm Kench",
+            "Chris",
+            "Kaze",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Billy / Illaoi",
+            "Billy / Tahm Kench"
+          ],
+          "causal_input": "Illaoi challenges Billy's attempt to treat every obligation as something to swallow or bargain away. Later Tahm offers a personally tailored escape from the same grievance.",
+          "main_beats": [
+            "Illaoi insists on a test through Nagakabouros, her deity of motion and life. Billy refuses to mistake her religious authority for ownership. Their actual duel uses her idol, spiritual tentacles and real soul-contact conditions against his own capabilities; no guaranteed revelation of every secret.",
+            "Billy accepts responsibility for one chosen action without submitting to permanent control. The test ends through demonstrated choice and actual combat conditions, not a universal saint-or-sinner verdict.",
+            "Tahm approaches afterward with cultivated hospitality and a bargain that appeals to Billy's independence and vanity. Billy recognizes the predatory intent, becomes offended at being treated as another mark, and chooses a separate fight.",
+            "Their mouths, banjo, water movement, appetites and source-specific demonic limits matter. Sharing a broad demon-type ancestry grants neither automatic possession nor immunity. Do not resolve it as endless swallowing recursion.",
+            "Tahm loses the immediate bargain and access to this prey when Billy physically breaks its local leverage. A permanently destroyed demon requires its genuine death conditions; retreat must be an actual route, not a closing joke.",
+            "NEW AUTHOR OCT8 SELECTED FATAL OUTCOME: Billy permanently kills Tahm, ingests body/remains through physically and ontologically valid sequence; no surviving invisible soul. New King River/Swamp/Bayou is title, not immediate new jurisdiction grant. This supersedes preceding retreat beat."
+          ],
+          "planned_exit": "Billy gets two distinct confrontations: being tested and being preyed upon. He leaves with chosen obligations, not a new god or a Tahm power harvest.",
+          "consequential_secondary": "Nami pursues her own route onward. Maritime records point to an Ixtali quarry supplying the Noxian purchaser; the gang chooses the valuable source rather than another client's rescue contract.",
+          "new_viewer_orientation": "Illaoi is a priestess, her tentacles are expressions of divine power, and Tahm is a demon who feeds through destructive bargains.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "The intermediary has an actual request for Horazi’s Targon lodestone; Nami’s existing contact route is relevant without solving her moonstone quest. A courier carries it by ordinary travel."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "tahm_fatal_author_supersession": "In separate chosen 1v1, Billy permanently kills and swallows father Tahm Kench after full B.1–B.4 special; old planned retreat is SUPERSEDED. Actual demon resistance/causality must still be resolved.",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.5",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Preserve the test, predation and chosen obligations. Neither Tahm nor the temple supplies a free explanation of Vecna or a new realm-travel power.",
+          "continuity_and_exit": "No power harvest; no universal cosmology briefing.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Billy / Illaoi",
+        "Billy / Tahm Kench"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VII.5",
+          "exact_source_exit": "Billy gets two distinct confrontations: being tested and being preyed upon. He leaves with chosen obligations, not a new god or a Tahm power harvest."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 23,
+      "title": "The Hunted Cargo",
+      "source_cards": [
+        "VIII.1",
+        "VIII.2"
+      ],
+      "story": "The carrier route produces the Nidalee encounter; its surviving physical trail and hostility lead into Rengar.",
+      "compression": "One jungle entry and one continuing pursuit.",
+      "vecna_integration": "At the reached transport stop, identify an ordinary collaborator’s supply diversion and personal bargain. The local fear/vision evidence follows identifiable victims, not automatic infection of the population. No repeat rescue or arbitrary parasite outbreak.",
+      "preserved_source_cards": [
+        {
+          "number": 28,
+          "episode": "VIII.1",
+          "r": [
+            192,
+            213
+          ],
+          "d": [
+            340,
+            361
+          ],
+          "location": "Sea journey, Ixtali fringe and jungle transport path",
+          "title": "THE HUNTED CARGO",
+          "cast": [
+            "Nidalee",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Nidalee"
+          ],
+          "causal_input": "A twenty-two-day travel allowance covers sea passage and a real approach to the quarry fringe. Nidalee has been attacking wildlife traffickers using that path; the gang has seized one of their cages and is mistaken for its current operator.",
+          "main_beats": [
+            "Nidalee observes a real cage and injured animal rather than instinctively recognizing villain alignment.",
+            "Their one-on-one hunt uses terrain, actual scent, traps, changing form and canine judgment. Nidalee is an intelligent shapeshifting hunter",
+            "He continues the physical encounter and kills the actual intelligent shapeshifter through valid contact and force. Her prior agency and reason remain; no convenient evil reveal justifies the death. Distinguish cougar/human transformation state from a second victim.",
+            "No automatic bond, adopted pet, mount or resurrection follows. The surviving local witnesses mourn Nidalee and refuse to assist her killers.",
+            "The gang obtains the traffickers’ used route from physically recoverable marked equipment and a surviving independent carrier, not helpful new dialogue from dead Nidalee or an invented posthumous thought."
+          ],
+          "consequential_secondary": "A missing transport carries the next quarry payment; its disappearance attracts a trophy hunter through real tracks, not fame from nowhere.",
+          "new_viewer_orientation": "Ixtal is a magic-rich jungle civilization; Nidalee lives by its wild margins and can become a cougar.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VIII.1",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 29,
+          "episode": "VIII.2",
+          "r": [
+            214,
+            218
+          ],
+          "d": [
+            362,
+            366
+          ],
+          "location": "Jungle escarpment and hunting trails",
+          "title": "NOT A TROPHY",
+          "cast": [
+            "Rengar",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Rengar"
+          ],
+          "main_beats": [
+            "Rengar's patience and actual senses precede the attack. the hunter must adapt rather than vanish by narration.",
+            "The first ambush creates a limited separate encounter while the gang crosses a different physical obstacle. Rengar has skill and tools, not automatically matching raw power.",
+            "Once the others hear or see the threat they move; the duel label gives Rengar no protection.",
+            "The wounded ground and lost trophy gear draw Kha'Zix by a physical prey trail, not a magically scheduled rematch between famous rivals."
+          ],
+          "consequential_secondary": "Billy's prehistoric bragging can miss the importance of a genuine unfamiliar scent, which another character corrects without making Billy stupid.",
+          "new_viewer_orientation": "Rengar is an intelligent lionlike trophy hunter obsessed with dangerous prey, not an ordinary animal.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VIII.2",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Consequence on the route",
+          "proposed_action": "At a physically reached transport stop, the rescued worker’s information helps identify supplies being diverted to maintain another foothold. The responsible local collaborator is bargaining for protected passage for their household. Their knowledge is limited and their motive independent.",
+          "continuity_and_exit": "The lead cannot supply a friendly jungle guide.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Resolve the Rengar encounter and physical prey trail without a repeat nightmare or Vecna cameo.",
+          "continuity_and_exit": "Preserve remains, equipment and the actual route into the next encounter.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Nidalee",
+        "Rengar"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VIII.1"
+        },
+        {
+          "source_card": "VIII.2"
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 24,
+      "title": "The Mountain Does Not Sell Itself",
+      "source_cards": [
+        "VIII.3",
+        "VIII.4"
+      ],
+      "story": "Follow the existing prey trail into Kha’Zix, then the actual quarry approach into the separate Skarner and Malphite conflicts. Wounds, terrain and native hostility carry through.",
+      "compression": "Use the wound and route change as transitions. No three fresh travel openings or acquired-evolution lecture. Distinct actors and fights remain legible.",
+      "vecna_integration": "No mandatory appearance. These opponents remain independent of Vecna.",
+      "preserved_source_cards": [
+        {
+          "number": 30,
+          "episode": "VIII.3",
+          "r": [
+            219,
+            222
+          ],
+          "d": [
+            367,
+            370
+          ],
+          "location": "Rocky jungle edge and predator feeding site",
+          "title": "WHAT LEARNS FROM THE WOUND",
+          "cast": [
+            "Kha’Zix",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Kha’Zix"
+          ],
+          "causal_input": "His own consumption has already supplied any currently used adaptations.",
+          "main_beats": [
+            "The Void predator isolates by physical terrain and stealth.",
+            "Show an adaptation Kha'Zix already earned from a witnessed or sourced prior kill",
+            "An opponent who is outmatched can die promptly and spectacularly. Kha'Zix does not get a new healing phase because he is famous.",
+            "The attack has revealed an underground disturbance near the quarry access, not knowledge of all Void creatures or a universal biological antidote."
+          ],
+          "consequential_secondary": "Chris refuses to touch unknown organic parts before actual quarantine judgment. His earlier souvenir obsession now includes caution earned by loss.",
+          "new_viewer_orientation": "The Void is alien to ordinary reality; Kha'Zix learns through predation, not by reading a script.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VIII.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 31,
+          "episode": "VIII.4",
+          "r": [
+            223,
+            228
+          ],
+          "d": [
+            371,
+            376
+          ],
+          "location": "Ixtali quarry fringe and unstable subterranean approach",
+          "title": "THE MOUNTAIN DOES NOT SELL ITSELF",
+          "cast": [
+            "Skarner",
+            "Malphite",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Skarner",
+            "Malphite"
+          ],
+          "causal_input": "The contractor's quarry is extracting an actual protected mineral structure. Skarner and Malphite oppose different physical parts of that damage, not the same patron's orders.",
+          "main_beats": [
+            "Use the current Ixtali brackern, not the retired Shuriman crystal-soul version.",
+            "Malphite is not a mindless rock summoned for exercise. His own purpose makes stopping the extraction more important than chasing a fleeing target.",
+            "Two principal duels occur at distinct, intelligible locations within one quarry crisis. The family coordinates through actual sound, movement and line of sight, not mind-sharing.",
+            "The action changes Malphite's immediate reason to continue."
+          ],
+          "consequential_secondary": "A surviving contractor dispatch explains the Noxian patron's replacement failure. Native defenders remember the gang's actual choices.",
+          "new_viewer_orientation": "Skarner is an ancient Ixtali brackern protector. Malphite is a living stone being with his own purpose, not scenery.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VIII.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Resolve Kha’Zix and the wound/material consequences on their own terms.",
+          "continuity_and_exit": "No claim that Vecna created or directed the predator.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Preserve the separate Skarner and Malphite confrontations and the altered quarry geography.",
+          "continuity_and_exit": "Do not make either opponent an anchor or explain their actions as possession.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Kha’Zix",
+        "Skarner",
+        "Malphite"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VIII.3"
+        },
+        {
+          "source_card": "VIII.4"
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 25,
+      "title": "The Names in the Sand",
+      "source_cards": [
+        "VIII.5"
+      ],
+      "story": "Rek’Sai’s encounter damages a real waystation; survivors and carrier evidence supply the eastern route and Darkin history. Resolve the collaborator’s failed bargain and resulting route loss here.",
+      "compression": "Compress routine overland travel and deliver necessary history through the immediate evidence. Keep this slot separate because it closes the hunting chain and turns the season toward a different conflict.",
+      "vecna_integration": "The failed bargain exposes a real exterior supporter. A physically established Demobat scout detects the route party and alerts the connected threat; subsequent reachable predation disrupts the practical supply/route arrangement and forces protection or rerouting. Establish each creature’s presence and path. No instant remote destruction of an access point or mandatory second harbor rescue.",
+      "preserved_source_cards": [
+        {
+          "number": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "title": "THE NAMES IN THE SAND",
+          "cast": [
+            "Rek’Sai",
+            "Naafiri",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Rek’Sai"
+          ],
+          "causal_input": "The quarry account follows a real overland buyer route. The gang encounters burrowing predators near ruined waystations used by the carriers, while Naafiri's pack is pursuing a separate Darkin lead.",
+          "main_beats": [
+            "Her underground ambush and the family's moving load create a genuine beast confrontation, not a monster waiting in an arena.",
+            "Naafiri's independent pack arrives because the waystation held a genuine Darkin-related trail. Her desire to unite the Darkin conflicts with Kaze's private strength and refusal of collective ownership.",
+            "A local historical custodian and actual surviving inscriptions introduce Ta'anari's doomed gathering. The seven confirmed dead are explained through the distinct decisions that killed them, not summoned as ghosts. Cebotaru and Valeeva's recorded escape prevents the gang from treating a list of attendees as proof of death or present location.",
+            "The copied evidence names the Bloodletters and a real Ionian custody route but does not reveal all host identities. Naafiri chooses her own approach to that lead and departs as an autonomous dangerous faction."
+          ],
+          "consequential_secondary": "Aatrox's name causes a genuine question about Kaze's erased-branch history; it does not make a restored independent Aatrox available.",
+          "new_viewer_orientation": "Shurima was the empire that made god-warriors. The Darkin war was a collapse of those warriors' fellowship, not an alien species invading from space.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "Authenticated gathering evidence separates Ta’anari’s organizing choice, Xuuyan’s lethal escalation and the distinct celestial deaths/escapees. A translator’s Valeeva/Xolaani merge is rejected. Chris demands provenance for a broker’s alleged Cebotaru relic."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VIII.5",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Failed bargain and retaliation",
+          "proposed_action": "Use a surviving border-waystation contact to follow the supply lead. Offer a credible alternative to the collaborator’s bargain. When the collaborator withholds further help, Vecna orders a reachable access point abandoned or destroyed through established agents, stranding the people who relied on it. Show a rescue or rerouting consequence, not merely a threat.",
+          "continuity_and_exit": "Ordinary travel and messengers connect these observations. Rek’Sai and the Darkin history retain their own causal chain; no realm shortcut replaces the eastern journey.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Rek’Sai"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "VIII.5"
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 26,
+      "title": "The Money Is Not the Point",
+      "source_cards": [
+        "IX.1",
+        "IX.2"
+      ],
+      "story": "Daniel’s Sett dispute earns its outcome and changes his obligations. The actual trail into Wukong’s encounter supplies the shadow-order buyer lead.",
+      "compression": "One Ionian arrival, two different personal conflicts, one usable exit. Cut repeated demonstrations of Daniel’s skill and recruitment gags.",
+      "vecna_integration": "No inserted Vecna interview or unrelated nightmare. Carry any established rescued passenger normally.",
+      "preserved_source_cards": [
+        {
+          "number": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "title": "THE MONEY IS NOT THE POINT",
+          "cast": [
+            "Daniel",
+            "Sett",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Arthur",
+            "Briar",
+            "Dutch"
+          ],
+          "duels": [
+            "Daniel / Sett"
+          ],
+          "causal_input": "The recorded Bloodletters traffic and a valuable Noxian purchaser's remaining assets bring the gang to Ionia after a forty-day travel allowance. Sett controls the pit whose escrow funds that purchaser.",
+          "main_beats": [
+            "Create an actual booked voyage and landing. Native residents have lived through Noxian invasion and are not generic exotic hosts. Sett cares about his business, reputation and private family boundaries, not a Darkin lecture.",
+            "Daniel challenges Sett over the escrow and insult rather than waiting for Kaze to assign a fight. His real drunkenness, simian movement and strategic intelligence contrast with Sett's close wrestling and deliberate brutality.",
+            "The fight uses actual accepted terms, but neither has magical death protection. Daniel changes rhythm, uses feet/tail/weapons only as the specific agreement permits, and refuses a sponsor trying to change the stakes mid-fight.",
+            "The fight resolves when the escrow is physically controlled and Sett chooses his continuing business over a false patron's unpaid demands. This is a chosen objective, not Sett becoming weak to accommodate a joke.",
+            "Dutch offers a larger scheme; Arthur refuses to fund it with everyone's share. The earlier Jack loss influences the exchange through actual silence and distrust."
+          ],
+          "planned_exit": "Daniel earns a distinctive close-combat victory or material stake; Sett keeps an independent business and a memory of what was actually promised.",
+          "consequential_secondary": "A bloodletter shipment has not crossed the pit, but its buyer's messenger has. The next route is obtained from a real witness.",
+          "new_viewer_orientation": "Ionia is a land of strong spirit-world connections scarred by Noxian invasion; Sett runs a fighting business, not the whole country.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "One dated Targon seed shows the intermediary refusing a guardian-contact bargain and retaining Horazi’s prison. A written refusal departs by actual carrier; remote Noxian/Zaun core arcs remain remote."
+          ],
+          "cast_scope": {},
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IX.1",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 34,
+          "episode": "IX.2",
+          "r": [
+            287,
+            291
+          ],
+          "d": [
+            435,
+            439
+          ],
+          "location": "Ionian forest road and martial teaching ground",
+          "title": "TWO MONKEYS, DIFFERENT BUSINESS",
+          "cast": [
+            "Daniel",
+            "Wukong",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Daniel / Wukong"
+          ],
+          "causal_input": "A messenger seeks refuge near Wukong's teaching ground. Daniel wants the actual buyer record; Wukong refuses armed strangers demanding a person under his protection.",
+          "main_beats": [
+            "Wukong is the Ionian Shimon student of Master Yi, not Daniel's mythic identity or an automatic relative. Their recognition is of resemblance and skill, not shared biography.",
+            "A disputed attempt to take the record produces the staff-versus-spear duel. Wukong's deceptive movement and Daniel's drunken footwork create specific reversals; no invisible clones or extra weapons are added beyond the selected source.",
+            "Each uses mischief with intent. Daniel can discover that a taunt cost him a useful angle and correct it, while Wukong can laugh without becoming inattentive.",
+            "The messenger voluntarily gives a bounded copy after the actual claim is established, removing the immediate seizure objective. Daniel stops because he gets what he came for, not because a universal morality lecture reformed the Sins.",
+            "Wukong declines further involvement and keeps the protected person. A real consequence is that the local community now knows which faction wants the weapon."
+          ],
+          "planned_exit": "The duel resolves without coerced recruitment or copied identity. The copied trail identifies a shadow-order buyer and an actual weapon approach.",
+          "consequential_secondary": "Chris's weapon fascination meets Arthur's refusal to treat every familiar face as entertainment.",
+          "new_viewer_orientation": "League's Wukong is an intelligent monkeylike warrior; Daniel is a separate person with a different origin and full existing kit.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IX.2",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Sett’s business and Daniel’s stakes carry the episode. A survivor may travel with an already established party, but no inserted interview is required.",
+          "continuity_and_exit": "Any continued passenger has a tracked location and ordinary needs, not automatic gang membership.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Preserve Wukong’s duel and the actual shadow-order buyer trail.",
+          "continuity_and_exit": "Do not convert that buyer into Vecna’s servant merely to connect plots.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Daniel / Sett",
+        "Daniel / Wukong"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "IX.1",
+          "exact_source_exit": "Daniel earns a distinctive close-combat victory or material stake; Sett keeps an independent business and a memory of what was actually promised."
+        },
+        {
+          "source_card": "IX.2",
+          "exact_source_exit": "The duel resolves without coerced recruitment or copied identity. The copied trail identifies a shadow-order buyer and an actual weapon approach."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 27,
+      "title": "Who Gets to Finish the Contract",
+      "source_cards": [
+        "IX.3",
+        "IX.4"
+      ],
+      "story": "Lee Sin’s passage terms lead into the reachable contract dispute with Akali. Both duels retain distinct stakes and outcomes; the local community keeps its agency.",
+      "compression": "Combine route negotiation and contract pursuit. Eliminate a second introductory mission briefing. Never replace Akali’s real target with a Vecna proxy.",
+      "vecna_integration": "Lee Sin and Akali keep the sustained action. A resisting victim’s limited account and one traceable, independently checked report identify Vecna and his western staging location. Personal memories can be manipulated; a hostile vision does not certify true history. No additional breach-rescue fight and no magical complete map. Shang’s correspondence remains its own Darkin evidence.",
+      "preserved_source_cards": [
+        {
+          "number": 35,
+          "episode": "IX.3",
+          "r": [
+            292,
+            296
+          ],
+          "d": [
+            440,
+            444
+          ],
+          "location": "Ionian monastery approach and contested crossing",
+          "title": "WHAT THE BLIND MAN HEARS",
+          "cast": [
+            "Daniel",
+            "Lee Sin",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Daniel / Lee Sin"
+          ],
+          "causal_input": "Lee Sin opposes the movement of dangerous seized material through a populated spiritual crossing. The Sins refuse to surrender their entire legitimate haul to a stranger's religious authority.",
+          "main_beats": [
+            "Lee Sin judges the actual hazardous custody and violent approach, not a supernatural alignment label. His blindness does not make him helpless or omniscient.",
+            "Daniel and Lee Sin fight over the guarded passage. Lee's disciplined hearing, forceful martial technique and committed movement contrast with Daniel's perceptive drunken misdirection.",
+            "No joke, alcohol smell or closed eyes turns Lee's perception off. Daniel wins useful space by physical timing and terrain; Lee can understand the deception and still be unable to answer every valid speed difference.",
+            "The gang can take a physically available alternate road while Billy protects cargo inside rather than imply the weapon was destroyed. The Sins accept a specific hazard restriction in exchange for passage while refusing permanent control.",
+            "The monastery's own records establish a spirit-bound fan route relevant to Praa. The information is knowingly shared for a concrete safety reason, not automatically granted after defeat."
+          ],
+          "planned_exit": "The duel changes passage terms and preserves a local community's agency. Both sides pay something tangible in access, time or damage.",
+          "consequential_secondary": "The fan's prison lies beyond ordinary physical travel; information about it is not a ready-made portal for Kaze.",
+          "new_viewer_orientation": "Lee Sin is a blind martial monk using extraordinary learned perception, not somebody who knows every hidden thought.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IX.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 36,
+          "episode": "IX.4",
+          "r": [
+            297,
+            301
+          ],
+          "d": [
+            445,
+            449
+          ],
+          "location": "Ionian rooftops and shadow-order exchange",
+          "title": "WHO GETS TO FINISH THE CONTRACT",
+          "cast": [
+            "Daniel",
+            "Akali",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Arthur",
+            "Briar",
+            "Shang Tsung"
+          ],
+          "duels": [
+            "Daniel / Akali"
+          ],
+          "causal_input": "Akali pursues an exploitative weapons intermediary also holding the Sins' debt. Daniel wants him alive long enough to deliver access; she intends to end his harm now.",
+          "main_beats": [
+            "The conflict is openly stated. Akali is not tricked into attacking random tourists; she rejects the Sins' willingness to bargain with a culpable man.",
+            "Daniel intercepts through actual rooftop movement. Smoke, thrown weapons, close blades, foot grips and his own perception make the duel visually and audibly distinct from the previous monk fight.",
+            "Akali uses concealment to change an actual attack angle, not turn the whole location blank to every sense. Daniel can be hit and adapt; no automatic choreography loop.",
+            "The intermediary attempts a real escape during the clash. Daniel secures the access object or answer and then does not preserve the man merely to spite Akali. His action resolves his own want; her decision about the target remains her own.",
+            "The recovered correspondence exposes Shang's separate offer to the buyer and a Bloodletters transfer. Shang is not teleported here if still in Noxus; use his real letter, paid agent and travel delay."
+          ],
+          "planned_exit": "The duel closes on a meaningful, possibly ugly target disposition and a usable route. No mandatory moral agreement between Daniel and Akali.",
+          "consequential_secondary": "A messenger reaches Kayn with a limited account of Kaze's unusual Darkin nature; no omniscient recognition.",
+          "new_viewer_orientation": "Akali is an independent Ionian assassin who chooses targets, not a member of the Sins or a generic ninja for hire.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "cast_scope": {
+            "Shang Tsung": "Actual letter/agent from Noxus unless real prior travel establishes local presence"
+          },
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IX.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Second substantial collision",
+          "proposed_action": "A separately evidenced foothold near the contested route threatens passage after the duel’s terms are settled. The gang must protect a crossing long enough for reachable civilians to escape. A resisting survivor provides a limited description that corroborates Vecna’s identity and his dependence on maintained connections.",
+          "continuity_and_exit": "Lee Sin and the community retain agency. Establish the two plots’ local proximity in advance; no instant arrival of the harbor witness.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Operational evidence",
+          "proposed_action": "A real report from the earlier collaborator, delivered by a traceable messenger, identifies the western supply destination supporting the remaining network. Verify one detail independently. The enemy can lie; one letter cannot certify the entire plan.",
+          "continuity_and_exit": "Akali’s contract and target disposition stay independent; the report supplies a later lead rather than changing the contracted target.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Daniel / Lee Sin",
+        "Daniel / Akali"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "IX.3",
+          "exact_source_exit": "The duel changes passage terms and preserves a local community's agency. Both sides pay something tangible in access, time or damage."
+        },
+        {
+          "source_card": "IX.4",
+          "exact_source_exit": "The duel closes on a meaningful, possibly ugly target disposition and a usable route. No mandatory moral agreement between Daniel and Akali."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 28,
+      "title": "Too Many Wills",
+      "source_cards": [
+        "IX.5",
+        "X.1"
+      ],
+      "story": "Kaze’s two real duels and the separate Darkin custody conflicts lead into the sanctuary’s refusal. The selected active-body encounter happens only if its access gate holds; otherwise complete the material transaction and honestly leave the duel unfulfilled.",
+      "compression": "Keep Yone and Kayn/Rhaast as two successive duels within one custody crisis, with Praa, Xolaani, bearers and souls tracked separately. Compress only repeated explanation and routine travel to the coastal sanctuary. If an independently available Zaahen supplies the third confrontation, let supported decisive action set its length and resolve the concrete custody dispute; never stretch a decided matchup or manufacture access to fill a finale.",
+      "vecna_integration": "No crossing into the Upside Down through the unrelated spirit threshold.",
+      "preserved_source_cards": [
+        {
+          "number": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "title": "TWO WEAPONS, TOO MANY WILLS",
+          "cast": [
+            "Kaze",
+            "Yone",
+            "Kayn",
+            "Rhaast",
+            "Xolaani",
+            "Praa",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Kaze / Yone",
+            "Kaze / Kayn/Rhaast"
+          ],
+          "causal_input": "The actual weapon trail intersects Yone's hunt for a predatory spiritual disturbance. Kayn independently tries to seize the Bloodletters, while Rhaast wants power and hates competing control.",
+          "main_beats": [
+            "Yone confronts Kaze because of a witnessed harmful use of a retained fear ability or supported spiritual interaction at the custody site, not because all Darkin-looking people must be evil. Kaze refuses Yone's demand to relinquish the route. Their first duel uses real spiritual interaction, sword contact and available ocular tools; a mask is not automatic immunity.",
+            "Praa's fan disturbs an existing bounded spirit threshold under a local guardian's custody. That threatened crossing gives Yone a concrete alternative objective; ending Kaze's pursuit temporarily is not required if the whole matchup is already decided. Record why the two separate.",
+            "Kayn then makes his own move on the Bloodletters. The second Kaze duel concerns actual weapon access. Rhaast and Kayn argue for different choices; holding a second Darkin object does not fuse weapons, bodies or control.",
+            "Xolaani attempts a specific blood-based domination through a willing or coerced compatible contact that is actually shown. Do not import Jun's hypothetical card fate, Mihira's consumption or a world-ending LoR branch as present history.",
+            "The planned material outcome is separation of the two weapons and interruption of this possession attempt. If Kaze chooses to kill Kayn, Rhaast remains the surviving scythe-bound identity unless his own death conditions are genuinely met. Do not turn the climax into a free assimilation reward. A wounded/defeated Kayn must have real escape access if alive.",
+            "Praa loses this physical crossing as the custodian closes the actual threshold from its own side; the fan remains in spirit custody, not inside Kaze's removed portal kit."
+          ],
+          "planned_exit": "Two real Kaze duels and two Darkin agency conflicts close a single custody crisis. Weapons, bearers and souls have distinct recorded states; nobody gains automatic fusion.",
+          "consequential_secondary": "A source-compatible free Zaahen is following the destructive consequences. His arrival is not assumed to recreate Xin Zhao's story in this branch.",
+          "new_viewer_orientation": "Yone hunts dangerous spiritual beings; Kayn is a human shadow assassin, Rhaast his scythe's independent prisoner. Xolaani's blood magic seeks obedience, not friendship.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "geographic_set_piece": "Make the custody site a physically established Ionian highland escarpment reached by the road. Yone’s duel breaks a broad cliff shelf and excavates a massive ravine through actual retained contact/output, changing both retreat and guardian access. The later separate Kayn/Rhaast duel pays off the promised mountain-level spectacle: Kaze brings down and levels a genuinely established mountain spur/peak through supported physical force, Black Marrow cuts and cumulative rock collapse, rather than a decorative broken boulder. Show summit, inhabited/used slopes and distant silhouette before the release of mass, then the immense moving aftermath. Shrine/ocular range remains unchanged; no radius magically grows to equal the whole mountain. Do not inflate Yone or Kayn to fake a drawn-out equal fight. Full finishing options remain usable.",
+          "damage_aftermath": "Track the changed landform, blocked routes, flood/rockfall where actually caused, destroyed resources, witnesses and delayed reports on subsequent cards. No scenery reset, no pristine gear after healing, no obligatory census or long cleanup episode. Carry only consequential aftermath into action.",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IX.5",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "title": "THE GOD WHO REFUSES THE OFFER",
+          "cast": [
+            "Kaze",
+            "Zaahen",
+            "Xolaani",
+            "Naafiri",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [],
+          "causal_input": "Zaahen, if independently available under the current branch, follows the prior Bloodletters disturbance. He demands that Kaze stop treating dangerous immortal prisoners as a source of private leverage.",
+          "main_beats": [
+            "Explain Zaahen as an ancient god-warrior resisting the madness of his own kind. Do not invent a body, possess a newly named host or retroactively kill Xin Zhao to place him here.",
+            "Kaze's self-sovereign possession claim clashes with Zaahen's purpose. The fight uses the established glaive and Kaze's complete kit, not a generic Darkin resonance that deactivates Black Marrow.",
+            "Zaahen can perceive actual choices and still be wrong about Kaze's origin. Kaze is not secretly Aatrox wearing a new face. The common nature creates stakes, not automatic kinship or shared memories.",
+            "The confrontation resolves over a physically enforceable custody decision: Kaze refuses subjugation, separates the endangered bearer from the weapon if legitimately possible, and denies Naafiri's emissary access to a collective recruitment. Zaahen obtains a concrete reduction of the immediate harm, not control over Kaze.",
+            "If Zaahen is unavailable because his independent branch body remains unestablished, use the prepared weapon-history evidence and the same custody conflict without faking a Zaahen duel. The duel remains explicitly unfulfilled, not counted via a vision."
+          ],
+          "planned_exit": "The planned active-body version completes a Kaze confrontation and changes Darkin custody. The gate version completes the material plot but honestly retains the unfulfilled duel.",
+          "consequential_secondary": "Naafiri learns only what an actual surviving messenger or pack observation supplies. She does not telepathically acquire every other Darkin's location.",
+          "new_viewer_orientation": "Zaahen chose restraint rather than accepting his own corruption. His current-source walking freedom and this branch's actual host are separate questions.",
+          "gate": "Zaahen independent body/chronology is a protected source gate; no invented Xin Zhao event.",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "conditional_duels": [
+            "Kaze / Zaahen"
+          ],
+          "geographic_set_piece": "If Zaahen’s independent-body gate is genuinely resolved, the coastal mountain/sanctuary fight carves a new coastal gorge and collapses a whole established ridge into the shallows, altering the visible shoreline. Give the listener a clear foreground, the mountain and the sea, then the action and new gap. Use actual supported output and real rock/water movement; no removed portals, new weapon, or automatic god-tier equality. If no valid Zaahen body exists, the custody fallback proceeds without falsely crediting a mountain battle to him.",
+          "damage_aftermath": "Track the changed landform, blocked routes, flood/rockfall where actually caused, destroyed resources, witnesses and delayed reports on subsequent cards. No scenery reset, no pristine gear after healing, no obligatory census or long cleanup episode. Carry only consequential aftermath into action.",
+          "integration_links": [
+            "The keeper tests the alleged Cebotaru relic against actual provenance. The seller cannot substantiate it; Chris denies payment. This resolves fraud while Cebotaru’s current fate stays unknown."
+          ],
+          "cast_scope": {
+            "Zaahen": "BODY/CHRONOLOGY GATED"
+          },
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#X.1",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Give both Kaze duels and both Darkin agency conflicts uninterrupted consequence.",
+          "continuity_and_exit": "The spirit threshold is not renamed the Upside Down or commandeered as its entrance.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Preserve the active-body versus access-gated confrontation and its honest outcome.",
+          "continuity_and_exit": "No god grants an unexplained anti-Vecna cure or supplies missing realm access.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Kaze / Yone",
+        "Kaze / Kayn/Rhaast"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "IX.5",
+          "exact_source_exit": "Two real Kaze duels and two Darkin agency conflicts close a single custody crisis. Weapons, bearers and souls have distinct recorded states; nobody gains automatic fusion."
+        },
+        {
+          "source_card": "X.1",
+          "exact_source_exit": "The planned active-body version completes a Kaze confrontation and changes Darkin custody. The gate version completes the material plot but honestly retains the unfulfilled duel."
+        }
+      ],
+      "protected_gates": [
+        {
+          "source_card": "X.1",
+          "gate": "Zaahen independent body/chronology is a protected source gate; no invented Xin Zhao event."
+        }
+      ]
+    },
+    {
+      "proposed_public_episode": 29,
+      "title": "The Price of Keeping It",
+      "source_cards": [
+        "X.2",
+        "X.3"
+      ],
+      "story": "Daniel’s final selected duel and dangerous-spear dispute close the northern buyer’s claim.",
+      "compression": "Resolve Gragas and the northern spear-buyer obligation, then use a concise travel transition with actual elapsed time and resource effects to reach the Demacian estate. Resolve Galio and the broker’s separate shield claim there. Preserve the carrier evidence connecting these jobs; their shared theme of ownership alone does not invent a common buyer or consecutive locations.",
+      "vecna_integration": "At the reached western destination, corroborate an actual usable opening and a physically accessible staging location. Test the route and record retreat access through observation, using existing abilities and equipment. Do not discover a magic anchor, restore Hawkins Lab, invent an exotic-matter sphere or award the Sins universal gate-closing powers.",
+      "preserved_source_cards": [
+        {
+          "number": 39,
+          "episode": "X.2",
+          "r": [
+            321,
+            360
+          ],
+          "d": [
+            469,
+            508
+          ],
+          "location": "Northern sea passage, Freljord trading coast and snow route",
+          "title": "THE BREW AND THE BLOOD PRICE",
+          "cast": [
+            "Daniel",
+            "Gragas",
+            "Anaakca",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Daniel / Gragas"
+          ],
+          "causal_input": "The gang follows a real purchaser's northern payment and wants scarce materials at the same market where Gragas seeks brewing ingredients. A desperate scout is being sold Anaakca's spear as easy protection.",
+          "main_beats": [
+            "Travel occupies actual weeks, with sheltered stops and ordinary supply consequences. Gragas's origin stays unknown; the Freljord is his search ground, not an invented birthplace.",
+            "Daniel takes or stakes a contested cask/ingredient lot and Gragas answers physically. The brawl is hearty and dangerous, using drink, weight, a real barrel and Daniel's precise drunken movement rather than a duplicate Sett wrestling script.",
+            "The contest ends when the actual lot is divided or one claimant is physically beaten off it. Nobody gets universal alcohol immunity or an automatic drunken friendship. Daniel may sincerely admire the brew while paying for the damaged room.",
+            "The scout's proposed weapon bargain brings Anaakca's own temptation into view. Her promise exploits a real desire to protect people. The gang interrupts a coerced transfer for its own interest in denying a rival control, not because every Sin has become a healer.",
+            "Anaakca remains bound in separately guarded custody after the immediate bearer refuses or loses contact. Her anger and persuasion persist; she is not turned off like a machine. A real northern custodian retains her rather than gifting the Sins every artifact."
+          ],
+          "planned_exit": "Daniel's final selected duel resolves; the spear remains a dangerous individual and the northern buyer loses a promised weapon.",
+          "consequential_secondary": "The source of the forged guarantee is physically connected to a Demacian border broker, creating the next route without a sudden invented global headquarters.",
+          "new_viewer_orientation": "The Freljord is a harsh northern region with independent peoples. Anaakca is a voice in an ancient spear, not the scout's own thought.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "terrain_carryover": "The Ionian port route accounts for the earlier ravine/mountain damage and any actual changed coast under the gate. Use an unaffected physically established approach if available, or pay the real detour; the gang cannot depart through destroyed terrain by omission.",
+          "integration_links": [
+            "An already introduced buyer steals the separately guarded Bloodletters at R321 through a paid local handover. A separately booked thirty-four-day voyage R321–354 arrives Noxus R355; keeper and road custody place it at the later facility. This theft/transfer is shown independently, not teleported or secretly known to the gang."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#X.2",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 40,
+          "episode": "X.3",
+          "r": [
+            361,
+            393
+          ],
+          "d": [
+            509,
+            541
+          ],
+          "location": "Ordinary western land route, Demacian border and guarded estate",
+          "title": "THE SHIELD DOES NOT WANT A MASTER",
+          "cast": [
+            "Galio",
+            "Joraal",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [
+            "Galio"
+          ],
+          "causal_input": "A border broker is trying to sell access to Joraal's guarded shield. The gang pursues the broker's actual debt; a real magical assault at the estate awakens Galio.",
+          "main_beats": [
+            "The overland journey takes weeks. Demacia is introduced through its defensive stone, suspicion of magic and actual people, not an imported assumption that all citizens agree.",
+            "Galio animates because substantial Runeterran magic is physically present from the estate attack and dangerous relic interaction.",
+            "No arbitrary immunity to every energy or invented parity.",
+            "Joraal's shield becomes the emotional center: his suffering does not make him a conveniently obedient upgrade.",
+            "The duel ends when the immediate attack and its magical support are materially stopped or the defender is defeated. Joraal remains protected in his established household custody."
+          ],
+          "planned_exit": "The broker loses access and wealth The shield is not stolen just to fill Chris's collection.",
+          "consequential_secondary": "Authenticated correspondence ties the border broker to the original Noxian patron, not the whole kingdom. The gang has a concrete reason to return.",
+          "new_viewer_orientation": "Galio is a magical stone defender who briefly comes alive near enough magic. Joraal is the conscious, war-traumatized prisoner in a shield.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#X.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Protected original focus",
+          "proposed_action": "Resolve Daniel’s selected final duel, the dangerous spear and the northern buyer.",
+          "continuity_and_exit": "Vecna receives no automatic control of the spear or its bearer.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Locate the western foothold",
+          "proposed_action": "Investigate the independently corroborated supply destination only once ordinary western travel reaches it. Find a maintained threshold and establish how its local support works through observation and a limited, costly test. Record a viable return route before planning entry.",
+          "continuity_and_exit": "Do not turn the estate itself into Vecna’s base without evidence.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [
+        "Daniel / Gragas",
+        "Galio"
+      ],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "X.2",
+          "exact_source_exit": "Daniel's final selected duel resolves; the spear remains a dangerous individual and the northern buyer loses a promised weapon."
+        },
+        {
+          "source_card": "X.3",
+          "exact_source_exit": "The broker loses access and wealth The shield is not stolen just to fill Chris's collection."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 30,
+      "title": "What a Prisoner Can Still Choose",
+      "source_cards": [
+        "X.4"
+      ],
+      "story": "On the Demacian return road, destroy the actual siege-transfer hardware and retain Noxian payment evidence. Naganeka’s separate bargaining/contact attempt fails through a real loss of crew access; she remains confined. Previously dated Horazi, Baalkux and Taarosh refusals reach the gang through delayed, attributable reports. Chris rejects treating the manifest as proof of harmless cargo; the foregone profit and Kaze’s response remain. Only after this material resolution does the earned Upside Down expedition begin.",
+      "compression": "One local transfer operation, a brief reading of consequential received reports, then the realm crossing. No instantaneous visits to Targon, Bandle or the Isles, no repeated custody montage and no universal warning. Keep a full slot for the expedition’s route, return access and direct Vecna opposition.",
+      "vecna_integration": "The earned expedition follows the observed route and meets demonstrated connected creatures/vines. Vecna threatens specific eligible victims through his psychic methods while his actual physical location is sought. Defeat scouts where possible; a hive detection has an actual consequence. Mental scenes and physical travel remain distinct. No teleporting the gang into his mind without a supported ability, and no new body/avatar to avoid earning the encounter.",
+      "preserved_source_cards": [
+        {
+          "number": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "title": "WHAT A PRISONER CAN STILL CHOOSE",
+          "cast": [
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Naganeka of Zuretta",
+            "Horazi",
+            "Baalkux",
+            "Taarosh"
+          ],
+          "duels": [],
+          "causal_input": "The gang now has specific intercepted requests for dangerous weapons, while independent custodians have received separate, delayed approaches from different purchasers.",
+          "main_beats": [
+            "Keep the main scene on the gang's return road: a real shipment of siege parts reveals Naganeka's ballista prison is targeted for transfer by a Noxian procurement branch. The Sins choose to destroy the transfer hardware and retain the payment information, not fire an untested sentient weapon.",
+            "Naganeka wants a compatible body and vengeance, and bargains with the current crew. She does not become a non-sentient turret. Her attempt fails when that crew loses physical contact/access; she remains separately confined pending the later Noxian custody fight.",
+            "Earlier individually dated prison choices have payoffs through received refusals: Horazi contact denied in Targon, Baalkux graft stopped in Bandlewood, Taarosh bearer denied on the Isles. The gang reads disclosed facts, not four-region instantaneous visits; the prisons remain local.",
+            "These are different independent decisions, not one instant global warning. Their individual full plot records specify entry and development episodes; this card reports their changed states only when relevant.",
+            "Chris refuses to believe a shipping manifest proves the prisoners are harmless cargo. The cost is a foregone fortune, which Kaze can resent while accepting the more useful attack on the buyer."
+          ],
+          "planned_exit": "The intended weapon-gathering operation fails in several independent places through actual choices. The Darkin remain individuals with continuing agency, not a combined boss inventory.",
+          "consequential_secondary": "Each returned refusal reaches its own purchaser after a real carrier journey. No planet-wide magical alert.",
+          "new_viewer_orientation": "A sealed Darkin can still want, bargain and manipulate, but it needs the actual channel its prison allows. Bandle and the Spirit Realm are not free transit hubs.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "Receive individually dated Bandle/Isles/Targon refusals through a courier packet after earlier choices and actual carrier time. These papers supply disclosed facts, not three more remote scenes. Destroy Naganeka’s transfer hardware separately from her conscious ballista prison."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#X.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Major crossing",
+          "proposed_action": "Alongside the independently resolved weapon-operation failures, give a sustained sequence to the earned crossing. On the far side, chart the reachable route between the remaining supports. Rescue captives who can actually be reached and expose the mechanism connecting the active footholds. Vecna responds directly through an established means of contact and acts to protect the operation.",
+          "continuity_and_exit": "Darkins keep their decisions. A separately allocated sequence is required; if pacing is crowded, move the crossing into the next merged slot rather than reducing it to a recap. No new numbered episode is declared here.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "X.4",
+          "exact_source_exit": "The intended weapon-gathering operation fails in several independent places through actual choices. The Darkin remain individuals with continuing agency, not a combined boss inventory."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 31,
+      "title": "The World Beneath",
+      "source_cards": [
+        "X.5"
+      ],
+      "story": "Finish the expedition by confronting Vecna at the physically established location, interrupting his specific attack/capture operation and extracting the reachable victims. Apply both sides’ actual abilities and injury conditions; do not prolong a decisive mismatch for suspense or guarantee Vecna survival/death in this outline. Show the local operation losing its real defenders, captives and usable staging position. Then resume the ordinary western corridor and resolve the independent extortion/recordings operation or its separately established genuine Fiddlesticks branch. Recover the actual Noxian procurement route.",
+      "compression": "The Vecna confrontation is the major action. The corridor investigation follows by an earned physical transition and uses evidence/actions instead of another council or recap. Keep the coercive operation’s own result and custody; never imply defeating Vecna also defeats it. If genuine independent Fiddlesticks is established and requires substantial action, permit the assembly to expand where necessary rather than squeezing two climaxes or faking a short substitute.",
+      "vecna_integration": "Payoff is the concrete defeat of this demonstrated incursion operation. Destroying a portal anchor or deleting a dimension is removed. His physical vulnerability and attention during psychic attack are usable circumstances, not a compulsory finish recipe. Music may aid an eligible victim’s trance escape; the banjo is not automatic immunity. The Mind Flayer relationship stays faithful to the latest revelations, not a pet or manufactured boss. Vecna’s actual fate and surviving access are recorded after the supported encounter.",
+      "preserved_source_cards": [
+        {
+          "number": 42,
+          "episode": "X.5",
+          "r": [
+            401,
+            420
+          ],
+          "d": [
+            549,
+            568
+          ],
+          "location": "Western return corridor and a claimed scarecrow site",
+          "title": "THE MONSTER IN THE REPORT",
+          "cast": [
+            "Kaze",
+            "Fiddlesticks",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar"
+          ],
+          "duels": [],
+          "causal_input": "The flawed enemy field guide includes an apparent sighting of a fear-being resembling Fiddlesticks. The report conflicts with the project's actual recorded total assimilation.",
+          "main_beats": [
+            "The gang investigates the tangible current harm and source of the report, not a guaranteed restored champion. Witnesses distinguish recorded sound, human fraud, another supported threat and genuinely independent Fiddlesticks evidence.",
+            "GATED DUEL PLAN: only if a controlling branch decision has first established the genuine independent Fiddlesticks, Kaze confronts its stolen-voice bait at the actual site. His Fear Nature is not automatic immunity; the demon is nonhuman, not a witty conversational rival. Kaze uses valid perception, physical/spiritual access and full finishing capabilities. The intended endpoint is a decisive elimination of its local threat, with permanent death only under genuine conditions.",
+            "NO-RESTORATION PLAN: expose the identifiable human operation using fear recordings and the gang's reputation to extort travelers. Destroy its current coercive capacity and seize its actual proceeds. This is NOT counted as the Fiddlesticks duel, a clone, an illusionary victory or a restored soul.",
+            "Chris may recognize his own earlier voice in a copied fragment if that fragment was actually recorded; there is no magical reconstruction of old silent video.",
+            "The outcome supplies the final procurement route to the Noxian patron. The all-character plot continues even if a genuine Fiddlesticks fight is unavailable."
+          ],
+          "planned_exit": "The present coercive operation is resolved. Fiddlesticks remains explicitly unfulfilled unless its independent identity gate has genuinely been resolved; no cosmetic stand-in counts.",
+          "consequential_secondary": "Aatrox's similar identity-erasure question stays separate. Neither can be resurrected simply to complete a coverage spreadsheet.",
+          "new_viewer_orientation": "Fiddlesticks, when genuine, is an ancient inhuman fear demon that uses stolen voices, not a person in a scarecrow costume.",
+          "gate": "Recorded total assimilation conflicts with an independent current actor. Explicit branch identity resolution is required, not invented by this plotting pass.",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "geographic_set_piece": "Only after genuine Fiddlesticks identity resolution, Kaze’s fight rends the established western valley into a cratered scar, dropping an escarpment across the old road and destroying the demon’s actual reachable local nest. Stolen voices and fear remain its specific threat; an enormous geographical consequence comes from Kaze’s supported destructive response, not giving Fiddlesticks invented beams. The fraud fallback cannot count as the requested demon duel or invent a resurrected identity merely to deliver spectacle.",
+          "damage_aftermath": "Track the changed landform, blocked routes, flood/rockfall where actually caused, destroyed resources, witnesses and delayed reports on subsequent cards. No scenery reset, no pristine gear after healing, no obligatory census or long cleanup episode. Carry only consequential aftermath into action.",
+          "cast_scope": {
+            "Fiddlesticks": "INDEPENDENT IDENTITY GATED"
+          },

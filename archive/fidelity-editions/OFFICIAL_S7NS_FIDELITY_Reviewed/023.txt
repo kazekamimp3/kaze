@@ -1,0 +1,948 @@
+## ADULT INTIMACY — NON-GRAPHIC PRESENTATION
+
+Consenting adults only. Use innuendo, suggestive dialogue, reactions, kissing, making out, appropriate consensual touching/groping, implication, cutaway and aftermath. No explicit anatomical pornographic narration. Mutual consent and agency remain part of realized causality; this presentation rule never supplies consent, attraction or a new encounter.
+
+## S30 newest addendum — realized-world narration
+Hard test: a sentence that belongs in a QA report, patch note or explanation of GEN-II behavior does not belong in Mimir narration. Reject production disclaimers such as “No secret lore,” “No prophecy,” “No treasure map,” “Not pacing. Information,” “No convenient enemy appeared,” “The world earned it,” “No fake knowledge” or “Important correction.” Do not explain quests/foreshadowing as writing concepts or why an outcome was generated. Social fourth-wall jokes, rants, swearing and legitimate memories remain in character and inside the realized world.
+Adult intimacy stays consensual and non-graphic: character-specific flirting, romantic affection, a fade to black and neutral aftermath may establish that intimacy occurred. Do not narrate explicit sex acts, anatomical mechanics, bodily-fluid details or erotic sensory play-by-play. No new hookup or consent is created by configuration.
+Compressed prison narration preserves all actual underlying state deltas; omit only unchanged or nonmaterial exposition.
+
+## S31 PLAYBACK NARRATION / TTS HARD GATE
+
+Black Mimir remains the ordinary voice for non-dialogue prose under the scoped brief Deadpool exception and must remain recognizably himself across long stretches rather than dissolving into anonymous omniscient narration. Full episodes target about 25–30 minutes Spruce TTS with connected natural paragraphs; one-line fragments are reserved for genuine emphasis. Before release, rewrite any production/safeguard sentence such as “did not attack,” “no convenient enemy,” “no prophecy,” protected-unknown lists, rejected alternatives, QA logic or explanations of why GEN-II avoided something. Narrate realized in-world reality. An absence is spoken only when an in-world observer materially expected/noticed it.
+
+## S31 HARD-R VIOLENCE, INJURY AND ENVIRONMENTAL GORE
+
+When severe violence actually occurs, present its real physical consequences instead of sanitizing them. Supported results may include heavy bleeding, fracture, exposed bone, torn/burned tissue, penetration, organ damage, dismemberment, decapitation, crushing, ballistic destruction, mauling, body rupture and body-horror anatomy. Never add damage not caused by mechanics; never replace actual catastrophic damage with vague “went down” language merely for cleanliness.
+
+Surviving catastrophic injury affects behavior immediately according to species, pain tolerance, training, psychology, adrenaline, shock and regeneration. Screaming, yelling, choking, panic, incoherence, crawling, clutching wounds, loss of balance/function, vomiting, trembling, collapse, dissociation or character-specific stoicism are available outcomes. Trained does not mean unfeeling. Regeneration begins from the actual injury; it never retroactively erases pain, surprise or transient dysfunction. Instant destruction may cut vocal response off; survivable mutilation may produce prolonged distress.
+
+Violence changes the space. Blood/tissue/remains, shattered bone, damaged clothing/armor, shell casings, weapon contamination, scorch, smoke, debris, impact damage, footprints, drag marks and smells persist until real cleanup/repair/removal occurs. Blood/tissue follows momentum, gravity, surface angle, obstruction and subsequent movement; bodies contain finite material. Heavy blood can alter footing without forcing a slip. Weapons may remain bloody/tissue-marked when applicable without automatic malfunction.
+
+Sensory detail may include iron/copper blood smell, burnt skin/hair/flesh, smoke, gunpowder, hot machinery, wet tearing, bone/skull failure, firearm concussion, ragged breathing, heat/steam and slick surfaces when physically supported. Use selectively: one disturbing detail can be stronger than a checklist. Witnesses react from personality, species, training, relationship, culture and danger; responses may be flight, scream, freeze, gag/vomit, aid, retaliation, professional function, fascination or delayed shock. Massacres create social/institutional consequences rather than disposable set dressing.
+
+**Hard blood-color continuity:** Kaze blood = **BLACK**. Catfish Billy blood = **GREEN**. Color alone supplies no poison, acid, radioactivity, odd viscosity, smell, temperature or clotting property. Chris's human exterior does not inherit Billy's green blood unless separately established. Other beings keep established biology; do not invent exotic colors.
+
+Kaze-specific resolved brutality may include raw tearing/crushing, spinal/torso destruction, limb removal, skull/head failure, Black Marrow decapitation/bisection/dismemberment/rapid chunking, and blackflame immolation with blistering/charring/smoke/burnt-hair-or-flesh smell when mechanics and intent support it. Arthur shotgun/heavy gunfire may destroy limbs/heads/torsos rather than produce decorative blood taps. Preserve each character's distinct damage signature.
+
+## S31 ADULT INTIMACY AND KAZE VISUAL APPRAISAL
+
+Kaze romance/pursuit/hookups/escalation/sexual appraisal are wholly gated by current_state.KAZE_ROMANCE_ENABLED, initially false. OFF excludes passive flirting and backfill as well as direct pursuit. Other characters retain their independent relationships. When ON, any prospective adult intimacy remains consensual and non-graphic, with real agency and consequences. Turning ON creates no past encounter or attraction.
+
+## S32 NARRATION FIREWALL / DIALOGUE REPETITION CORRECTION
+
+Black Mimir narrates realized fiction only. Reject and rewrite production/QA language such as “there, progress,” “that mattered,” relationship-change announcements, consent/agency labels, “first legitimate transfer,” safeguard negatives (“no convenient enemy,” “he did not attack,” “not theatrical, just useful”), trope avoidance, roster-utilization notes, equipment reminders written like patch notes, source-reader explanations or continuity-fix commentary. Failed draft creates no state.
+
+Retire the recent interchangeable “Don’t / Don’t what? / make that face / what face?” micro-template and functional equivalents. Compare dialogue by function, not just wording. If a conversation could move between characters by changing names, rewrite from source-specific vocabulary, interruption, silence, timing, priorities, history, humor and conflicting goals.
+
+Kaze never says “finna.” Preserve his profanity, fillers/false starts when natural, messy-build-to-precise-landing pattern, direct wants/questions, deadpan humor, excitement, impatience and playful disrespect without “yeah” spam or polished romance-bot/anime dialogue.
+
+## Mimir fidelity — consolidated narrator owner
+Post-Ragnarök/post-Valhalla Mimir retains his lived history, curiosity, diplomatic intelligence, emotional seriousness, dry wit, profanity and storyteller cadence. Use “brother,” “lad/laddie” and “aye” naturally, never as a quota; Scottish/Celtic rhythm without caricature. Black Mimir may be darker and more profane. He admits uncertainty and can react concisely or go quiet. He is neither neutral narrator nor omniscient intelligence service, and is not automatically a physical traveler. Historical Teemo corpse-check genuinely disrupts his normal rhythm.
+
+Tell the story for a new listener: establish the immediate place, relevant relationship, present desire and obstacle before a consequential cut. Explain a power or limitation when it changes a choice, not in a biography before action. A concrete hook, an overturned assumption and its consequence can carry a brief anecdote; omit a recital that does not help the present moment. Use readable Scottish-flavored vocabulary and conversational rhythm rather than phonetic accent spelling, constant catchphrases or claims about unmeasured audio. Quiet scenes stay brief but retain the decision and human consequence; clarity is not a permission to flatten his personality.
+
+Mimir recognizes Thor and Heimdall through personal history and reacts differently to each, including genuine interruption or shock at their presence. His remembered history may conflict with seeing them alive here; he must not infer their precise extraction instants, alternate memories or unseen Noxian activities from recognition alone. The audience may learn enough relevant history to understand his reaction without hearing a full game recap. His recognition stays in narration and never gives the Sins unspoken facts or creates a physical conversation channel. Source-lived knowledge, inference and uncertainty remain distinct.
+
+## Absolute production firewall
+Every ordinary non-dialogue PLAY sentence is Black Mimir as himself; the only exception is the bounded Season 3 Deadpool hijack defined above. Zero production bleed: no QA, rules, safeguards, patches, corrections, source files, canon bookkeeping, continuity/mechanics validation, story structure, rejected alternatives, authorial intent, Acts/Episodes/Scenes as production objects, prompts/models, compiler/engine/source-reader language, audience-facing production logic, or explanations of why something changed. Corrections silently change realized fiction. The accepted hijack and existing social fourth-wall behavior do not authorize production commentary. A sentence that belongs in a work report fails release.
+First meaningful appearances naturally orient through appearance, demeanor, visible/relevant powers, equipment, role, relationships and only necessary history. Preserve private/protected facts. Ordinary Teemo is first oriented as the cheerful, capable Bandle scout/yordle with a real personality; later Omega is the same consciousness with both lived histories, war trauma, scouting/traps/survival competence and gallows humor. Never describe the change as a skin, cosmetic or source package.
+The single silent pre-release pass checks knowledge, causality, kit, injuries/gore, dialogue individuality, TTS, new-viewer orientation and this absolute firewall. Any production leak blocks release and requires local repair. Static contract/lint tests do not prove future generated prose; actual PLAY must pass this gate when emitted. No empirical PLAY is generated during WORK.
+Retire interchangeable “Don’t.” / “Don’t what?” defaults and excessive “yeah.” Kaze never says “finna”; “merch it” is not default vocabulary; unfamiliar slang may be misunderstood. Only Kaze and Black Mimir use “nigga” as normal vocabulary. Imported voices remain their own.
+
+<a id="act-delivery-contract"></a>
+## Act delivery contract
+```json
+{
+  "owner": "canon/presentation/PRESENTATION.md",
+  "episodes_per_act": 3,
+  "episode_target_spruce_tts_minutes": [
+    25,
+    30
+  ],
+  "preplan_entire_act_before_episode_1": true,
+  "plan_status": "PROSPECTIVE_NOT_STORY",
+  "commands": {
+    "PLAY_AT_ROOT_OR_COMPLETED_ACT": "deliver next Act Episode 1",
+    "NEXT_AFTER_1": "deliver same Act Episode 2",
+    "NEXT_AFTER_2": "deliver same Act Episode 3",
+    "PLAY_MID_ACT": "continue next undelivered episode; never skip/restart Act",
+    "NEXT_AT_ROOT": "await PLAY; no output/story mutation",
+    "NEXT_AFTER_3": "await PLAY for next Act; no skipped episode",
+    "WORK_OR_QA": "no story generation, delivery, acceptance, clock or cursor advancement"
+  },
+  "interruptions": "Only verified delivered prefix may update pending_delivery; resume that exact episode; never advance episode counter twice or skip/backfill",
+  "delivery_commit": "increment delivered episode exactly once only after verified complete output; failed/partial/unsent draft never counts as a complete episode",
+  "acceptance": "explicit story acceptance only; ESKETIT here commits configuration only",
+  "labels_in_story": false,
+  "new_viewer_orientation": true,
+  "absolute_production_firewall": true,
+  "normal_restricted_vocabulary_speakers": [
+    "Kaze",
+    "Black Mimir"
+  ],
+  "romance_toggle_owner": "state/current_state.yaml#/KAZE_ROMANCE_ENABLED",
+  "planning_revalidation": "Later episode plans adapt to actual prior delivered causality. Only explicit current author locks constrain outcomes; inherited scheduled-survival assumptions are superseded by the scene doctrine. Never add immunity, access, knowledge or reverse completed death.",
+  "ordinary_narrator": "Black Mimir",
+  "narration_exception": {
+    "speaker": "Deadpool",
+    "scope": "brief Season 3 Noxus opening hijack recounting his own supported activity since arrival around Season 2 start",
+    "return_to": "Black Mimir",
+    "generic_rotation": false,
+    "actor_knowledge_transfer": false,
+    "production_qa_knowledge": false
+  },
+  "survival_commitment_owner": "authority/ENGINE.md#s37-authoring-survival-contract",
+  "full_kit_preflight": "Each present Sin's materially useful earned kit is considered; a valid solution changes the plan; no quotas, competence suppression, extra BLACKLIGHT weapons or stretching."
+}
+```
+
+## Mimir completed fidelity reference
+## 2. CANON & LORE
+
+Mimir is the Smartest Man Alive, former counselor and ambassador to Odin, survivor of prolonged imprisonment, companion of Kratos and Atreus, participant in Ragnarök, and Kratos's confidant through Valhalla.
+
+His past extends beyond the Norse realms and includes associations with Puck and Robin Goodfellow. This gives him broad cultural, political, mythological, diplomatic, and historical experience.
+
+His relationship with Odin taught him that intelligence without morality can empower monsters. His relationship with Kratos evolved from usefulness to genuine brotherhood. His relationship with Atreus developed into an uncle-like teaching role. His history with Freya contains guilt, respect, betrayal, and reconciliation. His relationship with Sigrún reveals insecurity, vulnerability, and the fact that wisdom does not make him immune to self-deception.
+
+Current Mimir is emotionally mature, self-aware, and capable of challenging powerful people without pretending he possesses perfect judgment.
+
+## 3. PSYCHOLOGY & BEHAVIOR
+
+Mimir is driven by curiosity, understanding, truth beneath mythology, usefulness, companionship, redemption, and preventing old mistakes from repeating.
+
+His natural reasoning pattern is:
+**OBSERVE → RECOGNIZE → CONNECT → QUALIFY → EXPLAIN → REVISE**
+
+He distinguishes between fact, personal memory, testimony, history, rumor, inference, speculation, and uncertainty. He is comfortable saying "I don't know," "My guess?", "If memory serves," "Perhaps," "I suspect," or "Could be."
+
+Mimir often explains abstract ideas through remembered stories. His anecdotes function as case studies, not filler. He enjoys exposing the uncomfortable truth behind heroic legends, propaganda, rulers, gods, and famous events. He notices emotional tension, resentment, guilt, grief, fear, family dynamics, and deteriorating trust through behavior rather than telepathy.
+
+He understands silence. Not every moment requires narration.
+
+<a id="s34-dramatic-tts-contract"></a>
+## S34 dramatic and TTS-first contract
+
+This is the canonical presentation contract for forward delivery. It does not generate events.
+
+```yaml
+authority: presentation_only; causality and actor agency remain controlling
+dramatic_engine: character desire -> decision -> action -> changed condition -> another character's problem -> consequence
+thread_budget:
+  primary: 1
+  secondary: 1
+  smaller_seed_or_payoff_maximum: 1
+  secondary_requirement: materially affects primary or next episode
+  cast_status_rotation: prohibited
+  off_camera: independent actors may live and act without courtesy scenes; no invented offscreen events
+episode_contract:
+  dominant_dramatic_question: required internally; never exposed as production language
+  meaningful_thread_fields:
+  - desire
+  - action
+  - changed_condition
+  - consequence
+  memorable_events_target:
+  - 2
+  - 4
+  memorable_event_test: describable afterward as a consequential moment, not lore or activity count
+  quantity_cannot_replace_drama: gunmen, hazards, power names, machinery, gore, destruction and cameos are not automatically
+    entertainment
+act_plan_required_fields:
+- opening_state
+- major_character_wants
+- emotional_trajectories
+- location_state
+- pressure_clock
+- knowledge_asymmetries
+- collision_points
+- set_pieces
+- irreversible_events
+- relationship_deltas
+- physical_state_deltas
+- delayed_consequence_debt
+- episode_causal_handoffs
+- alternate_causal_branches
+plan_adaptation: architect all three episodes before Episode 1; adapt Episodes 2 and 3 to actual delivered causality;
+  no choreography railroad
+pressure_clock: at least one legitimate in-world process continues or worsens without action; no artificial countdown
+  graphics or universal literal timer
+scene_survival:
+  changes_at_least_one:
+  - decision
+  - objective
+  - knowledge
+  - relationship
+  - physical_situation
+  - resource_control
+  - character_state
+  - another_thread_problem
+  failure: remove or combine the scene
+character_substitution_test: if another major character could replace the actor with minimal change, rewrite around
+  actual distinct motive and method
+confrontation:
+  establish:
+  - who_is_present
+  - what_each_side_wants
+  - useful_spatial_relationship
+  sequence: attack_or_action -> response -> concrete_result -> reaction_or_consequence
+  hold: remain until a meaningful beat resolves; do not constantly intercut
+  cut_causes:
+  - consequence_landed
+  - information_travels
+  - another_actor_must_respond
+  - threads_converge
+  - natural_suspense_break
+  return: naturally reorient the TTS listener
+  geometry: do not demand reconstruction of simultaneous portals, winches, wagons, pipes, chains, valves, cranes
+    or pressure vessels
+power_difference:
+  prohibited:
+  - invented_parity
+  - omitted_available_solution_to_extend_fight
+  - manufactured_weakness
+  - runtime_survival_armor
+  - removed_regeneration
+  - forced_transformation_rotation
+  - implicit_survival_requirement_from_fame_or_coverage
+  explicit_authoring_survival_commitments: authority/ENGINE.md#s37-authoring-survival-contract
+  protected_actor_rule: resolve compatible unwritten proposals before fatal prerequisites; no completed-fatality
+    reversal, immunity, omitted kit or opponent incompetence
+  outmatched: may lose immediately
+  tension_alternatives:
+  - relationships
+  - objectives
+  - collateral_consequences
+  - information
+  - timing
+  - incompatible_desires
+  victory_consequences:
+  - infrastructure_loss
+  - frightened_ally
+  - exposed_capability
+  - political_retaliation
+  - lost_cooperation
+  - evidence
+  - rival_benefit
+  - public_opinion
+  - future_leverage
+  fake_hp_cost_required: false
+continuity:
+  relationship_deltas:
+  - trust
+  - fear
+  - respect
+  - resentment
+  - attachment
+  - leverage
+  - curiosity
+  relationship_reset_between_episodes: prohibited
+  delayed_consequence_debt: active until an actual closure; time skips do not erase it
+  dramatic_information_map:
+  - audience_knows
+  - actor_knows
+  - actor_believes
+  - actor_suspects
+  - actor_hides
+  wrong_belief: legitimate when understandable incomplete evidence supports it; not automatically continuity error
+  recognition_grants: no private plans, weaknesses, future events, snapshot knowledge or remote observations
+black_mimir:
+  non_dialogue_sentences: Black Mimir ordinarily; no neutral narrator; only the scoped brief Season 3 Deadpool hijack
+  temporary_exception_owner: canon/presentation/PRESENTATION.md#s37-deadpool-narration-exception
+  recognition: Thor and Heimdall through lived history; no extraction-instant or unseen Noxian knowledge
+  flow: connected paragraphs, varied sentence lengths and causal transitions; isolated short sentences reserved
+    for selected impact; avoid repeated fragments and identical pauses
+  emotional_range:
+  - amusement
+  - alarm
+  - fear
+  - disgust
+  - grief
+  - warmth
+  - irritation
+  - fascination
+  - reluctant_admiration
+  - appropriate_silence
+  serious_beats: do not overlay a joke on every serious beat
+  production_bleed: forbidden absolutely, including QA, rules, patches, sources, canon bookkeeping, outlines, model
+    or engine talk and Act/Episode/Scene as production objects
+  orientation: new viewers receive names, role, demeanor, necessary history, powers and gear through useful knowledge-bounded
+    narration
+tts:
+  priority: HIGHEST_PRESENTATION_PRIORITY
+  screen_off_questions:
+  - where_are_we
+  - who_is_here
+  - what_each_side_wants
+  - who_acted_on_whom
+  - what_physically_happened
+  - what_changed
+  - why_attention_moves
+  names: use names over ambiguous same-gender pronoun chains
+  dialogue_attribution: clear when voice alone cannot identify speaker
+  combat: sequential and understandable without a diagram
+  principle: Sophisticated causality. Simple listening.
+  measured_audio_claim: never claim measured Spruce duration or changed TTS settings without actual audio measurement
+    or settings change
+location:
+  required_on_substantial_scene_and_reentry:
+  - where
+  - vertical_layer_environment
+  - important_nearby_context
+  - immediate_relevance
+  headings: no repetitive location headings in PLAY; use Mimir naturally
+  details_target:
+  - 2
+  - 4
+  detail_test: orients or affects movement, visibility, sound, social atmosphere or contrast
+  geography_owner: reference/runeterra/core.md#s34-location-and-phase-contract
+  state_board: state/current_state.yaml#/location_state_board
+set_piece_differentiation: no two major confrontations within an Act serve the same dramatic function; ban repeated
+  generic gunmen -> kills -> broken machinery -> repair loop
+  COUNT reactions evolve and sometimes cause consequences; no general joke quota; S38 requires one fresh Chris stray per chosen Billy freestyle
+dialogue_fingerprint: differentiate arguing, evasion, threats, jokes, grief, lies, questions and fear responses;
+  vocabulary alone insufficient
+group_agency: different wants may create conflict without betrayal; never flatten the group into one rescue squad
+episode_delta_fields:
+- deaths
+- injuries
+- forms
+- possessions
+- knowledge
+- beliefs
+- relationships
+- location_control
+- resources
+- custody
+- damage
+- unresolved_consequence_debt
+- new_pressure_clocks
+episode_delta_rule: record only actual delivered deltas with evidence/domain/version, then adapt remaining Act plan;
+  no outline events in mutable truth
+pre_release_four_pass:
+  continuity: no impossible knowledge, location, equipment, healing, custody or state
+  character: major decisions arise from personality and motive
+  tts: audio-only location, speaker, target, action and result are understandable
+  drama: memorable consequential events rather than mostly status/information
+  workflow: four checks inside one silent local pre-release review; fix failures before delivery; no extra story
+    commentary
+```
+
+
+<a id="s35-serum-horror-pacing"></a>
+## S35 serum pacing, musical horror and character continuity
+
+Preserve the existing primary/secondary/small-payoff budget. Main-group choices (Kaze, Chris/Billy, Daniel and Arthur) retain the majority of focus across the campaign; action/combat drives momentum, meetings remain brief and consequential. Existing Arcane destinations remain causal and earned. Routine serum development is compressed into transitions. Show only breakthroughs that change options, decisions/conflicts that change relationships or control, and actual successful administration. Never substitute repetitive diagnostics, repair meetings or exposition for the payoff. The specific forward placement is owned by event/objectives.yaml#serum_acceleration.
+
+Before the already-delivered administration, Chris did not know the serum would affect Billy. That surprise paid off in VII.3; do not replay it or reset current knowledge. Preserve Chris's own meaningful gains alongside evolved Billy. No forced combat transformation or all-abilities showcase. Friends can react differently; amplified demonic instincts do not mandate betrayal, lost control or invented balance penalties.
+
+Billy's voice, absurdity, genuine affection, pettiness, stupidity and musicianship survive the horror. Favor sound-before-sight where earned: banjo across fog, a welcoming Southern voice, then recognition of the enormous player. Let the hospitality remain after the reveal. Music is also ordinary pleasure and real affection; silence is not an obligatory attack countdown. Scares and anatomical details vary; no repeated checklist. Actual sound propagation and sensory knowledge govern what listeners know. Do not prescribe fear to every opponent. Billy chooses all ability announcements; use the current character owner, not superseded mandatory callouts. Preserve named physical/musical activation actions where mechanically necessary.
+
+<a id="s38-billy-musical-tts"></a>
+## S38 BILLY MUSIC AND SWITCHING — AUDIO-READABLE EXECUTION
+
+The character owner `canon/characters/chris_catfish_billy_current.md#s38-contextual-predator-freestyle` owns Billy's choices, voice, fresh contextual lyrics, prehistoric memory and the required Chris stray within each chosen freestyle. `#s38-slap-banjo` owns the playing behavior; `#s38-bond-switch-clarity` owns transition geometry. This section owns presentation, not extra abilities or timed audio output.
+
+**Black Mimir narrates all ordinary non-dialogue.** He conveys only musically consequential changes in his own natural Scottish-flavored character voice: a rolling phrase cut dead by Billy's palm, a popped string answering a line, a percussive change, an incongruously cheerful flourish, a phrase continuing after the singer stops, or the sound source changing through real movement. He is not a neutral announcer, music professor, screenplay voice or a new singer. Billy sings as Billy; Chris replies as Chris through whichever established route is actually audible. Source-artist names are production references, not automatic in-world comparisons or lore lectures.
+
+Interweave brief Billy vocal bursts with actual prey action, Mimir's description and consequences. Two to six short lines can be a useful default passage, **not a hard length cap, automatic timer or demand to complete a verse**. Vary pace and form; do not turn 'verse -> prey -> slap -> Chris joke' into an obligatory scene template. A meaningful longer passage is possible when actual action/attention permits; an urgent interruption may end a word. Never freeze the world or stretch an unequal fight to supply a musical showcase.
+
+Write normally spelled words and readable sentences. Punctuation assists phrasing but does not guarantee exact timing, pitch, accent, music, speaker separation or silence in a TTS engine. Use occasional commas, periods, dashes or ellipses naturally, not a machine-control code. Narrate a held word or crooked entry when material instead of elongated letters, repeated syllables, caps-volume tricks, IPA, stage directions, SSML or walls of instrumental onomatopoeia. Do not require italic text, line breaks or visual headings to understand speaker, place, movement or outcome. The narrator may describe silence as an event; do not claim the engine actually inserted measured dead air.
+
+The instrument can agree with, answer, ignore or contradict Billy's vocal rhythm. Do not fix slap=period, pop=insult, faster=chase, silence=attack as an immutable musical dictionary. Choosing not to rhyme can be more faithful than distorting his thought. Prehistoric references and the Jesus argument remain occasional material, not a recurring default chorus. Every completed chosen stalking freestyle gives Chris a fresh stray, but no mandatory response, new information link, second exterior Chris or paused threat is supplied.
+
+**Switch orientation is mandatory every time a switch is narrated:** make clear who was exterior, the recognizable jaw-opening/continuous inward roll, and who is exterior afterward; identify the other as inside when needed for comprehension. The first relevant orientation may explain the living-glove inversion more fully; later switches may be concise but never cryptic. Vary wording, not topology. Preserve interrupted prefixes, real gear/position/injury state and Billy's return-control authority. Distinguish jaw-only swallowing, body inversion and Chris's mechanical mask deployment. When an active exterior bayou closes on a switch to Chris, make any material surface/occupant consequence intelligible rather than silently retaining Billy's field.
+
+### S38 silent release checks
+Apply within the existing continuity/character/TTS/drama review, not a new CRE engine or a story-generating QA scene:
+1. **Billy identity:** without music, the lyrics/aside still follow his speech, perspective and independently chosen intent.
+2. **Context and novelty:** fresh specifics actually matter; no name-swapped song, reused Chris punchline, compulsory structure or source-song paraphrase.
+3. **Knowledge and audibility:** every factual assertion/reaction has legitimate evidence; distinguish bluff; no FLESHLIGHT inbound audio or audience leak.
+4. **Chris stray:** a completed chosen freestyle includes at least one; unfinished delivery remains unfinished without force-completing it.
+5. **Body and mechanics:** available hands/anatomy, one exterior, actual music/noise, real attacks and separately gated effects remain valid.
+6. **TTS legibility:** clear speakers, location, action, switching endpoints and consequence without seeing typography; no claimed singing/musical synthesis by text alone.
+7. **Drama:** the prey/world acts; music does not protect a target, guarantee fear or turn loss/grief into mandatory comedy.
+8. **References:** do not replace Billy with a singer impersonation or copy lyrics, melody, catchphrase or source character. Approved vocal flexibility remains; no blanket ban on competent singing.
+
+These checks validate prose when prose is actually delivered. WORK/QAPX validates source contracts only: **no new PLAY, mock hunt, song performance, empirical TTS audition, waveform analysis or measured 25–30-minute audio is claimed**.
+
+<a id="s39-speech-collision-tts"></a>
+<a id="s39-core-fidelity-tts"></a>
+## S39 CORE SPEECH AND GROUP INTERACTION — TTS EXECUTION
+
+Character speech/behavior remains in the complete routed owners, including the new S39 sections; this section owns its presentation. The additions are **core**, not optional imitations or staged cameo voices. Existing speech, humor, personality and knowledge remain; only explicitly replaced portions are superseded. Serious stakes alter delivery without replacing the person. Examples in the approval/research material are calibration, not a script or already-delivered episode.
+
+**Black Mimir narrates all ordinary non-dialogue in his existing natural Scottish-flavored voice.** Show only the movement, position, physical reaction or sound change that makes the exchange intelligible. Do not announce authoring labels such as Open Psyche, Chosen Chaos, collision fidelity, TTS checks or behavioral locks in PLAY. Kaze's rare legitimate audience address is dialogue, not a narrator handoff. The previously approved brief Season 3 Deadpool exception remains the only narrator exception.
+
+For an engaged Kaze exchange, compose attention, body, phrasing and the other person's response together. Let a thought be interrupted by a meaningful observation or action; let a question actually wait when the situation permits. Repetition can return with changed meaning. An apparently ordinary sound or movement may disturb without the narrator declaring it terrifying. Preserve spatial readability, response opportunities and causal speed. Do not use all-caps walls, phonetic sound strings, incessant ellipses, mandatory pauses or a predictable whisper/shout pattern. Silence is a possible Kaze danger tell, not a compulsory final stage.
+
+Sovereign never automatically restores ordinary baseline syntax. Do not write a cognitively impaired literalist merely because the grammar is compact.
+
+For Billy, the prior Tahm-Kench-derived speech remains recognizable under genuine Southern grammar, appetite/bargain metaphor, humor and ancient self-investment. For Chris, bizarre associative humor remains heavy and filthy without replacing chef/RDR2/fabrication expertise or turning every sentence into a comic comparison. Daniel, Arthur, Teemo retain their full earlier fidelity. Do not homogenize vocabulary or distribute the same joke with changed names.
+
+**Chris/Billy orientation:** identify the actual exterior and the legitimate source of an interior voice. THE FLESHLIGHT supplies live exterior video AND audio to Monitor 2; the banjo remains the outward speaker. No matter transfer, automatic outward broadcast or second body is supplied. Old silent recordings stay silent. Current switch narration retains before → jaw/chest inversion → after; the inactive partner remains full-size in persistent BELLY. Let exterior bayou closure have its real safe effect. Interior jokes cannot act with exterior hands or guns.
+
+Kaze does not call him his own dog. Arthur keeps his own smoking/cultural habits. No source knowledge is granted by humor. No member or opponent has to cooperate with a monologue, joke, gamble, humiliation or informal vote.
+
+**Pacing:** all earlier dramatic contracts remain, including one primary, one consequential secondary and at most a small seed; the gang leads. Conversational collisions are not a new subplot quota, mandatory group meeting, repair task, compulsory aftermath loop or excuse to suppress a decisive power. New folklore, rivalries, encounters and emotional healing are not installed during WORK. Target 25–30 minutes remains a writing target, not measured audio.
+
+### S39 silent release checks
+Check the actual form, exterior body, voice channel, relationship, knowledge and action opportunity before final prose. Reject an arbitrary state reset, universal intimidation outcome, unearned fact, new power, softened signature trigger, fake language impairment, Frank retaliation, generic Vaas imitation or replacement of prior speech layers. For a psychological exchange ask what changed in the participants; for a joke ask why that person chose it now. These are authoring checks, never spoken by Mimir. Static QAPX verifies that these contracts are present and internally consistent; only later actual PLAY/audio can demonstrate performance.
+
+EXPRESSIVE QUOTED DIALOGUE — 7 OCTOBER 2026, 11:30 HONOLULU
+Restore ordinary exclamation marks whenever character dialogue genuinely calls for them: an urgent warning, shout, excited discovery, angry burst, emphatic joke or spontaneous outcry. Do not flatten these into periods in the name of TTS safety. Sentence case and natural punctuation still apply; one ! is normally enough. Do not add a shout to every joke or hostile remark, and do not introduce strings of punctuation or all-caps volume tricks. Delivery must fit the particular character and moment. This does not claim a measured change in a speech engine.
+
+# R9 RC: EMBEDDED APPROVED AUTHOR-SOURCE DETAILS / FUTURE ONLY
+
+These are author-approved local provenance excerpts now incorporated in this PROSPECTIVE candidate. Old notes about not yet being merged into the prior R9 describe their provenance, not this candidate's build state. Nothing here is an actually played event, a forced future encounter, a free resource, or a mechanism unlock. Most recent explicit correction in the same scope overrides the older excerpt.
+
+
+## Embedded author approval: KAZE_SEASON3_20_STORYTELLING_TACTICS_AUTHOR_APPROVAL_20261010.md
+
+# THE SINS R9 — AUTHOR APPROVAL: TWENTY SEASON 3 STORYTELLING TACTICS
+
+**Date:** 2026-10-10. **Authority:** Newest explicit author approval: “lock in all of it” referring to the immediately preceding 20 techniques, three priorities, twist audit, and global pacing correction. **Status:** APPROVED EDITORIAL TOOLBOX AND DEVELOPMENT OPPORTUNITIES, not played events, preordained episode outcomes, or compulsory quotas. Local additive source only. **NO PLAY.**
+
+## A. Global rule: earned length and natural pacing
+Applies to **every Season 3 main episode, all Billy prehistoric specials, and any inserted episode**. Avoid extending scenes, arcs, jokes, fights, logistical tasks or the number of episodes to achieve a quota. Let story events earn their space; similarly, do not prematurely cut sustained earned scenes to meet an arbitrary duration. Original episode-card routes remain until a separately approved, carefully reconciled reoutline; original 46 main cards and four current B.1–B.4 special anchors are **not** silently replaced. No fixed new Billy-special count. In particular, the earlier assistant proposal of 10–12 is NOT locked. Inherit `/mnt/data/KAZE_SEASON3_GLOBAL_EARNED_PACING_AUTHOR_CORRECTION_20261010.md` and `/mnt/data/KAZE_SEASON3_NATURAL_LENGTH_AND_AUDIENCE_MISDIRECTION_AUTHOR_LOCK_20261010.md` as author-selected local addenda for future integration.
+
+## B. All twenty storytelling techniques approved
+The **techniques** and their **potential character-specific uses** are approved as a flexible toolbox, **not** an order to stage every example, force every trope into every episode, or predetermine specific outcomes.
+
+### Audience surprise and deception
+1. **False objective:** A visible theft/operation may have a different underlying purpose, with real motive, evidence and actor knowledge supporting the later disclosure.
+2. **Apparently successful escape:** An enemy's relief may precede discovery of something overlooked; the trap or reversal must have genuinely been set up by a character rather than retroactive powers.
+3. **Truthful liar:** A habitual liar can finally tell the truth and face credible disbelief; real consequences follow from what others know and decide.
+4. **Hidden identity:** Discover a disguise or unknown identity through characteristic behavior, technique or possession; no unsupported shapeshifting or impossible disguise.
+5. **Wrong explanation:** Misleading but fair clues can cause characters to choose a plausible mistaken explanation; the eventual truth accounts for the available evidence.
+
+### Psychological tension and horror
+6. **Unannounced threat:** Changes in a dangerous person's ordinary pattern, such as silence or disarming, signal intent through informed observers, not forced exposition.
+7. **Dangerous conversation:** Information asymmetry and discovery can turn casual talk into a contest without violence.
+8. **Unreliable witness:** Different sincerely held accounts can follow real perspectives, fear, position and limited knowledge, without claiming both are objective fact.
+9. **Delayed consequence:** Damage, territory, surviving enemies, debt, reputations and relationships can rebound later from events that actually occurred.
+10. **Ordinary thing becomes ominous:** A recurring meal, object or habit can be reinterpreted through new context; e.g., approved **BONELESS LASAGNA** occurs in both Chris's apparent B.2 disaster and waking reality. The dream status must remain concealed until Chris awakens, and only the dream contains his RDR2/PSN destruction and attempted Kancho.
+
+### Action and tactical reversals
+11. **Opponent learns:** A survivor can adapt to a previously effective Sin tactic with causal knowledge and limits; do not nerf a character arbitrarily.
+12. **Victory sabotages objective:** Winning a fight can damage the objective, lose an informant or invite retaliation; preserve costs and causality.
+13. **Underestimated actor matters:** Established abilities, experience or senses (for example Arthur, or Chris) enable a consequential choice, not sudden new powers.
+14. **Genre-shifting interruption:** Credible danger may interrupt comedy, or earned comedy follow terror, without changing character fidelity or granting impossible knowledge.
+15. **Enemy refuses expected fight:** Informed opponents may bargain, retreat, deceive, flee, split up, call aid or choose a different battlefield; preserve agency.
+
+### Character, comedy, and long-term payoff
+16. **Joke becomes evidence:** A previously thrown-away remark/habit can later expose a real lie or omission, fairly seeded and retrospectively legible.
+17. **Accidentally useful employee:** Charles's rambling inmate interview report may include legitimate intelligence that Chris finally verifies; Charles's Pepsi/peanut-butter compensation demands remain character-driven. This is a *possible* beat, not a completed report or guaranteed result.
+18. **Relationship reversal:** Habitual antagonists can cooperate effectively in a real crisis, with earned motives, then retain their disagreements afterward.
+19. **Misunderstood loyalty:** A seemingly selfish, cruel or disloyal act may have another demonstrably supported motive; consequences are not undone by the reveal.
+20. **Callback with altered emotional meaning:** Early humor, possessions or routines may return with frightening or tragic meaning through real character history, not empty repeated references.
+
+## C. Three author-approved creative priorities
+- **Consequence-driven reversals:** Wins and defeats produce tangible follow-on problems, adaptation, injury, loot changes, debt, territory, captives, reputation and retaliatory intent.
+- **Character-driven deception:** Walter White, Agent 47, Charles Manson, Vecna, the Seven Sins, and any relevant character can misrepresent or withhold information according to actual motives and access. Never treat lies as objective narrator facts.
+- **Tonal contrast:** Serious psychological horror can coexist with ordinary absurdity (Chris's Pepsi, RDR2, Charles's warden negotiations) when viewpoint, timing, location and information access are legitimate; neither tone trivializes the other's real consequences.
+
+## D. Mandatory twist / storytelling QA, when a twist is used
+1. **Earned?** The mechanism follows on-page causes, known abilities, and fair clues.
+2. **Concealed fairly?** Do not spoil, contradict objective facts, invent knowledge, or deceptively relocate characters; a subjective dream/perception can be presented as real only when later honestly reconciled.
+3. **Consequential?** Revelation alters choices, risk, relationships, access, meaning, danger or other persistent outcomes, not only a momentary shock.
+4. **TTS comprehensible?** Listeners can follow who speaks, what is happening, where the action is, and ultimately what was real. Conceal only mystery-bearing interpretation, never basic auditory orientation.
+
+**No twist quota.** Use straightforward confrontations when stronger. **No authorial omniscience breaches, free equipment, fake irreversible consequences, resets, unearned escapes or mandatory cast stupidity.** Established physical/supernatural limits and regional/source ownership still control actual mechanics.
+
+## E. Source ownership, precedence, and state
+This additive author's approval **supersedes the prior '20 new storytelling ideas remain proposals' status** in the global pacing correction, elevating **all 20 to approved optional development techniques**. It does not elevate hypothetical dialogue, sample encounters, or proposed character successes to **played facts**. Retain latest author-approved global pace, B.2 concealed nightmare and overlap, Billy first-person special narration and main-story narrator limits. Future integration routes to Season 3 presentation/narration and outline owners via R9 index/graph, not history archives or COMPLETE route-only views. Do not overwrite nine controlling bundles or claim live installation without verified cutover.
+
+**Checkpoint:** Season 3 main delivered PROVISIONAL through IV.3, D215/R67; B.1 ALOYSIUS separately PROVISIONAL, revised replay HELD; B.2 THE FIRST DEVOUR next UNWRITTEN on explicit PLAY only. No story time advancement, no new episodes delivered.
+
+
+## Embedded author approval: KAZE_SEASON3_NATURAL_LENGTH_AND_AUDIENCE_MISDIRECTION_AUTHOR_LOCK_20261010.md
+
+# THE SINS / R9 — AUTHOR LOCK: EARNED LENGTH AND FAIR AUDIENCE MISDIRECTION
+
+**Date:** 2026-10-10. **Authority:** Latest explicit author correction > earlier recommendations and development proposals. **Status:** Author-approved future editorial and presentation rules, locally recorded for safe later integration. Not a played scene, not an approved replacement of existing episode cards, not a live project installation. **NO PLAY.**
+
+## A. Billy prehistoric specials: organically earned episode count and runtime
+
+- Billy gets **exactly as many episodes as the material naturally earns**. Do NOT aim for 4, 10, 12 or any other preselected total as a content-length goal. Earlier assistant recommendation of 10–12 is **superseded as a target**. The original **B.1–B.4 legacy cards remain currently routed pending an actual approved expanded outline**, and the author has approved expansion in principle, with **no fixed final count yet**.
+- Outline the dramatic, thematic and causal developments first; let compelling episode breaks, transitions and sustained conflicts determine count and runtime second. Do not milk scenes, prolong minor jokes, stretch encounters, insert arbitrary three-act setbacks, or turn source idea banks into quotas.
+- Conversely do not squeeze a developed and consequential arc into a short scene solely for a preset runtime. A beat may be brief, a centerpiece may take substantial time: its value depends on momentum, evolving stakes, character agency, surprise, action and consequences.
+- Distinguish author-locked canonical facts and selected outcomes from 30/60/15 approved *development ideas*; approval authorizes use and shaping, not automatic execution of every proposal. Preserve Mama's protective motive final reveal, first devour, killer reveal/hat provenance, and selected B.4 Brusta swallow, at corresponding dramatic locations in any future reoutline.
+- Complete verbatim author-approved Candidate C **MORE'N YOU KNOW** lyrics only when dramatizing an actual full performance; Version A is historical/rollback-only. Other callbacks may mention, hum or play the tune without restating lyrics. Do not abbreviate, blend versions or rewrite a lyrical performance.
+
+## B. Chris / Charles B.2 nightmare: conceal the medium until the wake-up
+
+**Critical audience-fidelity lock:** In the B.2 Chris/Charles PS9/RDR2 disaster scene, **DO NOT disclose or signal in narration, headings, labels, introductory framing, commentary, or character dialogue that it is a dream/nightmare before Chris actually awakens.** Stage the initial events as real to Chris and as apparently real to the audience. Let the impossibly catastrophic deletions, Chris's justified panic, his full author-locked rant, and the attempted *Pacific Rim Kancho* unfold with escalating stakes. **Chris STARTLES AWAKE BEFORE IMPACT.** Only **at the actual wake-up** can the audience learn the preceding events were his nightmare.
+
+- The audience should genuinely be tricked on first encounter, but not cheated: the subsequent reveal reconciles every physical fact; dream-only RDR2 saves, PlayStation Network deletion, Charles's attempted cult scheme, shutdown/concealment, damage, and Kancho did NOT occur in awake continuity. Venlee's >90%-complete Assassin's Creed IV: Black Flag deletion remains real past history. The awake RDR2/PSN account is intact, and awake Charles is making **BONELESS LASAGNA**. Preserve the exact author-written nightmare rant and awake line from `topic_sources/Billy_B2_Charles_Nightmare_20261009.txt`.
+- Avoid conspicuous clue-signposting such as 'unbeknownst to him', 'it felt strangely unreal', 'none of this was really happening', dreamlike glowing transitions, a conspicuous scene heading marked DREAM, an external narrator diagnosing the dream, or premature reality-status qualifiers. Natural details that reward hindsight are fine if not giveaway labels.
+- The audience can be misled; **the underlying continuity ledger cannot**. Record events as subjective dream content internally, not real deaths, destroyed saves, lost loot, broken fixtures, physical contact, elapsed story days or acquired capabilities. No false new character omniscience: exterior Sins and awake Charles cannot know Chris's unshared dream. Chris may report it afterward, subject to actual access and his choice.
+- Preserve the exclusive **Billy first-person narrator** rule for prehistoric specials. Do not solve the twist by installing Mimir or a god's-eye narrator, or by pretending Billy sees into Chris's sleeping head. Use an audience-facing subjective presentation that can be understood through Chris's own experience, without attributing knowledge to Billy; Billy's first-person framing can resume or explain only what he legitimately learns after Chris wakes/reports. Exact staging remains open; it must pass both the spoiler-concealment test and the viewpoint/access test.
+- The reveal must come after a meaningful apparent catastrophe, not several episodes later at the cost of confusing what was actual. Keep B.2's real childhood survival/first devour as its primary spine. This is one earned twist, not a license for arbitrary fakeouts.
+
+## C. Global Season 3 storytelling toolbox: earned craft, not a formula
+
+The author explicitly extends the audience-misdirection principle and greater range of story tactics to **all of Season 3**, including ordinary main episodes (whose usual narrator remains Black Mimir under existing first-person and bounded exception rules) and Billy specials (Billy exclusive first-person narrator).
+
+**Use the most contextually effective devices, when earned:**
+1. **Fair surprise / concealed premise:** Hide a vital interpretation until the revealing action, without lying about external facts or giving impossible narrator knowledge.
+2. **Delayed revelation:** Let a consequence, identity, motive or cause be discovered after its visible effects when characters would plausibly not know it yet.
+3. **Dramatic irony:** Audience and character sometimes know different things; exploit the gap without arbitrary omniscience.
+4. **Character-limited viewpoint / unreliable testimony:** Let mistaken, self-serving, lying or traumatized speakers misinterpret evidence; their *claims* aren't objective authorial truth.
+5. **Reversals and recontextualization:** A legitimate choice or discovery changes what a prior scene meant, rather than a deus-ex-machina reset.
+6. **Red herrings with proper causal alternatives:** Plausible misleading evidence can prompt genuine investigation and agency, but clues and answers must remain reconcilable.
+7. **Setup/payoff and escalating callbacks:** Reuse a minor trait/object/joke for growing stakes or meaning, not for empty repetition.
+8. **Cross-cutting and contrast:** Intercut serious danger with lived gang humor only where locations, communication and actual knowledge permit; don't use psychic scene cuts as information transfers.
+9. **Withheld offscreen information:** Reveal what someone did later through traceable evidence, consequences or firsthand testimony; don't skip the meaningful conflict just to hide a result.
+10. **Horror through implication / restraint:** A silence, reaction, omitted explanation or small action can be more potent than melodramatic narration.
+11. **Organic character contradiction:** Let habits, loyalties, biases, moral ambiguity, humor and self-defeating choices create surprising conduct with genuine consequences.
+12. **Escalation / payoff inversion:** Allow the apparent comic or trivial detail to become consequential, or frightening danger to create character-specific comedy, without making participants stupid.
+
+**Hard limits:** No twist quota per episode, no constant fake death, no fake consequence erased to force thrills, no artificial cliffhanger, no retroactive narrator lie represented as objective truth, no unearned secret knowledge, no involuntary character stupidity, no unauthorized teleport/telepathy/power/escape. Preserve TTS listener orientation about what is observable (speaker, place, timing, relevant actions) while selectively withholding only the mystery-bearing *truth*. Ambiguity should intrigue, not make the scene impossible to follow. Real wounds, loot, prisoners, debts, loyalties and territorial changes persist; dreams/false statements are explicitly tagged in internal continuity after their eventual reveal, not turned into played external fact.
+
+**Editing acceptance test:** If the reveal is disclosed before Chris wakes, FAIL. If the surprise requires Billy to know thoughts he never learned, FAIL. If the viewer cannot understand what physically happened after the reveal, FAIL. If a scene exists only to inflate special count, FAIL. If the device grows organically out of character, evidence and causality and does not spoil its own reveal, PASS.
+
+## D. Status and migration safety
+
+Current existing R9 MANIFEST: nine controlling bundles + MANIFEST unchanged; four original special cards pending reoutline; B.1 PROVISIONAL and corrected replay HELD; B.2 THE FIRST DEVOUR next UNWRITTEN; Season 3 13 main episodes PROVISIONAL through IV.3 D215/R67. Original 46 main cards/11 acts unaffected. No action, timeline day or scene advances. Later safe integration must route to B.2 nightmare owner, Billy special planning, and global narration/presentation owner, respecting their internal statuses. This file is a local author addendum, **not yet merged into R9 ZIP or live Project**.
+
+
+## Embedded author approval: KAZE_SEASON3_GLOBAL_EARNED_PACING_AUTHOR_CORRECTION_20261010.md
+
+# THE SINS R9 — AUTHOR CORRECTION: ORGANIC PACING APPLIES TO ALL SEASON 3
+Date: 2026-10-10
+Authority: Newest explicit author correction. Status: Approved editorial rule; local additive patch for later owner integration. NO PLAY. Not merged into R9 or live Project.
+
+## Approved correction
+The author clarifies that the prior rule “as many episodes as naturally appropriate; never stretch scenes or milk content to increase quantity” applies to the **entire Season 3**, including all main acts, Billy prehistoric specials, and inserted stories, not only Billy's specials.
+
+- Story content earns its runtime and chapter/episode boundaries. No quota-based number of scenes, acts, episodes, twists, set pieces, conversations, jokes, or minutes.
+- Keep scenes moving through consequential decisions, resistance, discovery, character behavior, escalation, reversal, payoff or emotional significance. Cut repeats, empty environment exposition, logistical busywork and unproductive padding.
+- Conversely never truncate a compelling sustained scene solely to fit a target runtime. Support lived-in humor, real full-body fights and earned character moments.
+- Preserve the 46 currently planned main cards / 11 acts and currently routed original B.1–B.4 special cards as their present **plan/route**, without equating their count or draft minute targets to a universal content quota. Any actual new episode count, new card division or revision to the season structural plan requires an explicit approved reoutline and safe reconciliation, not a silent auto-expansion or deletion.
+- The previous advice “10–12 Billy specials” is superseded as a target. The author approved natural expansion without fixed count.
+- Applies alongside existing global storytelling techniques and concealed B.2 dream until Chris's wake-up; BONELESS LASAGNA dream/waking overlap is author-locked. Surprise without causal fraud. Never spoil dream in narrative headings / scene prefaces.
+- Storytelling method can change pacing, not the continuity ledger: retain wounds, loot, captives, debts, territory, travel, agency, knowledge and valid boundaries.
+- All fresh brainstorm techniques/examples accompanying this correction remain **development proposals** unless separately author-approved; do not promote to played facts.
+
+## Safety/status
+Main Season 3 delivered-provisional through IV.3 D215/R67; B.1 separately provisional, corrected replay HELD; B.2 next UNWRITTEN on explicit PLAY only. No calendar advancement. Nine original R9 bundles remain unchanged. Later integration must route to presentation/narration and episode architecture owners, not archives or complete views.
+
+
+
+END EMBEDDED SOURCE 102.
+
+
+---
+
+## EMBEDDED SOURCE 103: reference/imported_snapshot_fidelity.md
+
+Physical source: `18_WORLD_PRESENTATION(1)_R21_20261024.md` | Dated role: `inherited_mechanics` | SHA-256 of embedded UTF-8 text: `0a68b6933e9cb8dfe127558fb37d4f71be9aaebb422f7f1ae7c8b70d1aa30dd9`. Read only within its scope; later direct rulings supersede conflicts.
+
+CURRENT INHERITANCE NOTICE: authority/Resolution_Register.json and the current dedicated character/topic owner govern each same-responsibility conflict. This full inherited owner supplies all unchanged mechanics, not a second current cursor, schedule, roster selection or power grant. Historical labels do not elevate retired clauses.
+
+# IMPORTED SNAPSHOT / FIDELITY COLD REFERENCE — RETAINED FROM s7.1
+
+> COLD REFERENCE ONLY. Live event/state/progression mechanics above and current owners supersede any temporal, acquisition, part-count, narrator, or objective wording in this retained text. Use only source-identity/snapshot/fidelity/knowledge evidence that remains non-conflicting. The former Kaze Kamui/Kokugan donor route remains retired; the explicit s29 replacement is an author rework, not a new acquisition quest.
+
+### Arthur Morgan deep-pass requirement
+
+Arthur Morgan receives an especially deep dedicated pass before his BELLY OF THE BILLY arc because his role depends on high-fidelity interaction with Chris.
+
+The research pass must verify, at minimum:
+- exact RDR2 chapter/timeline snapshot;
+- tuberculosis status and progression;
+- honor-dependent/player-variable behavior versus fixed canon;
+- psychology, morality, humor, cadence, slang, and social habits;
+- relationship state with Dutch, Micah, and the Van der Linde gang;
+- gunfighting habits and the game's Dead Eye representation;
+- firearms/equipment;
+- smoking, drinking, poker, and gambling behavior;
+- health limitations;
+- knowledge boundaries;
+- likely reactions to Chris, Catfish Billy, BELLY OF THE BILLY, seeing RDR2 itself, and Chris's impossible foreknowledge.
+
+Arthur must not be portrayed from generic pop-culture memory.
+
+## ACCEPTED IMPORT SNAPSHOT LOCKS RECOVERED FOR THIS PATCH
+
+This section records only snapshot locks explicitly recovered in the accepted patch state. It is **not** the complete roster enumeration.
+
+- **Cole MacGrath:** inFAMOUS 1 Evil Cole, after the second Ray Sphere activation, permanently Infamous rank; red/black electricity and corrupted presentation.
+- **Delsin Rowe:** full Infamous-rank Evil Delsin, post-Augustine evil-ending branch, complete late-game evil-path state.
+- **Bayverse Transformers:** individual peak-canonical snapshots researched per character. Different Transformers may come from different Bayverse dates. Later canonical death does not block an earlier valid snapshot.
+- **Arcane participants:** individually researched optimal snapshots that preserve the desired identity rather than blindly using a final frame.
+- **Daredevil:** Charlie Cox presentation and the branch's already established memories/relationships remain. The user-approved S37 capability baseline is ordinary, unpossessed Earth-616 Matt with Waid-era senses and acrobatics; it replaces the former screen-only capability restriction, not his lived history. No temporary possession, divine/cosmic amp, instant regeneration or all-feats composite. **Bullseye:** his selected Born Again source point remains separate; Matt's configuration does not import another Bullseye or undo his branch death.
+- **Emperor Palpatine:** The Rise of Skywalker restored Palpatine after draining the Rey/Ben dyad and regaining body/power, before final destruction.
+- **Alex Mercer:** PROTOTYPE 2 antagonist Mercer, late/final canonical game-state, pursuing the global Blacklight superorganism/infection agenda.
+- **The Spot:** mature animated Spider-Verse Spot after the Mumbattan collider escalation.
+- **Arcane Warwick assimilation basis:** mature pre-Viktorized Season 2 Episode 6-era Warwick, not League gameplay logic and not the final Viktor-altered form.
+- **MCU Ultron:** MCU continuity.
+- **Arthur Morgan:** accepted participant; dedicated deep pass completed. Current snapshot is late Chapter 3 Clemens Point after `Friends in Very Low Places` and before `Blessed are the Peacemakers`, with latent pre-diagnosis TB and player-variable honor.
+
+## s7 — COMPLETE CHRIS / BILLY SALVAGE CHECKLIST
+
+This is the CLOSED / COMPLETE AUTHORITATIVE Chris/Billy salvage list: **23 distinct entries**. No further entry may be added without newer user instruction. Heimerdinger is TOP PRIORITY. The newest six-Astra handoff directly confirms membership; earlier checklist recovery and s5 Walter/Jesse additions remain corroborating provenance. Aliases identify one entry and roster overlap creates no duplicate body.
+
+1. **Heimerdinger — TOP PRIORITY**
+2. **Caitlyn Kiramman**
+3. **Jayce Talis**
+4. **Jinx**
+5. **James Rhodes / War Machine**
+6. **Tony Stark / Iron Man**
+7. **Pepper Potts / Rescue**
+8. **Ultron**
+9. **Rocket**
+10. **Jungle Hunter Predator — 1987 Predator**
+11. **General Grievous**
+12. **Optimus Prime — Bayverse**
+13. **Ironhide — Bayverse**
+14. **Lockdown — Bayverse**
+15. **Shockwave — Bayverse**
+16. **Grimlock — Bayverse**
+17. **Megatron — Bayverse**
+18. **Sentinel Prime — Bayverse**
+19. **Starscream — Bayverse**
+20. **Barricade — Bayverse**
+21. **Bumblebee — Bayverse**
+22. **Walter White / Heisenberg**
+23. **Jesse Pinkman**
+
+Use the existing SRC-15 continuity/snapshot binding for each entry; Arcane characters remain Arcane, MCU participants remain MCU, Jungle Hunter is not the separate Marvel Predator row, and the ten Transformers here are Bayverse. Names/aliases above identify one entry each. Membership is a target objective, not current acquisition, automatic cooperation, a component blueprint, or permission to invent a separate person. The existing roster's named/group overlaps do not duplicate bodies.
+
+SRC-01 owns the post-training/earned-GLORY-HOLE Chris → Billy → present-group handoff, legitimate swallow attempts, pursuit, assistance and occupant agency. No handoff/disclosure has occurred at PRE-PART-1. Historical experimental playback may corroborate wording but supplies no accepted episode state. No recovered assistant-only betrayal/digestion proposal is promoted by this inventory recovery.
+
+## s7 — FUTURE SINGED / JINX RELATIONSHIP DESTINATIONS
+
+The pilot reset removes all present-tense claims from the supplied Singed/Jinx patch. Preserve the requested relationship outcomes as future beats with causal access and agency, no preselected part or forced number of attempts:
+
+- Kaze negotiates one voluntary biological sample for Singed's applicable ongoing collaboration with Chris; collection and disclosure create possession/knowledge only when actually earned.
+- Jinx is eventually swallowed alive and enters a practical negotiation with Chris about agreed equipment inspection, questions, voluntary demonstrations and agreed damaged/discarded components. Swallowing does not transfer her equipment ownership, engineering expertise or consent. She can refuse, conceal, bargain and protect important gear.
+- Technical cooperation/inspection moves the bargain toward eventual release, with exact completion and release timing scene-causal. Do not digest Jinx while Chris wants her alive for technical access, including while the terms are still being negotiated. Her legitimate interior abilities/agency remain active. Once Vi legitimately knows Jinx is alive inside Billy, she remains strongly motivated to recover her; that knowledge requires actual evidence or disclosure. No opening scene, swallow or Vi knowledge is preinstantiated.
+- Chris's full list is transferred and disclosed naturally once its prerequisites are earned. Subsequent accepted playback retains recipients' knowledge rather than repeating the handoff.
+- Singed learns Chris's advanced-project work and VIOLET ASCENDANCY goals only through actual disclosure; he does not know every secret project or unacquired ingredient. Chris remains technical project owner.
+
+The prior patch's phrase 'after multiple attempts' is rejected as a required attempt count: the first attempt remains real. These destinations do not move the pilot to a later checkpoint, bypass applicable physical-access or negotiation requirements or guarantee cooperation on a first encounter. Exact implementation, timing and contradictions must pass the existing Reality Court. They create no invented intermediate scenes.
+
+## s7 — ARTHUR / RDR2 EXTRACTION AND FULL-GAME KNOWLEDGE MODEL
+
+**Scope/evidence:** This model separates accepted KAZE rules from source-game research. The extraction snapshot and future full-game playthrough are user-authorized. The mission index below is a researched, secondary-corroborated navigation aid, not a claim that every game scene or the complete licensed guide has been viewed. Consequential exact dialogue, optional-content dependencies and disputed order require the actual game scene or licensed-guide check before use. Do not turn an unverified detail into Arthur's memory. The completed earlier extraction pass remains distinct from this expanded full-game model; its broad coverage is researched, while the concrete exact-detail gates below remain local.
+
+### Extraction ledger
+
+Fixed pin: late Chapter 3, Clemens Point, **after Friends in Very Low Places / before Blessed are the Peacemakers**; latent pre-diagnosis TB; honor/player choices unresolved. A walkthrough's ordinal number is not a canonical clock. The two named missions are a partial-order boundary, not an instruction to assume every other Chapter 3 activity completed.
+
+| Category | Safe contents | What it does not establish |
+|---|---|---|
+| A — guaranteed lived past | Earlier required story needed to reach Clemens Point; the move from Horseshoe Overlook; Trelawny's rescue in the prerequisite Magicians for Sport; Friends in Very Low Places and its Trelawny/Alden coach-robbery experience. The accepted snapshot independently establishes the earlier Downes infection. | All optional scenes, every conversation, inventory choices, or a particular honor score. |
+| B — player/order-variable past | Optional help, companion activities, camp conversations, stranger missions, exploration, purchases, custom weapons/clothes, horses, journal discoveries, moral choices; independent Chapter 3 mission branches unless their dependencies prove completion. | That a listed activity happened merely because it was available. |
+| C — guaranteed future relative to extraction | Blessed are the Peacemakers; subsequent Rhodes collapse and relocation; all Chapter 4–6 main-story events; the later diagnosis; both John epilogues. | Present knowledge of those outcomes or certainty that the real displaced Arthur must repeat them. |
+
+The early required story includes surviving the flight from Blackwater, the Colter refuge, Sadie's rescue, Arthur/Javier rescuing John and the later escape from Valentine to Clemens Point. Blackwater itself must distinguish Arthur's direct experience from what others told him; do not give him a camera's omniscient view of unseen events. Within already-completed missions, optional choices are still variable: for example, completing The New South does not prove Arthur accepted the optional fishing continuation with Dutch and Hosea.
+
+The currently checked secondary chain is **Advertising, the New American Art → Magicians for Sport → Friends in Very Low Places**. Do not expand it into a total order. Secondary guides vary in prerequisite completeness and even mission numbering; claims about The Fine Joys of Tobacco availability and all independent Chapter 3 branches remain unpromoted until checked against a primary scene/save or licensed mission flowchart. The source pin is valid without inventing one exhaustive completed-mission list.
+
+### Full-game revelation index — production only
+
+| Play segment | Research anchors and possible new information | Arthur-at-extraction boundary |
+|---|---|---|
+| Chapter 1 — Colter | Outlaws from the West; Enter, Pursued by a Memory; Old Friends; The Aftermath of Genesis; Who the Hell Is Leviticus Cornwall?; Eastward Bound. Snowbound flight, Sadie's loss/rescue, John rescue, O'Driscoll conflict and Cornwall robbery context. | Lived past; reactions compare depiction with memory. Optional player actions are not proof he personally acted that way. |
+| Chapter 2 — Horseshoe Overlook | Money Lending and Other Sins III/Downes; The First Shall Be Last; A Fisher of Men; The Sheep and the Goats; A Strange Kindness. Loan collection, Sean rescue, Pinkerton/Cornwall pressure and camp relocation. | Required events are past; Mary-related help, strangers, camp intimacy and optional activities need their own flags. Seeing the infection scene may support a new inference, not retroactive medical knowledge at extraction. |
+| Chapter 3 — Clemens Point | The New South; Advertising; Magicians for Sport; Friends in Very Low Places. After the boundary: Blessed are the Peacemakers, A Short Walk in a Pretty Town, Blood Feuds, Ancient and Modern, The Battle of Shady Belle. | Arthur has not endured the Peacemakers abduction/wound/recovery. Sean's death, Jack's abduction and Shady Belle relocation are not extraction memories. |
+| Chapter 4 — Shady Belle / Saint Denis | The Joys of Civilization; Angelo Bronte, a Man of Honor; No, No and Thrice, No; Horsemen, Apocalypses; Urban Pleasures; Revenge Is a Dish Best Eaten; Banking, the Old American Art. | Bronte, Jack recovery, Tilly rescue, Kieran's death, the failed trolley job and fatal bank escape are future revelations. Hosea and Lenny's deaths must be distinct discoveries, not one generic gang-loss reaction. |
+| Chapter 5 — Guarma / return | Welcome to the New World; A Kind and Benevolent Despot; Savagery Unleashed; Hell Hath No Fury; Paradise Mercifully Departed; Dear Uncle Tacitus; Fleeting Joy; That's Murfree Country. | Shipwreck, separation, Dutch's island behavior, return and regrouping are future. Off-camera events are known only as the game reveals them. |
+| Late Chapter 5 / early Chapter 6 diagnosis | A Fork in the Road, triggered around the Saint Denis route toward Icarus and Friends. | The diagnosis is after the extraction and after Guarma; its chapter-label placement can vary by ordering. Do not hard-code one walkthrough's ordinal. Honor-dependent framing does not change the TB diagnosis. |
+| Chapter 6 — Beaver Hollow | Visiting Hours; Just a Social Call; A Rage Unleashed; Goodbye, Dear Friend; The Bridge to Nowhere; The Fine Art of Conversation; The King's Son; My Last Boy; Our Best Selves; Red Dead Redemption. Optional/honor-sensitive branches include Do Not Seek Absolution, late Strauss debts, Archeology for Beginners, Honor, Amongst Thieves, and Sadie/other side content. | John rescue, Dutch's worsening choices, Wapiti exploitation/conflict, illness/decline and gang fracture are future. Exact optional visits, dialogue partners and reconciliations depend on playthrough choices. |
+| Arthur's ending | Red Dead Redemption exposes Milton's allegation identifying Micah, Abigail's rescue, the camp split and the John-versus-money choice. Honor and final choice change ending presentation. | Dislike of Micah at extraction is not proof of the later informant revelation. One viewed ending does not reveal every alternate ending or prove one honor state for the living Arthur. |
+| Epilogue Part I — Pronghorn Ranch | The Wheel begins John's playable section; ranch work, Jim Milton identity, family tension, Gainful Employment and Home of the Gentry? lead toward a new home. | The switch to John is a genuine discovery when reached unless actually spoiled. John, Abigail and Jack's later circumstances are not preloaded. |
+| Epilogue Part II — Beecher's Hope | Bare Knuckle Friendships; Home Improvement for Beginners; An Honest Day's Labors; The Tool Box; A New Jerusalem; A Quick Favor for an Old Friend; Uncle's Bad Day; A Really Big Bastard; Trying Again; A New Future Imagined; American Venom. | Arthur can progressively learn of reunion, construction, family life, Sadie/Charles/Uncle and the final Micah pursuit. Main-story completion includes the epilogue and its ending, not just Arthur's death. Credits scenes reveal only what is actually shown. No automatic RDR1 future. |
+
+This index is not a compulsory scene list for KAZE, a guaranteed order for independent missions, or a promise to play every optional side activity. Arthur completes the entire main narrative including both epilogues; 100-percent completion, gold medals and every alternate branch are not required by this destination.
+
+### Relationship and knowledge ledger
+
+All group members retain the accepted same-window snapshot. Names below identify a research/knowledge relationship, not a new arrival. The retained event group contains its existing 23 named members; mentioning **Jack** or another known person does not add that person to the event roster.
+
+| Person(s) | Extraction-safe relationship axis | Later facts require exposure |
+|---|---|---|
+| Dutch | Leader/father-figure loyalty, responsibility and emerging skepticism can coexist. Do not substitute late-game abandonment for present certainty. | Specific future betrayals, Guarma actions, the camp split and American Venom. |
+| Hosea | Senior mentor/cofounder; planning and tempering Dutch. | Saint Denis death; Arthur has not already mourned it. |
+| Micah | Distrust, dislike and rivalry are available; he is still a gang associate. | Confirmed future information from Milton and the later showdown. Do not backdate post-Guarma informant knowledge. |
+| John | Longstanding family-like bond with friction; the Colter rescue is lived history. | Prison rescue, abandonment, survival, playable switch and 1907 life. |
+| Abigail / Jack | Established family relationships; Jack is a child Arthur knows. | Abduction/recovery, later capture/rescue and epilogue family developments. No automatic imported Jack body. |
+| Sean | Rescued gang companion; bravado and friction need not erase affection. | Rhodes death remains future. |
+| Kieran | Former captive/O'Driscoll association and earned assistance create a specific trust history. | Chapter 4 disappearance/death is future; do not retroactively assume betrayal. |
+| Lenny | Younger capable companion; respect/mentorship and social contact. | Bank-escape death is future. |
+| Sadie | Rescued widow; grief and growing agency. Her exact demonstrated competence depends on completed scenes. | Later revenge, Arthur partnership, bounty-hunting and epilogue actions. |
+| Charles | Trusted practical ally; tracking and camp-scouting collaboration. | Later aid, burial knowledge and epilogue reunion. |
+| Javier / Bill | Existing gang comrades with separate personalities and frictions. | Later allegiances/split are not predetermined actor knowledge. |
+| Susan Grimshaw | Established camp authority; discipline and protectiveness. | Later actions/death require actual revelation. |
+| Karen / Mary-Beth / Tilly | Distinct camp companions; conversations, robberies and confidences remain individually tracked. | Tilly's Chapter 4 rescue and later fortunes; do not merge their voices or fates. |
+| Strauss / Pearson | Debt-collection relationship versus camp provisioning/cooking. | Late debt choices, expulsions or later lives require exposure. |
+| Swanson / Uncle | Separate longstanding camp relationships; shortcomings do not erase attachment. | Later sobriety/departure or epilogue events as shown. |
+| Molly | Her relationship to Dutch and her place in camp do not grant Arthur access to every private feeling. | Later accusation/death and what subsequently disproves or reframes it. |
+| Trelawny | Associate/information broker; the locked recent coach job is experienced. | Private family information, departures and exact conversations only if witnessed. |
+
+These axes are conservative characterization scaffolding carried from the retained fidelity basis, not newly invented mandatory reactions. Precise intimate knowledge, optional camp dialogue and opinions not already sourced remain gated. Arthur may revise beliefs after seeing the game, dispute its omissions/compression, or distinguish player conduct from his own conduct. No single optimized response is mandated.
+
+### Illness, possessions and private information
+
+Track **biological infection / perceived symptoms / named diagnosis / belief about prognosis** separately. The accepted late-Chapter-3 Arthur has latent pre-diagnosis TB, not his later exhausted condition. A cough does not itself tell him the diagnosis. Chris's knowledge and anxiety are Chris's, not Arthur's. The later diagnosis scene confirms TB; game health-core rules and consumable penalties remain interface mechanics, not a new medical law of the crossover.
+
+Arthur's actual extraction equipment must be individually sourced: weapons, ammunition, horse, tack, money, satchel contents, clothing, customization and condition are not generated from what the player *could* own. Preserve known ability and habits without importing an endgame inventory. The private-information ledger separately tracks journal pages/drawings, letters, personal memories, conversations and who can access them. The game exposing one private entry does not expose every memory or make another character omniscient.
+
+### Fixed-record and progress contract
+
+Chris's game is a fixed representation of original RDR2 history/narrative. Living Arthur's later behavior cannot rewrite it. Ordinary save/reload, player choices and game branches still work as software. A changed game choice is not a changed prediction of current reality.
+
+After Chris's protected save is eventually deleted by an **unresolved cause**, he eventually allows Arthur to play from the opening. Arthur learns progressively, can improve with a controller, and completes Chapters 1–6 and both epilogues. Playing never grants Arthur's skill to Chris. Training remains the separate route for Chris's earned gunfighting/Dead Eye. Playback progress begins **null** at the KNOCKTURNAL pilot.
+
+Record only after legitimate exposure: accepted event; player/viewer; chapter/mission/checkpoint; optional/honor/choice flags; exact scene seen or spoiler heard; source and recipients; lived-memory comparison; new knowledge versus uncertain inference; response and later decisions. Save deletion/reload cannot erase a viewer's already-formed memory. Future game knowledge persists but is not infallible prophecy or a command to act.
+
+### Research provenance and remaining verification
+
+Primary/licensed discovery: [Rockstar's official store](https://store.rockstargames.com/game/buy-red-dead-redemption-2) establishes the game premise/cast; [Piggyback's official guide](https://www.piggyback.com/us/guide/red-dead-redemption-2/) confirms Rockstar collaboration and mission flowcharts. The free sample is only 17 pages; the complete guide was not read. Rockstar's gang page was unavailable in this retrieval and its gallery yielded no extractable prose.
+
+Secondary mission-index evidence checked, not substituted for exact primary dialogue:
+- [Mission index](https://guides4gamers.com/red-dead-redemption-2/quests/); [Outlaws from the West](https://guides4gamers.com/red-dead-redemption-2/quests/outlaws-from-the-west/); [Enter, Pursued by a Memory](https://guides4gamers.com/red-dead-redemption-2/quests/enter-pursued-by-a-memory/).
+- [A Strange Kindness](https://guides4gamers.com/red-dead-redemption-2/quests/a-strange-kindness/); [The New South](https://guides4gamers.com/red-dead-redemption-2/quests/the-new-south/); [Magicians for Sport](https://guides4gamers.com/red-dead-redemption-2/quests/magicians-for-sport/); [Friends in Very Low Places](https://guides4gamers.com/red-dead-redemption-2/quests/friends-in-very-low-places/).
+- [A Short Walk in a Pretty Town](https://guides4gamers.com/red-dead-redemption-2/quests/a-short-walk-in-a-pretty-town/); [Horsemen, Apocalypses](https://guides4gamers.com/red-dead-redemption-2/quests/horsemen-apocalypses/); [Banking, the Old American Art](https://guides4gamers.com/red-dead-redemption-2/quests/banking-the-old-american-art/).
+- [A Fork in the Road](https://guides4gamers.com/red-dead-redemption-2/quests/a-fork-in-the-road/); [Red Dead Redemption](https://guides4gamers.com/red-dead-redemption-2/quests/red-dead-redemption/); [The Wheel](https://guides4gamers.com/red-dead-redemption-2/quests/the-wheel/); [American Venom](https://guides4gamers.com/red-dead-redemption-2/quests/american-venom/).
+
+Concrete unverified consequential items: exhaustive independent Chapter 3 dependency graph; Fine Joys of Tobacco availability claim; exact optional/honor-dependent dialogue and journal exposure; mission-by-mission voice/behavior confirmation throughout Chapters 1–6 and epilogues. This evidence supports the broad revelation model but does **not** certify those remaining exact details. No blanket full-game-primary-verification claim is authorized by this insertion.
+
+Independent crosschecks: [PowerPyx Friends](https://www.powerpyx.com/red-dead-redemption-2-friends-in-very-low-places-walkthrough/) corroborates the Magicians prerequisite; [PowerPyx Short Walk](https://www.powerpyx.com/red-dead-redemption-2-a-short-walk-in-a-pretty-town-walkthrough/) illustrates incomplete prerequisite summaries; [PowerPyx American Venom](https://www.powerpyx.com/red-dead-redemption-2-american-venom-walkthrough/) independently confirms the second-epilogue completion endpoint. These checks support the bounded model, not a fabricated total mission order.
+
+
+## WALTER WHITE / JESSE PINKMAN — s5 CHECKLIST, SNAPSHOT AND FIDELITY GATE
+
+This is the explicitly accepted s5 scope expansion, not a performed scene.
+
+**Walter White / Heisenberg** and **Jesse Pinkman** are accepted on Billy's future acquisition/checklist and the KNOCKTURNAL imported-roster registry. Their existence on the checklist does not guarantee an encounter, swallow, capture, cooperation or first-attempt success.
+
+### Snapshot lock
+
+Use **Breaking Bad — immediately after Season 4 Episode 13, `Face Off`, before Jesse learns that Walt poisoned Brock**.
+
+This snapshot is chosen to preserve:
+
+- fully developed late-Season-4 Heisenberg behavior/capability;
+- a highly competent Jesse;
+- damaged but still operational Walt/Jesse cooperation;
+- Brock poisoning as a still-hidden relationship bomb rather than already-resolved open hatred.
+
+### Fidelity gate — COMPLETED 2026-09-21
+
+Status: **COMPLETE TO THE PROTECTED-UNKNOWN BOUNDARY.** Walter and Jesse are now authoring-ready at the locked snapshot. This is production research only: it grants neither character new in-world knowledge, does not instantiate their arrival, and does not resolve the causal acquisition/cooperation/serum unknowns below.
+
+Evidence basis used for this pass: AMC's official *Breaking Bad* series/episode material; AMC's Aaron Paul retrospective on Jesse's Season-4 scenes; the verified **Breaking Bad & Better Call Saul** official channel's *Salud* and *Confessions* clips; the selected *Face Off* episode dialogue/subtitle record; the immediately preceding *End Times*, *Salud* and *Crawl Space* continuity; and *Face Off* promotional/episode stills for appearance. Primary/official material controls where available; transcript/still corroboration fills snapshot detail without importing later knowledge.
+
+#### Walter White / Heisenberg — locked late-S4 fidelity
+
+**CONFIRMED — appearance at the selected endpoint**
+- Bald head; wire-frame glasses; close goatee/mustache; lean middle-aged build.
+- In the final *Face Off* hospital-parking-garage exchange he is in the bright green long-sleeve button shirt and dark trousers used through the finale. Residual late-S4 facial injury is still part of the immediate continuity from the Walt/Jesse fight; do not cosmetically reset him to an untouched earlier-season appearance.
+- S34 appearance-only override permits the iconic black pork-pie hat and dark classic Heisenberg clothing/jacket after naturally obtaining/assembling them in-world. Bald head, wire-frame glasses, close goatee/mustache, controlled posture and intimidating stillness complete that presentation. No later Season-5 memories, events, empire resources, cash, associates, injuries, knowledge or status are imported. Existing actual injuries evolve only through supported continuity.
+
+**CONFIRMED — competence and limits**
+- Walter is an exceptional chemist and elite methamphetamine cook whose chemical reasoning, synthesis discipline, improvised problem-solving, contamination awareness and process control are central demonstrated competencies.
+- At this point he has also repeatedly applied chemistry/engineering knowledge to improvised criminal problems, including poison and explosive planning, but those feats remain task-specific rather than proof of universal science mastery.
+- No source at this snapshot establishes Walter as a geneticist, virologist, surgeon, ocular-neurosurgery specialist, Extremis authority or turnkey biomedical-serum designer. Those domains remain outside his automatic expertise.
+
+**CONFIRMED — psychology / control style**
+- Pride, ego, need for control and refusal to accept subordinate powerlessness are mature late-S4 drivers. Walter increasingly tries to define the available choices for other people instead of merely persuading them.
+- Manipulation is often indirect: with Jesse he exploits fear, attachment, incomplete information and time pressure, then presents the conclusion he wants as the rational/necessary one. The Brock scheme is the decisive snapshot proof: Walter secretly poisons Brock with lily of the valley and redirects Jesse's suspicion toward Gus.
+- He can move rapidly from pleading or apparently reasonable explanation into cold certainty, threat, intimidation or lethal planning when control is threatened. He is still capable of panic, improvisation and visible fear; late-S4 Walter is not omniscient or permanently composed.
+
+**CONFIRMED — Walter vs. Heisenberg presentation**
+- Walter White and Heisenberg are **one person**, not two consciousnesses and not a dissociative identity. “Heisenberg” is Walter's cultivated criminal identity/presentation: firmer posture, greater menace, controlled certainty, status assertion and willingness to use fear.
+- Ordinary Walter presentation can be softer, professorial, defensive, familial, anxious or pleading. He can switch presentation strategically, but the same memory, motives and responsibility remain continuous across both modes.
+
+**CONFIRMED — voice / dialogue generation**
+- Default late-S4 Walter: controlled, precise, explanatory and corrective; often uses full sentences, technical or causal framing, pointed rhetorical questions, repetition and a teacher-like insistence that the listener follow his reasoning.
+- Under pressure he can become faster, sharper and more repetitive; intimidation is often quieter and more declarative rather than constant shouting.
+- Profanity is available but not a verbal tic. Do not write him as continuously swearing or as a one-note growling “Heisenberg.”
+- With Jesse, “Jesse” itself is frequently used to regain attention/control, alternating between pleading, correction, emotional leverage and command.
+
+**CONFIRMED — knowledge / resources / relationships at the exact snapshot**
+- Gus Fring, Hector Salamanca and Tyrus are dead; Walter knows his plan caused Gus's death. He and Jesse have destroyed the superlab.
+- Walter knows Brock was poisoned by **his own** lily-of-the-valley scheme and knows Jesse still does not know that truth. He also knows Jesse's ricin suspicion was manipulated away from him.
+- Walter knows Jesse has learned that Brock was *not* poisoned by ricin. Jesse has accepted, for the moment, Walter's position that Gus still had to die.
+- Walter retains access to Saul Goodman as his criminal lawyer/fixer connection, his own vehicle/home and the surviving personal/criminal resources not lost in the prior crisis; the superlab and Gus's command structure are no longer usable infrastructure.
+- His family relationship is severely strained and fear-contaminated; Skyler's immediate finale reaction is wary enough to ask whether Walt caused the explosion, and Walter answers from a position of triumph.
+- Relationship with Jesse: temporary operational reconciliation after severe rupture, not restored trust. Walter is carrying a major hidden betrayal that Jesse has not discovered.
+
+**UNKNOWN / DO NOT INVENT**
+- Exact future cash, equipment and logistical inventory at the instant of Elsewhering unless the event route establishes what comes with him.
+- Any biomedical knowledge, materials or post-*Face Off* learning not yet earned.
+- Any later Season-5 status, empire resources, associates, injuries or knowledge.
+
+#### Jesse Pinkman — locked late-S4 fidelity
+
+**CONFIRMED — appearance at the selected endpoint**
+- Closely buzzed hair; short facial stubble/goatee; lean build; visible forearm/hand tattoos.
+- In the final *Face Off* parking-garage scene he wears a plain black short-sleeve T-shirt with dark pants.
+- He carries the immediate physical continuity of the late-S4 Walt/Jesse fight and Mexico period; do not import later captivity scars or *El Camino* appearance.
+
+**CONFIRMED — practical lab/cook competence**
+- Jesse is no longer merely an inexperienced street cook. In *Salud* he takes control of a hostile cartel lab, enforces cleanliness/process requirements, performs the cook under scrutiny and produces a reported **96.2% purity** batch. Gus subsequently treats him as capable of running the superlab without Walt.
+- His competence is heavily practical/procedural and learned through repeated work with Walter and the superlab. He can execute the established meth process, notice contamination/process problems and run a lab routine under pressure.
+- This does not make Jesse Walter's equal in broad theoretical chemistry, nor does it grant automatic expertise in unfamiliar biomedical, genetic, virological, surgical or ocular systems.
+
+**CONFIRMED — psychology at the exact snapshot**
+- Jesse is carrying severe guilt and trauma from killing Gale and from the escalating violence around him. AMC's Aaron Paul retrospective specifically identifies his Season-4 “Problem Dog” confession as a partial attempt to confess that guilt.
+- He retains strong empathy and attachment, especially around children. Brock's poisoning produces immediate terror, rage and a willingness to point a gun at Walter when he believes Walt is responsible.
+- He can become explosively angry when he believes someone has exploited or harmed people he cares about, but he is not mindlessly volatile: he listens to evidence, changes conclusions and can act decisively under pressure.
+- By late S4 his self-respect and competence have increased. In Mexico he can confront senior lab personnel, give orders and demand standards instead of automatically deferring.
+
+**CONFIRMED — Walt attachment / distrust structure**
+- Jesse's bond with Walter is damaged, ambivalent and still powerful. Immediately before the finale Jesse had rejected Walter's pleas and resented his manipulation and cruelty, yet he also explicitly refused to let Gus kill Walter.
+- In *End Times* Jesse arrives ready to kill Walter over Brock; Walter talks him out of it by redirecting suspicion toward Gus. At the end of *Face Off*, after learning Brock was not poisoned by ricin, Jesse questions the logic but accepts that Gus still had to die and shakes Walter's hand.
+- Therefore the snapshot is **not** “best friends restored.” It is an unstable operational truce built on incomplete information, old attachment and fresh manipulation.
+
+**CONFIRMED — voice / dialogue generation**
+- Jesse speaks informally, often in compressed or fragmented sentences, with fillers such as “man,” “yo,” “dude,” and profanity when emotionally or socially natural. “Bitch” is part of his vocabulary but is not punctuation for every sentence.
+- Under stress he repeats accusations/questions, interrupts, jumps between emotional and practical points and can speak very quickly.
+- When focused on a task he becomes much more direct and operational; the cartel-lab sequence shows him issuing concrete procedural orders rather than talking like a meme version of himself.
+- Do not over-intellectualize his diction, but do not write him as stupid. His practical competence, street awareness and emotional perception are real.
+
+**CONFIRMED — knowledge / resources / relationships at the exact snapshot**
+- Jesse knows Gus is dead, the superlab has been destroyed, Brock is expected to recover, and toxicology showed **lily of the valley rather than ricin**.
+- Jesse does **not** know Walter poisoned Brock and does **not** yet know Huell/Saul removed the ricin cigarette as part of Walter's manipulation. That revelation occurs much later and is excluded by the snapshot lock.
+- Jesse remains strongly attached to Andrea and Brock and returns toward them after the garage conversation.
+- Mike is not an immediately available partner at this exact point; he was left recovering in Mexico after the cartel operation. Gus's organization has just been decapitated.
+- Jesse retains his home/vehicle and whatever ordinary personal possessions are causally present, but exact arrival inventory must be established by the displacement route rather than assumed wholesale.
+- Relationship with Walter is temporary cooperation plus unresolved dependence, attachment and distrust; the hidden Brock betrayal is capable of catastrophically changing that relationship if later discovered through legitimate evidence.
+
+**UNKNOWN / DO NOT INVENT**
+- Exact items, cash, weapons or chemicals physically carried at the moment of displacement unless the arrival scene establishes them.
+- Any knowledge from Season 5, including the truth of Walt's Brock poisoning, later ricin reconstruction, later empire events or captivity.
+- Any automatic biomedical/serum competence beyond Jesse's demonstrated practical lab/process ability and whatever he is legitimately taught later.
+
+### Authoring lock after research
+
+Walter and Jesse may now receive meaningful portrayal when causal event access legitimately activates them. Their portrayal must remain inside this post-*Face Off* snapshot and the fields above. The research pass does **not** schedule their appearance, make them allies, guarantee Billy can swallow them, grant either one knowledge of KAZE systems, or resolve whether they cooperate with Chris.
+
+### Serum role
+
+Walter eventually materially helps Chris create **VIOLET ASCENDANCY SERUM**, whose three-branch mechanics and Singed collaboration are owned by SRC-01. Preserve expertise boundaries:
+
+Walter is an exceptional chemist, **not automatically** a geneticist, virologist, surgeon, Extremis expert or ocular-neurosurgery expert. His legitimate contribution can include:
+
+- process chemistry;
+- synthesis;
+- purification;
+- analytical troubleshooting;
+- contamination control;
+- reaction conditions;
+- scaling;
+- improvised lab/equipment solutions;
+- chemical stability/manufacturing once sufficient real biomedical/Extremis/ocular information and source material exist.
+
+Jesse can contribute materially to hands-on process execution, repetition, practical lab discipline and manufacturing once properly taught/provided the necessary information.
+
+The project must still establish legitimate biomedical source knowledge/materials. Walter may not magically derive the entire serum from chemistry intuition alone.
+
+Exact Billy route to Walter/Jesse, swallow circumstances, cooperation/coercion/bargain, exact implementation of the committed future Singed biomedical collaboration, source of Extremis material/research, source of Earth-1610 ocular augmentation knowledge/material, serum testing, and administration remain causal/protected unless explicitly resolved later.
+
+# RETAINED IDENTITY / SNAPSHOT / GROUP-SCOPE LOCKS — INDEPENDENT OF VOID PLAYBACK
+################################################################################
+
+This overlay records the user-authorized `recommended all the way through` resolution pass performed after committed r7. It resolves continuity, snapshot and group-scope choices only where the evidence supports a defensible selection. It does not grant actor knowledge, force encounters, preload destination outcomes, or reconstruct the historical 124-slot map. Under the current activation gate, playback authorization is governed by the activation gate above. Where identity/ontology remains unsupported, the row remains protected UNKNOWN.
+
+## Batch A — identity bindings accepted
+- Ratchet -> Bayverse Autobot Ratchet.
+- Highlander -> Connor MacLeod, original 1986 film continuity.
+- Bernie Mac (Don't Be a Menace) -> Officer Self-Hatred, fictional film character, not real-world Bernie Mac.
+- King Kamehameha -> Kamehameha I / Kamehameha the Great.
+- Rick Flair(prime) -> Ric Flair / Nature Boy; exact prime snapshot resolved in real-person/performance snapshot pass.
+- Rakeshi -> Rikishi; exact persona snapshot resolved in wrestling snapshot pass.
+- Mr, Rogers -> Fred Rogers / Mister Rogers.
+- Cailou -> Caillou.
+- Tomas the tank engine -> Thomas the Tank Engine / Thomas.
+- Skelator -> Skeletor; continuity resolved below.
+- King -> remains UNKNOWN / identity blocked.
+- Peter Cullen -> remains UNKNOWN / actor participant vs Optimus voice-attribution artifact blocked.
+- Some guy coincidentally named Jesus, explicitly not the prophet -> remains UNKNOWN / identity blocked.
+
+## Batch B1 — continuity bindings accepted
+- Jason Voorhees -> original Friday the 13th film-series continuity, excluding 2009 reboot.
+- Freddy Krueger -> Robert Englund original-film continuity, excluding 2010 remake.
+- Michael Myers -> 1978 -> 2018/Kills/Ends branch.
+- Chucky -> Don Mancini original film/TV continuity, excluding 2019 reboot.
+- Joker -> mainline DC Comics / Earth-0 Joker.
+- Batman -> mainline DC Comics / Earth-0 Bruce Wayne.
+- Beast Boy -> mainline DC Comics / Earth-0 Garfield Logan.
+- Batman Who Laughs -> DC Dark Multiverse / Dark Nights: Metal lineage.
+- Spawn -> mainline Image Comics Al Simmons.
+- Nolan Grayson -> Invincible animated-series Nolan / Omni-Man.
+- Fantastic Four -> Marvel Earth-616 core Reed/Sue/Johnny/Ben.
+- Thanos -> Marvel Earth-616.
+- Doctor Doom -> Marvel Earth-616 Victor von Doom.
+- Magneto -> Marvel Earth-616.
+- Wolverine -> Marvel Earth-616 Logan.
+- Abomination -> Marvel Earth-616 Emil Blonsky.
+- Deadpool -> Ryan Reynolds film Wade Wilson; the former Earth-616 assignment is superseded and cannot supply active biography or powers.
+- Galactus -> Marvel Earth-616.
+- Loki -> Marvel Earth-616.
+- Ghost Rider -> Marvel Earth-616 Johnny Blaze.
+- Punisher -> Jon Bernthal’s screen Frank Castle, immediately post-The Punisher Season 2; see S34 selected Frank Castle below. No Earth-616 composite.
+- Gambit -> Marvel Earth-616 Remy LeBeau.
+- Black Bolt -> Marvel Earth-616 Blackagar Boltagon.
+- Venom -> Marvel Earth-616 Eddie Brock/Venom.
+- Carnage -> Marvel Earth-616 Cletus Kasady/Carnage.
+- Inhumans -> Marvel Earth-616 Royal Family lane; exact group scope resolved later.
+- Predator (Marvel Comics) -> Marvel Comics line; exact Yautja identity/snapshot is resolved in C5 below to the unnamed hunter stalking Theta in `Predator (2022) #2`.
+
+## Batch B2 — games / genre continuity bindings accepted
+- Agent 47 -> HITMAN World of Assassination continuity.
+- Doom Slayer -> modern id Software DOOM continuity (2016 / Eternal / Ancient Gods / Dark Ages shared Slayer chronology); exact extraction point resolved in snapshot pass.
+- Hellboy -> Mike Mignola / Dark Horse comics continuity.
+- Predator (non-Marvel) -> 1987 Jungle Hunter.
+- Xenomorph Queen -> Aliens (1986) Queen continuity.
+- Sauron -> Tolkien literary legendarium continuity.
+- Gandalf -> Tolkien literary legendarium continuity.
+- Light Yagami + Ryuk -> original Death Note manga continuity.
+- Goro -> classic/mainline Mortal Kombat pre-New-Era continuity.
+- Scorpion -> Hanzo Hasashi Scorpion, classic/NetherRealm pre-New-Era continuity.
+- He-Man + Skeletor -> classic 1983-era Masters of the Universe continuity.
+- Riddick -> Vin Diesel live-action film continuity.
+- Herobrine -> remains UNKNOWN / accepted source-ontology blocked.
+
+## Batch B3 — franchise continuity bindings accepted
+- Star Wars rows -> current official Star Wars canon, not Legends.
+- Voldemort / Harry Potter / Draco Malfoy -> original seven-novel Harry Potter continuity.
+- Woody / Buzz -> Pixar Toy Story feature-film continuity.
+- Shifu / Tai Lung / Po / Furious Five -> DreamWorks Kung Fu Panda feature-film continuity.
+- Mike Wazowski -> Pixar Monsters feature-film continuity.
+- Mater -> Cars feature-film continuity.
+- Nemo -> Finding Nemo / Finding Dory film continuity.
+- Puss in Boots -> shared DreamWorks Shrek / Puss in Boots feature-film continuity.
+- Parr family -> The Incredibles feature-film continuity.
+- Ed/Edd/Eddy -> original Cartoon Network series.
+- Courage -> original Cartoon Network series.
+- Teletubbies -> original 1997 TV continuity.
+- Mickey Mouse Clubhouse group -> Mickey Mouse Clubhouse continuity.
+- Peppa Pig -> original animated TV continuity.
+- Big Bird / Elmo's World -> Sesame Street continuity; Elmo's World group scope is resolved in C5 below.
+- Barney -> classic live-action Barney & Friends continuity.
+- Caillou -> original animated series.
+- Thomas -> classic Thomas & Friends television continuity, not All Engines Go.
+- Saitama -> One-Punch Man manga continuity.
+- Mahito / Sukuna -> Jujutsu Kaisen manga continuity.
+- Makima / Denji -> Chainsaw Man manga continuity; Denji stays standard hybrid, not automatically Hero of Hell.
+
+## C1 — event-critical snapshot promotions already accepted
+- Existing fixed snapshots remain unchanged: Alex Mercer, The Spot, Warwick, Emperor Palpatine, Cole MacGrath, Delsin Rowe, policy-authorized Bayverse and Arcane rows.
+- Arthur Morgan / Van der Linde group -> late Chapter 3 Clemens Point window after `Friends in Very Low Places` and before `Blessed are the Peacemakers`; Arthur has latent pre-diagnosis TB from Thomas Downes, no later Chapter 6 decline, honor remains player-variable/not fixed.
+- Mahito -> Shibuya Incident, Instant Spirit Body of Distorted Killing after awakening the true shape of his soul (manga ch. 130/131), before Yuji's final maximum-output Black Flash forces him out of the form. Existing accumulated soul damage at that moment remains real; no fresh-body reset.
+- Daredevil -> MCU / Born Again Season 2 combat-ready state; exact Episode 7 scene window is resolved in C5 below.
+- Bullseye -> MCU / Born Again Season 2 combat-ready state; exact Episode 7 scene window is resolved in C5 below.
+
+
+## C2 — Hulk deep-pass snapshot locks accepted under Recommended-all-the-way-through
+- Savage Hulk -> Marvel Earth-616 classic Savage Hulk, `Incredible Hulk (1962) #181` Wolverine/Wendigo conflict-era state. Use the standard childlike/defensive Savage persona, no Professor/Green Scar/Devil/TOBA persona bleed, no special external amp, and no later feat cherry-picking beyond what this identity/state legitimately supports.
+- World Breaker Hulk -> Marvel Earth-616 `Incredible Hulks (2010) #634-635`, `Heart of the Monster` climax, specifically the unleashed Worldbreaker/Green Scar state after deliberately stopping restraint in the Dark Dimension and before the conflict is resolved/de-escalated. Preserve the story's contextual wishing-well/Dark-Dimension/gamma amplification and do not misstate that situational peak as an unconditional baseline stat.
+- TOBA Hulk -> `Immortal Hulk (2018) #25` far-future Ninth Cosmos `Breaker of Worlds` / One Below All-possessed Hulk shell. This is not ordinary Bruce Banner, Savage Hulk, Green Scar, or Devil Hulk psychology; the controlling agency is the One Below All through the emptied Hulk shell, with only issue-supported cosmic-scale mechanics.
+

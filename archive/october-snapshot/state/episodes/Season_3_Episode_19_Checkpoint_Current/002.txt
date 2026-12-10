@@ -1,0 +1,1029 @@
+        "words": 4002,
+        "coverage": "Allfinal705lines readinoneuntruncatedcatoutput afterlastminorrepair. No subsequentproseedit."
+      }
+    ],
+    "sources": [
+      {
+        "owner": "authority/Resolution_Register.json",
+        "sha256": "b42745c074cd914dc80e2bc7e22d47b884d0b487338bbd5164523cedb0802b90",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+        "sha256": "75ac5bc4a3740330ebc85a2ecc8591c7841ae152c93dffa8a32263ad0c22dd8b",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md",
+        "sha256": "7e3e7ce7875d676e3b078c0ef478e3628c63fc015f139dfd07487f68ea2e7122",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/s37_kit_application.md",
+        "sha256": "268fd93712c1571227d8e25963eee4f29ecf8c1b9aaf761ca260109bb8d222a7",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Kaze_Character_Source.txt",
+        "sha256": "62b8a5d0c789f6ce077f00ebf1ae63ddde431f9ee6448ad687c41aeaa2cd8473",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Arthur_Character_Source.txt",
+        "sha256": "d2c540fb0c199d74a303c1c619db6770d9a5956ab34600e64838fd8ad12d2b5c",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Black_Mimir_Narration_Source.txt",
+        "sha256": "f9b15c0d10230143d6c514ef50fcb0992faf1023e8c838ec146701536ba92ebd",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/season3/Briar_Character_Source.txt",
+        "sha256": "cd7dc87bde148c71cfdd022812fe8d0a7e0da757836df9f90dee67eed2d73b51",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Heisenberg_Character_Source.txt",
+        "sha256": "4ad1d040b7b2b8115aa4731523dc64fc200af4c3bdd0cbdc40ee26cea7655067",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt",
+        "sha256": "40d8348f8fc7ec1460632643a6ee374fb0682c66ef4434e1758208ab4beb6343",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+        "sha256": "bdb918a1ae776b577db3be1bc21c64142e1debdf1484d547e262b40099e13398",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+        "sha256": "8f9c1e0c63bbaa16655f32b88265c7de31e7a1e7ba4e25810bfd67e455091b41",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "approved_rolloff/staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+        "sha256": "9b2eb41eeebe95255323d5831ebb3a6cf093a7a5996c7bc6ea3d324a51465207",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Teemo_Character_Source.txt",
+        "sha256": "82b7396364b58018079ca82665ba0d5c3f8e29154aed88996fc267fcbaac7e24",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.txt",
+        "sha256": "cd07665318592dd1e685b20affa71e540b9c5b89aa17988066d4a2a696975973",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "approved_rolloff/staged/RESUME_CHECKPOINT.json",
+        "sha256": "9b59e423d4755495ef7ac9b7ceabdd2932b4faa8add903c70c9beca7b20a8a01",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Daniel_Character_Source.txt",
+        "sha256": "75d969dc3fdd2dab3658d60e3502f1fa2f506bab5f92bff4b742703d5c24fb2d",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+        "sha256": "f8b19c966779593037c51c633600af9bdd8ed2bd756112aea2d1c65098326b7d",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+        "sha256": "746593020982f0283992f2cce573816c2bfc14f34290d2401f0337259f78bbdb",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt",
+        "sha256": "25b3d563ef393e5a7bf8f672f3a95926856cef7b1a37890b8739dbe7a16e8449",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+        "sha256": "3d2508483bfededd2d7fb3933477e8dfbc6e160b0d21b55ef44012389298b8cc",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "research_sources/Chris_Speech_Research.txt",
+        "sha256": "82af9e74959a90c522d7b00258829c4560a75ee9202646f606168e8efd28a0f1",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/kaze_psychology.md",
+        "sha256": "9c1bc6796e0b50c1d5ebd17230537579ffb905bd64ee36d4ea6ab363d35c02f7",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/kaze_current.md",
+        "sha256": "e000df3cb3d08fcaeb5a33f11667f76b00aad9e1b49c75972b32177d7b1cb2af",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/other_originals.md",
+        "sha256": "7be7f9d2655c9700f36e5aba01dfe3eb3263ffb970e15791de78018e5816a6b8",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Billy_Character_Source.txt",
+        "sha256": "a3d0b790f61ddc1445dbc62ba3a724c97a66424e70de2d33b98409773e78fb9a",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/Sins_Group_and_Reputation_Source.txt",
+        "sha256": "b8b5ca9e0e832fc38b520d070c9cad9a82234bef03feddfd5bdc9b4ec62fe48d",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+        "sha256": "81fa83668c098ad387b45252c284d251396b6d486b40f6c4b603bf259c057846",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Group_Relationships.txt",
+        "sha256": "2fc713b0486cb40becc0d091ba93ef0dfa03104c68caa2bd9956c1ebdfe3fdef",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Reputation_Propagation.txt",
+        "sha256": "9f9b2b58262bef90fd997da49fa6b4d986d429ccfe7502bf78e6132c8348c661",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+        "sha256": "f35ca656a93f78f80e13a48d53bf30ddaa811e14a1a1e69db3d4b6ba7a6c6187",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "research_sources/Ensemble_Instigation_Research.txt",
+        "sha256": "79edc15629c4a77d09f2ec1c15875dfd8730ecf82283a561e2c1bae6b3a40454",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/kaze_future_progression.md",
+        "sha256": "edc4c7e0ca737237079bc808d906c47b6b6e89d301d1e995425c895918a817d4",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/chris_catfish_billy_current.md",
+        "sha256": "3cf535f3bf5c841bbe58562f1ab0c7bec7b48e2d064edf0885cef4962566cbb0",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/chris_catfish_billy_future.md",
+        "sha256": "d4e01b789d9d4463279bb1af86519bc1abd258b7bbf0a9a693a1bf593f7f6ce5",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "canon/characters/daniel.md",
+        "sha256": "8388f71c6eb7b00a62d689496dad932e236821ffe62a9d80a27bee17a799c312",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "state/Post_Chris_Restart.json",
+        "sha256": "1c7c5e42ed44e2b4e212c06c6c12c86a4925b81a9a53e998b0c327b8c5662cd4",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+        "sha256": "b3533ab137ada5c65242d63059a3cd94760df5d75cbf3796064c4b199e90260b",
+        "coverage": "Unchanged verified owner hash; reuse complete prior read/changed-section coverage exactly as documented in E18 record. This turn fresh targeted refresh only where applicable; no blanketfreshfullreread claim."
+      },
+      {
+        "owner": "character_sources/season3/Deadpool_Character_Source.txt",
+        "sha256": "4603932c33fc7d715830ca3a263891d3bf43cfe29425d43942044f99963eae1d",
+        "coverage": "Complete relevant owner read thisPLAY; travel/geographytruncatedcombinedoutputcontinuedinboundedchunks. COMPLETEfileisrouteonly, actualdedicatedDeadpoolownerread."
+      },
+      {
+        "owner": "complete_sources/characters/Deadpool_Character_Source_COMPLETE.txt",
+        "sha256": "488c1e3df4cdf7174a94b7e37303fca57a09d64771cd234721b12d19a642a794",
+        "coverage": "Complete relevant owner read thisPLAY; travel/geographytruncatedcombinedoutputcontinuedinboundedchunks. COMPLETEfileisrouteonly, actualdedicatedDeadpoolownerread."
+      },
+      {
+        "owner": "topic_sources/Runeterra_World_and_Travel_Source.txt",
+        "sha256": "fc1e3482a3648dbdaf2bb4bac0a96abba3537709688625ffcf36ee96ab84e3e8",
+        "coverage": "Complete relevant owner read thisPLAY; travel/geographytruncatedcombinedoutputcontinuedinboundedchunks. COMPLETEfileisrouteonly, actualdedicatedDeadpoolownerread."
+      },
+      {
+        "owner": "reference/research/Runeterra_Travel_and_Noxus_Geography_Audit.md",
+        "sha256": "5c09f60141cc150cab8f90507a2cba8c826e4a4f9b1a88c798dc39837843bd4e",
+        "coverage": "Complete relevant owner read thisPLAY; travel/geographytruncatedcombinedoutputcontinuedinboundedchunks. COMPLETEfileisrouteonly, actualdedicatedDeadpoolownerread."
+      }
+    ],
+    "source_access_limits": [
+      "CurrentmanifestSHAunchanged;38priorownerhashesverified. Identitydoesnotprovereading; reusedcoveragecomesfromE18recordandretainedsessionreads.",
+      "Broadcrossoverauditprinttruncated; onlyDeadpoolcompletefocusedsection/C5registerused. No freshfullauditclaim ornewaudiovisualreview.",
+      "E14exactmanuscripthorse/chestpassageschecked fornewreturnscene. PrintedSBU/otherlargecombinedoutputstruncated; applicabletravelfinance/bodysectionscontinued, fullpriorunchangedownersreused.",
+      "PellreportandWadearrivalaccountnewfictionaltestimony withlimitedknowledge, notexternalofficialcanon orconfirmedremoteplantstate."
+    ],
+    "matching_manuscripts": [
+      {
+        "manuscript": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP18_20261018/Season_3_Episode_18.txt",
+        "manuscript_sha256": "2b24ae90e5143bf14380234551f768a9cfae600dbf935016cf95ba6bfd7af321",
+        "checkpoint": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP18_20261018/Season_3_Episode_18_Checkpoint.json",
+        "checkpoint_sha256": "510c11f096b1b9e35db5dcd68b54d5bde8d59e059355d6356e8fedaf23ebcaed",
+        "archive_library_id": "libfile_55ace02bd3f8819187db6df8195d3ca7",
+        "status": "DELIVERED_PROVISIONAL; exact prior assistant final in this conversation",
+        "originals_modified": false
+      },
+      {
+        "file": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP14_20261017/Season_3_Episode_14.txt",
+        "sha256": "b1520dadabc364b1de8ed0c07538dd6f8b4a5b55c8e89453a307829e9d48a8c6",
+        "coverage": "Exacthorseappearance/intakeandclerkchestcustodypassages; E18completepriorreviewreusedasdirectcontinuation."
+      }
+    ],
+    "material_defects_and_repairs": [
+      {
+        "pass": "v1_to_v2",
+        "categories": [
+          "DRAFTING",
+          "REVIEW"
+        ],
+        "defects": [
+          "3414bodywordsbelowtarget",
+          "WrongstolendrawerclaimconflictedwithE14chest",
+          "RisingWadebladecalleddescending",
+          "Kazeleftgripreleasebeforepalmimplicit",
+          "Swapstone/shortswordpositionsvague",
+          "Shipholdalongsideshoreunstated",
+          "CamerachangefromE18custodyunstated",
+          "Hadranlandingandearlyfeepaymentcausaltermsunclear"
+        ],
+        "repairs": "CorrectedchestclaimfromactualE14; madeline/mooring/custody/pathclear, addedactualcamerahandoff. Expandedclerkfatalityknowledge/Wadescopechoice, sincerehome/chairoffer,PelllimitedreportandHadranvoluntarypaymentcompromise;3977wordswithmeaningfulchangedstate."
+      },
+      {
+        "pass": "v2_to_v3",
+        "categories": [
+          "DRAFTING",
+          "REVIEW"
+        ],
+        "defects": [
+          "Wadeadvancepurseappearedtobepickedupafteralreadytuckedaway",
+          "Boardingladderunintroduced",
+          "Horsefixinginspectioncouldmisplaceoldbaseattachments",
+          "Openingcouldorientnewlistenerbetter",
+          "Invoicejokerepetition"
+        ],
+        "repairs": "Purseexplicitlyinpocket, actualropeladderintroduced/used, inspectedestablishedvisibleforeleginstead, openingnamesNoxianport/scoreintent, changedoneinvoicequip. Fullv3rereadcomplete."
+      }
+    ],
+    "source_to_passage_evidence": {
+      "Deadpool": "Actual10advance/30balanceemployerHadran, paidlocallyacquiredswords, clerkidentifiesvictims; onebriefintrohijack thenMimir. Painfuldefeatedwrist/chesthealingandhomeconcern, nogun/TemPad/sourceomniscience.",
+      "Kaze": "Right-eyeshoulderread, knowinglyallowedsidecut, leftwristgripreleasedbeforepalmpunch, rightBlackMarrowparry, shortleft-eyereal-stoneexchangewithin fewpaces, decisivepinandchosenrelease. No artificialparityorremovedpower.",
+      "ROMANCE_OFF": "NoKazeflirting/sexualpursuit/hookup/romanticdevelopment. ExistingBriarordinarycompanionshipandpropertycarepreserved;Wadethird-datequipisnon-Kazespeakerandnotactualromance.",
+      "BELLY": "Billysoleexterior,actualguestconsent/intake/release;Chrisliveview/banjo;horsephysicalrelease. Ordinarycameraonlyinworkshop, operatorsswapandguestconsents; nobroadcast.",
+      "finance": "120=72+4*12;Daniel58+12=70, Briar14unchanged;Wade10+30=40.20futurevoyagereimbursementnotquietlypaid. Chris12ownerbutBillyphysicalcustodypendingtransfer.",
+      "travel_and_agency": "Temporarycommercialshorepauseandcastoff;3weekroutecontingentfuture, noactualweeksadvance. Pellhasnotseenplant/recruiterreportcorrectsChristheory. Clerk/Hadranindependentchoicespersist."
+    },
+    "weakest_span_decision": "Pricebargainingretainedbecauseitexposesclerkpride/loss anddrivesWadesmethodchange; keptfiniteandendedatpayment. MainWhiteinformationgivenlimitedfittertestimonyadvancesnextaccessratherthanrepeatingE18bargain. FightnotpaddedintofalseBaldur-tierduel. Shortcombatandlongercomicinterviewserveunequalpowerandnewcharacter.",
+    "regressions": {
+      "power_access_geometry": {
+        "status": "PASS",
+        "evidence": "Realstoneatshortsword, fewpaces/left-eyeexchange;twobladesnamedhands;strengthfinishesmismatch."
+      },
+      "one_exterior_and_custody": {
+        "status": "PASS",
+        "evidence": "Billyoutsideallthrough; Wadeactualintake/release, swordsleftthenretrieved;cameraandChrisinside."
+      },
+      "healing_and_repair": {
+        "status": "PASS",
+        "evidence": "E18repairsremainworking; Danielordinaryinjuriesimprove;Kazeonlyfleshheals;Wadestillhurtswithcloth/tornsleeveandprogressivegrip."
+      },
+      "romance_gate": {
+        "status": "PASS",
+        "evidence": "OFFepisodecontainsnoactiveKazeromanceconductorforcedbreakup; priorhistorynotrewritten."
+      },
+      "knowledge_and_time": {
+        "status": "PASS",
+        "evidence": "Privateinterviewaudiencebounded,Pellacknowledgeshearsay, noWhite/report/TPPomniscience, noovernight/timewarp."
+      },
+      "resource_math": {
+        "status": "PASS",
+        "evidence": "120horsesaleactualdivision/40Wadefee/70Daniel/14Briar; noammoorplantownershipgrant."
+      },
+      "editorial_review": {
+        "status": "PASS",
+        "evidence": "Wholev1/v2/v3actuallyreadandidentifieddefectsrepaired. Distinctcomedy/sincerity/independentchoicesandcompletedtransaction; judgmentnotperformanceguarantee."
+      },
+      "measured_audio": {
+        "status": "NOT_RUN",
+        "evidence": "Textonly.26.68minuteestimateat150wpm, noaudio generated."
+      }
+    },
+    "unresolved_issues": "Noblockingissueidentifiedinthisepisode. Exactremoteplantcondition,Wadehomecrossingmechanism,reportpropagationandfutureencountersremainopenbydesign. No newfullcrossovervisualfidelitycertification.",
+    "acceptance": "Deliverycandidateonly; no authoracceptanceinferred.",
+    "save_contract": "Finalv3bytescopiedunchanged; readbackSHA/JSON/wordcountandZIPmemberbytesverified. Persistentuploadreceiptseparate."
+  },
+  "prior_delivery_reconciliations": [
+    {
+      "episode": 1,
+      "title": "Part of a Balanced Breakfast",
+      "sha256": "dee96987436863346e7765a74c526b55e87e904b5f3c44d996094d561a481032",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact prior final response delivered in this conversation; user now explicitly requests Episode 2 continuation. Original pre-delivery checkpoint retained unchanged. Acceptance not inferred.",
+      "library_manuscript_id": "libfile_07138e197974819186e9026a84bbea28",
+      "library_checkpoint_id": "libfile_5f6be090c7cc81918631b02645f27269"
+    },
+    {
+      "episode": 2,
+      "title": "By Order of the Ocean",
+      "sha256": "16e2b6055cef1eaeb6fdb76aa1ce0b93c40b6ac5429d8e90d5e184fc693affbf",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact saved Episode 2 was sent unchanged in preceding assistant final response; newest user explicitly requests Episode 3. Acceptance is not inferred. Original pre-delivery file/checkpoint retained unchanged.",
+      "library_manuscript_id": "libfile_d76425d8a2d88191b3835a744269bea1",
+      "library_checkpoint_id": "libfile_7add0da246e88191b141bbedf88b8880"
+    },
+    {
+      "episode": 3,
+      "title": "The Far Shore",
+      "sha256": "b8a194fcf362118bcae18041f1c41b2123329e23a9b00519f95a6805c31065a2",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact E3 final text was delivered in prior response; latest user play authorizes next episode. Prior manuscript/checkpoint preserved unchanged; acceptance not inferred.",
+      "library_manuscript_id": "libfile_7b590f3e2488819194c52b0329f3b0fd",
+      "library_checkpoint_id": "libfile_e85c79df153881919e9f7b94f7c96bd9"
+    },
+    {
+      "episode": 4,
+      "title": "A Name of His Own",
+      "sha256": "e20ef1cbf48d0b34c8dfb0a7fe0bd4928c68ad25a474c9696d8f0c1f1c9af3c9",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact preceding assistant final delivered saved E4; newest play authorizes continuation. Original pre-delivery checkpoint preserved, user acceptance not inferred.",
+      "library_manuscript_id": "libfile_b9e4dc48c4288191a0901658dad94e6e",
+      "library_checkpoint_id": "libfile_3e2f28a2a62c8191ae3acfab1c9f72c8",
+      "checkpoint_sha256": "c6c3a8c689221eabf4b318f430aaa35b21708c2be84a6505aeb481672f1eac07"
+    },
+    {
+      "episode": 5,
+      "title": "A Familiar Face",
+      "sha256": "91b5714899ee2c163b324cde4def77727a3b2f3216443a606d6f216c8574c53e",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact prior assistant final delivered saved E5, newest play authorizes continuation. Preserve original pre-delivery checkpoint; no acceptance inferred.",
+      "library_manuscript_id": "libfile_3c3aed197f948191a7bcd274e9491ff3",
+      "library_checkpoint_id": "libfile_23f86b50b1b881918ac2aac963e770d0",
+      "checkpoint_sha256": "3fdbe24cc19de29c55050dc489bec34fe5f025a9be6d49b6a9c419b869889949"
+    },
+    {
+      "episode": 6,
+      "title": "The Supporting Act",
+      "sha256": "61d34d43d6e24bb39a1d8f5ac5beea7bad7f85c2d73bada19517090cbc2cfa76",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact previous assistant final delivered saved E6. New PLAY plus confirmed author direction authorizes E7, not blanket acceptance. Original pair preserved.",
+      "library_manuscript_id": "libfile_a919135a291c8191898f271f19cfaafb",
+      "library_checkpoint_id": "libfile_07d74a68ef608191990c4e0df278e74f",
+      "checkpoint_sha256": "6cd0fa1fca313b6971e36cd1e2d62d1e08bdaa610a6ed6c3227b6a9e1363d028"
+    },
+    {
+      "episode": 7,
+      "title": "The Hand You Know",
+      "sha256": "f58be2223ebbc12dc709d8dc6eb85e930a83b8a7389dbf31c78f9db96885e877",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact E7 manuscript appears in immediately preceding assistant final. Latest PLAY authorizes continuation, not blanket acceptance. Prior pair unchanged.",
+      "library_manuscript_id": "libfile_6b11367955ec81918706e76d27b5042b",
+      "library_checkpoint_id": "libfile_c59885ef9dac81918cdad9feb09e2b59",
+      "checkpoint_sha256": "6b2a234bb1445c620116c19e4935a184ac3569e672c8dae66c0a77551b3f9458"
+    },
+    {
+      "episode": 8,
+      "title": "Terms and Conditions",
+      "sha256": "02b5d55f08921f6f01699d869bae48d81a380af7cd82736239dd64f86a20e8d2",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact final V3 was delivered in preceding assistant final. Latest PLAY authorizes continuation, not blanket acceptance. Prior pair unchanged.",
+      "library_manuscript_id": "libfile_7749af51f6208191a92081baebbaaab1",
+      "library_checkpoint_id": "libfile_46b78f65d734819187d4f0dfd4de1521",
+      "checkpoint_sha256": "db5b81ab9fd06ef32bb521eca143e81e52d3fcf3fc8ccf9d213425a00dbf15bb"
+    },
+    {
+      "episode": 9,
+      "title": "Three Is a Household",
+      "sha256": "24eff7c7d3ad54ade15944497396411b4d5318731cb687e6e688aaa15d7f1d9e",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact E9 V3 delivered and subsequently resent unchanged when explicitly requested. Resend creates no new episode, elapsed time, duplicate event or acceptance. Latest explicit PLAY EPISODE10 authorizes this continuation.",
+      "library_manuscript_id": "libfile_802be618aa90819188fa0220b956aec2",
+      "library_checkpoint_id": "libfile_cb85533ab5c08191b3e20f80c6bdd6a3",
+      "checkpoint_sha256": "4c3790bcb13a869a63f2ca5a1af078579eb5dd501c34abacb459955a60f14cf0"
+    },
+    {
+      "episode": 10,
+      "title": "Family Property",
+      "sha256": "fe672e3ff184be0c855d4a6c4501a9897114fb4792c71b4d27da896b92a1f6d4",
+      "checkpoint_sha256": "cda6c8a1888e90cabc2c8d9bdac9d9354066368b2e00c869a4bae63656b1cc69",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact E10 reviewed manuscript delivered in preceding assistant final. Latest PLAY followed by author yes to the narrow missing-mechanism proposal authorizes E11 continuation; neither is blanket acceptance.",
+      "library_manuscript_id": "libfile_66a0d53b8990819187e1e29da4aa319d",
+      "library_checkpoint_id": "libfile_78197d26667081918af9ae14a46d3acc"
+    },
+    {
+      "episode": 11,
+      "title": "Somebody Has to Stay",
+      "sha256": "c88b3e2b8ee7df2a04819ee43f534182270b22b3f30ea2585879bb5b79b97164",
+      "checkpoint_sha256": "365995f000570087918b6315bee019796edb67c8c9582df162705298c772d324",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact reviewed saved E11 text delivered in preceding assistant final; current PLAY authorizes next continuation, not blanket acceptance. Original pair preserved.",
+      "library_manuscript_id": "libfile_173628c9133081919e7777bf66a12302",
+      "library_checkpoint_id": "libfile_e9227cc1cbec819188db0cc10a843888"
+    },
+    {
+      "episode": 12,
+      "title": "Dressed for Revenge",
+      "sha256": "529b5ffd745d0dc13ac2c2fcc460143d0f09c1245bf48bc7129a0b5cd52585dd",
+      "checkpoint_sha256": "12a7ac539fc67fce3da8e8ed7acf2b7ceb678e0532079762fb4cba8089b790c9",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact saved V3 delivered in preceding assistant final; current play authorizes continuation, not blanket acceptance. Original pair preserved.",
+      "library_manuscript_id": "libfile_b8a457dad99081919175de260fb21a1c",
+      "library_checkpoint_id": "libfile_49ac2a3dc0f081918dee6dcaa8a9e90e"
+    },
+    {
+      "episode": 13,
+      "title": "The Price of Applause",
+      "sha256": "3910fcf3c7fee7f164de383755841b39398fd3c727db26604e80bcb5795c1ed4",
+      "checkpoint_sha256": "4c21c18ca9d32c7f259e73ef1b595925bd12b8ef39a0d236fd6a559b22235116",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact reviewed saved V2 delivered in preceding assistant final; new PLAY authorizes continuation, not blanket acceptance. Originals preserved.",
+      "library_manuscript_id": "libfile_09c9d2f9968c8191972ca5e3c894c928",
+      "library_checkpoint_id": "libfile_31ea2b8fbaa88191b25868057aac21f4"
+    },
+    {
+      "episode": 14,
+      "title": "Something Worth Taking",
+      "sha256": "b1520dadabc364b1de8ed0c07538dd6f8b4a5b55c8e89453a307829e9d48a8c6",
+      "checkpoint_sha256": "d866d09389d8cf0eb0ccfecfd51a90f6bb5081c240a5187f935cc452f2d607d2",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact saved reviewed E14 was delivered in preceding assistant final. New PLAY authorizes E15 continuation; no blanket author acceptance or manuscript rewrite.",
+      "library_manuscript_id": "libfile_bb8d8e108ac88191a6398941399db280",
+      "library_checkpoint_id": "libfile_47a4e631d4a88191a93478e5d6355bc0"
+    },
+    {
+      "episode": 15,
+      "title": "The Other Side",
+      "sha256": "f916a1e5ba8c1b9f044385a6c473cea5b7eaf33cdb35f79b578b8b7553847104",
+      "checkpoint_sha256": "41a329cca51c7342fb3b602861cbd42992b5207301baff19782d915d51be54bc",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact reviewed saved E15 appeared in assistant final before author updates. Latest PLAY authorizes E16; author updates did not advance the story. No blanket manuscript acceptance inferred.",
+      "library_manuscript_id": "libfile_346628c4e0388191b3866dcf77bb8cdb",
+      "library_checkpoint_id": "libfile_bb98855553348191a1eb9cbd856421a8"
+    },
+    {
+      "episode": 16,
+      "revision": "corrected romance version",
+      "title": "Return to Sender",
+      "sha256": "bd098cc49617c37ac3c76ce96dce98c2841d9e9fca2f2e5a6b59104bcb7d993e",
+      "checkpoint_sha256": "509b154e51c834a21da1d34c7bbbdc9af40e5cf4b6850149d8856982ed3941a7",
+      "status": "DELIVERED_PROVISIONAL",
+      "basis": "Exact revised manuscript appeared completely in assistant final before the critique and this PLAY. Original refusal/no-hookup version is superseded, not merged. The saved pre-delivery status is historical, not evidence of non-delivery. No explicit author acceptance inferred.",
+      "library_manuscript_id": "libfile_f01e9e97cfa48191af3d0e8fa5a5484d",
+      "library_checkpoint_id": "libfile_7e9a313dc4d481918fbcd81cd16dfecb"
+    },
+    {
+      "episode": 17,
+      "exact_manuscript_sha256": "4f680ae489a049ae296b5415769b877eed05017b09680454a10fa1aab4ddfb91",
+      "status": "DELIVERED_PROVISIONAL",
+      "evidence": "Installed 20261018 reconciliation and verified installation receipt identify delivered E17, revised E16, next E18."
+    },
+    {
+      "episode": 18,
+      "exact_manuscript_sha256": "2b24ae90e5143bf14380234551f768a9cfae600dbf935016cf95ba6bfd7af321",
+      "status": "DELIVERED_PROVISIONAL",
+      "evidence": "Exact preceding episode final delivered; later verified project instructions explicitly identify delivered E18 and next E19. No author acceptance inferred."
+    }
+  ],
+  "new_arrival_scope": {
+    "Dutch": "Preserve selected late Chapter3 after Friends in Very Low Places/before Blessed are the Peacemakers. Arrival means/relative timing revealed through own statement, no return route or camp imported. Current carefully worn waistcoat/shirt/neckcloth and fruit actually shown; broader inventory not newly certified.",
+    "Micah": "Historical E3 instantiated independent living pre-1907, late-Chapter3/Clemens-Point 1899 snapshot compatible with Dutch interval; no post-Guarma informant confession or late-game memories. Independent closed crossing reported, not revived old whole-gang import. Actual shared body carries Bob, light hair/mustache/pale hat/two revolvers; no new supernatural gunfighter tier.",
+    "Bob": "Current full owner/author-locked real co-consciousness, prior death and voodoo restoration override separate-body/historical-biography implications. Preserved 1986 public-painter-era research snapshot informs persona, not a second physical import or a claim about real-world death/voodoo. Exact ritual procedure, practitioner, old body location and internal communication rules remain unknown; no generalized repeatable resurrection granted.",
+    "Jack": "Historical E4 instantiated actual same adult nineteen-year-old immediate-post-Remember My Family/Ross-killing snapshot via self-report of closed trail crossing with horse. Last night near port/current-morning job are newly authored arrival bridge, not prior established fact or assistant wage-convoy plan imported. Source time1914, dead parents retained; no second child/adult, Clifford only humiliating same-identity name. E11 latest: same preservedbody revived once byauthor-approvedsingle-useprocedure; no duplicateJack, pastfatalitynoterased, sourceidentity unchanged.",
+    "Hawking": "One fictional crossover Hawking behind Colm disguise, no genuine extra Colm imported. Closed crossing last night reported under disguise, exact historical source era not independently established. Actual assistive chair/interface/gripper, limited observed projector and gun technology; no disease cure or cosmic detonation. Author-approved impossible expulsion is bounded one-time scene event, not general resurrection system.",
+    "Busta_Brian": "One adult Busta with miniature adult Brian physically conjoined shoulder, separate minds/autonomy. One authorized Brian return, no duplicate prior actor. Full Busta public-persona research informs voice; no claim about real person conduct. No future Brusta name, shared-skull magic, puppet control, firearms, DJ mastery, campfire acquired items or later organization imported.",
+    "Charles": "One source-selected alternate fictional Charles Manson physically arises from existing stolen mechanical fish sign; no outside import or second sign. Speech uses preserved Sawyer-interview-based textual observations, not historical claims recited as new canon. Fish past awareness and work descriptions are his assertions. No certainty of morph cause, new power, real historical supernatural fact or perfect manipulation.",
+    "Meatwad": "Same selected ATHF living identity, one individual; first on-page in purchased pie. Pre-intake source crossing/concealment method/chronology not explained. Sweet/gullible/playful/stubborn practical roommate behavior, no sadistic mastermind, new immunity, mass increase or compelled follower. First in-project old cliff-save load is bounded to existing author-established game history, not a real retail-game claim.",
+    "Letha_Venn": "Original local NPC and narrowlyconsumedfictionaldevice authorizedbyexplicit latestmethodchoice; actualreferral, examination,fee, riskexplanation anduseenacted inE11. NotimportedofficialLoLlore or preexistingchampion capability.",
+    "E13": "TaiLungsource-pinnednewencounter, originallocalpromoterVarek/attendants/vendor. No changedworldportalrule, latermoviehistory ornewfactionauthorization.",
+    "E14": "SamiraNoxiannative, newlocalclientrecoverycontractatHadransale; no importedlaterofficialmissioncompletion/hiddenpatronidentity. Hadranandordinaryemployees/buyersnewlocalNPCs, noautomaticallyBlackRose/Whitecoalition.",
+    "E15": "Heimdall fresh active-branch encounter, intact pre-Vanaheim GOW snapshot; no imported later arm/defeat memory, Gulltoppr or MCU transportation. Orven and ordinary workers/witnesses original local NPCs; no hidden faction assigned. This is fresh performance, not copied superseded manuscript.",
+    "E16": "Briar source-world escape retained before independent local first contact. Halven, two escorts and sixworkers originallocal actors; formerhandler relation disclosed, no invented BlackRosecommand chain/globalresponse. No superseded manuscript imported.",
+    "E17": "Portraitartist, twoquotedtattooists, thirdtattooartist andsailrepairer introducedthroughactualencounters. No newnamedchampion/return/automaticalliance. Thirdtattooartistdefinitivelydead, othersaliveatlastaccess.",
+    "E18": "Harl, Pell, other fitters/crew, red-waistcoat supplier agent/guards and operator are original local people, not secret named champions or automatically faction operatives. Narrow Mercy/Rivermark Works newly specified in actual present evidence. No new crossover arrival or portal.",
+    "E19": "One WadeWilson/Deadpool fromselectedpost-D&Wclosingreunion baseline. Says two nights inthisworldandfailedreturnthroughadifferentdoorafterleavinghomewithgear. Locallyboughtlong/shortswords, redmask/suit; no automaticallyimportedguns/TemPad/supportingcast/Thanoscurse. Home-dooraccountisnotrepeatableportalpower. OriginalHadranclerk/boatmen/portersremainordinarylocals."
+  },
+  "emotional_and_relationship_continuity": {
+    "Chris_Bob": "Specific genuine Bob regret causes real hesitation at apparent Colm; does not retroactively create Jack remorse. Chris asks identity and offers chance before responding to mounted gun.",
+    "Arthur_Dutch": "Sharedburial/borrowreturn/floorscrubhelp, norestoredhierarchy/blanketforgiveness. Dutchacceptsshovelexchangebecauseblisters, no loyaltytest orforceddonation.",
+    "Dutch_Bob": "Genuinetwingrief,actualburialkeepspainting/4mangoes, Bob-onlymarker. JackbitterTahitiobservationhurtsDutchbuthechoosespracticalcuphelp. Griefnotforgiven/erasedandpaintingstillunfinishedatHQ.",
+    "Billy_Chris": "Actual two-way conversation by separate valid channels; Billy asks what Chris wants and independently accepts Charles as guest. Shared home still subject to distinct choices, no second exterior.",
+    "Chris_Jack": "Chrispastintentionalkilling/unremorse preserved; JackchoosesrevengeandCliffordnamewithpasttraumaintact. No newChrisreactionoractorforeknowledge of outfit/formation.",
+    "Arthur_Jack": "Arthurhelpstransport andsearch; revivedJackrecognizeshim anddemandsleavebasedactualoldharm. Arthurleaveswithoutgratitude/forgiveness. Noerasureoftraumatictattoos.",
+    "Dutch_Arthur_Chris": "Dutch getsactualbody/propertyaccess throughArthur/Billy andChrisconcession. Chris retainsnoremorse, choosesvatloan/endconversation; Dutchacceptswithoutforgiving. Arthur offersrealhelp/refusespretendknowingrevival, giveslimitedlead andplainlystatesChrisdeliberatechoice toBusta/Brian. No restoredDutchcommand orcoercedreconciliation.",
+    "Frank_Sins": "Visits to inspect actual newcomer and Chris injuries, sees Kaze amusement, accepts legitimate exit. One exact unperformed-as-joke farewell outside after accumulated violence/macabre/domestic events. Voluntarily gone before dawn, no threat or imposed weakness; relationships retain residue and later source-selected return is not erased.",
+    "Billy_Hawking": "Friendship first revealed E5; genuine grief continues alongside cutting Brian jab. Actual group hears school/jump/three feet of air and personal pride/angle memory, Kaze laughs hard. Billy asks space, routes dead friend and same chair into real acid with tears. Says he did not know whereabouts that morning; Arthur acknowledges enduring familiarity. No revival/keepsake chair.",
+    "Busta_Chris": "Genuineuncalledsolid preservedexpresslyduringantiSinsalliance; no covertfavorredemption/cancellationorassumedpermissiontokill.",
+    "Busta_Brian": "Physical care remains despite genuine arguments: Busta rejects assumed music/training labor and babe relationship, protects conversation from becoming confrontation, chooses departure for own needs, supports Brian back on steps. Two minds; no obedient carrier/puppet or new consensual romance.",
+    "Arthur_Chris": "Arthur truthfully confirms Micah second-gun reach and separately states disarmed Jack was leaving. Chris confirms deliberate shove and offers defensive explanation, no sincere remorse. Arthur does not absolve himself or Chris.",
+    "Kaze_Brian": "Prior Kaze-caused death is real; Brian says he wants protection and wanted Kaze to see return. Kaze acknowledges actual return, still mocks posture/status; no apology, automatic renewed fight, method invention or destiny chosen. Busta independent intervention respected.",
+    "family_reunion": "Kaze asks after Billy and Chris injuries; Daniel physical comedy and echo expose Brian/Kaze tension They hear consequences before making decisions; none teleported into roast or forced to forgive Chris.",
+    "Kaze": "Kaze personally calls this turning against them. After live restraint succeeds briefly, Kaze still chooses killing over Daniel/Billy offered intake. Not self-defense-only absolution, dog humanized moral conspiracy or a new generic animal-killing rule.",
+    "Daniel_Kaze": "E7 disagreement retained. Daniel stays outside, self-deprecating/gallows humor, no forced forgiveness or sober transformation.",
+    "Arthur_Kaze": "Arthur does not accept offered company for private Dutch visit; Kaze allows his choice, later accompanies actual group return. Prior E7 dispute remains, no absolution.",
+    "Billy_Kaze": "Billy refuses coerced Chris release, deploys real defenses/containment attempt, chooses protected remains custody as his own decision. Confirms actual attempted killing but does not offer Kaze emotional absolution. Stops banjo playing at end.",
+    "Chris_Charles": "Still antagonistic but companionable when interests align. Chris gives specifically authorized independent communication station, regrets nuisance, retains possessions/control; Charles does one requested cleaning action and self-serving bowl-bed proposal, then shares couch. Warden dispute unresolved.",
+    "Kaze_Charles": "Genuine interest in framing, blame shifting and possible prison usefulness; calls out evasions, amused rather than compelled/reverent. No wardenship grant, vote or power.",
+    "Billy_Charles": "Separately permits guest residency with own ownership boundary, rebukes acid urination through actual audio route. No mind control, inherited title or sovereign custody transfer.",
+    "Chris_Kaze": "Small shared Arthur-controller joke reflects familiarity without erasing deaths: Chris can enjoy then look away from further bid for attention. Kaze amusement does not produce Frank/Arthur approval.",
+    "Chris_Meatwad": "Initial unwanted-roommate shock follows exact first game question, not grief for game child. Chris checks visible condition, tolerates residency/full ordinary access, protects equipment, allows navigation suggestions and enjoys failed wagon theft. Competent active gamer with cruel Jack history and genuine playfulness, not permanently irritated parent or imposed reform.",
+    "Charles_Meatwad": "Charles tries to preserve own couch space with bowl bed; Meatwad identifies literal cookware, independently refuses and chooses couch. Charles compromises; actual game advice cooperation without obedience or master/servant assignment.",
+    "Billy_Meatwad": "Billy permits recovery based on Charles observation, grants residence and asks injury status. No employee, prisoner, meal-as-ownership claim, Sin recruitment or forced relationship.",
+    "Dutch_Busta_Brian": "Actualalliancechoicewithdifferentmotives, jointtarget/loot/independenceterms. Brianbreaksownreservepromise, Bustacapsfundsanddemandsaccountability, Dutchrhetoricconvincesonnamebutmusthandleactualrentproblem.",
+    "Kaze_Dutch": "Kaze questionsdestination butacceptsArthuranswer andstepsaside; recognizesBrianinterest butstaysbehind afterDutchrequest. Noattack, demandforpermission orforcedsubservience.",
+    "Frank_Jack": "Overnightbluntcompanionship, liveindependentseparation, Frankreassertsbook/moneyautonomy, leavesunderownchoice. No permanentprotectioncontract,newfriendshipmandate orforcedTPP.",
+    "Kaze_Frank": "Kazechecksactualconsent, respectschoice, presentoutsidedoorandchecks survival. Noattack/threat/retaliation; Frank remains independent.",
+    "Busta_Jack": "Explicit3silverloan, ordinarypracticalbluntchallengeandcapefreeing. Jackbrieflyreachesneargunthenchooseslisten; noforcedgratitude/allegianceor harmlessnesspromise.",
+    "Jack_name": "SamepersonchoosesCliffordMarstonforpublicrevengepresentation, nottraumadeletion/newincarnation. Oldincompletetattoosremain; selectedfutureTPtrigger stillmeaningful.",
+    "Daniel_Tai_Lung": "Danielchoosespaidchallengeandcuriosity, appreciatesrealwristturnwithoutneedingrecognition. Offersstopafterbodyshot, TaiLungrefusesandattacks; decisiveincapacitationthenDanielmoveson. Taientitlement/mastery/grievanceremains, noinstantlesson.",
+    "E13_Sins": "Independentprofitablepleasure, Arthurreciprocaldryhumor/practicalhelp, Kazeallowschosenfightthenbacksagreedpayment, Billyappetite/sharingandchoosesownmovement. Danielwinswithoutcompulsorymoralrescue/punishment, buysfood. KazeacceptsDanielanswerwithoutadoptingmercycode. Priorgrief/betrayal/residue noterasedbymeal.",
+    "E14_Arthur": "Autonomousmaximumlowhonoroutlaw, initiateprofitablejob/charminghorsebluff, refuses simplepropertysettlement, killsseriousarmedopponent decisively, lootsspecialistkit. Genuinegangattachment anddryhumorremain. Notrighteousrescue/preexistingguiltforcedonvictims.",
+    "E14_Gang": "KazevoluntaryparticipationandcruelguardlessonwithadmissionArthurled; Danielpracticalobservation/jokes/concern, Billycourtesy/appetite/sovereignintakeandpropertyjoke. Sharedwinningsnotyetdivided, no permanentcommander. Sins choosefun/profitwhilewitnessesfearandgrieve; no compulsoryremorse.",
+    "E15_Kaze": "Curiosity and admiration at successful anticipatory touch become interest in home bargain, knowingly destructive mockery, provocative case destruction and lethal response after real threat. Destructive appetite prefigured by looking at escarpment, fulfilled through terrain strike and satisfaction watching collapse. Values family enough to check their retreat, accepts their independent refusal of carry-across. Ruined pie matters personally more than collateral cart; no secret heroism, compulsory guilt or Frank-rule violation.",
+    "E15_Heimdall": "Odin-loyal access pursuit with suspicious conditional test, false courtesy and status insult. Accurately reads intent and broker sincerity but mistaken about usefulness; humiliation changes conflict without deleting anticipation. Anticipates bridge failure and counters pull/grip with blade/knee/free hand. Dies to constrained landing and actual physical/electrical capture rather than anger-induced loss of power.",
+    "E15_Gang": "Arthur pursues sale and insists on retreat, Daniel humor stays situated and actual sore-arm complaint retained, Billy protects food/storage and independently refuses carry. Kaze voluntary family attachment coexists with catastrophic culpability. No permanent boss or TPP knowledge.",
+    "E16_Briar": "Initiates own profitable scam and confrontation, controls own restraint and acknowledges real frenzy risk. Adult attraction and curiosity evident before fight; reciprocal teasing, first kiss initiated by her, loft visit explicitly chosen, second kiss and one hookup, later handholding and prospective next-time interest. Own agenda, bridge criticism and voluntary walk remain. No gratitude-debt sex, childishness, guaranteed future agreement, exclusivity or automatic admission.",
+    "E16_Kaze": "Flirts from first contact, notices mouth/smile, trades suggestive useful/room/long-answer/quiet exchanges, directly invites kiss and private time, responsive to Briar reciprocal choices. Curious about her control, briefly out-talked, enjoys criminalprofit and decisiveviolence. Actual hookup followed by affection/innuendo/callback and interest in repeat. Not seduction by force or compensation for rescue; no full romantic commitment or future outcome granted.",
+    "E16_Gang": "Arthur practical scam/fight/positioning choices retained; Daniel situated jokes despite sorelip and bottle/spear custody; Billy independentfoodpriority. Trio chooses to move to agreed pump rather than wait in loadingbay. Publickiss/loftdeparture not privateomniscience. Four agree walkingcompaniononly; Chris futureadmissionvote preserved.",
+    "E17_Kaze_Briar": "Existingmutualintimacyacknowledgedthroughremembering/upstairscallbacks,touchandhandkiss. Briarchoosesportraittime, heacceptswithoutlosingdesire; originalcuriosityandaffectiongivenroom. Notnewfirstpursuit,notsecondhookup/exclusivity/membervote.",
+    "E17_Chris_Briar": "Firstactualmeetinganddirectconversation. Curious, listensnearattackaccount, warnsaboutpublicaudience, hasownabsurddogcomparison. No instanttrustcertificate/membership orownedrestraint.",
+    "E17_TPP": "DutchpersuasionsucceedsinbuildingdesirebutBrianownmoneydecision;Bustaownsarm/position. DutchrealBobgriefsurfaces. Cliffordintentionalmurdertakesaffordableartistawayfromall,provokesDutchobjection/Brianblame/Bustadamagecontrol. Victimnotsecretlyevil; priorabuseexplainsreactiondoesnotmakevictimresponsible.",
+    "E18_Kaze_Briar": "Actual mutual adult innuendo, remembered E16 intimacy, patient shared craftwork and voluntary travel choice. He stays to finish her picture and keeps bloody hand away. No new hookup, room, exclusivity, consent guarantee or formal membership; one prior hookup retained.",
+    "E18_Chris_Kaze": "Chris practical craft teacher, Kaze competent impatient learner. Grain/pressure/tool-feel comedy expressed in original scene, no verbatim film reenactment or loss of Kaze strength/skill. Chris also personally fixes his own gear.",
+    "E18_Charles_Meatwad_Chris": "Collaborative Inside Job camera partnership, switching operator; Charles inflated auteur/social claims contradicted by actual history/Chris. Meatwad literal practical wit not accessory servant. Chris irritated but sets valid camera boundaries and willingly becomes absorbed explaining repair. No Charles command/warden office.",
+    "E18_Sins": "Arthur chooses profitable larger objective; other Sins voluntarily participate. Kaze cruel destructive response and family help coexist, no compulsory remorse/heroism. Daniel recovery appears through useful movement, his payment and joke own choices. Billy sovereign storage/intake/release/courtesy and dark humor retained.",
+    "E18_native_agency": "Harl negotiates commercial terms and crew choice; two fitters leave, Pell refuses presumptive recruitment. Kaze nods to captain terms by own choice, not power loss. Agent survives with actual grievance, not secretly villainous rationalization. No automatic friendship or loyalty from payment.",
+    "E19_Kaze": "RomanceOFF honored. Engageschallengerforinterest/provocation, permits survivablecut anddecisivelyhurtsWade, curiousaboutregen/home. Choosestostopwithjob/payment stillavailable, not moralconversion orguaranteedmercy. No flirtation/sexualpursuit towardBriar.",
+    "E19_Wade": "Self-selling mockprofessional vulgarity interruptedbyrealjob/pain; capablestep-in/headbutt/offhandbladebutoutclassed, acceptsnewtacticsnotinvulnerability. Takespayandtemporarykindnessseriously, desireforhome/lovedonesdoesnotcreateSinmembership ornewWayHome.",
+    "E19_Chris_and_residents": "Chris actualcuriosity andordinaryaid, laughs and protectsbriefsincerepausefromCharlesintrusion; weddingladleanecdote isChrisstory, notindependentlyverifiedbiography. Meatwad literalhumor/sincerechair offer; Charlestriesframecontrolandclaimsleadershipthengetsouttalked. Neitherautomaticallyevil/babysitter/warden.",
+    "E19_Briar": "Ordinarycompanioncuriosityaboutmask, propertycare/travelchoice. RomanceOFF doesnoterasepriorintimacy/createbreakup/removeher orgrantmembership.",
+    "E19_clerk_Hadran": "Clerkwantspropertyandmentionsrealfatality; bargainsfailsviolence thenusesauthorizedcashandstandsbychoice. Hadranpaysbalanceatstageacceptingportersfinishlandleg, dissatisfied with120cost, endsfutureWadeemployment. No secretvillainrationale orcompulsoryforgiveness."
+  },
+  "author_override": {
+    "status": "AUTHOR_CONFIRMED_AND_ENACTED_IN_DELIVERED_PROVISIONAL_E7",
+    "confirmation": "yes, then after kaze kills them both continue with the outline",
+    "additional_confirmation": "yes correct",
+    "direction_file": "output/THE_SINS_S3_EP07_DIRECTION_20261017/Next_Episode_Direction.md",
+    "direction_sha256": "d94f0aefef9d61c390a7a2dc5aec0c9e5f7b9fbabb30dbcda2c53ac462f75489",
+    "library_file_id": "libfile_8ca5d2fda8588191a99c5905a48976d0",
+    "library_version": 1,
+    "scope": "Genuine lasting deaths in E7; supersede affected campfire survival and later living appearances/duels; preserve originals/S1-S2/nonconflicting Specials and full character owners. No dream, fake death, resurrection or optional alternate branch. No further confirmation needed."
+  },
+  "deceased_former_members": {
+    "counting": "Six living member persons at E7 endpoint; Chris/Billy still one shared exterior. Group name unchanged; later Zid reinstatement remains later anchor, not E7 presence."
+  },
+  "outline_delta": {
+    "status": "E1-E18_DELIVERED_PROVISIONAL_WITH_REVISED_E16; E19_PREPARED_NOT_YET_DELIVERED; ROMANCE_OFF_ACTIVE",
+    "retained_order": [
+      "Early T.P.P. formation with actual prerequisites",
+      "Remaining early Noxus surviving selections",
+      "Noxus-Zaun conflict",
+      "Sea/south movements",
+      "Ionia/north/west",
+      "Noxian payoff"
+    ],
+    "other_actors": "Deadpoolintroducedaliveindependentpaidjobcompleted, notmember/automaticallyinlaterNoxuscoalition. Otherpendingcrossovers/nativeagendasremain. TPPunchangedlastE17. Briarcompanion/noadmission, romanceOFF. Whitealive/worksunscouted, replacementsreportonly.",
+    "review_window": "NextE20: advanceactualcoastaltravelandselectedWhiteoperation orsubstantiveTPPnextactionwithsameclock. Avoidanotherharborbuyer/repairdetour. If advancingday/week, reconcileactualTPPrent/Venn/witness consequences withrealchoices ratherthanfreezingthem orassumingresolution. PendingNoxus/DeadpoolfutureTPPintersectionandotherselectedrolesremainreachablethroughactualroutes.",
+    "current_completed_if_delivered": [
+      "Five Chris encounters and Hawking aftermath (E1-E6)",
+      "Charles one morph and actual tolerated household entry (E8)",
+      "Charles genuine warden volunteer offer, still unaccepted (E8)",
+      "Frank exact exterior farewell and next-morning absence (E8)",
+      "Charles dedicated outward communication station placed/connected/used (E9)",
+      "Meatwad source-locked arrival and full-access household entry (E9)",
+      "Arthur actual Dutch visit and relayed Jack-body request; group starts return to cooper, no handover (E9)",
+      "ActualJackvat/body/possessions/horse transfer toDutchresponsibility atcooper, untiltonight space constraint (E10)",
+      "ActualDutch-Busta-Brian meeting throughArthur inquiry, limitedreturnknowledge andretainedChrisfavor (E10)",
+      "Firstindependentjointrobbery: coat/moneybox taken, merchantaliveinjured,3sharesagreed notcounted (E10)",
+      "E11 counted/dividedactualrobberyproceeds; Dutchpaidownshare+bothMicahguns forVennoperation",
+      "E11 actualreferral/Franksearch/riskinformedvoluntarychoice; sameJack revivedonce throughconsumedrecallclasp, sameFranktemporarilyjoinedalive",
+      "E11 Jackspinalinjury andautonomy retained, purseunspentreturned, Arthurtoldleave,bookrequesthonored; actualreportreturnscooper",
+      "E11 borrowedcart/bodylessvatreturned, Bob/Tahiti/mangoes stillwaitwithactualDutchpromise beforeclosing",
+      "E12 genuineBobMicahburial/cooperdeadline/cartshovelreturn/floorscrub/vatreintake",
+      "E12 actualovernightstabilizationandliveFrankseparation; independentFrankwalksaway",
+      "E12 purchasedfittedJackchair/support, actualhelmet/cape acquisition/reveal/exactline, nolegrepair",
+      "E12 actualTPPalliance/namingwithfourindependentadultminds, preserveduncalledChrisfavor",
+      "E12 actualcheaprentedlowerHQ/landlordupstairs,10of14silverpaid,4due tomorrowevening,capecostcausedrealshortfall",
+      "E13 freshDanielTaiLungselectedsoloencounter: Danielwins, TaiLungaliveinjured withawake-report; actualprizeandmeal, promoterstandingofferrefused.",
+      "E14 Sins independentlyinitiateactualHadranprivatesalerobbery, Arthurleads andkillsSamirainsourcedsoloencounter, valuablesstored andactuallimitedreportdispatched.",
+      "E15 prospective Heimdall information bargain and Kaze fatal encounter enacted through fresh local transit-office meeting. Bridge/escarpment destruction, rockfall dam and lost buyer access now actual consequences.",
+      "E16 revised: fresh Briar bounty scam/handler conflict/real frenzy/selfcontrol, meal, sustained reciprocal flirting, first mutual kiss and one non-graphic hookup, reunion at pump and voluntary harbor walk. No family admission or completed recurring hookup.",
+      "E17 Briar portrait/firstChrismeeting and actual two-wayBillyswitch; TPP selected tattoo disaster, fatal artist shooting and actual local witness report.",
+      "E18 ordinary camera discovered/repaired; Inside Job named and actual interior filming/first alternating cameramen.",
+      "E18 Chris ordinary kit repairs, serum recovery evidence, Daniel accelerated recovery evidence, Briar portrait backing and recurring mutual flirtation.",
+      "E18 Arthur-led prospective White plant/stock score chosen through real shipping evidence;20silverpassage paid, dock conflict/death/damage, independent captain/worker bargains, departure begun.",
+      "E19 Deadpoolfirstpaidjobandonebriefnarrationhijack; clerk/Hadranhorsebuyback120, actual40Wadefee; briefdecisiveKazespar/conflictWadealive; voluntaryBELLYvisit/interiorinterview; NarrowMercybeyondharbormouth withcontingentroute andPelllimitedreplacementreport."
+    ],
+    "detour_account": "E19 is pendingDeadpoolpaidintroductioncausallylinkedtoactualE14robbery, notanotherSinscargoheist. Horseliquidated, namedcrossovernowintroduced/independent, voyageactuallybegins, limitedplantinfochangesplanning. No wholeWhite/Noxusmovementcompletion asserted."
+  },
+  "resident_nonmembers": {
+    "Charles Manson": "Same one E8 morph resident. Full BOYS CLUB access; own outward banjo station now installed/used. Still not warden, Sin, prisoner or co-body controller.",
+    "Frank Castle": "SamealiveindependentFrank, surgicallyseparatedE12, walkedintoharbortraffic. NoSins/TPPmembership or knownfurtherdestination.",
+    "Meatwad": "One living deliveredE9 arrival, actual consent to stay through Billy grant/Chris household invitation. Full shared domestic access, own desires and resistance."
+  },
+  "revival_method_authorization": {
+    "status": "AUTHOR_APPROVED_METHOD_ENACTED_IN_DELIVERED_PROVISIONAL_E11; ONE_USE_EXHAUSTED",
+    "proposal": "Should I devise a costly, one-use procedure they must obtain, preserving Frank’s agency and eventual live separation, without granting anyone reusable resurrection powers?",
+    "author_response": "yeo",
+    "interpretation": "Affirmative answer to the immediately preceding specific proposal; continue previously requested PLAY. No separate reauthorization required for ordinary implementation or already selected separation/reconstruction.",
+    "scope": "Author permits original bounded mechanism and actual access/cost. E11 original surgeon Letha Venn and exhausted recall clasp are fictional branch construction, not claimed previously sourced or official Runeterra lore. No new reusable ability for Venn/Brian/Kaze/Billy/Frank/Jack. No second Jack, revival of Bob/Micah/Hawking or automatic future outcome."
+  },
+  "historical_scope_notes": "Episode-numbered resource objects and opening facts are historical snapshots. E15 final_positions, current_resources_E15, geography and cursor own current state. E12 remains last-known TPP state. E14 remains last-known Hadran scene. Prior E14 unfinished Heimdall selection is now performed, not pending. Original manuscripts and source files untouched.\nE16 precedence: older E11-E15 current_resources and injury composite keys are historical snapshots; explicit E16 positions/resources and active_author_configuration own changed cash/ammunition/food/companion/romance/runtime state. Earlier prepared statuses reconciled only by actual delivered manuscript evidence.\nRevised E16 specifically replaces original E16 romance and corresponding movement/ham consumption. Original delivery and files preserved in revision_authority; not an additional episode or duplicate score. Latest revision request overrides earlier WORK note against changing E16.\nE17 current fields supersede old E16 Chris-not-met-Briar and TPP-no-tattoo positions. Lists of changes/resource blocks with E labels retain historical scope, not simultaneous present facts. E16 revision_authority remains historical. All earlier files unchanged.",
+  "current_resources_E11": {
+    "robbery_total_counted": {
+      "silver": 39,
+      "copper": 12
+    },
+    "Dutch_robbery_share": {
+      "initial_silver": 13,
+      "initial_copper": 4,
+      "remaining_silver": 0,
+      "remaining_copper": 0,
+      "spent": "Venn procedure fee together with BOTH Micah revolvers"
+    },
+    "Busta_share": {
+      "silver": 13,
+      "copper": 4,
+      "custody": "own compartment of closed box Busta carries"
+    },
+    "Brian_share": {
+      "silver": 13,
+      "copper": 4,
+      "custody": "separate compartment of same box Busta carries; Brian ownership remains"
+    },
+    "Jack_purse": {
+      "silver": 7,
+      "copper": 2,
+      "custody": "Jack own hand at clinic",
+      "spent": false
+    },
+    "money_box_total_now": {
+      "silver": 26,
+      "copper": 8
+    },
+    "other_limits": "No loans, rent, armor, helmet, tattoo fees, surgery extras, wages or theft restitution. Fee includes clasp/operation/bed throughnight and laterseparation when safe. Vat outsideBilly atcooper, cartridge/revolver ammunition counts remainunknown."
+  },
+  "current_resources_E12": {
+    "prior_snapshot": "current_resources_E11 ishistoricalstart; thisobject iscurrent",
+    "Jack": {
+      "silver": 0,
+      "copper": 2,
+      "spent_silver": 7,
+      "purchase": "10silverchair+fittedsupport using7own+3borrowed",
+      "debt_to_Busta_silver": 3
+    },
+    "Busta": {
+      "silver": 0,
+      "copper": 4,
+      "loan_to_Jack_silver": 3,
+      "paid_rent_silver": 10,
+      "loan_repaid": false
+    },
+    "Brian": {
+      "silver": 2,
+      "copper": 4,
+      "helmet_and_cape_paid_silver": 11,
+      "promised_remaining_rent_silver": 4,
+      "promise_paid": false
+    },
+    "Dutch": {
+      "known_E10_haul_silver_remaining": 0,
+      "known_E10_haul_copper_remaining": 0,
+      "other_funds_not_invented": true
+    },
+    "money_box": {
+      "silver": 2,
+      "copper": 8,
+      "custody": "Busta atHQtable, twoindependentlyownedcompartments"
+    },
+    "all_known_party_cash": {
+      "silver": 2,
+      "copper": 10,
+      "pooling_not_assumed": true
+    },
+    "rent": {
+      "weekly_silver": 14,
+      "actually_paid_silver": 10,
+      "remaining_due_silver": 4,
+      "deadline": "Tomorrowevening relative toE12following-dayHQentry",
+      "shortfall": "Actualremainingcashinsufficient; no universalcoinexchange rateinvented",
+      "ownership": "Rentaloccupancy, landlordupstairs, no propertypurchase"
+    },
+    "chair_support": "BoughtbyJack, fittedbyVenn. Hand-rimchairandpaddediron/leatherframe. No legrestoration/newtechnology.",
+    "costume": "Brianpurchasedblackhelmet+longcape, actuallydeliveredforJackuse; noexplicitrepayment/gift-vs-loanterms beyondwearing. Ownershipdisputeifanynotinvented. Smallcapehemtearretained.",
+    "payments_total_this_episode_silver": 31,
+    "preserved": "4mangoesincludingBobthumbprint; unfinishedTahiti; samehorse/belongings; priorSinswagesreserveunchanged; no shots, newtattoos or rentfullypaid."
+  },
+  "TPP_current_state": {
+    "status": "FORMED_IN_DELIVERED_PROVISIONAL_E12",
+    "name": "T.P.P. — Tampon Pandemic Productions",
+    "members": [
+      "Dutch van der Linde",
+      "Jack Marston, voluntarily using Clifford Marston",
+      "Busta Rhymes",
+      "Brian (miniature adult shoulder-conjoined to Busta)"
+    ],
+    "independent_minds": 4,
+    "exterior_bodies": 3,
+    "Frank_member": false,
+    "terms": "Jointtargetchoice, divideactualtakingsbefore spending, no personownsothers; negotiatedstatementsnotmagicalenforcement. BustauncalledChrisfavor explicitlyretained. Differentrevenge/profit/recognitionmotives, no omniscientSinsmaporforceddeathoutcome.",
+    "name_scope": "TPPactuallyspoken/proposedBrianandaccepted. PermanentBrustaThymes retainedlaterSpecialanchor; earlyphone/typo namingevent notinvented orrequiredtohavealreadyoccurred. Busta/Briansamepeople, not duplicateBrusta.",
+    "base": "final_positions.TPP_headquarters",
+    "completed": [
+      "TPP-SEPARATION",
+      "TPP-CLIFFORD-RECONSTRUCTION",
+      "TPP-ALLIANCE",
+      "TPP-RENTED-HEADQUARTERS initialoccupancy/vanityshortfall",
+      "TPP-TATTOO-DISASTER enacted E17: all four choose marks, Clifford TP/ink exhaustion/intentional murder/argument/access loss"
+    ],
+    "pending": [
+      "TPP-RIVAL-ENCOUNTERS real future access",
+      "TPP-DUTCH-TATTOO-PROGRESSION future on-page new artist/session",
+      "Clifford TP repair only after actual new artist, resources and action",
+      "Rent balance by tomorrow evening and consequences of real witness report",
+      "Next morning Venn wound check"
+    ],
+    "latest_update": "E17sameafternoon; actualtattootrip/kill/reportandreturnroute; headquartersnotshownreached. Cashunchangednet,ammo-1,marksnew,affordableartistdead."
+  },
+  "current_resources_E13": {
+    "scope": "New E13 Daniel purse only; priorSinsreservesunchanged andTPPcurrent_resources_E12 stilllastknown. No poolingassumed.",
+    "Daniel_new_purse": {
+      "received_silver": 80,
+      "spent_silver": 4,
+      "remaining_silver": 76,
+      "copper_received_or_spent": 0,
+      "custody": "SecuredDanielclothing; no otherownerclaimestablished"
+    },
+    "food": "Roastpig,bread,woodenplatterboughtfromordinaryvendor; fourexteriorSinsactuallysharemeal; remainingfood/plattercarriedBillyuphill. No promisedamountremaining.",
+    "weapons": "No firearms discharged orammochange. Danielsamebottle/spearretained; no weaponloss/duplicatedkit."
+  },
+  "current_resources_E14": {
+    "scope": "Actualunappraisedrobberyloot,no inventedcashvalue/profitrealization. E13Daniel76silverpersonalunchanged. E12TPPfunds/debtsunchangedlastknown.",
+    "leader": "Arthur",
+    "participating_Sins": [
+      "Arthur",
+      "Kaze",
+      "Daniel",
+      "Billy"
+    ],
+    "split_rule": {
+      "Arthur_percent_of_net": 60,
+      "others_collective_percent_of_net": 40,
+      "others_equal_shares": [
+        "Kaze",
+        "Daniel",
+        "Billy"
+      ],
+      "count_appraisal_distribution": "PENDING; no automaticChrisparticipant/share, voluntaryexceptionsnotinvented"
+    },
+    "Billy_protected_storage_new": [
+      {
+        "container": "closedironboundchest",
+        "contents": [
+          "3heavycoinbagswithunknowncount/denominations",
+          "loosemoneyandjewelryfromclerk/buyerseats",
+          "smallredlacquercofferwithgoldlinknecklaceandsixdarkredstones"
+        ]
+      },
+      {
+        "container": "curtainbundle",
+        "contents": [
+          "Samirausedpistolremainingammounknown",
+          "Samirasecondpistolunusedthisfightammounknown",
+          "Samiraspecialistblade,unexamined"
+        ]
+      },
+      {
+        "object": "bronzehorsewithgildedmane/genitalsandgreenbridlestones",
+        "condition": "fourfixingscut,actualsculptureintaken; stonebaseleftbehind; authenticity/valueunassessed"
+      }
+    ],
+    "exterior_food": "Oldpigplattercarriedforward; stolen silverfoodtray withpastries and2pies initially, Billyeatsonepastrybeforepacking, Arthur1piebyend; remainingamountnototherwisequantified. Emptyvaluablestrayleftdisplaytable.",
+    "exclusions": "No silvercup,entireestatelots,deeds,body,ledger,key,unseenmoney ornewweaponpower automaticallytaken. No sale/appraisal/price forbronzehorseperformed."
+  },
+  "current_resources_E15": {
+    "prior_loot": "E14 chest, coinbags, loose jewelry/money, red coffer/necklace, Samira curtain-wrapped weapons and bronze horse all remain in protected Billy storage. Values/counts unknown, no sale or payout.",
+    "E14_split": "Arthur leads score: 60% net, other 40% equally Kaze/Daniel/Billy. E15 scene does not realize profits or add Chris to participants.",
+    "new_protected_items": [
+      "Recovered Heimdall sword Hofud",
+      "Recovered Gjallarhorn and its belt strap"
+    ],
+    "new_items_limit": "Recovered from actual body/ledge by Kaze and physically handed/swallowed by Billy. No appraised value, sale, ability grant, artifact operation or automatically pooled new job split. No compensation paid by Orven.",
+    "food": "Last pie spoiled by river spray; platters and unquantified remaining pig/pastries carried. No fresh food purchase or actual food consumption E15; E14 pie already finished before opening.",
+    "cash": "No change. Daniel personal 76 silver; E14 loot uncounted; TPP E12 amounts remain last known.",
+    "no_ammo_use": "No E15 firearm shots, ammunition refill or hidden inventory transfer."
+  },
+  "geography_and_consequences_E15": {
+    "actions": "Heel strike physically destroys crown of middle bridge arch. Ballistic pursuit, ocular gravity, contact electrical grip and fatal punch follow. Fist passes through fragile opponent into far limestone wall; direct rock impact causes crater/cracks and broad shoulder collapse. No Ki blast, portal or hollow mountain claim.",
+    "changed_land": "Far road, trees, warehouse fronts and cliff shoulder fall into river; bridge impassable. Rockfall dam partly blocks channel, water backs upstream, initial downstream surge passes and ordinary flow dwindles through rubble.",
+    "people": "Heimdall confirmed dead; driver/mule catastrophically buried without later inspection, partner missing/unknown, laborers escape initial wave, Orven injured alive, upstream goods threatened. No census or guaranteed all-clear.",
+    "access": "Prospective bronze appraisal unavailable by road and partner yard ruined. All four choose downhill street; Kaze offer to carry group across refused.",
+    "information": "Actual fleeing yard witness warning, Orven and workers have own views. No formal watch arrival/offscreen response performed.",
+    "persistence": "No repaired bridge/returned road/drained dam on next scene without actual cause. Further flood or dam failure remains prospective, not already complete."
+  },
+  "active_author_configuration": {
+    "scope": "LatestverifiedromanceOFFinstructionchange afterE18supersedesolderONsource/checkpointstatements; allnonconflicting20261018consolidatedrepairretained.",
+    "instructions_path": "/workspace/scratch/3a03a547c283/output/THE_SINS_KAZE_ROMANCE_OFF_20261018/Project_Instructions_After.txt",
+    "instructions_sha256": "c16630b24eb1278c49b36e71efe514580abc4a3e8c5133fdec9fac3eae95a935",
+    "installed_exact_readback_sha256": "c16630b24eb1278c49b36e71efe514580abc4a3e8c5133fdec9fac3eae95a935",
+    "overlay_path": "/workspace/scratch/3a03a547c283/project_sources/29-ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt",
+    "overlay_sha256": "f997da4dad8f614ac934918af32843eff8822e57265eb91a9d6b63f15c248484",
+    "configuration_archive_library_id": "libfile_eae97cacc6048191a20d15770a3768c5",
+    "Briar": "IndependentcompanionafterE19, noformaladmission. Oncevoluntarilyunanimouslyadmittedstays; olddepartureinactive. PrioractualintimacynoterasedbutnoactiveKazeromanceapplication.",
+    "Kaze_romance_enabled": false,
+    "Kaze_pursuit": "OFF. Disableflirting/sexualappraisal/pursuit/innuendo/hookups/romanticescalationincludingpassiveandrecurringpartnerlanes. Preserveactualpastrelationshiphistoryandordinarybonds; noautomaticbreakup.",
+    "Rick_Morty": "May appear as independent nonmembers; neither joins Sins. Rick selected future Billy evolution remains prospective without membership requirement. No upgrade granted now.",
+    "main_episode_duration": {
+      "target_minutes": [
+        25,
+        30
+      ],
+      "spoken_word_range": [
+        3750,
+        4500
+      ],
+      "assumed_wpm": 150,
+      "audio_timing_required_for_measured_claim": true,
+      "whole_draft_read_repair_reread_retained": true
+    },
+    "latest_correction": "RomanceOFFappliedinE19. Kazeproperblackshoesused; E18wordbootswasportrayalerrornotnewfootwear. Priororiginalpreserved.",
+    "Kaze_sword_gate": "Cleave and World Cutting Slash require actual Black Marrow sword use; no disembodied/hand-cast bypass. Neither performed E18.",
+    "repair_recovery": "Chris serum and Daniel simian recovery run rapidly with actual elapsed time; ordinary Chris gadget damage repaired at accessible BELLY workbench without endless repair quests. No automatic new-tech upgrades/full instantaneous cure.",
+    "mockumentary": "Manson and Meatwad's Inside Job, Inside Job Productions. Ordinary camera discovered/repaired E18; strictly inside BELLY, alternating Charles/Meatwad, visitors retain refusal/participation agency, Chris owner and sometimes willing interview subject. No replacement for core main-story narration.",
+    "romance_override_checkpoint": "/workspace/scratch/3a03a547c283/output/THE_SINS_KAZE_ROMANCE_OFF_20261018/Romance_Off_Checkpoint.json",
+    "romance_override_sha256": "d74955df82964d3954a170638737604158fdbacfb2b49cfd2b2517623e257b97"
+  },
+  "current_resources_E16": {
+    "scope": "Current shown deltas; E11-E15 resource blocks are historical snapshots, not latest cash/food/ammunition totals.",
+    "counted_score_silver": 30,
+    "distribution_silver": {
+      "Briar": 15,
+      "Kaze": 9,
+      "Arthur": 2,
+      "Daniel": 2,
+      "Billy": 2
+    },
+    "Daniel_known_current_silver": 78,
+    "Briar_current_purse_silver": 15,
+    "other_total_purses": "Not established by new episode;9/2/2 are deltas only.",
+    "E14_loot": "Uncounted/unsold/unpaid in protectedBilly, separate60/40split remains.",
+    "E15_artifacts": "Protectedunused sword/horn/strap; no newnameslearnedbyactors or powers.",
+    "food_and_carry": "Sole exterior, walking toward harbor with Arthur/Daniel/Kaze/Briar after waiting at blue pump during loft visit. Carries hamper with remaining bread/cheese/mustard and returned carving knife, plus two old trays stacked under other arm. Finished stolen ham; bare bone actually thrown in pump gutter. Spoiled pie remains recess rubbish.2 new silver unchanged. No new corpse/item intake/evolution; protected E14/E15 loot remains.",
+    "misc_items": "Briarwantednotice/purse; Kazeusedcloth; Danielretrievedspear/bottle; hampercarvingknifereturned.",
+    "new_shots": {
+      "Arthur_right_UNSHAKEN": 1
+    },
+    "TPP": "No current transaction/elapsednight; retainE12lastknownbalances/rentdeadline.",
+    "revision_delta": "No cash change. No room payment/acquisition. Ham now fully eaten/bone discarded, rather than remaining partially eaten. Actual first mutual hookup is relationship history, not a source upgrade, membership vote or preperformed future repeats."
+  },
+  "revision_authority": {
+    "user_requests": [
+      "resend episode 16",
+      "no i meant resend it the right way. with the kaze romance mechanic"
+    ],
+    "interpretation": "Explicit correction/resend supersedes preceding note restriction against rewriting E16. Rewrite the romance performance within E16, preserve original separately, retain unaffected events. The earlier rejected invitation belongs to original version only; revised reciprocal choices are not a later coercive reversal of that refusal.",
+    "original_episode": {
+      "file": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP16_20261017/Season_3_Episode_16.txt",
+      "sha256": "b9e10b1eef31fc3ebe43fd6654d985fe6e5899e8eb61d378c610cf49f3e14ef8",
+      "library_file_id": "libfile_69939fd81efc81919b5b3bbba016fa7a",
+      "version": 0,
+      "status": "DELIVERED_PROVISIONAL_FLAGGED; SUPERSEDED_FOR_CONTINUATION_ON_REVISED_DELIVERY"
+    },
+    "original_checkpoint": {
+      "file": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP16_20261017/Season_3_Episode_16_Checkpoint.json",
+      "sha256": "f3a31a2a0f0bc77226ee18ce4bee91a806e080cc801c05b346e899c3e4f3c82c",
+      "library_file_id": "libfile_bb1079130138819195afb4e2e7614787",
+      "version": 0
+    },
+    "correction_file": {
+      "file": "/workspace/scratch/3a03a547c283/output/Kaze_Pursuit_Correction_20261017.txt",
+      "sha256": "f859c548dc7391c5911a740697d6dcc11b7cf7f2e4361eaee22815f1615c2921",
+      "library_file_id": "libfile_57f3683c5c1c819193654258191ffeff",
+      "version": 1
+    },
+    "rollback": "Use unchanged original pair only if user explicitly restores it; do not combine its declined-invitation outcome with the revised mutual hookup. All E1-E15 originals unchanged.",
+    "scope_note": "Historical E16 correction authority only; E18 is a fresh continuation of delivered E17 and revised E16, not another rewrite. Original E16 preserved inactive."
+  },
+  "relationship_history_E16": {
+    "Kaze_Briar": {
+      "first_meeting": true,
+      "mutual_attraction_shown": true,
+      "first_kiss": "Briar initiates after Kaze invitation during meal; nearby exterior trio present.",
+      "private_choice": "Briar explicitly wants loft visit with Kaze, leads upstairs, kisses him again.",
+      "hookups_completed": 1,
+      "presentation": "Non-graphic; explicit neutral narrator confirmation and later aftermath.",
+      "location": "Empty sailcloth loft above loading recess; no purchase/rental/title.",
+      "afterward": "Handholding and suggestive quiet/demonstration/room callbacks. Briar says later and next time; desires only, no second completed event.",
+      "exclusive_or_committed_relationship": false,
+      "Sins_membership_granted": false,
+      "consent_scope": "Actual mutual episode choices, not blanket future consent. Original refusal version superseded by author-authorized rewrite, never used as an in-scene refusal to overrule."
+    }
+  },
+  "current_resources_E17": {
+    "scope": "LATEST E17 resource/position deltas supersede conflicting earlier episode snapshots; historical resource blocks preserved.",
+    "Briar_silver": 14,
+    "Daniel_silver": 78,
+    "other_Sins_cash": "No new change. E16 Kaze+9 Arthur+2 Billy+2 retained; totalpursesunestablished. E14lootuncountedunsoldand60/40split pending.",
+    "TPP_cash": {
+      "Busta_copper": 4,
+      "Brian_silver": 2,
+      "Brian_copper": 4,
+      "Clifford_copper": 2,
+      "group_silver": 2,
+      "group_copper": 10,
+      "note": "No silver/copper conversion rate asserted. Brian2silverpaidthenstolenbackandreturned;remainingcoinslocationunchangedE12."
+    },
+    "debts": {
+      "TPP_rent_silver_due_tomorrow_evening": 4,
+      "Clifford_owes_Busta_silver": 3
+    },
+    "shots": {
+      "Clifford_revolver": 1
+    },
+    "new_possessions": [
+      "Briar charcoalportraitwithprotectivesheet",
+      "Dutch TPP tattoo",
+      "Busta TPP tattoo",
+      "Brian TPP tattoo",
+      "Clifford TP only"
+    ],
+    "artifacts_and_food": "E14loot/E15swordhornprotectedunused, noidentity/functiongrant. E16hamgone,remaininghamperfood/knifeandtwotraysretained. Banjoinexteriorcustody,laidacrosstrays. No newBillyintake orfoodconsumption."
+  },
+  "predecessor": {
+    "manuscript": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP18_20261018/Season_3_Episode_18.txt",
+    "manuscript_sha256": "2b24ae90e5143bf14380234551f768a9cfae600dbf935016cf95ba6bfd7af321",
+    "checkpoint": "/workspace/scratch/3a03a547c283/output/THE_SINS_S3_EP18_20261018/Season_3_Episode_18_Checkpoint.json",
+    "checkpoint_sha256": "510c11f096b1b9e35db5dcd68b54d5bde8d59e059355d6356e8fedaf23ebcaed",
+    "archive_library_id": "libfile_55ace02bd3f8819187db6df8195d3ca7",
+    "status": "DELIVERED_PROVISIONAL; exact prior assistant final in this conversation",
+    "originals_modified": false
+  },
+  "source_reset_previous": {
+    "owner": "state/Post_Chris_Restart.json",
+    "sha256": "dc16b1b6e14568a999f6baa33f7ded40b0fa41cd58c3d9f0948674360b80fb6b",
+    "installed_manifest_sha256": "d05cb239ab8611d4712367170098d8e54c0fa8d65218535111cb795753bdcd04"
+  },
+  "current_state_precedence": "After exact E19 delivery use E19 affected fields and current_resources_E19, plus the verified romance-OFF toggle. Retained E11-E18 snapshots, their old ON descriptions and prior review records are historical. All unchanged actors retain last evidenced state without automatic offscreen progress. Original E16 and old S3 remain inactive.",
+  "current_resources_E18": {
+    "scope": "Latest affected-resource snapshot after exact E18 delivery. Older episode snapshots historical only.",
+    "Daniel_silver": 58,
+    "Daniel_spent": 20,
+    "Briar_silver": 14,
+    "other_Sins_cash": "Unchanged/unquantified except prior exact holdings; E14 valuables unsold and proceeds undivided.",
+    "job_terms": "Prospective net profit60%Arthur/40%other actual participants, Briar equal-other share if participates. Daniel20silver reimbursement from any proceeds before division, unpaid now. No current earnings.",
+    "TPP_cash": "Unchanged2silver10copper;4silverrent tomorrowevening;3silverloan persists. No E18 offscreen action inferred.",
+    "shots": 0,
+    "new_wounds_Sins": "None shown",
+    "camera": "Chris ordinary camera on interior loan; Meatwad holds at ending, Charles shares operation. Distinct unrepaired Hawking projector.",
+    "repairs_completed": [
+      "Critic sight mount/fastener",
+      "headlamp electrical connection",
+      "mask cheek plate alignment",
+      "cowl cloth patch",
+      "ordinary camera battery contact"
+    ],
+    "portrait": "Briar same charcoal image with wood backing/edge protection; fourteen silver remains.",
+    "food": "Remaining hamper and two trays inside protected BELLY storage; banjo stays exterior.",
+    "cargo": "Pump/machinery secured aboard Narrow Mercy, still supplier/White contracted freight not Sins property. Four paid fitters remain, not recruits.",
+    "deaths": [
+      "Unnamed crane operator, corpse left pier"
+    ]
+  },
+  "current_resources_E19": {
+    "scope": "Latest affected resource state afterexactdelivery; priorE18andearlierblocksarehistorical.",
+    "Daniel_silver": 70,
+    "Daniel_voyage_reimbursement_unpaid": 20,
+    "Briar_silver": 14,
+    "incremental_horse_proceeds": {
+      "Arthur": 72,
+      "Kaze": 12,
+      "Daniel": 12,
+      "Chris": 12,
+      "Billy": 12
+    },
+    "Chris_share_custody": "Billyoutsideholding12earmarkedforChris; physicaltransferintoBELLYnotexplicitlycompleted.",
+    "other_balances": "Prior individualamountsremainaspreviouslyevidenced; remainingE14cash/valuablesundivided. Do nottreat120horsesaleaswholegangtreasury.",
+    "Deadpool_fee": {
+      "advance": 10,
+      "final_payment": 30,
+      "received_total": 40,
+      "spent_on_page": 0
+    },
+    "Hadran_expense": "120silverrepurchase+40Wadefee; additionalblade/hirecostsunspecified. No inventedremainingHadranbalance.",
+    "horse_custody": "Hadranpeopleatportloadingstage, beingbroughtashore; removedfromSinsinventory.",
+    "deaths_this_episode": [],
+    "shots": 0,
+    "injuries": "Kazeactualsidecutcloses,bloodpersists; Wadepainfulrightwrist/forearm/chest/shoulderinjuriesvisiblyhealwithoutuniformfull-resetclaim;Danielpriorlip/shoulderimproved.",
+    "TPP": "UnchangedlastE17:2silver10copper,4renttomorrowevening,3loan,TPPtattoos/CliffordTP,artistdeath/witness,longrouteHQ. No E19 TPP action shown.",
+    "cargo": "WhitecontractedpumpsonNarrowMercy, fourfitters/originalcrew, notSinsowned. Recruiterreportofreplacementpurposeislimitedevidence.",
+    "camera": "MeatwadholdingChrisordinarycamera insideBELLY; Wadeinterviewactual, nooutsidefootage."
+  },
+  "delivery_evidence": "The author-visible project history reports PLAY and the saved E19 archive. Exact archived manuscript/hash available; author acceptance remains unclaimed.",
+  "author_removal_owner": "authority/Character_Removal_20261018.json",
+  "next_episode": 20
+}

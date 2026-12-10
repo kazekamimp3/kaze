@@ -1,0 +1,13 @@
+# BOYS CLUB — latest author access and communication correction
+
+Author-selected staged rule: Charles and Meatwad both have FULL ACCESS to BOYS CLUB. They are authorized residents who can move throughout the shared domestic space and use its ordinary shared facilities. Do not portray either as a cell inmate, a restricted interview visitor or somebody who needs Chris’s permission to enter each household area. Access does not transfer ownership of Chris’s personal equipment or authorize changing his game save. The living character is Meatwad, not a duplicate or replacement.
+
+Charles has HIS OWN dedicated monitor for communicating outward through Billy’s banjo. This is a specifically authorized extension of the existing exterior communication channel. Charles can use his own station without borrowing Chris’s gaming display or waiting for Chris to relay every statement. His monitor remains distinct from Chris’s Monitor 1 gaming station and Monitor 2 exterior-feed station; do not assign a new monitor number, remote recording, exterior camera or other capability the author did not specify. The dedicated outward communication function is selected; any necessary placement/wiring can be included briefly when the station is next shown rather than stretched into an acquisition quest.
+
+Exterior listeners hear Charles through the banjo only when he actually uses the channel. He gains no telepathy, universal intercom, automatic exterior body or prison-control interface. Sound reaches a listener through an actual audible route. Do not retroactively insert Charles’s voice into delivered scenes or spoil an earlier staged reveal with invented prior speech.
+
+The new access rule applies within BOYS CLUB. CATFISH PENITENTIARY custody and CLEAR MEAT protections remain separate: no crossing, inmate release, psychic leakage or commandeering Billy’s body. Both residents retain the established protection from involuntary prisoner-origin effects. Charles’s dedicated monitor does not confer wardenship; the actual title/appointment/interview-room sequence remains gated. Meatwad’s old arrival is not replayed to demonstrate household access.
+
+Domestic use: Chris cannot simply silence Charles by reclaiming his own monitor. Charles can interrupt a genuine exterior conversation from his separate station, exposing household behavior to the gang when relevant. Meatwad can wander over and audibly contradict Charles at that station without being granted his own extra device. Treat such a scene as an available extension of the locked roommate material, not a mandatory repeating banjo gag or a new episode.
+
+Stage only; no installation, playback or elapsed story time.

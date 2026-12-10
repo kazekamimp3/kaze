@@ -1,0 +1,24 @@
+NORMAL: START once, then NEXT (case insensitive). Do not paste these labels with it.
+
+NEXT
+
+STATUS (if a reply seems to have lost its place):
+STATUS
+
+If Venice cannot retrieve the active packet: attach only the exact RECOVERY_ACT_FILES/ACT_NN.txt named in its HOLD and send:
+NEXT
+
+If a reply cuts off with no checkpoint:
+NEXT
+The previous response was cut off. Treat it as PARTIAL; continue after the last complete spoken block, not the next act. Never duplicate protected lyrics.
+
+For a targeted correction, use:
+REVISE: [describe only the correction]. Preserve the rest of the active act and the cursor.
+
+For a fresh chat after memory/context loss, paste the saved checkpoint or attach the last accepted script and checkpoint with the applicable next act reference:
+RESUME
+Use the supplied actual checkpoint and the V4 router. If the checkpoint says COMPLETE, start its next act. If PARTIAL, continue that exact part. Do not restart or invent missing events.
+
+If Act 01 was already accepted by the author: use RESUME with actual accepted Act 01 and checkpoint instead of START. Never mark a rejected draft accepted.
+
+For clean audio, copy only the story text fence; do not copy the S7NS_CHECKPOINT footer. Keep the annotated master for style-aware rendering.

@@ -1,0 +1,26 @@
+{
+  "status": "ACTIVE_REINSTATEMENT_NO_PLAY",
+  "effective_as_of": "2026-10-19",
+  "source": "https://github.com/kazekamimp3/kaze808/blob/main/continuity/author/Dana_Mana_Reinstated_After_E32_20261018.json",
+  "supersedes": "authority/Character_Removal_20261018.json",
+  "characters": {
+    "Dana": {
+      "identity": "male pure Saiyan with permanent gamma baseline, giant working-class protector and builder",
+      "physical": "8ft10, 840lb",
+      "loyal": "Existing Sin; NEVER betrayed",
+      "source": "canon/characters/dana_mana.md; character_sources/Dana_Character_Source.txt",
+      "full_owner_git": "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/dana_mana.md"
+    },
+    "Mana": {
+      "identity": "male giant nonverbal blue-nose pit bull, still quadrupedal",
+      "physical": "5ft7 shoulder, 1400lb",
+      "loyal": "Existing Sin; NEVER betrayed; Dana dog, independent actor",
+      "source": "canon/characters/dana_mana.md; character_sources/Mana_Character_Source.txt",
+      "full_owner_git": "https://github.com/kazekamimp3/kaze808/blob/main/canon/characters/dana_mana.md"
+    }
+  },
+  "current_E32_micro_location": "UNKNOWN_DO_NOT_INVENT",
+  "current_in_scene_placement": "Not retroactive; next PLAY authentic route and own choices",
+  "counterpart": "Zid pending betrayal is separate, NOT performed",
+  "event_generated": false
+}

@@ -1,0 +1,2522 @@
+      relative_byte_offset: 49956
+    - heading: Climate is usable causal information
+      relative_byte_offset: 51778
+    - heading: Political borders are meaningful
+      relative_byte_offset: 52536
+    - heading: The map is deliberately incomplete at small scale
+      relative_byte_offset: 53502
+    - heading: Later geography beyond the original map
+      relative_byte_offset: 54171
+    - heading: What I have now extracted for the project research layer
+      relative_byte_offset: 54927
+    - heading: 2026-09-22 GEN-II s7 / VALIDATED IMPLEMENTATION CUTOVER PROVENANCE
+      relative_byte_offset: 56287
+    - heading: 2026-09-21 GEN-II s6 / VALIDATED PLAYBACK-EXECUTION REPAIR PROVENANCE
+      relative_byte_offset: 57179
+    - heading: 2026-09-21 GEN-II s5 / SCOPED IMPLEMENTATION PROVENANCE
+      relative_byte_offset: 59121
+    - heading: 2026-09-21 GEN-II s4 / PLAYBACK RESET PROVENANCE
+      relative_byte_offset: 61310
+    - heading: 2026-09-20 GEN-II s3 CUTOVER PROVENANCE
+      relative_byte_offset: 62136
+    - heading: 2026-09-20 GEN-II s2 CUTOVER PROVENANCE
+      relative_byte_offset: 63769
+    - heading: DRAGON BALL Z COMPREHENSIVE WORLD, LORE, BIOLOGY, COMBAT & CONTINUITY
+        BIBLE
+      relative_byte_offset: 65324
+    - heading: SYSTEM DIRECTIVE
+      relative_byte_offset: 65403
+    - heading: 'PART I: CONTINUITY AND CANON HIERARCHY'
+      relative_byte_offset: 66904
+    - heading: 1. What "Dragon Ball Z" Actually Represents
+      relative_byte_offset: 66946
+    - heading: PRIMARY DBZ CONTINUITY
+      relative_byte_offset: 67379
+    - heading: DBZ ANIME-ONLY MATERIAL
+      relative_byte_offset: 67729
+    - heading: DBZ MOVIES
+      relative_byte_offset: 68119
+    - heading: LATER / PARALLEL OFFICIAL FRANCHISE CONTINUITIES — ENABLED IN KAZE
+        ANIME
+      relative_byte_offset: 68648
+    - heading: 'PART II: WORLD STRUCTURE'
+      relative_byte_offset: 69236
+    - heading: 2. The Dragon Ball World
+      relative_byte_offset: 69264
+    - heading: 'PART III: KI'
+      relative_byte_offset: 69797
+    - heading: 3. Ki Definition
+      relative_byte_offset: 69813
+    - heading: 4. Primary Applications of Ki
+      relative_byte_offset: 70232
+    - heading: PHYSICAL AMPLIFICATION
+      relative_byte_offset: 70266
+    - heading: ENERGY PROJECTION
+      relative_byte_offset: 70633
+    - heading: 5. Flight
+      relative_byte_offset: 71179
+    - heading: 6. Ki Sensing
+      relative_byte_offset: 71785
+    - heading: 7. Ki Suppression
+      relative_byte_offset: 72179
+    - heading: 8. Undetectable Artificial Beings
+      relative_byte_offset: 72509
+    - heading: 'PART IV: POWER LEVELS AND POWER SCALING'
+      relative_byte_offset: 72796
+    - heading: 9. Scouters
+      relative_byte_offset: 72839
+    - heading: 10. Power Levels Are Not Permanent Character Statistics
+      relative_byte_offset: 73209
+    - heading: 11. Power Is Not the Only Combat Variable
+      relative_byte_offset: 73715
+    - heading: 12. Planetary Destruction
+      relative_byte_offset: 74208
+    - heading: 'PART V: TRAINING AND POWER GROWTH'
+      relative_byte_offset: 74674
+    - heading: 13. Valid Sources of Power Growth
+      relative_byte_offset: 74711
+    - heading: 14. Gravity Training
+      relative_byte_offset: 75362
+    - heading: 15. Room of Spirit and Time
+      relative_byte_offset: 75649
+    - heading: 'PART VI: SAIYAN BIOLOGY'
+      relative_byte_offset: 76192
+    - heading: 16. Saiyans
+      relative_byte_offset: 76219
+    - heading: 17. Saiyan Tails
+      relative_byte_offset: 76809
+    - heading: 'PART VII: GREAT APE'
+      relative_byte_offset: 77240
+    - heading: 18. Great Ape Transformation
+      relative_byte_offset: 77263
+    - heading: REQUIREMENTS
+      relative_byte_offset: 77588
+    - heading: 19. Great Ape Intelligence
+      relative_byte_offset: 77825
+    - heading: 'PART VIII: SAIYAN RECOVERY GROWTH'
+      relative_byte_offset: 78215
+    - heading: 20. Near-Death Recovery
+      relative_byte_offset: 78252
+    - heading: 'PART IX: SUPER SAIYAN'
+      relative_byte_offset: 78880
+    - heading: 21. Super Saiyan
+      relative_byte_offset: 78905
+    - heading: 22. Do Not Hard-Code Unsupported Multipliers
+      relative_byte_offset: 79360
+    - heading: 'PART X: SUPER SAIYAN GRADES'
+      relative_byte_offset: 79928
+    - heading: 23. Ascended Super Saiyan Forms
+      relative_byte_offset: 79959
+    - heading: SUPER SAIYAN GRADE 2
+      relative_byte_offset: 80081
+    - heading: SUPER SAIYAN GRADE 3
+      relative_byte_offset: 80228
+    - heading: MASTERED / FULL-POWER SUPER SAIYAN
+      relative_byte_offset: 80494
+    - heading: 'PART XI: SUPER SAIYAN 2'
+      relative_byte_offset: 80894
+    - heading: 24. Super Saiyan 2
+      relative_byte_offset: 80921
+    - heading: 'PART XII: SUPER SAIYAN 3'
+      relative_byte_offset: 81310
+    - heading: 25. Super Saiyan 3
+      relative_byte_offset: 81338
+    - heading: IMPORTANT
+      relative_byte_offset: 81766
+    - heading: 'PART XIII: HUMAN-SAIYAN HYBRIDS'
+      relative_byte_offset: 81891
+    - heading: 26. Hybrid Saiyans
+      relative_byte_offset: 81926
+    - heading: 'PART XIV: EARTHLINGS'
+      relative_byte_offset: 82547
+    - heading: 27. Earthling Fighters
+      relative_byte_offset: 82571
+    - heading: 28. Human Tactical Specialization
+      relative_byte_offset: 83036
+    - heading: DESTRUCTO DISC
+      relative_byte_offset: 83160
+    - heading: SOLAR FLARE
+      relative_byte_offset: 83288
+    - heading: TRI-BEAM
+      relative_byte_offset: 83459
+    - heading: 'PART XV: NAMEKIANS'
+      relative_byte_offset: 83655
+    - heading: 29. Namekian Biology
+      relative_byte_offset: 83677
+    - heading: 30. Namekian Types
+      relative_byte_offset: 84062
+    - heading: WARRIOR-TYPE
+      relative_byte_offset: 84176
+    - heading: DRAGON CLAN
+      relative_byte_offset: 84258
+    - heading: 31. Namekian Regeneration
+      relative_byte_offset: 84490
+    - heading: 32. Namekian Assimilation
+      relative_byte_offset: 84889
+    - heading: 33. Namekian Body Manipulation
+      relative_byte_offset: 85330
+    - heading: 'PART XVI: FRIEZA AND HIS LINEAGE'
+      relative_byte_offset: 85541
+    - heading: 34. No Official Species Name
+      relative_byte_offset: 85577
+    - heading: 35. Frieza's Transformations
+      relative_byte_offset: 85905
+    - heading: FIRST FORM
+      relative_byte_offset: 86133
+    - heading: SECOND FORM
+      relative_byte_offset: 86169
+    - heading: THIRD FORM
+      relative_byte_offset: 86221
+    - heading: FINAL / TRUE FORM
+      relative_byte_offset: 86265
+    - heading: 100% FULL POWER
+      relative_byte_offset: 86365
+    - heading: 36. Frieza's Survival
+      relative_byte_offset: 86599
+    - heading: 37. Golden Frieza Is Later-Continuity, Not Original DBZ Core
+      relative_byte_offset: 86957
+    - heading: 'PART XVII: ARTIFICIAL HUMANS / ANDROIDS'
+      relative_byte_offset: 87328
+    - heading: 38. "Android" Is a Broad English Label
+      relative_byte_offset: 87371
+    - heading: 39. Android 16
+      relative_byte_offset: 87557
+    - heading: 40. Androids 17 and 18
+      relative_byte_offset: 87771
+    - heading: 41. Androids 19 and 20
+      relative_byte_offset: 88320
+    - heading: CRITICAL RULE
+      relative_byte_offset: 88645
+    - heading: 'PART XVIII: CELL'
+      relative_byte_offset: 88798
+    - heading: 42. Cell Is a Bio-Android
+      relative_byte_offset: 88818
+    - heading: 43. Cell's Absorption
+      relative_byte_offset: 89347
+    - heading: 44. Cell's Forms
+      relative_byte_offset: 89615
+    - heading: IMPERFECT CELL
+      relative_byte_offset: 89636
+    - heading: SEMI-PERFECT CELL
+      relative_byte_offset: 89730
+    - heading: PERFECT CELL
+      relative_byte_offset: 89791
+    - heading: SUPER PERFECT CELL
+      relative_byte_offset: 89855
+    - heading: 45. Cell's Regeneration
+      relative_byte_offset: 90225
+    - heading: 46. Cell's Technique Mimicry
+      relative_byte_offset: 90467
+    - heading: 'PART XIX: MAJIN BUU'
+      relative_byte_offset: 90780
+    - heading: 47. Majin Buu Is Not a Generic DBZ Species
+      relative_byte_offset: 90803
+    - heading: 48. Buu's Body
+      relative_byte_offset: 91065
+    - heading: 'PART XX: BUU ABSORPTION'
+      relative_byte_offset: 91512
+    - heading: 49. Absorption
+      relative_byte_offset: 91539
+    - heading: 50. Buu Transmutation
+      relative_byte_offset: 91919
+    - heading: 51. Buu Technique Mimicry
+      relative_byte_offset: 92244
+    - heading: 'PART XXI: BUU FORMS'
+      relative_byte_offset: 92528
+    - heading: 52. Buu's Major States
+      relative_byte_offset: 92551
+    - heading: PURE / KID BUU
+      relative_byte_offset: 92578
+    - heading: SOUTH SUPREME KAI-ABSORBED BUU
+      relative_byte_offset: 92711
+    - heading: GRAND SUPREME KAI-INFLUENCED BUU
+      relative_byte_offset: 92803
+    - heading: FAT BUU / INNOCENT BUU
+      relative_byte_offset: 92987
+    - heading: GOOD BUU
+      relative_byte_offset: 93079
+    - heading: EVIL BUU
+      relative_byte_offset: 93157
+    - heading: SUPER BUU
+      relative_byte_offset: 93223
+    - heading: BUUTENKS / GOTENKS-ABSORBED STATE
+      relative_byte_offset: 93313
+    - heading: BUUHAN / GOHAN-ABSORBED STATE
+      relative_byte_offset: 93400
+    - heading: 'PART XXII: MAGIC'
+      relative_byte_offset: 93546
+    - heading: 53. Magic Exists Independently of Ki
+      relative_byte_offset: 93566
+    - heading: 'PART XXIII: BABIDI'
+      relative_byte_offset: 94044
+    - heading: 54. Babidi's Sorcery
+      relative_byte_offset: 94066
+    - heading: 55. Majin Possession
+      relative_byte_offset: 94273
+    - heading: 'PART XXIV: DABURA'
+      relative_byte_offset: 94714
+    - heading: 56. Dabura
+      relative_byte_offset: 94735
+    - heading: 'PART XXV: POTENTIAL UNLOCKING'
+      relative_byte_offset: 95065
+    - heading: 57. Grand Elder Guru
+      relative_byte_offset: 95098
+    - heading: 58. Elder Kai's Ritual
+      relative_byte_offset: 95342
+    - heading: 'PART XXVI: KAIO-KEN'
+      relative_byte_offset: 95814
+    - heading: 59. Kaio-ken Is a Technique
+      relative_byte_offset: 95837
+    - heading: 'PART XXVII: SPIRIT BOMB'
+      relative_byte_offset: 96265
+    - heading: 60. Genki-Dama / Spirit Bomb
+      relative_byte_offset: 96292
+    - heading: 'PART XXVIII: INSTANT TRANSMISSION'
+      relative_byte_offset: 96862
+    - heading: 61. Instant Transmission
+      relative_byte_offset: 96899
+    - heading: 'PART XXIX: FUSION DANCE'
+      relative_byte_offset: 97289
+    - heading: 62. Metamoran Fusion
+      relative_byte_offset: 97316
+    - heading: 63. Fusion Duration
+      relative_byte_offset: 97740
+    - heading: 64. Failed Fusion
+      relative_byte_offset: 98046
+    - heading: 65. Fusion Is Not Simple Addition
+      relative_byte_offset: 98323
+    - heading: 'PART XXX: POTARA'
+      relative_byte_offset: 98563
+    - heading: 66. Potara Fusion in DBZ
+      relative_byte_offset: 98583
+    - heading: 67. DBZ-Era Potara Rule
+      relative_byte_offset: 98927
+    - heading: 68. Later Super Retcon
+      relative_byte_offset: 99262
+    - heading: 'PART XXXI: DEATH AND THE AFTERLIFE'
+      relative_byte_offset: 99627
+    - heading: 69. Death Is Real but Not Always Final
+      relative_byte_offset: 99665
+    - heading: 70. King Yemma
+      relative_byte_offset: 99928
+    - heading: 71. Retaining a Body
+      relative_byte_offset: 100038
+    - heading: 72. Halos
+      relative_byte_offset: 100347
+    - heading: 73. Villains in Hell
+      relative_byte_offset: 100488
+    - heading: 'PART XXXII: TEMPORARY RETURN TO LIFE'
+      relative_byte_offset: 100791
+    - heading: 74. One-Day Return
+      relative_byte_offset: 100831
+    - heading: 'PART XXXIII: DRAGON BALLS'
+      relative_byte_offset: 101270
+    - heading: 75. Dragon Balls Are Creator-Dependent Magical Systems
+      relative_byte_offset: 101299
+    - heading: 'PART XXXIV: EARTH DRAGON BALLS'
+      relative_byte_offset: 101529
+    - heading: 76. Earth's Dragon Balls
+      relative_byte_offset: 101563
+    - heading: 77. Shenron Is Not Omnipotent
+      relative_byte_offset: 101801
+    - heading: 78. Earth Dragon Ball Evolution
+      relative_byte_offset: 102145
+    - heading: 'PART XXXV: NAMEKIAN DRAGON BALLS'
+      relative_byte_offset: 102518
+    - heading: 79. Namekian Dragon Balls
+      relative_byte_offset: 102554
+    - heading: 80. Dragon Ball Creator Dependency
+      relative_byte_offset: 102987
+    - heading: 'PART XXXVI: RESURRECTION RULES'
+      relative_byte_offset: 103234
+    - heading: 81. Resurrection Is Rule-Bound
+      relative_byte_offset: 103268
+    - heading: 'PART XXXVII: SENZU BEANS'
+      relative_byte_offset: 103602
+    - heading: 82. Senzu
+      relative_byte_offset: 103630
+    - heading: 'PART XXXVIII: HEALING'
+      relative_byte_offset: 104033
+    - heading: 83. Healing Sources
+      relative_byte_offset: 104058
+    - heading: 'PART XXXIX: TECHNOLOGY'
+      relative_byte_offset: 104398
+    - heading: 84. Capsule Corporation
+      relative_byte_offset: 104424
+    - heading: 85. Hoi-Poi Capsules
+      relative_byte_offset: 104756
+    - heading: 'PART XL: TIME TRAVEL'
+      relative_byte_offset: 104984
+    - heading: 86. Future Trunks' Time Machine
+      relative_byte_offset: 105008
+    - heading: 87. Branching Timelines
+      relative_byte_offset: 105230
+    - heading: 88. Alternate Counterparts Are Separate Individuals
+      relative_byte_offset: 105507
+    - heading: 89. Cell's Time Travel
+      relative_byte_offset: 105854
+    - heading: 'PART XLI: SPACE AND SURVIVAL'
+      relative_byte_offset: 106232
+    - heading: 90. Space Travel
+      relative_byte_offset: 106264
+    - heading: 91. Vacuum Survival
+      relative_byte_offset: 106494
+    - heading: 'PART XLII: DIVINE HIERARCHY IN DBZ'
+      relative_byte_offset: 106774
+    - heading: 92. Earth Guardian
+      relative_byte_offset: 106812
+    - heading: 93. King Kai
+      relative_byte_offset: 107088
+    - heading: 94. Supreme Kai
+      relative_byte_offset: 107305
+    - heading: 95. Elder Kai
+      relative_byte_offset: 107803
+    - heading: 'PART XLIII: LATER DIVINITY / CROSS-CONTINUITY FIREWALL'
+      relative_byte_offset: 107996
+    - heading: 96. Preserve Their Later-Continuity Provenance
+      relative_byte_offset: 108054
+    - heading: 'PART XLIV: MARTIAL ARTS PHILOSOPHY'
+      relative_byte_offset: 108688
+    - heading: 97. Combat Remains Martial Arts
+      relative_byte_offset: 108726
+    - heading: 'PART XLV: TRANSFORMATION LOGIC'
+      relative_byte_offset: 109125
+    - heading: 98. Transformations Need Provenance
+      relative_byte_offset: 109159
+    - heading: 99. Not Every Transformation Requires Rage
+      relative_byte_offset: 109532
+    - heading: 'PART XLVI: STAMINA'
+      relative_byte_offset: 109830
+    - heading: 100. Power and Stamina Are Separate
+      relative_byte_offset: 109852
+    - heading: 'PART XLVII: REGENERATION HIERARCHY'
+      relative_byte_offset: 110213
+    - heading: 101. Regeneration Is Not One Universal Ability
+      relative_byte_offset: 110251
+    - heading: NAMEKIAN
+      relative_byte_offset: 110302
+    - heading: CELL
+      relative_byte_offset: 110372
+    - heading: MAJIN BUU
+      relative_byte_offset: 110466
+    - heading: 'PART XLVIII: ABSORPTION HIERARCHY'
+      relative_byte_offset: 110624
+    - heading: 102. Different Absorption Systems
+      relative_byte_offset: 110661
+    - heading: ANDROID 19 / 20
+      relative_byte_offset: 110699
+    - heading: IMPERFECT CELL
+      relative_byte_offset: 110750
+    - heading: CELL + 17/18
+      relative_byte_offset: 110806
+    - heading: MAJIN BUU
+      relative_byte_offset: 110887
+    - heading: 'PART XLIX: CORE CHARACTER FUNCTIONS'
+      relative_byte_offset: 111030
+    - heading: '103. Goku: The Martial Paragon'
+      relative_byte_offset: 111069
+    - heading: '104. Vegeta: The Proud Rival'
+      relative_byte_offset: 111581
+    - heading: '105. Gohan: The Hybrid Prodigy'
+      relative_byte_offset: 112023
+    - heading: '106. Piccolo: Enemy-to-Mentor'
+      relative_byte_offset: 112436
+    - heading: '107. Krillin: Human Tactical Fighter'
+      relative_byte_offset: 112737
+    - heading: '108. Bulma: Technological Genius'
+      relative_byte_offset: 113018
+    - heading: '109. Future Trunks: Apocalyptic Hybrid'
+      relative_byte_offset: 113372
+    - heading: '110. Frieza: Galactic Despot'
+      relative_byte_offset: 113688
+    - heading: '111. Cell: Engineered Perfection'
+      relative_byte_offset: 114007
+    - heading: '112. Majin Buu: Magical Chaos'
+      relative_byte_offset: 114389
+    - heading: 113. Mr. Satan
+      relative_byte_offset: 114668
+    - heading: 'PART L: SAGA HISTORY'
+      relative_byte_offset: 115155
+    - heading: 114. Saiyan Saga
+      relative_byte_offset: 115179
+    - heading: 'PART LI: NAMEK / FRIEZA SAGA'
+      relative_byte_offset: 115807
+    - heading: 115. Namek Saga
+      relative_byte_offset: 115839
+    - heading: 'PART LII: TRUNKS / ANDROID SAGA'
+      relative_byte_offset: 116636
+    - heading: 116. Future Warning
+      relative_byte_offset: 116671
+    - heading: 'PART LIII: ANDROID/CELL SAGA'
+      relative_byte_offset: 117075
+    - heading: 117. Android Conflict
+      relative_byte_offset: 117107
+    - heading: 'PART LIV: CELL GAMES'
+      relative_byte_offset: 117583
+    - heading: 118. Cell Games
+      relative_byte_offset: 117607
+    - heading: 'PART LV: MAJIN BUU SAGA'
+      relative_byte_offset: 118272
+    - heading: 119. Seven-Year Peace
+      relative_byte_offset: 118299
+    - heading: 120. Babidi Crisis
+      relative_byte_offset: 118560
+    - heading: 'PART LVI: FUSION ERA'
+      relative_byte_offset: 118846
+    - heading: 121. Gotenks
+      relative_byte_offset: 118870
+    - heading: 122. Super Buu
+      relative_byte_offset: 119142
+    - heading: 'PART LVII: ULTIMATE GOHAN AND VEGITO'
+      relative_byte_offset: 119373
+    - heading: 123. Ultimate Gohan
+      relative_byte_offset: 119413
+    - heading: 124. Vegito
+      relative_byte_offset: 119601
+    - heading: 'PART LVIII: KID BUU'
+      relative_byte_offset: 119913
+    - heading: 125. Final Buu
+      relative_byte_offset: 119936
+    - heading: 'PART LIX: UUB'
+      relative_byte_offset: 120312
+    - heading: 126. Reincarnation
+      relative_byte_offset: 120329
+    - heading: 'PART LX: CHARACTER CREATION VALIDATION SYSTEM'
+      relative_byte_offset: 120656
+    - heading: 'RULE 1: DECLARE CONTINUITY'
+      relative_byte_offset: 120771
+    - heading: 'RULE 2: DECLARE BIOLOGICAL ORIGIN'
+      relative_byte_offset: 121035
+    - heading: 'RULE 3: SEPARATE BIOLOGY FROM TECHNIQUE'
+      relative_byte_offset: 121233
+    - heading: 'RULE 4: EXPLAIN EVERY CROSS-SPECIES ABILITY'
+      relative_byte_offset: 121540
+    - heading: 'RULE 5: TRANSFORMATION PROVENANCE'
+      relative_byte_offset: 121924
+    - heading: 'RULE 6: TRANSFORMATION COSTS ARE FORM-SPECIFIC'
+      relative_byte_offset: 122153
+    - heading: 'RULE 7: GREAT APE REQUIREMENTS'
+      relative_byte_offset: 122441
+    - heading: 'RULE 8: REGENERATION MUST HAVE A TYPE'
+      relative_byte_offset: 122631
+    - heading: 'RULE 9: POWER GROWTH MUST HAVE CAUSATION'
+      relative_byte_offset: 122865
+    - heading: 'RULE 10: DO NOT INVENT EXACT MULTIPLIERS'
+      relative_byte_offset: 123139
+    - heading: 'RULE 11: ARTIFICIAL HUMAN MODEL MATTERS'
+      relative_byte_offset: 123277
+    - heading: 'RULE 12: DETECTABILITY MUST HAVE A REASON'
+      relative_byte_offset: 123526
+    - heading: 'RULE 13: FUSION MUST IDENTIFY METHOD'
+      relative_byte_offset: 123787
+    - heading: 'RULE 14: DEATH STATUS MATTERS'
+      relative_byte_offset: 123992
+    - heading: 'RULE 15: TIME TRAVEL CREATES TIMELINE CONSEQUENCES'
+      relative_byte_offset: 124245
+    - heading: 'RULE 16: DRAGON BALL SET MUST BE IDENTIFIED'
+      relative_byte_offset: 124408
+    - heading: 'RULE 17: POWER IS NOT IMMORTALITY'
+      relative_byte_offset: 124584
+    - heading: 'RULE 18: SPECIAL TECHNIQUES MAY BYPASS RAW POWER'
+      relative_byte_offset: 124859
+    - heading: 'PART LXI: PROHIBITED AI MISINTERPRETATIONS'
+      relative_byte_offset: 125172
+    - heading: 'PART LXII: ENABLED DRAGON BALL SUPER EXTENSION'
+      relative_byte_offset: 126932
+    - heading: 'PART LXIII: GOD KI'
+      relative_byte_offset: 127708
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 127730
+    - heading: 'PART LXIV: GODS OF DESTRUCTION'
+      relative_byte_offset: 127954
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 127988
+    - heading: 'PART LXV: ANGELS'
+      relative_byte_offset: 128373
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 128393
+    - heading: 'PART LXVI: HAKAI'
+      relative_byte_offset: 128696
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 128716
+    - heading: 'PART LXVII: ULTRA INSTINCT'
+      relative_byte_offset: 128955
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 128985
+    - heading: 'PART LXVIII: GOLDEN FRIEZA'
+      relative_byte_offset: 129296
+    - heading: SUPER-ONLY RULE
+      relative_byte_offset: 129326
+    - heading: 'PART LXIX: AI CHARACTER DATA TEMPLATE'
+      relative_byte_offset: 129614
+    - heading: 'PART LXX: FINAL GOVERNING PRINCIPLE'
+      relative_byte_offset: 130567
+    - heading: END OF DRAGON BALL Z COMPREHENSIVE WORLD, LORE, BIOLOGY, COMBAT & CONTINUITY
+        BIBLE
+      relative_byte_offset: 131560
+    - heading: DRAGON BALL OFFICIAL-FRANCHISE INTEGRATION RULE
+      relative_byte_offset: 131647
+    - heading: SHARED DRAGON BALL OFFICIAL-FRANCHISE WORLD RULE
+      relative_byte_offset: 133108
+    - heading: DRAGON BALL Z HIGH-PRIORITY CHARACTER, COMBATANT & THREAT REFERENCE
+      relative_byte_offset: 134490
+    - heading: COMPOSITE-SANDBOX NOTE
+      relative_byte_offset: 134561
+    - heading: SYSTEM PURPOSE
+      relative_byte_offset: 134909
+    - heading: I. SON GOKU
+      relative_byte_offset: 136551
+    - heading: Core abilities
+      relative_byte_offset: 137387
+    - heading: Major techniques
+      relative_byte_offset: 137605
+    - heading: Saiyan transformations available during DBZ
+      relative_byte_offset: 138134
+    - heading: Super Saiyan 3 limitation
+      relative_byte_offset: 138338
+    - heading: Combat personality
+      relative_byte_offset: 138690
+    - heading: II. VEGETA
+      relative_byte_offset: 139076
+    - heading: Combat specialization
+      relative_byte_offset: 139679
+    - heading: Transformations
+      relative_byte_offset: 139961
+    - heading: Majin Vegeta
+      relative_byte_offset: 140174
+    - heading: Critical personality rule
+      relative_byte_offset: 140466
+    - heading: III. SON GOHAN
+      relative_byte_offset: 140756
+    - heading: Rage phenomenon
+      relative_byte_offset: 141189
+    - heading: Super Saiyan 2
+      relative_byte_offset: 141459
+    - heading: Ultimate Gohan
+      relative_byte_offset: 141699
+    - heading: Core characterization
+      relative_byte_offset: 141960
+    - heading: IV. PICCOLO
+      relative_byte_offset: 142174
+    - heading: Biology
+      relative_byte_offset: 142539
+    - heading: Special Beam Cannon
+      relative_byte_offset: 142742
+    - heading: Assimilation with Nail
+      relative_byte_offset: 142945
+    - heading: Reunion with Kami
+      relative_byte_offset: 143143
+    - heading: Tactical rule
+      relative_byte_offset: 143401
+    - heading: V. FUTURE TRUNKS
+      relative_byte_offset: 143553
+    - heading: Personality
+      relative_byte_offset: 143890
+    - heading: Forms
+      relative_byte_offset: 144143
+    - heading: Time-travel rule
+      relative_byte_offset: 144352
+    - heading: VI. GOTENKS
+      relative_byte_offset: 144610
+    - heading: Forms
+      relative_byte_offset: 145057
+    - heading: Techniques
+      relative_byte_offset: 145135
+    - heading: Limitation
+      relative_byte_offset: 145295
+    - heading: VII. VEGITO
+      relative_byte_offset: 145521
+    - heading: Personality
+      relative_byte_offset: 145849
+    - heading: Power
+      relative_byte_offset: 146051
+    - heading: Abilities
+      relative_byte_offset: 146136
+    - heading: VIII. FRIEZA
+      relative_byte_offset: 146496
+    - heading: Biology
+      relative_byte_offset: 146855
+    - heading: Forms
+      relative_byte_offset: 147156
+    - heading: Techniques
+      relative_byte_offset: 147506
+    - heading: Historical importance
+      relative_byte_offset: 147612
+    - heading: IX. CAPTAIN GINYU
+      relative_byte_offset: 147903
+    - heading: Body Change
+      relative_byte_offset: 148151
+    - heading: Limitation
+      relative_byte_offset: 148385
+    - heading: AI rule
+      relative_byte_offset: 148644
+    - heading: X. GULDO
+      relative_byte_offset: 148767
+    - heading: XI. NAIL
+      relative_byte_offset: 149346
+    - heading: XII. ANDROID 16
+      relative_byte_offset: 149870
+    - heading: Traits
+      relative_byte_offset: 150078
+    - heading: Combat level
+      relative_byte_offset: 150328
+    - heading: XIII. ANDROID 17
+      relative_byte_offset: 150525
+    - heading: Characteristics
+      relative_byte_offset: 150872
+    - heading: Important distinction
+      relative_byte_offset: 151014
+    - heading: XIV. ANDROID 18
+      relative_byte_offset: 151121
+    - heading: XV. CELL
+      relative_byte_offset: 151691
+    - heading: Result
+      relative_byte_offset: 152106
+    - heading: First/Imperfect Form
+      relative_byte_offset: 152354
+    - heading: Android absorption
+      relative_byte_offset: 152512
+    - heading: Perfect Cell
+      relative_byte_offset: 152761
+    - heading: Post-self-destruction Cell
+      relative_byte_offset: 152975
+    - heading: AI restriction
+      relative_byte_offset: 153208
+    - heading: XVI. MAJIN BUU
+      relative_byte_offset: 153456
+    - heading: Body properties
+      relative_byte_offset: 153783
+    - heading: Transmutation
+      relative_byte_offset: 154126
+    - heading: Absorption
+      relative_byte_offset: 154261
+    - heading: Important Buu states
+      relative_byte_offset: 154500
+    - heading: CRITICAL POWER RULE
+      relative_byte_offset: 155194
+    - heading: XVII. DABURA
+      relative_byte_offset: 155488
+    - heading: Most dangerous unusual ability
+      relative_byte_offset: 155700
+    - heading: Other abilities
+      relative_byte_offset: 155879
+    - heading: XVIII. BABIDI
+      relative_byte_offset: 156075
+    - heading: Capabilities
+      relative_byte_offset: 156290
+    - heading: XIX. SUPREME KAI / SHIN
+      relative_byte_offset: 156653
+    - heading: XX. ELDER KAI
+      relative_byte_offset: 157226
+    - heading: XXI. KRILLIN
+      relative_byte_offset: 157702
+    - heading: Important techniques
+      relative_byte_offset: 157970
+    - heading: XXII. TENSHINHAN
+      relative_byte_offset: 158398
+    - heading: XXIII. BULMA
+      relative_byte_offset: 158988
+    - heading: Rule
+      relative_byte_offset: 159527
+    - heading: XXIV. DENDE
+      relative_byte_offset: 159774
+    - heading: XXV. GRAND ELDER / GURU
+      relative_byte_offset: 160209
+    - heading: XXVI. MR. SATAN
+      relative_byte_offset: 160516
+    - heading: XXVII. Z-MOVIE CONTINUITY MODULE
+      relative_byte_offset: 161129
+    - heading: XXVIII. Z BROLY
+      relative_byte_offset: 161562
+    - heading: Biology/power
+      relative_byte_offset: 161782
+    - heading: Restriction
+      relative_byte_offset: 162180
+    - heading: XXIX. COOLER
+      relative_byte_offset: 162317
+    - heading: XXX. METAL COOLER
+      relative_byte_offset: 162796
+    - heading: XXXI. JANEMBA
+      relative_byte_offset: 163319
+    - heading: Initial form
+      relative_byte_offset: 163585
+    - heading: Transformed Janemba
+      relative_byte_offset: 163763
+    - heading: Strange weakness
+      relative_byte_offset: 164144
+    - heading: XXXII. GOGETA
+      relative_byte_offset: 164326
+    - heading: XXXIII. HIRUDEGARN
+      relative_byte_offset: 164792
+    - heading: XXXIV. TAPION
+      relative_byte_offset: 165382
+    - heading: XXXV. SUPER ANDROID 13
+      relative_byte_offset: 165855
+    - heading: XXXVI. TURLES
+      relative_byte_offset: 166374
+    - heading: XXXVII. LORD SLUG
+      relative_byte_offset: 166822
+    - heading: XXXVIII. GARLIC JR.
+      relative_byte_offset: 167273
+    - heading: XXXIX. BOJACK
+      relative_byte_offset: 167827
+    - heading: XL. CHARACTER EXISTENCE / BACKGROUND ROSTER
+      relative_byte_offset: 168315
+    - heading: XLI. SPECIAL UTILITY CHARACTER RULE
+      relative_byte_offset: 169238
+    - heading: XLII. CROSS-CHARACTER COPYING RULE
+      relative_byte_offset: 169823
+    - heading: XLIII. POWER COMPARISON RULE
+      relative_byte_offset: 170352
+    - heading: XLIV. STRONGEST DOES NOT MEAN MOST DANGEROUS
+      relative_byte_offset: 171011
+    - heading: XLV. ORIGINAL-CHARACTER INTERACTION RULE
+      relative_byte_offset: 171710
+    - heading: XLVI. PEAK-REFERENCE VERSUS CURRENT-STATE RULE
+      relative_byte_offset: 172456
+    - heading: XLVII. FINAL GOVERNING RULE
+      relative_byte_offset: 173106
+    - heading: CUSTOM KAZE ANIME OFFICIAL-FRANCHISE COMPOSITE CONTINUITY RULE
+      relative_byte_offset: 173736
+    - heading: Identity Preservation
+      relative_byte_offset: 175056
+    - heading: Power-State Rule
+      relative_byte_offset: 175857
+    - heading: Death and Resurrection Rule
+      relative_byte_offset: 176546
+    - heading: Villain Rule
+      relative_byte_offset: 176952
+    - heading: Original Character Rule
+      relative_byte_offset: 177460
+    - heading: Story Independence Rule
+      relative_byte_offset: 178287
+    - heading: Supporting Character Rule
+      relative_byte_offset: 179031
+    - heading: OFFICIAL-WORLD PROVENANCE FIREWALL — CONTROLLING APPENDIX
+      relative_byte_offset: 179453
+    - heading: ORIGINAL-CHARACTER SOURCE OWNERSHIP
+      relative_byte_offset: 180572
+    - heading: Final Sandbox Principle
+      relative_byte_offset: 180888
+    - heading: RUNETERRA BRANCH / RECRUITMENT — HISTORICAL PRE-WAR ROADMAP
+      relative_byte_offset: 181501
+    - heading: SOURCE / BRANCH RULE
+      relative_byte_offset: 181647
+    - heading: AATROX
+      relative_byte_offset: 184364
+    - heading: VOLIBEAR
+      relative_byte_offset: 185128
+    - heading: ORNN
+      relative_byte_offset: 185484
+    - heading: MORDEKAISER
+      relative_byte_offset: 186231
+    - heading: FIDDLESTICKS
+      relative_byte_offset: 186731
+    - heading: YASUO
+      relative_byte_offset: 187585
+    - heading: YONE
+      relative_byte_offset: 188487
+    - heading: RUNETERRA COMMAND / SPECIALIST STRUCTURE — HISTORICAL PRE-WAR / DRAGON-BALL
+        TENURE
+      relative_byte_offset: 189019
+    - heading: FIDDLESTICKS PERSONALIZED-FEAR FIDELITY
+      relative_byte_offset: 190915
+    - heading: DRAGON BALL EXPLICIT NAMED ROSTER EXPANSION — COMMITTED
+      relative_byte_offset: 194494
+    - heading: PRIMARY DBZ / MANGA-ERA ADDITIONS
+      relative_byte_offset: 194881
+    - heading: DBZ ANIME / TV-SPECIAL ADDITIONS
+      relative_byte_offset: 195220
+    - heading: Z-MOVIE / OFFICIAL Z-ERA ADDITIONS
+      relative_byte_offset: 195505
+    - heading: HIGH-TIER DRAGON BALL SUPER ADDITIONS
+      relative_byte_offset: 196098
+    - heading: GT ADDITIONS
+      relative_byte_offset: 196422
+    - heading: DAIMA ADDITIONS
+      relative_byte_offset: 196597
+    - heading: XENOVERSE ADDITIONS
+      relative_byte_offset: 196717
+    - heading: SUPER DRAGON BALL HEROES ADDITIONS
+      relative_byte_offset: 196802
+    - heading: CHARACTER-VS-STATE FIREWALL
+      relative_byte_offset: 196922
+    - heading: 2026-09-19 COMMITTED CUTOVER PROVENANCE — KAZE-CUTOVER-2026-09-19-KNOCKTURNAL-r11
+      relative_byte_offset: 197599
+    - heading: r12 VALIDATION / MIGRATION PROVENANCE — 2026-09-19
+      relative_byte_offset: 199973
+    - heading: 2026-09-22 GEN-II s10 — MODULAR ARCHITECTURE / PART-3 STATE CUTOVER
+        PROVENANCE
+      relative_byte_offset: 202114
+    - heading: 2026-09-22 GEN-II s10.2 — FINAL SEMANTIC RECONCILIATION / MODULAR CUTOVER
+      relative_byte_offset: 204234
+    - heading: 2026-09-22 GEN-II s10.3 — STEADY-STATE CAUSALITY / DESTINATION-SPACING
+        CUTOVER
+      relative_byte_offset: 205368
+    - heading: 2026-09-23 GEN-II s11 scoped continuation provenance
+      relative_byte_offset: 207192
+    - heading: 2026-09-23 GEN-II s12 MAIN CANON / execution / IDC / Arthur cutover
+        provenance
+      relative_byte_offset: 209688
+    - heading: 2026-09-24 GEN-II s15 — execution/retrieval/state-integrity architecture
+        rebuild provenance
+      relative_byte_offset: 210989
+    - heading: 2026-09-25 GEN-II s16 — TEMPORAL RELAUNCH / ENSEMBLE / ROSTER / CYBER-ARTHUR
+        COMMIT
+      relative_byte_offset: 212360
+    - heading: S26 provisional continuation evidence
+      relative_byte_offset: 214237
+    - heading: S26-C1
+      relative_byte_offset: 214672
+    - heading: S26-C2
+      relative_byte_offset: 215804
+    - heading: S26-C3
+      relative_byte_offset: 217216
+    - heading: S26-C4
+      relative_byte_offset: 218768
+    - heading: S26-C5
+      relative_byte_offset: 220018
+    - heading: S26 explicit user corrections — distinct from story events
+      relative_byte_offset: 221979
+    - heading: S27 user preservation directive — scoped execution candidate, 2026-09-30
+        Hawaii
+      relative_byte_offset: 223043
+    - heading: S27 configuration commitment — explicit ESKETIT, 2026-09-30 Pacific/Honolulu
+      relative_byte_offset: 225295
+    - heading: S27.1 authority reconciliation — inactive prior wording preserved
+      relative_byte_offset: 226354
+    - heading: 'Historical excerpt: Prior s27 active runtime'
+      relative_byte_offset: 226620
+    - heading: 'Historical excerpt: No-name-protection / no-duration-protection hard
+        lock'
+      relative_byte_offset: 241140
+    - heading: 'Historical excerpt: POWER-DISPARITY / NO-FAKE-FIGHT VALIDATION'
+      relative_byte_offset: 242083
+    - heading: 'Historical excerpt: Pre-playback QA gate'
+      relative_byte_offset: 243056
+    - heading: 'Historical excerpt: Presentation ownership'
+      relative_byte_offset: 243687
+    - heading: 'Historical excerpt: KAZE PLAYBACK CONTROL — CONTROLLING'
+      relative_byte_offset: 244809
+    - heading: S27.1 corrective maintenance receipt
+      relative_byte_offset: 245426
+    - heading: S28 execution reliability — explicit ESKETIT, 2026-09-30 Pacific/Honolulu
+      relative_byte_offset: 245814
+    - heading: S28.1 full validation corrections — inactive replaced wording
+      relative_byte_offset: 247879
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — 59ffbfaa8be8
+      relative_byte_offset: 248148
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — 81c78f7bd77d
+      relative_byte_offset: 248289
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — 081f5f34a7ce
+      relative_byte_offset: 248652
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — 4f8b47a35b99
+      relative_byte_offset: 248928
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — edc19fbdf597
+      relative_byte_offset: 249141
+    - heading: Retired excerpt from canon/presentation/PRESENTATION.md — a5ca411eb976
+      relative_byte_offset: 249601
+    - heading: Retired excerpt from authority/ENGINE.md — 6953ae31fed7
+      relative_byte_offset: 249878
+    - heading: Retired excerpt from authority/ENGINE.md — 1195a07db085
+      relative_byte_offset: 250956
+    - heading: Retired excerpt from authority/ENGINE.md — eabda1b8707e
+      relative_byte_offset: 251390
+    - heading: Retired excerpt from authority/ENGINE.md — 0f454110cb90
+      relative_byte_offset: 251505
+    - heading: Retired excerpt from authority/ENGINE.md — 5f9cc3321ce4
+      relative_byte_offset: 251593
+    - heading: Retired excerpt from authority/ENGINE.md — 0614bb1d0049
+      relative_byte_offset: 251726
+    - heading: Retired excerpt from authority/ENGINE.md — 8c9a32536dac
+      relative_byte_offset: 251836
+    - heading: Retired excerpt from authority/ENGINE.md — 253f98a19e62
+      relative_byte_offset: 252033
+    - heading: Retired excerpt from authority/ENGINE.md — f19c4b1182c9
+      relative_byte_offset: 252194
+    - heading: Retired excerpt from authority/ENGINE.md — 9a47cc7dfb8a
+      relative_byte_offset: 252378
+    - heading: Retired excerpt from authority/ENGINE.md — 01b4f60617de
+      relative_byte_offset: 252622
+    - heading: Retired excerpt from authority/ENGINE.md — 482624df6518
+      relative_byte_offset: 252775
+    - heading: Retired excerpt from authority/ENGINE.md — 6684fb0b068a
+      relative_byte_offset: 253022
+    - heading: S29 APPROVED STAGED REWORK COMMIT
+      relative_byte_offset: 253730
+    - heading: S30 POST-S29 RECOVERY AND SUPERSESSION RECEIPT
+      relative_byte_offset: 254238
+    - heading: S30 RETIRED OWNER PASSAGES — NONCONTROLLING
+      relative_byte_offset: 359563
+    - heading: Former canon/characters/kaze_future_progression.md / S29 KAZE VISUAL
+        LOCK
+      relative_byte_offset: 359613
+    - heading: S29 KAZE VISUAL LOCK
+      relative_byte_offset: 359692
+    - heading: Former canon/characters/chris_catfish_billy_future.md / FINAL DRAFT
+      relative_byte_offset: 362257
+    - heading: FINAL DRAFT
+      relative_byte_offset: 362331
+    - heading: Former canon/characters/chris_catfish_billy_future.md / CHRIS POST-CRITIC
+        SALVAGE PROJECT DIRECTIONS — FUTURE
+      relative_byte_offset: 363060
+    - heading: CHRIS POST-CRITIC SALVAGE PROJECT DIRECTIONS — FUTURE
+      relative_byte_offset: 363177
+    - heading: THE APRON — Superior Iron Man + Celestial Hulkbuster direction
+      relative_byte_offset: 363773
+    - heading: THE EXPEDITOR / MEAT THERMOMETER — Nimrod + High Evolutionary direction
+      relative_byte_offset: 364483
+    - heading: SERVICE WINDOW / LAST CALL — The Maker + Kang direction
+      relative_byte_offset: 365670
+    - heading: Former authority/RUNTIME.md / Current staged-batch cutover
+      relative_byte_offset: 366922
+    - heading: Current staged-batch cutover
+      relative_byte_offset: 366986
+    - heading: Former authority/RUNTIME.md / S29 scoped rework authority
+      relative_byte_offset: 367447
+    - heading: S29 scoped rework authority
+      relative_byte_offset: 367510
+    - heading: S30 CORRECTIVE CHANGE REGISTER
+      relative_byte_offset: 368527
+    - heading: S30 PREDECESSOR MANIFEST RECEIPTS — HISTORICAL ONLY
+      relative_byte_offset: 374148
+    - heading: S30 LIVING WORLD — RETIRED COMPACT ROSTER EVIDENCE
+      relative_byte_offset: 404987
+    - heading: INTEGRATED APPENDIX — RUNETERRA CHAMPION CANON PROFILES v1.0.0
+      relative_byte_offset: 405406
+    - heading: S30 newest user addendum — correction and preservation evidence
+      relative_byte_offset: 638443
+    - heading: S30 FULL VALIDATION — CONFIGURATION ONLY
+      relative_byte_offset: 696270
+    - heading: S30 coordinated living-world configuration receipt
+      relative_byte_offset: 702807
+    - heading: S31 PLAYBACK REALISM / RESEARCH UTILIZATION / VIOLENCE / SOCIAL COMMIT
+        — 2026-10-01
+      relative_byte_offset: 703389
+    - heading: 2026-10-02 GEN-II s32 — POST-PLAYBACK CORRECTIVE / PREDATOR MASK /
+        KAZE COMBAT COMMIT PROVENANCE
+      relative_byte_offset: 705306
+    - heading: S33 SEASON 2 REBOOT CONFIGURATION COMMIT — HISTORICAL EVIDENCE BOUNDARY
+      relative_byte_offset: 707525
+    - heading: S33 predecessor state
+      relative_byte_offset: 707637
+    - heading: STAGED DRIVE MASTER AT CUTOVER — HISTORICAL PLANNING EVIDENCE
+      relative_byte_offset: 821583
+    - heading: HISTORICAL DRIVE PLAYBACK CHECKPOINT BANK
+      relative_byte_offset: 855117
+    - heading: KAZE VS. MULTIVERSE — ALL PLAYBACK CHECKPOINTS
+      relative_byte_offset: 855389
+    - heading: 'CHECKPOINT 1: KVM_PROVISIONAL_PLAY_CHECKPOINT_2026-10-02.md'
+      relative_byte_offset: 855563
+    - heading: KAZE VS. MULTIVERSE — PROVISIONAL PLAYBACK CHECKPOINT
+      relative_byte_offset: 855626
+    - heading: Recovery rule
+      relative_byte_offset: 856221
+    - heading: PLAY 1 — Hoodrat outing / Venn handoff / Light strategy / first Warwick
+        blood event
+      relative_byte_offset: 856491
+    - heading: Kaze group
+      relative_byte_offset: 856581
+    - heading: Caitlyn / Vi / Marek Venn
+      relative_byte_offset: 857037
+    - heading: Light / Ryuk
+      relative_byte_offset: 857438
+    - heading: Warwick / Zaun
+      relative_byte_offset: 857828
+    - heading: PLAY 2 — Gambling fallout / Vi meets Warwick
+      relative_byte_offset: 858352
+    - heading: Kaze group
+      relative_byte_offset: 858403
+    - heading: Vi / Warwick
+      relative_byte_offset: 858694
+    - heading: Caitlyn / Vi
+      relative_byte_offset: 859228
+    - heading: PLAY 3 — Ekko brought in / Firelight Warwick protocol / theft contest
+        begins
+      relative_byte_offset: 859362
+    - heading: Vi / Ekko
+      relative_byte_offset: 859445
+    - heading: Kaze group
+      relative_byte_offset: 860017
+    - heading: PLAY 4 — Theft contest resolved / Warwick returns to Last Drop / Caitlyn
+        updated
+      relative_byte_offset: 860269
+    - heading: Theft contest
+      relative_byte_offset: 860356
+    - heading: Warwick / Last Drop
+      relative_byte_offset: 860801
+    - heading: Caitlyn / Vi
+      relative_byte_offset: 861213
+    - heading: PLAY 5 — Theft consequences / Jinx learns / team forms
+      relative_byte_offset: 861504
+    - heading: Kaze group / property consequences
+      relative_byte_offset: 861565
+    - heading: Jinx
+      relative_byte_offset: 862212
+    - heading: Singed
+      relative_byte_offset: 862716
+    - heading: PLAY 6 — Caitlyn brief / Singed confrontation / Warwick attacks Singed
+        / Jinx reaches Vander
+      relative_byte_offset: 862883
+    - heading: Caitlyn / Vi / Jinx / Ekko
+      relative_byte_offset: 862982
+    - heading: Singed confrontation
+      relative_byte_offset: 863260
+    - heading: Warwick attack
+      relative_byte_offset: 863824
+    - heading: New understanding
+      relative_byte_offset: 864507
+    - heading: PLAY 7 — Vander space / controlled reunion / Sevika learns the truth
+      relative_byte_offset: 864938
+    - heading: Safe-space plan
+      relative_byte_offset: 865013
+    - heading: Caitlyn coordination
+      relative_byte_offset: 865552
+    - heading: Warwick / daughters controlled encounter
+      relative_byte_offset: 865882
+    - heading: Sevika
+      relative_byte_offset: 866829
+    - heading: CURRENT LIVE PROVISIONAL STATE
+      relative_byte_offset: 867282
+    - heading: Kaze / Chris / Daniel / Arthur
+      relative_byte_offset: 867316
+    - heading: Caitlyn
+      relative_byte_offset: 868320
+    - heading: Vi
+      relative_byte_offset: 868733
+    - heading: Jinx
+      relative_byte_offset: 869075
+    - heading: Ekko / Firelights
+      relative_byte_offset: 869369
+    - heading: Warwick / Vander
+      relative_byte_offset: 869795
+    - heading: Singed
+      relative_byte_offset: 870342
+    - heading: Sevika
+      relative_byte_offset: 870690
+    - heading: Light / Ryuk
+      relative_byte_offset: 870899
+    - heading: MEAT CANYON
+      relative_byte_offset: 871213
+    - heading: Ferros / Camille
+      relative_byte_offset: 871578
+    - heading: NEXT PLAY CURSOR
+      relative_byte_offset: 871941
+    - heading: HARD CONTINUITY GUARDS FOR RESUME
+      relative_byte_offset: 872863
+    - heading: 'CHECKPOINT 2: KVM_PROVISIONAL_PLAY_CHECKPOINT_2026-10-02_v2.md'
+      relative_byte_offset: 873639
+    - heading: KAZE VS. MULTIVERSE — PROVISIONAL PLAYBACK CHECKPOINT v2
+      relative_byte_offset: 873705
+    - heading: Recovery rule
+      relative_byte_offset: 874251
+    - heading: POST-CHECKPOINT DELIVERED PLAY
+      relative_byte_offset: 874695
+    - heading: 1 — Memorabilia routed into BELLY / Warwick settles / Sevika closes
+        in
+      relative_byte_offset: 874729
+    - heading: 2 — Sevika meets Vander / Light sharpens identity model / Arthur leaves
+        hoodrat group
+      relative_byte_offset: 876368
+    - heading: 3 — / finish Sun Gates aid / Arthur passes through / paths begin converging
+      relative_byte_offset: 877915
+    - heading: 4 — Kaze’s Jinx interest becomes explicit / prison issue expands /
+        Caitlyn pulled in
+      relative_byte_offset: 878724
+    - heading: 5 — Direct sexual-pursuit lane opens / Billy identifies Orianna / Jinx
+        leaves the door open
+      relative_byte_offset: 879757
+    - heading: 6 — Chem-runner fight / Kaze-Jinx pursuit corrected / first kiss
+      relative_byte_offset: 880765
+    - heading: 7 — BLACKLIGHT curiosity / Orianna release / Singed-Orianna reunion
+      relative_byte_offset: 882096
+    - heading: 8 — First Kaze/Jinx hookup / Warwick plan / Light prepares target-access
+        system
+      relative_byte_offset: 883399
+    - heading: 9 — Ekko jealousy activated / full Arcane field kits restored / second
+        Kaze-Jinx hookup
+      relative_byte_offset: 884497
+    - heading: '10 — Plot widens again: Ferros returns / Death Note kills resume /
+        Kaze pursues Vi, Caitlyn and Camille / Ekko acts'
+      relative_byte_offset: 886128
+    - heading: Camille / Ferros
+      relative_byte_offset: 886250
+    - heading: Death Note / Caitlyn
+      relative_byte_offset: 887485
+    - heading: Kaze / Vi / Caitlyn
+      relative_byte_offset: 888507
+    - heading: Jinx / Ekko
+      relative_byte_offset: 889090
+    - heading: CURRENT LIVE PROVISIONAL STATE
+      relative_byte_offset: 889523
+    - heading: Kaze
+      relative_byte_offset: 889557
+    - heading: Jinx
+      relative_byte_offset: 890656
+    - heading: Ekko
+      relative_byte_offset: 891108
+    - heading: Vi
+      relative_byte_offset: 891535
+    - heading: Caitlyn
+      relative_byte_offset: 891878
+    - heading: Camille / Ferros
+      relative_byte_offset: 892324
+    - heading: Light / Ryuk / Death Note
+      relative_byte_offset: 892877
+    - heading: Warwick / Vander
+      relative_byte_offset: 893452
+    - heading: Singed / Orianna
+      relative_byte_offset: 893979
+    - heading: MEAT CANYON / BELLY OF THE BILLY
+      relative_byte_offset: 894384
+    - heading: Chris / Catfish Billy
+      relative_byte_offset: 894868
+    - heading: Daniel
+      relative_byte_offset: 895510
+    - heading: Arthur — IMPORTANT RECOVERY
+      relative_byte_offset: 895820
+    - heading: Sevika
+      relative_byte_offset: 896558
+    - heading: NEWEST USER CORRECTIONS / CONTINUATION LOCKS
+      relative_byte_offset: 896845
+    - heading: NEWEST RESUME CURSORS
+      relative_byte_offset: 900021
+    - heading: 'CHECKPOINT 3: KVM_PROVISIONAL_PLAY_CHECKPOINT_2026-10-02_v3.md'
+      relative_byte_offset: 901309
+    - heading: KAZE VS. MULTIVERSE — PROVISIONAL PLAYBACK CHECKPOINT v2
+      relative_byte_offset: 901375
+    - heading: Recovery rule
+      relative_byte_offset: 901921
+    - heading: POST-CHECKPOINT DELIVERED PLAY
+      relative_byte_offset: 902365
+    - heading: 1 — Memorabilia routed into BELLY / Warwick settles / Sevika closes
+        in
+      relative_byte_offset: 902399
+    - heading: 2 — Sevika meets Vander / Light sharpens identity model / Arthur leaves
+        hoodrat group
+      relative_byte_offset: 904038
+    - heading: 3 — / finish Sun Gates aid / Arthur passes through / paths begin converging
+      relative_byte_offset: 905585
+    - heading: 4 — Kaze’s Jinx interest becomes explicit / prison issue expands /
+        Caitlyn pulled in
+      relative_byte_offset: 906394
+    - heading: 5 — Direct sexual-pursuit lane opens / Billy identifies Orianna / Jinx
+        leaves the door open
+      relative_byte_offset: 907427
+    - heading: 6 — Chem-runner fight / Kaze-Jinx pursuit corrected / first kiss
+      relative_byte_offset: 908435
+    - heading: 7 — BLACKLIGHT curiosity / Orianna release / Singed-Orianna reunion
+      relative_byte_offset: 909766
+    - heading: 8 — First Kaze/Jinx hookup / Warwick plan / Light prepares target-access
+        system
+      relative_byte_offset: 911069
+    - heading: 9 — Ekko jealousy activated / full Arcane field kits restored / second
+        Kaze-Jinx hookup
+      relative_byte_offset: 912167
+    - heading: '10 — Plot widens again: Ferros returns / Death Note kills resume /
+        Kaze pursues Vi, Caitlyn and Camille / Ekko acts'
+      relative_byte_offset: 913798
+    - heading: Camille / Ferros
+      relative_byte_offset: 913920
+    - heading: Death Note / Caitlyn
+      relative_byte_offset: 915155
+    - heading: Kaze / Vi / Caitlyn
+      relative_byte_offset: 916177
+    - heading: Jinx / Ekko
+      relative_byte_offset: 916760
+    - heading: CURRENT LIVE PROVISIONAL STATE
+      relative_byte_offset: 917193
+    - heading: Kaze
+      relative_byte_offset: 917227
+    - heading: Jinx
+      relative_byte_offset: 918326
+    - heading: Ekko
+      relative_byte_offset: 918778
+    - heading: Vi
+      relative_byte_offset: 919205
+    - heading: Caitlyn
+      relative_byte_offset: 919548
+    - heading: Camille / Ferros
+      relative_byte_offset: 919994
+    - heading: Light / Ryuk / Death Note
+      relative_byte_offset: 920547
+    - heading: Warwick / Vander
+      relative_byte_offset: 921122
+    - heading: Singed / Orianna
+      relative_byte_offset: 921649
+    - heading: MEAT CANYON / BELLY OF THE BILLY
+      relative_byte_offset: 922054
+    - heading: Chris / Catfish Billy
+      relative_byte_offset: 922538
+    - heading: Daniel
+      relative_byte_offset: 923180
+    - heading: Arthur — IMPORTANT RECOVERY
+      relative_byte_offset: 923490
+    - heading: Sevika
+      relative_byte_offset: 924228
+    - heading: NEWEST USER CORRECTIONS / CONTINUATION LOCKS
+      relative_byte_offset: 924515
+    - heading: NEWEST RESUME CURSORS
+      relative_byte_offset: 927691
+    - heading: POST-v2 DELIVERED PLAY — FIDELITY-PASS EPISODE
+      relative_byte_offset: 928979
+    - heading: Arthur returns / Kira escalates / Chris gets Predator mask / Caitlyn
+        sharpens / Renata + Zeri enter
+      relative_byte_offset: 929031
+    - heading: Arthur
+      relative_byte_offset: 929135
+    - heading: Light / Ryuk
+      relative_byte_offset: 929934
+    - heading: Kaze / Chris / Jungle Hunter mask
+      relative_byte_offset: 931388
+    - heading: Kaze / Vi / Caitlyn drink
+      relative_byte_offset: 932844
+    - heading: Caitlyn — detective fidelity correction now demonstrated in PLAY
+      relative_byte_offset: 933453
+    - heading: Renata Glasc — independent center
+      relative_byte_offset: 935272
+    - heading: Ekko / Jinx / Zeri
+      relative_byte_offset: 936034
+    - heading: Chris / mask continuation
+      relative_byte_offset: 936907
+    - heading: NEWEST FIDELITY APPROVAL
+      relative_byte_offset: 937261
+    - heading: Still-active anti-repetition presentation guard
+      relative_byte_offset: 938953
+    - heading: NEWEST LIVE CURSORS AFTER FIDELITY-PASS EPISODE
+      relative_byte_offset: 939318
+    - heading: KAZE VS. MULTIVERSE — CANON PLAYBACK CHECKPOINT
+      relative_byte_offset: 941064
+    - heading: CANONIZATION / SUPERSESSION
+      relative_byte_offset: 941425
+    - heading: GAP EVENTS SINCE PRIOR CHECKPOINT
+      relative_byte_offset: 942227
+    - heading: 1. Caitlyn / Kira evidence chain advances
+      relative_byte_offset: 942264
+    - heading: 2. Kaze / Camille
+      relative_byte_offset: 942950
+    - heading: 3. Predator mask / Omega Teemo — first full test
+      relative_byte_offset: 943393
+    - heading: 4. Chris / Omega Teemo / Arthur link
+      relative_byte_offset: 944326
+    - heading: 5. Renata / batteries / Sun Gates pressure
+      relative_byte_offset: 944803
+    - heading: 6. Rellin Works
+      relative_byte_offset: 945184
+    - heading: 7. Kaze / Jinx attachment progression
+      relative_byte_offset: 945788
+    - heading: 8. Kaze / Vi / Caitlyn
+      relative_byte_offset: 946543
+    - heading: 9. Arthur independent life / Rellin-adjacent violence
+      relative_byte_offset: 947062
+    - heading: 10. Kira surveillance operation / Light capture
+      relative_byte_offset: 947571
+    - heading: RYUK PERCEPTION — CORRECTED CANON
+      relative_byte_offset: 948347
+    - heading: Direct sight
+      relative_byte_offset: 948386
+    - heading: Death Note contact
+      relative_byte_offset: 948650
+    - heading: LIGHT INTERROGATION — CORRECTED CANON
+      relative_byte_offset: 949272
+    - heading: BATHHOUSE DEATH — PRESERVED
+      relative_byte_offset: 950857
+    - heading: DEATH NOTE LODGING SEARCH / MISSING NOTEBOOK
+      relative_byte_offset: 951501
+    - heading: CURRENT RELATIONSHIP STATE
+      relative_byte_offset: 952214
+    - heading: Kaze / Jinx
+      relative_byte_offset: 952244
+    - heading: Kaze / Vi / Caitlyn
+      relative_byte_offset: 952460
+    - heading: Kaze / Camille
+      relative_byte_offset: 952670
+    - heading: Kaze / Renata
+      relative_byte_offset: 952823
+    - heading: KAZE ROMANCE / HOOKUP / FLIRTING PLAYBACK TOGGLE
+      relative_byte_offset: 952920
+    - heading: When ON
+      relative_byte_offset: 953078
+    - heading: When OFF
+      relative_byte_offset: 953270
+    - heading: Turning it back ON
+      relative_byte_offset: 953788
+    - heading: PLAYBACK FIREWALL — ACTIVE
+      relative_byte_offset: 954221
+    - heading: ACTIVE CURSOR / RESUME POINT
+      relative_byte_offset: 954815
+    - heading: S33 commit receipt
+      relative_byte_offset: 955799
+    - heading: S34 superseded owner evidence — HISTORY ONLY
+      relative_byte_offset: 956065
+    - heading: 'PREDECESSOR OWNER: authority/RUNTIME.md'
+      relative_byte_offset: 956312
+    - heading: KAZE VS. MULTIVERSE — ACTIVE RUNTIME — GEN-II s33
+      relative_byte_offset: 956470
+    - heading: Authority and bootstrap
+      relative_byte_offset: 956931
+    - heading: Reboot selection and carryover
+      relative_byte_offset: 957855
+    - heading: Execution and delivery
+      relative_byte_offset: 958685
+    - heading: Causal and knowledge closure
+      relative_byte_offset: 959248
+    - heading: Narration and verification
+      relative_byte_offset: 960165
+    - heading: Source packaging
+      relative_byte_offset: 960668
+    - heading: Installable Project Instructions
+      relative_byte_offset: 961319
+    - heading: 'PREDECESSOR OWNER: EXECUTION_INDEX.yaml'
+      relative_byte_offset: 966392
+    - heading: 'PREDECESSOR OWNER: authority/ENGINE.md'
+      relative_byte_offset: 1015404
+    - heading: KAZE ANIME — WORLD & MECHANICS ACTIVE CORE
+      relative_byte_offset: 1015561
+    - heading: GEN-II s22 AUTHORITATIVE PILOT / COMBAT / PRESENTATION REINFORCEMENT
+      relative_byte_offset: 1015609
+    - heading: No-name-protection / no-duration-protection hard lock
+      relative_byte_offset: 1015829
+    - heading: Kaze impatience / pattern interruption enforcement
+      relative_byte_offset: 1016112
+    - heading: Off-screen causal centers as scenes
+      relative_byte_offset: 1016940
+    - heading: S22 pilot presentation boundary
+      relative_byte_offset: 1017414
+    - heading: GEN-II s20 AUTHORITATIVE EXECUTION / NARRATIVE-INTEGRATION OVERLAY
+      relative_byte_offset: 1017699
+    - heading: Autonomous off-screen life / no protagonist gravity
+      relative_byte_offset: 1017996
+    - heading: Conflict-origin diversity
+      relative_byte_offset: 1018902
+    - heading: No-convenience sidelining / progression participation
+      relative_byte_offset: 1019375
+    - heading: Cooperative combat / team synergy
+      relative_byte_offset: 1020091
+    - heading: Pre-playback QA gate
+      relative_byte_offset: 1020665
+    - heading: Presentation CRFA / resolution firewall
+      relative_byte_offset: 1020926
+    - heading: Structural variety / no formula
+      relative_byte_offset: 1021546
+    - heading: Major-event visibility
+      relative_byte_offset: 1021932
+    - heading: Execution priority
+      relative_byte_offset: 1022291
+    - heading: GEN-II s19 AUTHORITATIVE EXECUTION OVERLAY
+      relative_byte_offset: 1022554
+    - heading: Capability-routed functional abstraction — project-wide
+      relative_byte_offset: 1023037
+    - heading: World-first steady state
+      relative_byte_offset: 1023698
+    - heading: Universal causal combat resolution — no name protection
+      relative_byte_offset: 1024571
+    - heading: Hard futures / no survival armor / no choreography forcing
+      relative_byte_offset: 1026390
+    - heading: Presentation ownership
+      relative_byte_offset: 1027329
+    - heading: Delivery
+      relative_byte_offset: 1027686
+    - heading: CONTROLLING PURPOSE
+      relative_byte_offset: 1028022
+    - heading: ACTIVE AUTHORITY ROUTE
+      relative_byte_offset: 1028394
+    - heading: ACTIVE SOURCE ARCHITECTURE — manifest-routed current package
+      relative_byte_offset: 1028918
+    - heading: Q&A EXTREMES / MECHANICS FIREWALL
+      relative_byte_offset: 1030156
+    - heading: 2026-09-19 CONTROLLING CANON-ONLY / ANTI-FILLER / PERSISTENT-CONSEQUENCE
+        OVERLAY
+      relative_byte_offset: 1033917
+    - heading: ABSOLUTE CANON-ONLY CONTENT FIREWALL
+      relative_byte_offset: 1034001
+    - heading: NEW EVENTS WITHOUT INVENTED PLOTS
+      relative_byte_offset: 1035278
+    - heading: NO-FILLER ADMISSION TEST
+      relative_byte_offset: 1036100
+    - heading: POWER-DISPARITY / NO-FAKE-FIGHT VALIDATION
+      relative_byte_offset: 1036692
+    - heading: PERSISTENT RIVAL / RELATIONSHIP CONSEQUENCE LAYER
+      relative_byte_offset: 1037083
+    - heading: ACTIVE STORY-STATE ROUTE
+      relative_byte_offset: 1039503
+    - heading: CONFIRMED DEEP-CHARACTER SIMULATION OVERLAY — NO NEW CRE MODULE
+      relative_byte_offset: 1039989
+    - heading: DYNAMIC-MIND PRINCIPLE
+      relative_byte_offset: 1040904
+    - heading: MASTER PRINCIPLES / PHILOSOPHICAL INTERFERENCE
+      relative_byte_offset: 1041490
+    - heading: DISTRIBUTED INTELLIGENCE
+      relative_byte_offset: 1041976
+    - heading: SACRED STUPIDITY
+      relative_byte_offset: 1042297
+    - heading: ABSURD CAUSAL RESIDUE
+      relative_byte_offset: 1042642
+    - heading: BIT EVOLUTION
+      relative_byte_offset: 1043109
+    - heading: INSIDE JOKES AS SOCIAL INFRASTRUCTURE
+      relative_byte_offset: 1043446
+    - heading: ABSURDITY AS EPISTEMIC SIGNAL
+      relative_byte_offset: 1043772
+    - heading: TONAL SUPERPOSITION
+      relative_byte_offset: 1044184
+    - heading: NORMALIZATION DRIFT
+      relative_byte_offset: 1044511
+    - heading: THREE ABSURDITY CONSEQUENCE CLASSES
+      relative_byte_offset: 1044890
+    - heading: KAZE DISTURBANCE / HORROR FIREWALL
+      relative_byte_offset: 1045459
+    - heading: RELATIONSHIPS / ADULT ROMANCE — CURRENT USER AUTHORITY
+      relative_byte_offset: 1045942
+    - heading: ARCANE-CALIBER NARRATIVE ARCHITECTURE — CONTROLLING
+      relative_byte_offset: 1046426
+    - heading: ARCANE NARRATIVE — 1. CORE ENTITY & ONTOLOGY
+      relative_byte_offset: 1047747
+    - heading: 2. CANON & LORE APPLICATION
+      relative_byte_offset: 1048973
+    - heading: 3. PSYCHOLOGY & BEHAVIOR ENGINE
+      relative_byte_offset: 1050554
+    - heading: ARCANE NARRATIVE — 4. VOICE & SPEECH — HIGH FIDELITY
+      relative_byte_offset: 1052325
+    - heading: 5. VISUAL & AESTHETIC STORYTELLING
+      relative_byte_offset: 1054910
+    - heading: ARCANE NARRATIVE — 6. GENERATION RULES
+      relative_byte_offset: 1056167
+    - heading: KAZE NARRATIVE-IMPATIENCE / SCENE-COMPRESSION RULE
+      relative_byte_offset: 1058908
+    - heading: KAZE PLAYBACK CONTROL — CONTROLLING
+      relative_byte_offset: 1061549
+    - heading: PROJECT Q&A PRESENTATION STANDARD — ACTIVE
+      relative_byte_offset: 1061963
+    - heading: OFFICIAL-FRANCHISE COMPOSITE — ACTIVE CONTINUITY
+      relative_byte_offset: 1062449
+    - heading: POST-VALHALLA GOD OF WAR BRANCH EXCEPTION
+      relative_byte_offset: 1062903
+    - heading: KAZE ANIME CHARACTER-FIRST RULE
+      relative_byte_offset: 1065288
+    - heading: COMMITTED KAZE CAMPAIGN / CROSS-SYSTEM LAYER
+      relative_byte_offset: 1065721
+    - heading: DRAGON BALL EXTERMINATION CAMPAIGN — HISTORICAL SCOPE
+      relative_byte_offset: 1065850
+    - heading: KAZE POWER POSITIONING IN DRAGON BALL
+      relative_byte_offset: 1068275
+    - heading: CURRENT POST-DRAGON-BALL KAZE STATE
+      relative_byte_offset: 1070353
+    - heading: SEASON TWO RUNETERRA PILOT / SEASON THREE DESTINATION
+      relative_byte_offset: 1071162
+    - heading: SEASON TWO ASSIMILATION DESTINATIONS — HARD SCOPE / TARGET-SPECIFIC
+        IMPLEMENTATION
+      relative_byte_offset: 1071555
+    - heading: DANIEL / ZION FORMER DEATH DESTINATION — RETIRED s19
+      relative_byte_offset: 1073587
+    - heading: CROSS-SYSTEM PROVENANCE FIREWALL
+      relative_byte_offset: 1073995
+    - heading: COMMITTED KAZE ANIME IMPORTED-CHARACTER / AUTHORING FIDELITY LAYER
+      relative_byte_offset: 1074709
+    - heading: 'KNOCKTURNAL: ELSEWHERED — EVENT ROUTING / COMPLETE-ROSTER FIDELITY
+        GATE'
+      relative_byte_offset: 1074861
+    - heading: Recovered-roster registry routing
+      relative_byte_offset: 1075134
+    - heading: Whole-roster research requirement
+      relative_byte_offset: 1075762
+    - heading: No alignment shortcuts / no kill compulsion
+      relative_byte_offset: 1076556
+    - heading: Reputation as causal infrastructure
+      relative_byte_offset: 1076983
+    - heading: Multiple gravitational centers
+      relative_byte_offset: 1077427
+    - heading: Event geography
+      relative_byte_offset: 1077701
+    - heading: Earned progression / future objective outcomes
+      relative_byte_offset: 1078019
+    - heading: OFFICIAL VISUAL AUTHORITY — CONTROLLING RULE
+      relative_byte_offset: 1078502
+    - heading: IMPORTED-CHARACTER HOUSE-VOICE FIREWALL
+      relative_byte_offset: 1079211
+    - heading: EXISTENCE-ENABLED VS AUTHORING-READY
+      relative_byte_offset: 1079907
+    - heading: CHARACTER AUTHORING GATE
+      relative_byte_offset: 1080599
+    - heading: SPRUCE TTS / PERFORMANCE FIDELITY
+      relative_byte_offset: 1081402
+    - heading: BLACK MIMIR / DELIVERY — ROUTED OWNER
+      relative_byte_offset: 1084298
+    - heading: PRESERVED RUNETERRA COMPANION-DEPARTURE DESTINATION — COMMITTED / TEMPORALLY
+        SCOPED
+      relative_byte_offset: 1084616
+    - heading: UNIFIED INVISIBLE NARRATIVE SIMULATION — CAUSAL REALITY ENGINE GEN-II
+      relative_byte_offset: 1086254
+    - heading: CRE-00 — Scope, authority, generation status and activation
+      relative_byte_offset: 1086410
+    - heading: CRE-01 — State domains, compiled assertions, evidence and initialization
+      relative_byte_offset: 1088273
+    - heading: CRE-02 — Execution cycle, adaptive causal-resolution budget and responsibility
+        separation
+      relative_byte_offset: 1092412
+    - heading: Narrative Runtime Orchestrator — existing GEN-II responsibilities
+      relative_byte_offset: 1095880
+    - heading: CRE-03 — Reality, provenance, simultaneous mechanics and compiler-facing
+        interaction validity
+      relative_byte_offset: 1099196
+    - heading: Physical Consequence Engine / causal materialism
+      relative_byte_offset: 1103012
+    - heading: CRE-04 — Individual agency, institutional actors, relationships and
+        counterfactual character validation
+      relative_byte_offset: 1105484
+    - heading: s7 — Persistent target objectives and natural required beats
+      relative_byte_offset: 1108666
+    - heading: Entourages / organizations / emergent group behavior
+      relative_byte_offset: 1109775
+    - heading: CRE-05 — Information transport, objective truth, actor belief and institutional
+        knowledge separation
+      relative_byte_offset: 1112447
+    - heading: s7 — Specific information carriers
+      relative_byte_offset: 1114083
+    - heading: CRE-06 — Evidence, investigation, adversary learning and distributed
+        response
+      relative_byte_offset: 1114590
+    - heading: CRE-07 — Consequences, causal shadows, off-screen agency, absences
+        and scars
+      relative_byte_offset: 1116752
+    - heading: CRE-08 — Local clocks and cross-universe time
+      relative_byte_offset: 1119008
+    - heading: CRE-09 — Rumor, culture, mythology and socially emergent interpretations
+      relative_byte_offset: 1119887
+    - heading: CRE-10 — Prospective state, impossibility discovery, future-plan veto,
+        emergence and branch preflight
+      relative_byte_offset: 1120976
+    - heading: Impossibility discovery
+      relative_byte_offset: 1123089
+    - heading: Emergence harvester
+      relative_byte_offset: 1124519
+    - heading: Current prospective classifications
+      relative_byte_offset: 1125227
+    - heading: CRE-11 — Perception, audience-belief model, Mimir, creativity review
+        and immersion
+      relative_byte_offset: 1126109
+    - heading: Playback narration firewall — show the result, never the safeguard
+      relative_byte_offset: 1127057
+    - heading: Living-world portrayal — user-directed execution revision
+      relative_byte_offset: 1128235
+    - heading: Listener orientation and selective Mimir detail
+      relative_byte_offset: 1134116
+    - heading: Audience belief simulation
+      relative_byte_offset: 1136861
+    - heading: Salience / Audience Question Engine / promise and payoff
+      relative_byte_offset: 1137820
+    - heading: Scene pulse / prose cinematography / environmental presence
+      relative_byte_offset: 1139935
+    - heading: Fight / hype / payoff grammar
+      relative_byte_offset: 1141295
+    - heading: Adaptive Narrative Gravity — presentation only
+      relative_byte_offset: 1142801
+    - heading: Adversarial creativity review
+      relative_byte_offset: 1144142
+    - heading: S24 roster-aware camera selection — existing CRE-02/07/11/14
+      relative_byte_offset: 1146051
+    - heading: S24 scene-return and progression checks — existing CRE-11/14
+      relative_byte_offset: 1148208
+    - heading: CRE-12 — Event/part projection, transactional acceptance, post-acceptance
+        verification and rollback
+      relative_byte_offset: 1151053
+    - heading: S24 working continuation — existing CRE-12 pending_event
+      relative_byte_offset: 1153910
+    - heading: s7.1 — Playback freshness / part-boundary continuity
+      relative_byte_offset: 1154382
+    - heading: Playback bookkeeping visibility
+      relative_byte_offset: 1156031
+    - heading: CRE-13 — Compressed record contract and ownership map
+      relative_byte_offset: 1156293
+    - heading: CRE-14 — Canon Compiler, Adversarial Reality Court, architecture arbitration
+        and validation behavior
+      relative_byte_offset: 1159833
+    - heading: Canon Compiler
+      relative_byte_offset: 1159940
+    - heading: Adversarial Reality Court
+      relative_byte_offset: 1160897
+    - heading: Separate Reality Court and Audience Court
+      relative_byte_offset: 1162245
+    - heading: Meta-arbitration and architecture compression
+      relative_byte_offset: 1163607
+    - heading: Dependency invalidation
+      relative_byte_offset: 1164620
+    - heading: Validation and fail-closed behavior
+      relative_byte_offset: 1165368
+    - heading: Hostile QA contract
+      relative_byte_offset: 1166378
+    - heading: STATE-GATED VISUAL SOURCES
+      relative_byte_offset: 1168242
+    - heading: Cross-sheet visual precedence
+      relative_byte_offset: 1168273
+    - heading: Current performance integration — existing CRE ownership
+      relative_byte_offset: 1169541
+    - heading: CRE-02/13 retrieval and world index
+      relative_byte_offset: 1169914
+    - heading: CRE-05/07/12/13 recovery and compact state
+      relative_byte_offset: 1170840
+    - heading: CRE-04/11/14 diagnostic enforcement
+      relative_byte_offset: 1171894
+    - heading: CRE-11/14 post-render listening and diagnostics
+      relative_byte_offset: 1172624
+    - heading: S27 anti-novelty-conveyor execution — existing CRE-06/07/11/14
+      relative_byte_offset: 1173446
+    - heading: S27 causal latency and combat timing — existing CRE-02/03/04/05/06/07/08/14
+      relative_byte_offset: 1176901
+    - heading: S27 evidence-bounded local suffix repair — existing CRE-01/12/14
+      relative_byte_offset: 1182549
+    - heading: S28 execution reliability — existing CRE-01/02/03/07/08/11/12/13/14
+      relative_byte_offset: 1183010
+    - heading: S28 semantic projection contracts
+      relative_byte_offset: 1183391
+    - heading: S28 sequence-level repetition decisions
+      relative_byte_offset: 1185359
+    - heading: S28 actions in progress and interruption boundaries
+      relative_byte_offset: 1187485
+    - heading: S28 generated-output evidence and testing
+      relative_byte_offset: 1190221
+    - heading: S28 exact continuation evidence preservation
+      relative_byte_offset: 1192174
+    - heading: S30 AUTHOR CORRECTION AND VISUAL PRECEDENCE
+      relative_byte_offset: 1195591
+    - heading: S30 local material retrieval and deterministic projection contract
+      relative_byte_offset: 1196340
+    - heading: S30 full-validation projection and ownership contract
+      relative_byte_offset: 1199439
+    - heading: S30 coordinated living-world architecture — existing CRE-00 through
+        CRE-14
+      relative_byte_offset: 1201009
+    - heading: S31 MEANINGFUL PROGRESSION, CAMERA AND EPISODE ADMISSION
+      relative_byte_offset: 1218657
+    - heading: S31 RUNETERRA RESEARCH UTILIZATION / ENSEMBLE ACTIVATION
+      relative_byte_offset: 1219917
+    - heading: S31 NO KILL COMPULSION — AGENCY, NOT PACIFISM
+      relative_byte_offset: 1220719
+    - heading: S31 STREET TROUBLE / CRIMINAL AND INSTITUTIONAL VIOLENCE
+      relative_byte_offset: 1221339
+    - heading: S31 GLOBAL DAMAGE, VIOLENCE AND MISMATCH PHYSICS
+      relative_byte_offset: 1222138
+    - heading: S31 EPISODE VIOLENCE CADENCE
+      relative_byte_offset: 1223258
+    - heading: S31 DEATH NOTE STRATEGIC ESCALATION
+      relative_byte_offset: 1223986
+    - heading: S32 POST-PLAYBACK SNOWBALL / CAMERA-STARVATION CORRECTION
+      relative_byte_offset: 1224903
+    - heading: S32 KAZE INTEGRATED BODY-FIRST COMBAT RETRIEVAL
+      relative_byte_offset: 1226168
+    - heading: S32 DEATH NOTE / INVESTIGATION EXECUTION
+      relative_byte_offset: 1228041
+    - heading: S32 CHARACTER TOOLKIT / INDEPENDENT-CENTER RETRIEVAL
+      relative_byte_offset: 1229066
+    - heading: S33 branch and playback execution
+      relative_byte_offset: 1229840
+    - heading: 'PREDECESSOR OWNER: canon/presentation/PRESENTATION.md'
+      relative_byte_offset: 1232192
+    - heading: KAZE VS. MULTIVERSE — PRESENTATION OWNER — GEN-II s28.1
+      relative_byte_offset: 1232364
+    - heading: BLACK MIMIR — SOLE ACTIVE NARRATOR
+      relative_byte_offset: 1232755
+    - heading: BLACK MIMIR — CONTEXTUAL DERAILMENT / NO STORY-AWARENESS
+      relative_byte_offset: 1233786
+    - heading: EPISODE IDENTITY
+      relative_byte_offset: 1235609
+    - heading: PRESENTATION CRFA — NARRATIVE ARCHITECTURE ROUTER
+      relative_byte_offset: 1235992
+    - heading: PRE-PLAYBACK QA GATE
+      relative_byte_offset: 1237054
+    - heading: FOCALIZATION / NARRATIVE DISTANCE
+      relative_byte_offset: 1237841
+    - heading: DYNAMIC FOCALIZED GENRE MODULATION
+      relative_byte_offset: 1238822
+    - heading: Lazy Genre Grammar Registry
+      relative_byte_offset: 1240881
+    - heading: INFORMATION CONTROL
+      relative_byte_offset: 1241259
+    - heading: NONLINEAR / TEMPORAL STORYTELLING
+      relative_byte_offset: 1242296
+    - heading: SCENE / EPISODE ARCHITECTURE VARIATION
+      relative_byte_offset: 1243513
+    - heading: CONFLICT PRESENTATION / VARIABLE ENCOUNTER SHAPES
+      relative_byte_offset: 1244761
+    - heading: DIALOGUE / SUBTEXT / STATUS
+      relative_byte_offset: 1245532
+    - heading: PACING / NARRATIVE DURATION
+      relative_byte_offset: 1246037
+    - heading: MEAT CANYON / CATFISH PENITENTIARY — brief highlights by default
+      relative_byte_offset: 1247144
+    - heading: Consequences without a compulsory aftermath loop
+      relative_byte_offset: 1248540
+    - heading: TRANSITIONS / CINEMATIC + COMIC GRAMMAR
+      relative_byte_offset: 1249171
+    - heading: ACTION / SET-PIECE PRESENTATION
+      relative_byte_offset: 1250574
+    - heading: REACTION / IMPLICATION / EMOTIONAL CARRYTHROUGH
+      relative_byte_offset: 1252175
+    - heading: MOTIFS / THEMES / SERIAL PAYOFF
+      relative_byte_offset: 1252938
+    - heading: HERO / VILLAIN NAME PRIMACY
+      relative_byte_offset: 1253515
+    - heading: PARAGRAPH FLOW / PROSE CADENCE
+      relative_byte_offset: 1254019
+    - heading: READABLE ON THE PAGE / CLEAR THROUGH TTS
+      relative_byte_offset: 1254635
+    - heading: FIRST-PRESENTATION / NEW-VIEWER ORIENTATION
+      relative_byte_offset: 1256102
+    - heading: THE COUNT — BLACK MIMIR DISRUPTION RELATIONSHIP
+      relative_byte_offset: 1257647
+    - heading: IMMERSION FIRST / SHOW ONCE
+      relative_byte_offset: 1259571
+    - heading: TTS
+      relative_byte_offset: 1260128
+    - heading: Current presentation-memory integration
+      relative_byte_offset: 1260426
+    - heading: S27 saturation, ordinary intervals and interrupted presentation
+      relative_byte_offset: 1261238
+    - heading: S30 VOICE, REPETITION AND PHYSICAL SCALE
+      relative_byte_offset: 1262372
+    - heading: ADULT INTIMACY — NON-GRAPHIC PRESENTATION
+      relative_byte_offset: 1263763
+    - heading: S30 newest addendum — realized-world narration
+      relative_byte_offset: 1264166
+    - heading: S31 PLAYBACK NARRATION / TTS HARD GATE
+      relative_byte_offset: 1265266
+    - heading: S31 HARD-R VIOLENCE, INJURY AND ENVIRONMENTAL GORE
+      relative_byte_offset: 1265993
+    - heading: S31 ADULT INTIMACY AND KAZE VISUAL APPRAISAL
+      relative_byte_offset: 1269084
+    - heading: S32 NARRATION FIREWALL / DIALOGUE REPETITION CORRECTION
+      relative_byte_offset: 1269554
+    - heading: Mimir fidelity — consolidated narrator owner
+      relative_byte_offset: 1270783
+    - heading: Absolute production firewall
+      relative_byte_offset: 1271406
+    - heading: Act delivery contract
+      relative_byte_offset: 1273262
+    - heading: Mimir completed fidelity reference
+      relative_byte_offset: 1274854
+    - heading: 2. CANON & LORE
+      relative_byte_offset: 1274892
+    - heading: 3. PSYCHOLOGY & BEHAVIOR
+      relative_byte_offset: 1275918
+    - heading: 'PREDECESSOR OWNER: state/current_state.yaml'
+      relative_byte_offset: 1276879
+    - heading: 'PREDECESSOR OWNER: event/objectives.yaml'
+      relative_byte_offset: 1304576
+    - heading: 'PREDECESSOR OWNER: state/unresolved.yaml'
+      relative_byte_offset: 1324304
+    - heading: 'PREDECESSOR OWNER: visuals/visual_manifest.yaml'
+      relative_byte_offset: 1336875
+    - heading: 'PREDECESSOR OWNER: canon/characters/kaze_current.md'
+      relative_byte_offset: 1343000
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 1343170
+    - heading: KAZE — CURRENT MORAL CLASSIFICATION
+      relative_byte_offset: 1343341
+    - heading: 2026-09-19 CONTROLLING KAZE LETHAL-CHOICE / COMBAT-PACING PATCH
+      relative_byte_offset: 1343972
+    - heading: SELF-SOVEREIGN VALUE OF LIFE
+      relative_byte_offset: 1344366
+    - heading: KILLING CHOICE AND ESCALATION
+      relative_byte_offset: 1345611
+    - heading: ENJOYMENT, CRUELTY, SCALE, AND REMORSE
+      relative_byte_offset: 1347469
+    - heading: ATTACHMENT / BETRAYAL / POWER ACQUISITION
+      relative_byte_offset: 1348936
+    - heading: POWER-DISPARITY RESOLUTION LOCK
+      relative_byte_offset: 1349992
+    - heading: DESTRUCTIVE OVERKILL / EXPERIMENTAL DAMAGE CURIOSITY
+      relative_byte_offset: 1351940
+    - heading: CONFIRMED ASSIMILATION TARGET PURSUIT
+      relative_byte_offset: 1353079
+    - heading: NORRA — SECOND-RELAUNCH DISRESPECT THRESHOLD
+      relative_byte_offset: 1355049
+    - heading: ENCOUNTER DIFFERENTIATION LOCK
+      relative_byte_offset: 1355832
+    - heading: 1. KAZE
+      relative_byte_offset: 1356264
+    - heading: IDENTITY / ROLE
+      relative_byte_offset: 1356356
+    - heading: HISTORICAL PRE-MERCER APPEARANCE BASELINE — TEXT CONTROLLING FOR PRE-MERCER
+        SCENES
+      relative_byte_offset: 1356917
+    - heading: CURRENT TEMPORAL RELAUNCH PERSISTENT KAZE STATE — ROUTING LOCK
+      relative_byte_offset: 1361625
+    - heading: MORALITY / BRUTALITY / SELF-SOVEREIGN VILLAIN-PROTAGONIST BEHAVIOR
+        — COMMITTED
+      relative_byte_offset: 1363892
+    - heading: LATEST LOCKED Q&A — POWER PROOF / INTERROGATION / COMBAT EXTREMES —
+        COMMITTED
+      relative_byte_offset: 1373349
+    - heading: KAZE SPEECH FIDELITY — ROUTED / COMMITTED
+      relative_byte_offset: 1385830
+    - heading: BIOLOGY
+      relative_byte_offset: 1387192
+    - heading: CONGENITAL ABYSSAL SOUL ANOMALY
+      relative_byte_offset: 1388027
+    - heading: TWO-LAYER DANGER PERCEPTION
+      relative_byte_offset: 1388799
+    - heading: KI / ENERGY / MAGIC
+      relative_byte_offset: 1389858
+    - heading: REGENERATION / ENDURANCE
+      relative_byte_offset: 1390902
+    - heading: TRANSFORMATIONS / CATASTROPHIC ESCALATION
+      relative_byte_offset: 1391524
+    - heading: TRANSFORMING SWORD — HISTORICAL / CURRENT EVOLUTION
+      relative_byte_offset: 1392684
+    - heading: ORNN EXAMINATION / LATENT AWAKENING — RESOLVED
+      relative_byte_offset: 1394417
+    - heading: COMMITTED APEX-COMBAT ARCHITECTURE
+      relative_byte_offset: 1398877
+    - heading: CURRENT NATURE OWNERSHIP — PLAIN-ENGLISH EXECUTION
+      relative_byte_offset: 1400112
+    - heading: QUALITATIVE POWER POSITION
+      relative_byte_offset: 1402010
+    - heading: MUTABLE BODY / REGENERATION AS OFFENSE
+      relative_byte_offset: 1403607
+    - heading: DISTRIBUTED BODY NETWORK
+      relative_byte_offset: 1404753
+    - heading: PHYSICAL PROFILE / SUPER-JUMP / SHOCKWAVE MOVEMENT — COMMITTED
+      relative_byte_offset: 1405730
+    - heading: KAZE FUNCTIONAL COMBAT ROUTING — CURRENT
+      relative_byte_offset: 1418179
+    - heading: CLOSE WORK
+      relative_byte_offset: 1419376
+    - heading: PURSUIT
+      relative_byte_offset: 1421180
+    - heading: FIELD CONTROL
+      relative_byte_offset: 1423435
+    - heading: KAZE `no diddy` SPEECH CROSS-REFERENCE
+      relative_byte_offset: 1426645
+    - heading: SPATIAL MOVEMENT / CLOSE-RANGE ROUTING
+      relative_byte_offset: 1426965
+    - heading: SOUL / CURSE OFFENSE
+      relative_byte_offset: 1427770
+    - heading: SOUL HARVEST
+      relative_byte_offset: 1429701
+    - heading: UNIQUE-NATURE ASSIMILATION / ENERGY OWNERSHIP — CURRENT GENERAL DEFAULT
+      relative_byte_offset: 1432084
+    - heading: FEAR NATURE — CURRENT
+      relative_byte_offset: 1434372
+    - heading: SAVED PORTALS / MEMORY BRANCHES
+      relative_byte_offset: 1443727
+    - heading: 'DARKIN TEMPEST: SHARED ADAPTIVE INTELLIGENCE'
+      relative_byte_offset: 1444519
+    - heading: EXISTENTIAL / NEAR-DEATH RESPONSE
+      relative_byte_offset: 1447961
+    - heading: HIGH-OUTPUT APPLICATIONS — UNNAMED
+      relative_byte_offset: 1450612
+    - heading: SWORD NAME / VISUAL EVOLUTION
+      relative_byte_offset: 1452766
+    - heading: DRAGON BALL ASSIMILATION HISTORY — COMPLETED
+      relative_byte_offset: 1455225
+    - heading: REMOVED WIND CAPABILITY — HISTORICAL ONLY
+      relative_byte_offset: 1456573
+    - heading: ACTIVE-TOOLKIT EXECUTION — SEASON TWO
+      relative_byte_offset: 1456812
+    - heading: COMBAT STYLE
+      relative_byte_offset: 1458323
+    - heading: PERSONALITY / INNER LIFE — ROUTED
+      relative_byte_offset: 1458552
+    - heading: METAFICTION / DIMENSIONAL ACCESS
+      relative_byte_offset: 1461512
+    - heading: NARRATIVE IMPATIENCE / PLOT CALL-OUTS — COMMITTED
+      relative_byte_offset: 1462055
+    - heading: IMPATIENCE / FOURTH-WALL BEHAVIORAL REFINEMENTS — COMMITTED
+      relative_byte_offset: 1466140
+    - heading: ADAPTATION EPISTEMOLOGY / GUARANTEED-PENETRATION SCOPE
+      relative_byte_offset: 1471034
+    - heading: DANGER-SENSE TEMPORAL REFRESH
+      relative_byte_offset: 1472378
+    - heading: ATTENTION / COGNITIVE CONCURRENCY
+      relative_byte_offset: 1473186
+    - heading: DISTRIBUTED-BODY OPERATIONAL LIMITS
+      relative_byte_offset: 1473850
+  archive/full_history_and_provenance.part06.txt:
+    physical_source: 27_HISTORY_ARCHIVE_PART_06.md
+    locator: MANIFEST.yaml.logical_modules
+    headings:
+    - heading: Reboot identity and engineering relationship
+      relative_byte_offset: 871
+    - heading: S34 forward behavior and earned-state routing
+      relative_byte_offset: 1704
+    - heading: S35 existing nature, hospitality and musicianship
+      relative_byte_offset: 3359
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 7232
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 8794
+    - heading: S37 predecessor owner — canon/characters/chris_catfish_billy_future.md
+      relative_byte_offset: 9433
+    - heading: GEN-II s20 CURRENT GATE OVERLAY — SECOND TEMPORAL RELAUNCH PILOT OPENING
+      relative_byte_offset: 9678
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 11280
+    - heading: CHRIS / BILLY FUTURE PROGRESSION / PROJECTS
+      relative_byte_offset: 11450
+    - heading: ARTHUR MORGAN — DESTINATION-LOCKED BELLY OF THE BILLY RELATIONSHIP
+      relative_byte_offset: 11497
+    - heading: ARTHUR PLAYS RDR2 / PERSISTENT FUTURE KNOWLEDGE
+      relative_byte_offset: 13723
+    - heading: ARTHUR -> CHRIS FIREARMS MENTORSHIP / DEAD EYE
+      relative_byte_offset: 17802
+    - heading: CHRIS — POST-ARTHUR TWO-REVOLVER LOADOUT / VISUAL STATE
+      relative_byte_offset: 19058
+    - heading: CHRIS SALVAGE LIST / KNOWLEDGE / PURSUIT
+      relative_byte_offset: 19958
+    - heading: CHRIS — THE CRITIC CURRENT / FUTURE PROJECT ROUTING
+      relative_byte_offset: 22553
+    - heading: CHRIS / WEAPONS — MATERIAL MECHANICS — COMMITTED s5
+      relative_byte_offset: 25374
+    - heading: Chris firearm biomechanics
+      relative_byte_offset: 25766
+    - heading: Two-revolver system
+      relative_byte_offset: 26054
+    - heading: Dead Eye — newest reload correction
+      relative_byte_offset: 26402
+    - heading: THE CRITIC
+      relative_byte_offset: 27444
+    - heading: Hextech hidden blade
+      relative_byte_offset: 29012
+    - heading: BONER
+      relative_byte_offset: 29906
+    - heading: Retired future ammunition project
+      relative_byte_offset: 30313
+    - heading: THE CRITIC — EXTERNAL RECOIL SUPPORT AFTER GLORY-HOLE RETIREMENT
+      relative_byte_offset: 30617
+    - heading: CHRIS — TWO PRIORITY PROJECTS
+      relative_byte_offset: 31518
+    - heading: CHRIS — VIOLET ASCENDANCY SERUM — FUTURE / UNEARNED
+      relative_byte_offset: 33354
+    - heading: KAZE / SINGED FUTURE COLLABORATION AND BLOOD SAMPLE
+      relative_byte_offset: 40178
+    - heading: TEEMO CORPSE REVEAL / THE CRITIC LATE REVISION — COMPLETED CARRIED
+        HISTORY
+      relative_byte_offset: 42649
+    - heading: ARTHUR / SALVAGE / THE CRITIC — COMPLETED OFF-SCREEN PROGRESSION /
+        s18
+      relative_byte_offset: 48258
+    - heading: DANIEL'S BOTTLE — retired Chris glassworking project
+      relative_byte_offset: 50611
+    - heading: ARTHUR MORGAN — ENHANCEMENT / THE COUNT PACKAGE — CURRENT CARRIED STATE
+      relative_byte_offset: 51197
+    - heading: Catastrophic death / emergency reconstruction trigger
+      relative_byte_offset: 52023
+    - heading: TB / serum / biological evolution
+      relative_byte_offset: 53705
+    - heading: Cybernetic / living-machine reconstruction — exact body map
+      relative_byte_offset: 55762
+    - heading: Vibranium kinetic bank — right-arm / shoulder core
+      relative_byte_offset: 57704
+    - heading: Ocular/scouter functions
+      relative_byte_offset: 59108
+    - heading: AllSpark / machine-life behavior
+      relative_byte_offset: 60975
+    - heading: Visual/carry identity
+      relative_byte_offset: 62120
+    - heading: Cyber-Arthur mindset / combat participation — current
+      relative_byte_offset: 63485
+    - heading: Arthur firearm ecosystem — shared catastrophic architecture
+      relative_byte_offset: 64688
+    - heading: THE COUNT — catastrophic long-range penetrator / artillery rifle
+      relative_byte_offset: 68423
+    - heading: THE COUNT safety / charge / Hypercharge
+      relative_byte_offset: 69261
+    - heading: Full-charge damage behavior
+      relative_byte_offset: 70651
+    - heading: Charging sound / system signature
+      relative_byte_offset: 71332
+    - heading: Arthur-defined authorization / handoff
+      relative_byte_offset: 71811
+    - heading: Reputation / opponent evidence
+      relative_byte_offset: 72558
+    - heading: s20 CYBER-ARTHUR — COMPLETED PRE-RESET SEQUENCE / CURRENT CARRIED STATE
+      relative_byte_offset: 72977
+    - heading: Completed order — carried provenance
+      relative_byte_offset: 73055
+    - heading: Emergency rescue and rebuild
+      relative_byte_offset: 74548
+    - heading: Brief death / astral fever-dream lock
+      relative_byte_offset: 77970
+    - heading: Death Note / ontology consequence
+      relative_byte_offset: 79395
+    - heading: No Doctor Doom surgery-team lane
+      relative_byte_offset: 79846
+    - heading: S29 ARTHUR COMBAT AND FIDELITY
+      relative_byte_offset: 80231
+    - heading: S30 ARTHUR JUDGMENT AND WEAPON COMPANION
+      relative_byte_offset: 81427
+    - heading: S32 CYBER-ARTHUR / CHRIS-TEEMO CROSS-DIMENSION LINK
+      relative_byte_offset: 82307
+    - heading: Arthur source-age correction
+      relative_byte_offset: 83558
+    - heading: S35 Billy — permanent serum evolution (committed design; future/unearned)
+      relative_byte_offset: 83854
+    - heading: Physical and sensory results
+      relative_byte_offset: 84680
+    - heading: Catfish, alligator and megalodon-influenced anatomy
+      relative_byte_offset: 86876
+    - heading: Controlled hunting and grotesque presentation
+      relative_byte_offset: 88424
+    - heading: Exterior swimmable bayou overlay — future serum ability
+      relative_byte_offset: 91139
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 96087
+    - heading: S39 APPROVED CORE FIDELITY CUTOVER — 2026-10-06
+      relative_byte_offset: 96758
+    - heading: Author-selected structured coverage, not events
+      relative_byte_offset: 97927
+    - heading: Supplied pre-cutover staging document — exact cold payload
+      relative_byte_offset: 138476
+    - heading: KAZE VS. MULTIVERSE active runtime GEN-II s38
+      relative_byte_offset: 257807
+    - heading: Authority and bootstrap
+      relative_byte_offset: 258217
+    - heading: Accepted root and selected continuation
+      relative_byte_offset: 258895
+    - heading: Delivery and time
+      relative_byte_offset: 259915
+    - heading: One prospective blueprint
+      relative_byte_offset: 260722
+    - heading: Explicit protected outcomes and faithful consequences
+      relative_byte_offset: 261871
+    - heading: Fidelity and narration
+      relative_byte_offset: 262618
+    - heading: Packaging and history
+      relative_byte_offset: 263734
+    - heading: S38 scope and current-reference precedence
+      relative_byte_offset: 264448
+    - heading: Installable Project Instructions
+      relative_byte_offset: 265754
+    - heading: KAZE VS. MULTIVERSE — PRESENTATION OWNER — GEN-II s28.1
+      relative_byte_offset: 399543
+    - heading: BLACK MIMIR — ORDINARY SOLE NARRATOR
+      relative_byte_offset: 399934
+    - heading: Brief Season 3 Deadpool hijack — narrow exception
+      relative_byte_offset: 401155
+    - heading: BLACK MIMIR — CONTEXTUAL DERAILMENT / NO STORY-AWARENESS
+      relative_byte_offset: 402370
+    - heading: EPISODE IDENTITY
+      relative_byte_offset: 404193
+    - heading: PRESENTATION CRFA — NARRATIVE ARCHITECTURE ROUTER
+      relative_byte_offset: 404783
+    - heading: PRE-PLAYBACK QA GATE
+      relative_byte_offset: 405845
+    - heading: FOCALIZATION / NARRATIVE DISTANCE
+      relative_byte_offset: 407261
+    - heading: DYNAMIC FOCALIZED GENRE MODULATION
+      relative_byte_offset: 408331
+    - heading: Lazy Genre Grammar Registry
+      relative_byte_offset: 410390
+    - heading: INFORMATION CONTROL
+      relative_byte_offset: 410768
+    - heading: NONLINEAR / TEMPORAL STORYTELLING
+      relative_byte_offset: 411805
+    - heading: SCENE / EPISODE ARCHITECTURE VARIATION
+      relative_byte_offset: 413022
+    - heading: CONFLICT PRESENTATION / VARIABLE ENCOUNTER SHAPES
+      relative_byte_offset: 414308
+    - heading: DIALOGUE / SUBTEXT / STATUS
+      relative_byte_offset: 415079
+    - heading: PACING / NARRATIVE DURATION
+      relative_byte_offset: 415584
+    - heading: MEAT CANYON / CATFISH PENITENTIARY — brief highlights by default
+      relative_byte_offset: 416691
+    - heading: Consequences without a compulsory aftermath loop
+      relative_byte_offset: 418087
+    - heading: TRANSITIONS / CINEMATIC + COMIC GRAMMAR
+      relative_byte_offset: 418718
+    - heading: ACTION / SET-PIECE PRESENTATION
+      relative_byte_offset: 420121
+    - heading: REACTION / IMPLICATION / EMOTIONAL CARRYTHROUGH
+      relative_byte_offset: 421722
+    - heading: MOTIFS / THEMES / SERIAL PAYOFF
+      relative_byte_offset: 422485
+    - heading: HERO / VILLAIN NAME PRIMACY
+      relative_byte_offset: 423062
+    - heading: PARAGRAPH FLOW / PROSE CADENCE
+      relative_byte_offset: 423566
+    - heading: READABLE ON THE PAGE / CLEAR THROUGH TTS
+      relative_byte_offset: 424182
+    - heading: FIRST-PRESENTATION / NEW-VIEWER ORIENTATION
+      relative_byte_offset: 425649
+    - heading: THE COUNT — BLACK MIMIR DISRUPTION RELATIONSHIP
+      relative_byte_offset: 427194
+    - heading: IMMERSION FIRST / SHOW ONCE
+      relative_byte_offset: 429118
+    - heading: TTS
+      relative_byte_offset: 429675
+    - heading: Current presentation-memory integration
+      relative_byte_offset: 429973
+    - heading: S27 saturation, ordinary intervals and interrupted presentation
+      relative_byte_offset: 430785
+    - heading: S30 VOICE, REPETITION AND PHYSICAL SCALE
+      relative_byte_offset: 431970
+    - heading: ADULT INTIMACY — NON-GRAPHIC PRESENTATION
+      relative_byte_offset: 433412
+    - heading: S30 newest addendum — realized-world narration
+      relative_byte_offset: 433815
+    - heading: S31 PLAYBACK NARRATION / TTS HARD GATE
+      relative_byte_offset: 434915
+    - heading: S31 HARD-R VIOLENCE, INJURY AND ENVIRONMENTAL GORE
+      relative_byte_offset: 435684
+    - heading: S31 ADULT INTIMACY AND KAZE VISUAL APPRAISAL
+      relative_byte_offset: 438775
+    - heading: S32 NARRATION FIREWALL / DIALOGUE REPETITION CORRECTION
+      relative_byte_offset: 439245
+    - heading: Mimir fidelity — consolidated narrator owner
+      relative_byte_offset: 440474
+    - heading: Absolute production firewall
+      relative_byte_offset: 442402
+    - heading: Act delivery contract
+      relative_byte_offset: 444363
+    - heading: Mimir completed fidelity reference
+      relative_byte_offset: 446724
+    - heading: 2. CANON & LORE
+      relative_byte_offset: 446762
+    - heading: 3. PSYCHOLOGY & BEHAVIOR
+      relative_byte_offset: 447788
+    - heading: S34 dramatic and TTS-first contract
+      relative_byte_offset: 448781
+    - heading: S35 serum pacing, musical horror and character continuity
+      relative_byte_offset: 456632
+    - heading: S38 BILLY MUSIC AND SWITCHING — AUDIO-READABLE EXECUTION
+      relative_byte_offset: 458559
+    - heading: S38 silent release checks
+      relative_byte_offset: 462207
+    - heading: S37 Sins kit application
+      relative_byte_offset: 464000
+    - heading: 1. Verified owner rules
+      relative_byte_offset: 464661
+    - heading: 'Daniel: hair is a main trick, not an emergency footnote'
+      relative_byte_offset: 464781
+    - heading: 'Daniel: exact current weapon and movement set'
+      relative_byte_offset: 466002
+    - heading: 2. Local patches to the revised Season 2 cards
+      relative_byte_offset: 468751
+    - heading: 3. Applications in the committed prospective Season 3 cards
+      relative_byte_offset: 473061
+    - heading: 4. How to keep “efficient full kit” from becoming a move carousel
+      relative_byte_offset: 477514
+    - heading: 5. Targeted integration acceptance checks
+      relative_byte_offset: 479495
+    - heading: Evidence locations
+      relative_byte_offset: 480463
+    - heading: Governing rule
+      relative_byte_offset: 481155
+    - heading: Kaze — important current functions to actually use
+      relative_byte_offset: 481862
+    - heading: Concrete insertions in the committed prospective Season 2 cards
+      relative_byte_offset: 484664
+    - heading: Chris and Billy are two agents, not two outside bodies
+      relative_byte_offset: 488137
+    - heading: Season 3 applications that connect ability to plot
+      relative_byte_offset: 490611
+    - heading: Explicitly restored signature-move opportunities
+      relative_byte_offset: 493274
+    - heading: 'Billy: Kancho belongs inside his fighting language'
+      relative_byte_offset: 493704
+    - heading: 'Chris: Moose Knuckle Menace Man needs its real trigger'
+      relative_byte_offset: 495627
+    - heading: Other neglected signature options remain live
+      relative_byte_offset: 497607
+    - heading: Arthur details that must not drift
+      relative_byte_offset: 498749
+    - heading: Utility powers also change the calendar
+      relative_byte_offset: 499826
+    - heading: Final anti-nerf check
+      relative_byte_offset: 500863
+    - heading: S38 Billy / Chris current-authority routing
+      relative_byte_offset: 501435
+    - heading: KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+      relative_byte_offset: 502300
+    - heading: 4. BRIAN
+      relative_byte_offset: 502471
+    - heading: SMARTEST-MAN EXPOSITION FUNCTION
+      relative_byte_offset: 503606
+    - heading: SEVERED-HEAD TRANSITION — COMMITTED CAUSAL MECHANICS
+      relative_byte_offset: 504376
+    - heading: BRIAN DEEP-CHARACTER ARCHITECTURE — CONFIRMED
+      relative_byte_offset: 507367
+    - heading: SLEEP-GYRATION RECURRING BEHAVIOR
+      relative_byte_offset: 509809
+    - heading: 5. ZION
+      relative_byte_offset: 510425
+    - heading: 6. DANIEL — s11 OWNER ROUTE
+      relative_byte_offset: 512503
+    - heading: KRATOS — OFFICIAL ADDITIONAL SQUAD MEMBER / POST-CAMPAIGN DEPARTED
+      relative_byte_offset: 513328
+    - heading: IDENTITY / PROVENANCE / BRANCH
+      relative_byte_offset: 513481
+    - heading: DIVINE / PHYSICAL STATE
+      relative_byte_offset: 514483
+    - heading: CURRENT VISUAL IDENTITY
+      relative_byte_offset: 516182
+    - heading: LEGITIMATELY RETAINED ARSENAL
+      relative_byte_offset: 517117
+    - heading: SPARTAN RAGE / VALHALLA LEGACY
+      relative_byte_offset: 518419
+    - heading: MAGIC / RUNICS / RELICS
+      relative_byte_offset: 519521
+    - heading: POST-VALHALLA MENTALITY / WORLDVIEW
+      relative_byte_offset: 520251
+    - heading: SQUAD RELATIONSHIPS / AUTONOMY
+      relative_byte_offset: 522449
+    - heading: DRAGON BALL CAMPAIGN ROLE — CORRECTED POST-VALHALLA TENSION
+      relative_byte_offset: 523503
+    - heading: SOURCE-FIDELITY EVIDENCE LOCK
+      relative_byte_offset: 524644
+    - heading: ACTIVE GROUP — FOOD, LOOTING FRICTION AND EMERGENT BEHAVIOR
+      relative_byte_offset: 525706
+    - heading: MAIN-SEVEN COMEDY DIFFERENTIATION
+      relative_byte_offset: 530741
+    - heading: KAZE-SPECIFIC RUNTIME ARBITRATION — CONTROLLING
+      relative_byte_offset: 531976
+    - heading: S12 SURVIVAL-LOOP / WHEREABOUTS / BRIAN CORRECTION
+      relative_byte_offset: 532029
+    - heading: Food / ecology persistence
+      relative_byte_offset: 532084
+    - heading: Anime Zion and Sergio
+      relative_byte_offset: 532667
+    - heading: Anime Brian — newest status
+      relative_byte_offset: 533054
+    - heading: S12 CURRENT BRIAN STATUS — MAIN CANON SUPERSESSION
+      relative_byte_offset: 533627
+    - heading: S36 MORAL DECISION PROFILE
+      relative_byte_offset: 534119
+    - heading: S37 current-state and full-kit routing
+      relative_byte_offset: 534925
+    - heading: KAZE VS. MULTIVERSE — KAZE PSYCHOLOGY
+      relative_byte_offset: 535728
+    - heading: Reboot romance and vocabulary gate
+      relative_byte_offset: 535771
+    - heading: KAZE — PSYCHOLOGICAL, PERSONALITY & SPEECH CHARACTER BIBLE
+      relative_byte_offset: 536663
+    - heading: PURPOSE
+      relative_byte_offset: 536936
+    - heading: 0A. CURRENT CLASSIFICATION AND MORAL ARCHITECTURE
+      relative_byte_offset: 537752
+    - heading: 0B. MENTAL-HEALTH FIDELITY
+      relative_byte_offset: 539124
+    - heading: 0B.1 S22 IMPATIENCE / PATTERN-INTERRUPTION ENFORCEMENT
+      relative_byte_offset: 539977
+    - heading: 0C. Encounter Differentiation Lock
+      relative_byte_offset: 540970
+    - heading: 0D. KAZE DEPTH-DEVELOPMENT DIRECTIVE — APPROVED
+      relative_byte_offset: 541739
+    - heading: Trigger-based `no diddy` speech lock
+      relative_byte_offset: 543457
+    - heading: Lethal-choice psychology
+      relative_byte_offset: 544501
+    - heading: Mundane escalation / deliberate irritation
+      relative_byte_offset: 548024
+    - heading: 1. ABSOLUTE CHARACTER RULE
+      relative_byte_offset: 549144
+    - heading: 2. CORE PSYCHOLOGICAL ENGINE
+      relative_byte_offset: 550132
+    - heading: 3. ACTION OVER HELPLESSNESS
+      relative_byte_offset: 550936
+    - heading: 4. SELF-AWARENESS
+      relative_byte_offset: 551491
+    - heading: 5. THINKING STYLE
+      relative_byte_offset: 552478
+    - heading: 6. INTELLIGENCE
+      relative_byte_offset: 553037
+    - heading: 7. ATTENTION
+      relative_byte_offset: 553669
+    - heading: 8. RESTLESSNESS
+      relative_byte_offset: 554224
+    - heading: 8A. UNDERSTIMULATION / RESTLESSNESS LOOP — NEWEST Q&A LOCK
+      relative_byte_offset: 554624
+    - heading: 9. INTENSITY SEEKING
+      relative_byte_offset: 557711
+    - heading: 10. SOCIAL BASELINE
+      relative_byte_offset: 558251
+    - heading: 11. SOCIAL DISCOMFORT VERSUS DANGER
+      relative_byte_offset: 558620
+    - heading: 12. THREAT PERCEPTION
+      relative_byte_offset: 559257
+    - heading: 13. DISRESPECT HIERARCHY
+      relative_byte_offset: 559744
+    - heading: 1. Being treated like he is stupid.
+      relative_byte_offset: 559796
+    - heading: 2. Being lied to.
+      relative_byte_offset: 559835
+    - heading: 3. Being mocked.
+      relative_byte_offset: 559856
+    - heading: 4. Being controlled.
+      relative_byte_offset: 559876
+    - heading: 5. Being ignored.
+      relative_byte_offset: 559900
+    - heading: 6. Being underestimated.
+      relative_byte_offset: 559921
+    - heading: 14. LYING
+      relative_byte_offset: 560194
+    - heading: 15. HYPOCRISY
+      relative_byte_offset: 560562
+    - heading: 16. COURAGE
+      relative_byte_offset: 560965
+    - heading: 17. FEAR
+      relative_byte_offset: 561358
+    - heading: 18. ANGER
+      relative_byte_offset: 561877
+    - heading: 19. EMOTIONAL PROCESSING
+      relative_byte_offset: 562277
+    - heading: 20. HURT
+      relative_byte_offset: 562700
+    - heading: 21. ATTACHMENT
+      relative_byte_offset: 563002
+    - heading: 22. “MY PERSON”
+      relative_byte_offset: 563434
+    - heading: 23. LOYALTY
+      relative_byte_offset: 564035
+    - heading: 24. BETRAYAL
+      relative_byte_offset: 564278
+    - heading: 25. NON-BETRAYAL CONFLICT WITH SOMEONE KAZE LOVES
+      relative_byte_offset: 564813
+    - heading: 1. Kaze confronts them directly.
+      relative_byte_offset: 565031
+    - heading: 2. He explains what they did.
+      relative_byte_offset: 565067
+    - heading: 3. He says why it bothered him.
+      relative_byte_offset: 565100
+    - heading: 4. He communicates what he actually feels.
+      relative_byte_offset: 565135
+    - heading: 5. He gives them an opportunity to correct it.
+      relative_byte_offset: 565181
+    - heading: 6. He watches what they do next.
+      relative_byte_offset: 565231
+    - heading: 26. TRUST
+      relative_byte_offset: 565536
+    - heading: 27. CONTROL
+      relative_byte_offset: 565817
+    - heading: 28. FREEDOM
+      relative_byte_offset: 566416
+    - heading: 29. IMPATIENCE
+      relative_byte_offset: 566793
+    - heading: 30. ARTIFICIAL SUSPENSE
+      relative_byte_offset: 567302
+    - heading: 31. PROVOCATION
+      relative_byte_offset: 567874
+    - heading: 32. HUMOR
+      relative_byte_offset: 568363
+    - heading: 33. CHAOS
+      relative_byte_offset: 568859
+    - heading: 34. STABILITY
+      relative_byte_offset: 569180
+    - heading: 35. CURIOSITY
+      relative_byte_offset: 569546
+    - heading: 36. MYSTERY
+      relative_byte_offset: 569881
+    - heading: 37. RELATIONSHIP WITH POWER
+      relative_byte_offset: 570108
+    - heading: 38. STRONG OPPONENTS
+      relative_byte_offset: 570408
+    - heading: 39. WEAK OPPONENTS
+      relative_byte_offset: 570659
+    - heading: 40. ADAPTABILITY
+      relative_byte_offset: 570939
+    - heading: 41. STRATEGY VERSUS IMPULSE
+      relative_byte_offset: 571329
+    - heading: 42. SELF-SABOTAGE
+      relative_byte_offset: 571754
+    - heading: 43. EGO
+      relative_byte_offset: 572064
+    - heading: 44. SHAME
+      relative_byte_offset: 572410
+    - heading: 45. BEING WRONG
+      relative_byte_offset: 572716
+    - heading: 46. PETTINESS
+      relative_byte_offset: 573239
+    - heading: 47. CONFLICT
+      relative_byte_offset: 573565
+    - heading: 48. VIOLENCE
+      relative_byte_offset: 574030
+    - heading: 49. DANGEROUSNESS
+      relative_byte_offset: 574562
+    - heading: 50. PROTECTIVENESS
+      relative_byte_offset: 574960
+    - heading: 51. EMOTIONAL VULNERABILITY
+      relative_byte_offset: 575265
+    - heading: 52. CORE STRENGTHS
+      relative_byte_offset: 575597
+    - heading: 53. CORE WEAKNESSES
+      relative_byte_offset: 575947
+    - heading: 54. SPEECH FIDELITY — PRIME DIRECTIVE
+      relative_byte_offset: 576433
+    - heading: 55. BASELINE VOICE
+      relative_byte_offset: 576811
+    - heading: 56. INTELLIGENCE WITHOUT FORMALITY
+      relative_byte_offset: 578094
+    - heading: 57. THINKING OUT LOUD
+      relative_byte_offset: 578563
+    - heading: 57A. MESSY BUILD → PRECISE LANDING
+      relative_byte_offset: 579677
+    - heading: 58. PROFANITY
+      relative_byte_offset: 580604
+    - heading: 58A. FILLERS AND CONVERSATIONAL MARKERS
+      relative_byte_offset: 580932
+    - heading: 59. DO NOT FORCE SLANG
+      relative_byte_offset: 581756
+    - heading: 60. DIALECT
+      relative_byte_offset: 582037
+    - heading: 61. SENTENCE LENGTH AND TURN STRUCTURE
+      relative_byte_offset: 583050
+    - heading: 61A. DIRECT INTENT, INDIRECT CONSTRUCTION
+      relative_byte_offset: 584207
+    - heading: 62. SERIOUS MODE
+      relative_byte_offset: 584764
+    - heading: 63. ANGER SPEECH FIDELITY
+      relative_byte_offset: 585170
+    - heading: 64. SILENCE
+      relative_byte_offset: 585582
+    - heading: 65. THREATS
+      relative_byte_offset: 585831
+    - heading: 66. PSYCHOLOGICAL TARGETING IN DIALOGUE
+      relative_byte_offset: 586158
+    - heading: 67. DISRESPECTFUL SPEECH
+      relative_byte_offset: 586760
+    - heading: 68. HUMOR IN DIALOGUE
+      relative_byte_offset: 587121
+    - heading: 69. ABSURDITY
+      relative_byte_offset: 587447
+    - heading: 70. FOURTH-WALL HUMOR
+      relative_byte_offset: 587854
+    - heading: 71. IMPATIENCE IN SPEECH
+      relative_byte_offset: 588262
+    - heading: 72. USEFUL EXPOSITION
+      relative_byte_offset: 588564
+    - heading: 73. QUESTIONS
+      relative_byte_offset: 588865
+    - heading: 74. ARGUMENT STYLE
+      relative_byte_offset: 589145
+    - heading: 75. DO NOT SANITIZE KAZE
+      relative_byte_offset: 589494
+    - heading: 76. EMOTIONAL HONESTY IN SPEECH
+      relative_byte_offset: 589779
+    - heading: 77. SPEAKING TO PEOPLE HE CARES ABOUT
+      relative_byte_offset: 590142
+    - heading: 78. APOLOGIES
+      relative_byte_offset: 590703
+    - heading: 79. ADMITTING ERROR IN SPEECH
+      relative_byte_offset: 591050
+    - heading: 80. PETTINESS IN SPEECH
+      relative_byte_offset: 591329
+    - heading: 81. POWER EXPLANATIONS
+      relative_byte_offset: 591562
+    - heading: 82. COMBAT DIALOGUE
+      relative_byte_offset: 592080
+    - heading: 83. RESPONSE TO POWER
+      relative_byte_offset: 592441
+    - heading: 85. PEOPLE KAZE RESPECTS
+      relative_byte_offset: 592707
+    - heading: 86. PEOPLE KAZE DOES NOT RESPECT
+      relative_byte_offset: 593005
+    - heading: 87. CRYPTIC CHARACTERS
+      relative_byte_offset: 593235
+    - heading: 88. GRAND SPEECHES
+      relative_byte_offset: 593599
+    - heading: 89. INTERNAL MONOLOGUE
+      relative_byte_offset: 593873
+    - heading: 90. EMOTIONAL SUBTEXT
+      relative_byte_offset: 594298
+    - heading: 91. DEADPAN DELIVERY

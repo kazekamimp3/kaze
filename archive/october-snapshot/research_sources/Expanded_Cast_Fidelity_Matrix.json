@@ -1,0 +1,1358 @@
+{
+  "covered_identities": [
+    {
+      "identity": "Kaze",
+      "owner": "character_sources/Kaze_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 13744,
+      "finding": "Custom owner remains authoritative; full Vaas-related range, shirtless appearance, ocular 10 m limits and absolute Frank protection retained. Aatrox/Fiddlesticks independent-identity questions do not erase earned Kaze gains.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Daniel",
+      "owner": "character_sources/Daniel_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 15397,
+      "finding": "Full simian/drunken technical repertoire and original humor preserved; League Wukong is another individual, not a source for retroactive powers.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Chris",
+      "owner": "character_sources/Chris_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 22507,
+      "finding": "Current serum/healing, sleeveless gear, firearms/Teemo/engineering, RDR2 knowledge, genuine collection history and one exterior retained. Current opponent corrections replace former Corki/Aphelios with Eyehole Man/Mr. Nimbus; Chris still retains actual original kit and body-concurrency rules.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Billy",
+      "owner": "character_sources/Billy_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 12782,
+      "finding": "Full immortal/awake body, secure BELLY, actual intake, channel and switch rules retained. Tahm Kench is not a kit duplicate; divine/spirit opponents require actual ontology.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Teemo",
+      "owner": "character_sources/Teemo_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3678,
+      "finding": "One audible bound Omega soul; weapon/mask and actual listener routes preserved, not two AIs or an omniscient announcer.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Frank Castle",
+      "owner": "character_sources/Frank_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 7287,
+      "finding": "Current upgraded Sin; future self-chosen departure remains unplayed. Five personal duels retained. Neither human appearance nor newer-film voice research imports a changed biography.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Heisenberg",
+      "owner": "character_sources/Heisenberg_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 9716,
+      "finding": "PURPLE PAIN operation and S2 empire/cure preserved. Product identity must be evidenced; notebook physical custody, eligibility, knowledge and ownership remain distinct.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Matt Murdock",
+      "owner": "character_sources/Matt_Murdock_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3699,
+      "finding": "Ordinary two voyages and actual evidence-gathering preserved, not a portal carrier or universal lie/chemical detector.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Jesse Pinkman",
+      "owner": "character_sources/Jesse_Pinkman_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 7073,
+      "finding": "Free guest and autonomous refusal preserved; neither forced distributor nor automatic mind reader of Walter’s notebook.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Agent 47",
+      "owner": "character_sources/Agent_47_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3028,
+      "finding": "Bounded independent paid contractor, current enhancements/maintenance retained; no unconditional obedience or magical source knowledge.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Ryuk",
+      "owner": "character_sources/Ryuk_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 4991,
+      "finding": "Independent Shinigami, not a summon, employee or automatic name dispenser. Equipment possession does not grant every observer perception.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Thor",
+      "owner": "character_sources/Thor_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3644,
+      "finding": "God of War source point, shared D120 arrival and search for home preserved. No MCU worthiness rule, source-family transfer or unknown boat outcomes added.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Heimdall",
+      "owner": "character_sources/Heimdall_GOW_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 5832,
+      "finding": "Intact pre-Vanaheim-fight source, actual anticipation and counteraction preserved. Randomness, blindness tricks and only-Draupnir immunity are not universal laws.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Jörmungandr",
+      "owner": "character_sources/Jormungandr_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3182,
+      "finding": "Younger battle serpent, same D120 rupture as Thor, independent source mind and actual coast consequences. No duplicate older Lake of Nine serpent.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Deadpool",
+      "owner": "character_sources/season3/Deadpool_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 6300,
+      "finding": "Post-Deadpool & Wolverine apartment reunion source; brief narration exception, no TemPad or uncontrolled story access.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Tai Lung",
+      "owner": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3069,
+      "finding": "2008 after prison escape and before valley confrontation; not later Spirit Realm version or universal nerve-point disable against foreign anatomies.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Maul",
+      "owner": "character_sources/season3/Maul_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3493,
+      "finding": "Clone Wars S7 pre-Ahsoka duel, not Rebels or a composite of all source eras; no preloaded memories of his subsequent defeat.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Shang Tsung",
+      "owner": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3636,
+      "finding": "MK1 New Era Well-of-Souls discovery before mastery, not Titan/old timeline; no universal soul/morph copying.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Riddick",
+      "owner": "character_sources/season3/Riddick_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3160,
+      "finding": "2013 recovered within the existing broad pre-final-choice interval. Exact carried inventory remains open; no Necromonger army.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested",
+        "Exact extraction inventory remains partial"
+      ]
+    },
+    {
+      "identity": "Magneto",
+      "owner": "character_sources/season3/Magneto_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3261,
+      "finding": "Earth-616 X-Men Red (2022) #1, unamped and before later deaths. Existing preview/interview evidence retained; full issue and exact inventory/dialogue still not completely verified.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested",
+        "Selected full comic issue not accessed"
+      ]
+    },
+    {
+      "identity": "Lord Starkiller",
+      "owner": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 4472,
+      "finding": "Dark-ending Sith Stalker immediately after reconstruction, before later DLC; not sequel clone, no Darksaber from custom black sabers.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Swain",
+      "owner": "character_sources/season3/Swain_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3092,
+      "finding": "Trifarix Vision and bounded information remain; no omniscient raven network or automatic control of all native factions.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "LeBlanc",
+      "owner": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3723,
+      "finding": "Current selected design and Black Rose agenda retained; no automatically identified Faceless, universal remote bodies or perfect plans.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Darius",
+      "owner": "character_sources/season3/Darius_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3088,
+      "finding": "Military competence, empire obligations and personal relationships retained; not slow witless brute or compulsory fair-duel opponent.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Draven",
+      "owner": "character_sources/season3/Draven_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 2560,
+      "finding": "Arena performer with real combat skill and appetite for acclaim; does not automatically share a patron’s loyalties.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Katarina",
+      "owner": "character_sources/season3/Katarina_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3136,
+      "finding": "Du Couteau assassin with agency; later comic blood-bond powers and family events remain source-phase-sensitive.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Talon",
+      "owner": "character_sources/season3/Talon_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 2706,
+      "finding": "Fresh official profile cross-check supplements the retained dedicated owner. Du Couteau chronology and new Frank encounter remain conditional.",
+      "new_public_crosscheck": [
+        "CHAMP_talon"
+      ],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Riven",
+      "owner": "character_sources/season3/Riven_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3605,
+      "finding": "Broken-blade fighter with remorse, competence and current-phase exile/captivity distinction. No automatic gladiator or grateful rescue recruit.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Samira",
+      "owner": "character_sources/season3/Samira_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3205,
+      "finding": "Fresh profile cross-check retains Shuriman origin, Indari/custom weapons, thrill-seeking and completed S3 relationship/casing history.",
+      "new_public_crosscheck": [
+        "CHAMP_samira"
+      ],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Vladimir",
+      "owner": "character_sources/season3/Vladimir_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3343,
+      "finding": "Human hemomancer, not a Darkin. Darkin-master history does not make all blood magic, Briar or PURPLE PAIN his property.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Elise",
+      "owner": "character_sources/season3/Elise_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 3010,
+      "finding": "Predatory noblewoman/spider identity and actual influence mechanisms retained; charm is neither automatic consent nor universal mind control.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Sion",
+      "owner": "character_sources/season3/Sion_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 2977,
+      "finding": "Fresh official baseline checked against retained In the Mind of Madness research. Fluctuating identity, actual military deployment and no infinite passive resurrection retained.",
+      "new_public_crosscheck": [
+        "CHAMP_sion"
+      ],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Briar",
+      "owner": "character_sources/season3/Briar_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 6313,
+      "finding": "Fresh developer chronology corrected in the owner. Adult independent blood-magic creation; selected future induction remains unplayed and distinct from Frank’s departure.",
+      "new_public_crosscheck": [
+        "CHAMP_briar",
+        "DEV_BRIAR"
+      ],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Dutch",
+      "owner": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 4897,
+      "finding": "Late Chapter 3 after Friends in Very Low Places, before Blessed are the Peacemakers. Current encountered clothes/memories prevail; exact extraction inventory/audio remains partial.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested",
+        "Exact extraction inventory remains partial"
+      ]
+    },
+    {
+      "identity": "Arthur",
+      "owner": "character_sources/Arthur_Character_Source.txt",
+      "review_type": "existing full owner retained; targeted integration/snapshot review",
+      "owner_readable": true,
+      "profile_bytes": 6290,
+      "finding": "Existing custom upgraded branch Arthur, not a second import.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Existing completed research retained with its original limits; no new full-performance certification.",
+      "open": [
+        "Full continuous audiovisual performance not newly tested"
+      ]
+    },
+    {
+      "identity": "Kayn",
+      "owner": "character_sources/runeterra_extended/Kayn_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_kayn"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Retain two minds and one opponent position. Neither alternative victory has happened because a duel was selected."
+    },
+    {
+      "identity": "Rhaast",
+      "owner": "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_kayn",
+        "DARKIN_LEGEND"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SCYTHE_CONTESTED_BY_KAYN",
+      "known_limits": "Do not create a second Rhaast body or treat Black Marrow as a similarly disloyal separate Darkin."
+    },
+    {
+      "identity": "Fiddlesticks",
+      "owner": "character_sources/runeterra_extended/Fiddlesticks_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_fiddlesticks",
+        "DEV_FIDDLE"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "FUTURE_DUEL_SELECTED_RECORDED_ASSIMILATION_REQUIRES_BRANCH_RESOLUTION",
+      "known_limits": "Prior total assimilation is recorded. The selected encounter is held behind a branch-identity resolution, not a research-authorized resurrection."
+    },
+    {
+      "identity": "Yone",
+      "owner": "character_sources/runeterra_extended/Yone_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_yone"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "He is not a Darkin or Void creature. Explain those categories to new viewers when their distinction matters."
+    },
+    {
+      "identity": "Mordekaiser",
+      "owner": "character_sources/runeterra_extended/Mordekaiser_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_mordekaiser"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "His established sealing and project history still gate appearance. A portfolio slot cannot release him or authorize a season-wide final-boss takeover."
+    },
+    {
+      "identity": "Zaahen",
+      "owner": "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_zaahen"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "new direct official static splash inspected",
+      "branch_status": "GLAIVE_SOURCE_WALKING_FREE_BRANCH_HOST_UNVERIFIED",
+      "known_limits": "The exact Xin Zhao-related host transition and its place in this divergent branch are not settled by the short profile. No imported sacrifice, resurrection or extra Xin Zhao actor."
+    },
+    {
+      "identity": "Urgot",
+      "owner": "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_urgot"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Do not restore him as Swain’s obedient official or invent a PURPLE PAIN origin. His former Noxian role and present Zaun interests differ."
+    },
+    {
+      "identity": "Galio",
+      "owner": "character_sources/runeterra_extended/Galio_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_galio"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "A fight needs a live activation condition and a protective or otherwise credible conflicting objective."
+    },
+    {
+      "identity": "Malphite",
+      "owner": "character_sources/runeterra_extended/Malphite_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_malphite",
+        "MALPHITE_REVISION_SECONDARY"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "The current champion-page short blurb retains older otherworldly-obelisk wording. Preserve the newer Ixtali continuity already selected; do not silently revert it from that stale summary."
+    },
+    {
+      "identity": "Dr. Mundo",
+      "owner": "character_sources/runeterra_extended/Dr_Mundo_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_drmundo"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER"
+    },
+    {
+      "identity": "Micah Bell",
+      "owner": "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt",
+      "review_type": "canonical RDR2 baseline plus explicit new user fictional co-conscious Bob Ross override",
+      "public_sources": [
+        "RDR_OFFICIAL_MICAH",
+        "RDR_MICAH_SUMMARY"
+      ],
+      "lore_status": "Actual Bob Ross consciousness present within Micah in this fictional branch; origin and control mechanics unknown; do not claim Rockstar or real-world psychiatric fact.",
+      "voice_status": "Genuine Bob Ross consciousness, not impression/catchphrase; distinct internal agency from Micah; portrayal provisional pending source-specific performance evidence.",
+      "appearance_status": "RDR2 canonical rough mustached outlaw; precise extraction outfit unverified",
+      "branch_status": "SELECTED_FUTURE_RDR2_DUEL_NOT_CURRENT_LOCATION",
+      "known_limits": "No new physical body or Bob Ross powers; no actual DSM diagnosis or offscreen mind switches; existing Micah physical kit and all actual costs persist."
+    },
+    {
+      "identity": "Jack Marston (adult 1914, RDR1)",
+      "owner": "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+      "review_type": "new source-bounded Red Dead game-character fidelity dossier",
+      "public_sources": [
+        "RDR_JACK_LEGACY_SNAPSHOT",
+        "RDR_JACK_EPILOGUE"
+      ],
+      "lore_status": "EXACT inherited Jack Marston adult 1914 immediately post Remember My Family; father and mother dead; no second identity",
+      "voice_status": "Reserved, literate and wounded by revenge; game dialog not continuously reviewed",
+      "appearance_status": "Adult nineteen-year-old default RDR1 look; specific attire/equipment at crossing unverified",
+      "branch_status": "SELECTED_FUTURE_CROSSOVER_DUEL_LEGACY_IDENTITY_REUSE_NOT_ONSTAGE",
+      "known_limits": "Not RDR2 child Jack; his 1914 knowledge cannot reach late Chapter3 Dutch or Chris RDR2 player automatically"
+    },
+    {
+      "identity": "Eyehole Man",
+      "owner": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+      "review_type": "new source-anchored scene application (text-only)",
+      "public_sources": [
+        "CHAMP_corki"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "A pilot duel includes his vehicle, not a magically airborne unarmed Corki. No automatic imported squadron or knowledge of Chris’s interior workspace.",
+      "profile_bytes": 2596,
+      "finding": "Actual Eyeholes cereal ownership is required for his recognizable aggression; source demonstrates physical attack, not automatic dimensional teleport or invulnerability.",
+      "new_public_crosscheck": [
+        "RM_EYEHOLE_EP"
+      ],
+      "source_evidence": "Adult Swim S2E8 dialogue/scene transcript; inherited Eyehole Man admission reused.",
+      "open": [
+        "Actual Runeterra location and cargo route unresolved",
+        "Complete animation and performed voice not newly verified"
+      ]
+    },
+    {
+      "identity": "Colm O'Driscoll",
+      "owner": "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+      "review_type": "canonical RDR2 original Colm reference plus user-invented Stephen Hawking false-identity reveal",
+      "public_sources": [
+        "RDR_COLM_HISTORY"
+      ],
+      "lore_status": "Visible Colm is Hawking in disguise, not original 1899 Colm. Future author-directed kill by Chris, then disguise off and true identity revealed. No current arrival.",
+      "voice_status": "Outward Colm mimicry is a disguise, not proof of the real Colm private past; identity/voice of Hawking concealed until after death.",
+      "appearance_status": "Apparent RDR2 Colm until fatal scene, then reveal fictional Stephen Hawking identity; disguise technology and physical effects unresolved.",
+      "branch_status": "AUTHOR_SELECTED_POST_DEATH_DISGUISE_REVEAL_NOT_PLAYED",
+      "known_limits": "No original Colm resurrection, no Hawking foreknowledge for Chris, no invented medical mechanism or ridicule of real-world disability; murder/reveal is future-only."
+    },
+    {
+      "identity": "Mr. Nimbus",
+      "owner": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+      "review_type": "new source-anchored scene application (text-only)",
+      "public_sources": [
+        "CHAMP_aphelios",
+        "DEV_APHELIOS"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "The selected duel preserves Alune’s existing contribution. Stealing a weapon does not give Chris her loyalty, sanctuary access or the complete supernatural supply system.",
+      "profile_bytes": 2576,
+      "finding": "Ocean king, theatrical nemesis of Rick; real water/sea powers and police command with unproven reach to Runeterran police.",
+      "new_public_crosscheck": [
+        "RM_NIMBUS_EP",
+        "RM_NIMBUS_PRESS"
+      ],
+      "source_evidence": "Adult Swim S5E1 transcript and public interview; no new permanent crossover transport.",
+      "open": [
+        "No accepted arrival or region",
+        "Police-control interoperability on Runeterra unknown",
+        "Exact audiovisual performance not certified"
+      ]
+    },
+    {
+      "identity": "Tahm Kench",
+      "owner": "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_tahmkench"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Billy’s half-demon relationship is a project adaptation. Shared demonic type does not create telepathy, kinship memories, equal powers or command."
+    },
+    {
+      "identity": "Nautilus",
+      "owner": "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_nautilus"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "No instant arrival anywhere beside Billy. Identify the source of the grievance without treating a sailor’s legend as an infallible account of every event."
+    },
+    {
+      "identity": "Pyke",
+      "owner": "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_pyke"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Resolve soul/body interaction and actual access. Do not assign every Sin to his list by narrator fiat or force Billy’s interior to become an exit route."
+    },
+    {
+      "identity": "Illaoi",
+      "owner": "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_illaoi"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "A duel preserves her established divine support without importing an independently commanded army. Neither godhood nor a spirit test guarantees victory or moral truth about Billy."
+    },
+    {
+      "identity": "Nami",
+      "owner": "character_sources/runeterra_extended/Nami_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_nami"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Her quest provides motive; being matched with Billy does not turn her into a hostile monster hunter. Any conflict must arise from real incompatible choices."
+    },
+    {
+      "identity": "Wukong",
+      "owner": "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_monkeyking"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Shared simian appearance does not establish common memories, ancestry or an automatic duel. A new student’s presence elsewhere needs its source chronology."
+    },
+    {
+      "identity": "Gragas",
+      "owner": "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_gragas"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Daniel’s drunken movement and Gragas’s brawling need different rhythms. A drink contest does not remove actual intoxication or injury consequences."
+    },
+    {
+      "identity": "Lee Sin",
+      "owner": "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_leesin"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Do not import Daredevil’s exact senses, claim an automatic cure for Daniel, or force moral antagonism merely to supply a matchup."
+    },
+    {
+      "identity": "Sett",
+      "owner": "character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_sett",
+        "DEV_SETT"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "His arena is not automatically in the Noxian capital. A Daniel encounter requires travel, a legitimate job or another grounded reason for contact."
+    },
+    {
+      "identity": "Akali",
+      "owner": "character_sources/runeterra_extended/Akali_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_akali"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "A conflict with Daniel needs an actual target, territorial grievance or incompatible objective; source independence does not mean arbitrary aggression."
+    },
+    {
+      "identity": "Graves",
+      "owner": "character_sources/runeterra_extended/Graves_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_graves"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Do not reset his relationship with Twisted Fate to permanent betrayal. Their actual location and contracts must justify an encounter."
+    },
+    {
+      "identity": "Gangplank",
+      "owner": "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_gangplank"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Do not make him both dead in Miss Fortune’s victory and alive as a new rival, or declare him unquestioned ruler despite his selected downfall."
+    },
+    {
+      "identity": "Twisted Fate",
+      "owner": "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_twistedfate"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "He cannot know the gang’s hidden storage from a card trick, teleport through any sealed domain, or command Graves by being the cleverer talker."
+    },
+    {
+      "identity": "Miss Fortune",
+      "owner": "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_missfortune"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Gangplank’s survival, her own current political position and any Arthur contract require a coherent shared timeline."
+    },
+    {
+      "identity": "Lucian",
+      "owner": "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_lucian"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Use the selected Senna relationship state. A Frank duel needs incompatible decisions; two hunters of evil are not enemies merely because both use guns."
+    },
+    {
+      "identity": "Vayne",
+      "owner": "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_vayne"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Her intolerance and Frank’s target standards can conflict, but a specific act and evidence must carry that conflict. Do not make all supernatural Sins automatically guilty."
+    },
+    {
+      "identity": "Akshan",
+      "owner": "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_akshan"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "Do not revive erased identities or the dead S2 cast. A particular killer/victim chain must satisfy the source mechanism and project ontology before any new restoration."
+    },
+    {
+      "identity": "Kalista",
+      "owner": "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_kalista"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "She can exist and act without a new summoning pact for every encounter. A commissioned revenge mission specifically needs its oath; present location and travel remain separate."
+    },
+    {
+      "identity": "Rengar",
+      "owner": "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_rengar"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER"
+    },
+    {
+      "identity": "Rek’Sai",
+      "owner": "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_reksai"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER"
+    },
+    {
+      "identity": "Kha’Zix",
+      "owner": "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_khazix"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "No instant evolution solely to maintain parity, nor a new power each time an attack misses. Preserve real prior injuries and observations."
+    },
+    {
+      "identity": "Nidalee",
+      "owner": "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_nidalee"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "She is not automatically a villain or a collector of pet trophies."
+    },
+    {
+      "identity": "Skarner",
+      "owner": "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_skarner"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "new direct official static splash inspected",
+      "branch_status": "SELECTED_FUTURE_DUEL_NOT_CURRENT_LOCATION_OR_ENACTED_ENCOUNTER",
+      "known_limits": "The retired Shuriman crystal-soul and hextech-battery story must not return. The current splash’s armored dark form is not his old purple crystalline model."
+    },
+    {
+      "identity": "Aatrox",
+      "owner": "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_aatrox",
+        "DARKIN_LEGEND"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SWORD_HOST_MANIFESTATION_WITH_BRANCH_RESET_CONFLICT",
+      "known_limits": "The Kaze branch records earlier identity erasure. No fresh independent Aatrox manifests until that particular relaunch issue is resolved."
+    },
+    {
+      "identity": "Naafiri",
+      "owner": "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CHAMP_naafiri",
+        "DARKIN_LEGEND"
+      ],
+      "lore_status": "bounded primary profile",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "DAGGER_PACK_MANIFESTATION",
+      "known_limits": "Keep her extended world role separate from the forty strict opponent slots; a pack encounter can happen only through a legitimate regional route."
+    },
+    {
+      "identity": "Xolaani",
+      "owner": "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_xolaani",
+        "CARD_the-darkin-bloodletters",
+        "XOLAANI_VO"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "BLOODLETTERS_UNRELEASED_BRANCH",
+      "known_limits": "Jun possession, Mihira absorption and apocalypse endings are card-story scenarios, not automatically delivered history."
+    },
+    {
+      "identity": "Taarosh",
+      "owner": "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_taarosh"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "HALBERD_BOUND_UNLESS_ENACTED",
+      "known_limits": "The Shadow Isles association does not supply an already-manifested exact host or a new resurrection."
+    },
+    {
+      "identity": "Joraal",
+      "owner": "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "JOR_AEGIS"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SHIELD_BOUND_UNLESS_ENACTED",
+      "known_limits": "A Demacian shield and potential Fortis bearer remain objects/people requiring actual access; childhood of a possible bearer is no permission for lurid depiction."
+    },
+    {
+      "identity": "Horazi",
+      "owner": "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "HOR_LODESTONE"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "LODESTONE_BOUND_UNLESS_ENACTED",
+      "known_limits": "No automatic stone guardian host or omniscience; retain her specific Targonian prison and actual manifestation prerequisites."
+    },
+    {
+      "identity": "Naganeka of Zuretta",
+      "owner": "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_naganeka-of-zuretta"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "BALLISTA_BOUND_UNLESS_ENACTED",
+      "known_limits": "No second Naganeka, named beast species invented from concept art, or overnight continent crossing."
+    },
+    {
+      "identity": "Anaakca",
+      "owner": "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_anaakca",
+        "CARD_the-darkin-spear",
+        "ANAAKCA_TYPO"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "SPEAR_BOUND_UNLESS_ENACTED",
+      "known_limits": "A Winter’s Claw bearer is conditional. Anaakco/he is a reproduced typo, not an additional person or a change of identity."
+    },
+    {
+      "identity": "Ibaaros",
+      "owner": "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_ibaaros"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "HARPOON_BOUND_UNLESS_ENACTED",
+      "known_limits": "Exact vessel species, manifestation and current Xolaani influence stay unassigned unless legitimately established."
+    },
+    {
+      "identity": "Baalkux",
+      "owner": "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_baalkux",
+        "CARD_the-darkin-staff"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "STAFF_BANDLEWOOD_CONDITIONAL",
+      "known_limits": "Do not invent blood in the tree or universal plant possession. This exception does not give every Darkin the same exit."
+    },
+    {
+      "identity": "Praa",
+      "owner": "character_sources/runeterra_extended/Praa_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_praa-the-breachwalker",
+        "CARD_the-darkin-fan"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "FAN_SPIRIT_REALM_CONDITIONAL",
+      "known_limits": "A call and possible breach are not proof he can cross any sealed dimension, including BELLY."
+    },
+    {
+      "identity": "Styraatu",
+      "owner": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "CARD_styraatu",
+        "CARD_the-darkin-harp"
+      ],
+      "lore_status": "card text reproduced by community sources; actual branch scenario unselected",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "HARP_ZAUN_CONDITIONAL",
+      "known_limits": "Zaun’s recent war does not retroactively enact her discovery. A processing-plant scene belongs to its card scenario."
+    },
+    {
+      "identity": "Cebotaru",
+      "owner": "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_SURVIVOR_FATE_UNKNOWN",
+      "known_limits": "Later weapon, imprisonment, modern body and location are not established."
+    },
+    {
+      "identity": "Valeeva",
+      "owner": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT",
+        "VALEEVA_RELATION"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_SURVIVOR_FATE_UNKNOWN",
+      "known_limits": "Secondary creator-attributed Varus kinship does not settle biology. It cannot re-admit excluded Varus."
+    },
+    {
+      "identity": "Ta’anari",
+      "owner": "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "No living cameo, modern weapon or returning duel assigned."
+    },
+    {
+      "identity": "Xuuyan",
+      "owner": "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "No resurrection or present-day weapon location inferred."
+    },
+    {
+      "identity": "Syphax",
+      "owner": "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "War memories do not establish a modern host or complete combat kit."
+    },
+    {
+      "identity": "Zigantus",
+      "owner": "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "Physical symbolism alone gives no quantified power comparison."
+    },
+    {
+      "identity": "Shabaka",
+      "owner": "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "Foresight is not complete future knowledge or a resurrection mechanism."
+    },
+    {
+      "identity": "Shabake",
+      "owner": "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "Keep the two identities distinct without manufacturing later histories."
+    },
+    {
+      "identity": "Enakai",
+      "owner": "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt",
+      "review_type": "new dedicated application dossier with source/branch distinction",
+      "public_sources": [
+        "TWILIGHT"
+      ],
+      "lore_status": "bounded historical passages and inherited history",
+      "voice_status": "original interpretation plus retained text; not audio certified",
+      "appearance_status": "textual/inherited reference, not new complete visual inspection",
+      "branch_status": "ANCIENT_CONFIRMED_DEAD_HISTORICAL",
+      "known_limits": "Prior fellowship and interest in hearing Ta’anari do not erase his death."
+    },
+    {
+      "identity": "Falkor (The NeverEnding Story, 1984 film)",
+      "owner": "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt",
+      "review_type": "new bounded character fidelity dossier by franchise with source/branch distinction",
+      "public_sources": [
+        "PBS Wishbone / Nickelodeon Doug source or secondary franchise descriptions as in full dossier"
+      ],
+      "lore_status": "baseline only; no canonical appearance in Runeterra or shared knowledge",
+      "voice_status": "not continuously auditioned; honor original character or nonverbal signaling",
+      "appearance_status": "textual source baseline; no full source-audiovisual inspection certified",
+      "known_limits": "No automatic bloodshed, forced fair fight, crossover arrival or extra companion participant."
+    },
+    {
+      "identity": "Wishbone (PBS Wishbone)",
+      "owner": "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt",
+      "review_type": "new bounded character fidelity dossier by franchise with source/branch distinction",
+      "public_sources": [
+        "PBS Wishbone / Nickelodeon Doug source or secondary franchise descriptions as in full dossier"
+      ],
+      "lore_status": "baseline only; no canonical appearance in Runeterra or shared knowledge",
+      "voice_status": "not continuously auditioned; honor original character or nonverbal signaling",
+      "appearance_status": "textual source baseline; no full source-audiovisual inspection certified",
+      "known_limits": "No automatic bloodshed, forced fair fight, crossover arrival or extra companion participant."
+    },
+    {
+      "identity": "Porkchop (Doug)",
+      "owner": "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt",
+      "review_type": "new bounded character fidelity dossier by franchise with source/branch distinction",
+      "public_sources": [
+        "PBS Wishbone / Nickelodeon Doug source or secondary franchise descriptions as in full dossier"
+      ],
+      "lore_status": "baseline only; no canonical appearance in Runeterra or shared knowledge",
+      "voice_status": "not continuously auditioned; honor original character or nonverbal signaling",
+      "appearance_status": "textual source baseline; no full source-audiovisual inspection certified",
+      "known_limits": "No automatic bloodshed, forced fair fight, crossover arrival or extra companion participant."
+    },
+    {
+      "identity": "Early Cuyler (Squidbillies; provisional)",
+      "owner": "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt",
+      "review_type": "new bounded character fidelity dossier by franchise with source/branch distinction",
+      "public_sources": [
+        "PBS Wishbone / Nickelodeon Doug source or secondary franchise descriptions as in full dossier"
+      ],
+      "lore_status": "baseline only; no canonical appearance in Runeterra or shared knowledge",
+      "voice_status": "not continuously auditioned; honor original character or nonverbal signaling",
+      "appearance_status": "textual source baseline; no full source-audiovisual inspection certified",
+      "branch_status": "PROVISIONAL_EARLY_CUYLER_NAME_NEEDS_AUTHOR_CONFIRMATION",
+      "known_limits": "No automatic bloodshed, forced fair fight, crossover arrival or extra companion participant."
+    },
+    {
+      "identity": "Meatwad (Aqua Teen Hunger Force)",
+      "owner": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "review_type": "new bounded character fidelity dossier by franchise with source/branch distinction",
+      "public_sources": [
+        "PBS Wishbone / Nickelodeon Doug source or secondary franchise descriptions as in full dossier"
+      ],
+      "lore_status": "baseline only; no canonical appearance in Runeterra or shared knowledge",
+      "voice_status": "not continuously auditioned; honor original character or nonverbal signaling",
+      "appearance_status": "textual source baseline; no full source-audiovisual inspection certified",
+      "known_limits": "No automatic bloodshed, forced fair fight, crossover arrival or extra companion participant."
+    },
+    {
+      "identity": "Charles Manson (surreal Charles mechanical fish transformation)",
+      "owner": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "review_type": "author-authored alternate fictional scene fidelity ONLY; not a factual biography or audiovisual fidelity audit",
+      "owner_readable": true,
+      "profile_bytes": 3759,
+      "finding": "One sign transforms into one physical houseguest; does not obtain magic/cult influence; recurring entitlement and physical access rules; after completion of Chris five matchups only.",
+      "new_public_crosscheck": [],
+      "source_evidence": "Direct user authored fictional crossover instructions, 7 Oct 2026, not externally documented life facts.",
+      "open": [
+        "Exact supernatural cause of one-off morph not established",
+        "No fictional Charles Manson voice audition requested or completed"
+      ]
+    }
+  ],
+  "narrator_review": {
+    "identity": "Black Mimir",
+    "owner": "character_sources/Black_Mimir_Narration_Source.txt",
+    "finding": "Existing Scottish/Celtic/fallible narration and bounded Deadpool exception retained; no new voice-clone or performed audition claim."
+  },
+  "release_scope": "Source and continuity audit; not blanket performance approval.",
+  "total_S3_cards": 15,
+  "completed_S3_cards": 4,
+  "remaining_S3_cards": 11
+}

@@ -1,0 +1,1641 @@
+      "scene_routes": [
+        {
+          "episode": "VI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 22
+        },
+        {
+          "episode": "VII.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 25
+        },
+        {
+          "episode": "VII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 26
+        },
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Baalkux",
+      "source": "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "STAFF_BANDLEWOOD_TRACK",
+      "entry_or_information_route": "A Chirean salvage comparison leads to a buyer's existing separate request for Bandlewood. A short Bandle-side scene establishes the staff and an ordinary caretaker noticing a dangerous growth change.",
+      "motive": "Extend influence into living wood through the actual contact his prison permits.",
+      "conflict": "No newly invented infinite wood-body, arbitrary doorway into BELLY or full transported yordle civilization.",
+      "decisive_choice": "The caretaker removes a newly contacting root or cancels a graft rather than burning all Bandle City or sending the staff to Chris. Any control already achieved remains real.",
+      "consequence": "The buyer's belief that plant matter makes a Darkin harmless is exposed as wrong, preventing an easy workaround to other refused hosts.",
+      "planned_resolution": "The attempted expansion is stopped locally; the staff remains in its unusual prison and the buyer receives a refused delivery.",
+      "episode_numbers": [
+        21,
+        24,
+        32,
+        41,
+        46
+      ],
+      "placements": [
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 24,
+          "episode": "VII.2",
+          "r": [
+            173,
+            176
+          ],
+          "d": [
+            321,
+            324
+          ],
+          "location": "Bilgewater harbor defenses",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VII.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 24
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Praa",
+      "source": "character_sources/runeterra_extended/Praa_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "FAN_AT_SPIRIT_THRESHOLD",
+      "entry_or_information_route": "Lee Sin's bounded records identify a guarded spiritual crossing; a local keeper notices the fan-linked disturbance before the Kaze/Yone crisis.",
+      "motive": "Reach the physical world through a legitimate breach and serve his actual aims.",
+      "conflict": "This closure does not grant Kaze spirit portals or establish that every Darkin can leave any sealed dimension.",
+      "decisive_choice": "The keeper closes that specific threshold while Yone fights the threat and the Sins pursue a separate weapon objective. Praa can oppose closure only through his actual access.",
+      "consequence": "Yone has a concrete reason to change objective during the first Kaze confrontation, rather than a contrived mercy interruption.",
+      "planned_resolution": "The physical crossing is denied; Praa and the fan remain in their source-consistent realm unless a valid actual manifestation changes it.",
+      "episode_numbers": [
+        32,
+        35,
+        37,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 35,
+          "episode": "IX.3",
+          "r": [
+            292,
+            296
+          ],
+          "d": [
+            440,
+            444
+          ],
+          "location": "Ionian monastery approach and contested crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "IX.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 35
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Styraatu",
+      "source": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "HARP_UNEARTHED_ZAUN_TRACK",
+      "entry_or_information_route": "A Chirean crew physically reaches the buried harp after the industrial conflict opens the shaft. Its anger precedes any buyer's influence.",
+      "motive": "Turn a genuine discovery into a chance to lash out and escape.",
+      "conflict": "No literal game-keyword damage, instant destruction of all Zaun or undocumented Chirean vessel.",
+      "decisive_choice": "A salvager's contact is interrupted before the intended body takeover completes; Chris chooses containment over a spectacular living musical collectible.",
+      "consequence": "The failed acquisition costs the buyer money and forces a different final control plan. Chris's reaction pays off Charles's living-collectible catastrophe without repeating it.",
+      "planned_resolution": "Physical custody goes from the shaft to a separately isolated carrier and then a reached qualified keeper. No hidden transfer into the later Noxian facility is assumed.",
+      "episode_numbers": [
+        21,
+        32,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Cebotaru",
+      "source": "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "ANCIENT_SURVIVOR_CURRENT_FATE_UNKNOWN",
+      "entry_or_information_route": "The real gathering account records a survivor rather than a present address. A current broker sells a supposed Cebotaru relic without credible provenance.",
+      "motive": "Only his historically evidenced war aims can be narrated as known.",
+      "conflict": "No invented modern weapon, host, resurrection or name-to-object identification.",
+      "decisive_choice": "The Sins refuse to accept the label as a person. A paid authenticity test establishes that the seller cannot substantiate it; it does not prove Cebotaru is dead.",
+      "consequence": "The rejected purchase denies the patron another falsely promised Darkin. The record teaches the audience why unknown and dead are different.",
+      "planned_resolution": "The fraudulent sale and its actual loss are resolved; Cebotaru's current fate remains unknown.",
+      "episode_numbers": [
+        32,
+        38,
+        41,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Valeeva",
+      "source": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "ANCIENT_SURVIVOR_CURRENT_FATE_UNKNOWN",
+      "entry_or_information_route": "The gathering record identifies her escape. A later translation tries to conflate her with Xolaani; the authenticated text separates them.",
+      "motive": "Her actual ancient pride and survival remain distinct from unverified modern motives.",
+      "conflict": "No active Varus, Valmar or Kai; no invented biological sibling relationship or secret modern instrument.",
+      "decisive_choice": "The knowledgeable custodian refuses a buyer's convenient identity merge. Kaze cannot acquire two histories by treating two names as one entity.",
+      "consequence": "The Bloodletters dispute proceeds on the correct identity instead of a fabricated sibling or hidden-form reveal.",
+      "planned_resolution": "The false identity claim is disproved; present whereabouts remain unknown.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Ta’anari",
+      "source": "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "A pantherlike god-warrior wanted to end the war.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "He convened the gathering and used the Chalicar with catastrophic consequences.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "The account distinguishes his loss of divine power and subsequent killing from the other deaths.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Xuuyan",
+      "source": "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "An enormous turtlelike warrior rejected the old fellowship.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "His attack on Ta'anari escalated the gathering into lethal combat.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "His physical killing occurs before the later celestial destruction, demonstrating that these are not identical death mechanisms.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Syphax",
+      "source": "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "A veteran could not call the Void campaign glorious after its losses.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "His refusal of nostalgic heroism exposes the gulf between survivors.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "He dies in the gathering catastrophe; his criticism remains meaningful without a living ghost delivering it.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Zigantus",
+      "source": "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "The bullheaded warrior was part of the distrustful assembly.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "His attempt to flee does not overcome the celestial event.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "The account records his death rather than quietly listing him as another hidden weapon.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Shabaka",
+      "source": "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "One of the ravenlike seer twins could perceive possible futures.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "The warning/vision did not become universal certainty or physical escape.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "His death undercuts the patron's claim that foresight guarantees control.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Shabake",
+      "source": "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "The other seer twin is a separate named person, not an alias.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "Shared prophetic capacity did not erase vulnerability to the gathering's collapse.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "Her/his pronouns remain source-checked before prose; the distinct death is preserved without inventing a separate modern weapon.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Enakai",
+      "source": "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "CONFIRMED_HISTORICAL_DEAD",
+      "entry_or_information_route": "An authenticated gathering account is explained in short connected passages while the Sins decide whether to trust another promised unity.",
+      "motive": "The tigerlike veteran retained dignity and could hear a plea for unity.",
+      "conflict": "No resurrection, present voice, invented weapon or compulsory individual flashback. Preserve actual source sequence and keep unsupported details unknown.",
+      "decisive_choice": "Willingness to consider peace did not spare him from the chosen destructive method.",
+      "consequence": "The history changes the live custody decision and the audience's understanding of forced harmony. It is not a seven-page biography pause.",
+      "planned_resolution": "His death complicates simplistic claims that everybody killed at the gathering deserved the same fate.",
+      "episode_numbers": [
+        32,
+        38,
+        46
+      ],
+      "placements": [
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Falkor (The NeverEnding Story, 1984 film)",
+      "source": "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "entry_or_information_route": "Matt returns by his ordinary two voyages with a real witness chain. A private recovery crew pursues the shipment, and a recently displaced luckdragon is helping travelers at the same port. Location: Noxian port, road station and airborne freight crossing. Talon has a paid identity target; Katarina is investigating which Noxian patron is exceeding a mandate. Neither automatically takes the other's side. Matt provides facts, not universal moral orders to the Sins.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Talon has a paid identity target; Katarina is investigating which Noxian patron is exceeding a mandate. Neither automatically takes the other's side. Matt provides facts, not universal moral orders to the Sins.",
+          "Falkor attempts to lift an endangered wagon whose locked compartment contains the gang's seized property. The conflict is a short creature-versus-creature contest over access, not Falkor becoming a sadistic hunter.",
+          "A dropped load or exposed person changes the objective. The physical rescue and property separation change their immediate positions but do not end the selected fatal encounter; no mind-reading dog subtitles or omnipotent luck.",
+          "The exposed person or load can change the immediate rescue situation without ending this fight nonlethally. No omnipotent luck or miraculous after-death escape. The dead luckdragon's fall wrecks real cargo and denies travelers a helper; Matt sees that consequence without automatically commanding the gang or making Falkor secretly evil.",
+          "Thor independently follows the genuine portion of his tablet lead. A delayed written exchange establishes what he learns without bringing him instantly inland."
+        ]
+      },
+      "consequence": "Matt returns around R82 with surviving evidence and its actual custody. the recovery crew fails, the fallen body and broken freight block local access, and travelers remember the loss.",
+      "episode_numbers": [
+        16
+      ],
+      "placements": [
+        {
+          "card": 16,
+          "episode": "V.2",
+          "r": [
+            82,
+            88
+          ],
+          "d": [
+            230,
+            236
+          ],
+          "location": "Noxian port, road station and airborne freight crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 16
+        }
+      ]
+    },
+    {
+      "identity": "Wishbone (PBS Wishbone)",
+      "source": "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Defend a physical found morsel with ordinary canine agency.",
+      "entry_or_information_route": "The patron finances an armed retrieval of the surviving reserve and steals the gang's cargo access. The Sins choose the contractor's payroll and transport equipment as their retaliatory target. Location: Capital freight road, reclaimed yard and wagon court. Riddick has tracked the same convoy for a means of leaving a paid captor; Riven refuses service to its recruiter; Maul bargains for a route contact. None becomes a loyal henchman because the gang attacks the convoy.",
+      "conflict": "Defend a physical found morsel with ordinary canine agency.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Riddick has tracked the same convoy for a means of leaving a paid captor; Riven refuses service to its recruiter; Maul bargains for a route contact. None becomes a loyal henchman because the gang attacks the convoy.",
+          "Wishbone, the independently displaced little PBS dog, defends a found morsel through actual evasion and canine behavior. Preserve the brutal size difference rather than fake a long even contest. Literary imagination is not a shield or combat magic. This is a real selected death, not a harmless food dispute; the caretaker witnesses the corpse and refuses the family's soothing story. No dog thought is translated into spoken dialogue.",
+          "Later Porkchop tries to recover his physical bundle. Do not let the old narrow-gap withdrawal survive as the ending. The second death is distinct, witnessed and consequential; no moral misunderstanding makes it necessary, no comic resurrection or duplicate Porkchop.",
+          "The armed convoy action carries the main conflict: the gang takes accessible critical cargo intact into Billy, destroys the retrieval capability and leaves wages/records with actual custody. Opponents can attack during it; Frank is not secretly a reserve shooter.",
+          "Caretakers retain custody of the two genuinely dead dogs after the gang takes its chosen convoy assets. Witnesses carry separate reports of Wishbone and Porkchop deaths. The contractor loses its pursuit capacity; the families’ grief and anger persist without making every witness share one reputation."
+        ]
+      },
+      "consequence": "The convoy is crippled Corpse custody, bereaved caretakers and conflicting violence reports persist. The cage consignment supplies the next concrete route.",
+      "episode_numbers": [
+        12
+      ],
+      "placements": [
+        {
+          "card": 12,
+          "episode": "IV.2",
+          "r": [
+            56,
+            60
+          ],
+          "d": [
+            204,
+            208
+          ],
+          "location": "Capital freight road, reclaimed yard and wagon court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 12
+        }
+      ]
+    },
+    {
+      "identity": "Porkchop (Doug)",
+      "source": "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Recover his actual bundle through pantomime and physical opportunity.",
+      "entry_or_information_route": "The patron finances an armed retrieval of the surviving reserve and steals the gang's cargo access. The Sins choose the contractor's payroll and transport equipment as their retaliatory target. Location: Capital freight road, reclaimed yard and wagon court. Riddick has tracked the same convoy for a means of leaving a paid captor; Riven refuses service to its recruiter; Maul bargains for a route contact. None becomes a loyal henchman because the gang attacks the convoy.",
+      "conflict": "Recover his actual bundle through pantomime and physical opportunity.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Riddick has tracked the same convoy for a means of leaving a paid captor; Riven refuses service to its recruiter; Maul bargains for a route contact. None becomes a loyal henchman because the gang attacks the convoy.",
+          "Wishbone, the independently displaced little PBS dog, defends a found morsel through actual evasion and canine behavior. Preserve the brutal size difference rather than fake a long even contest. Literary imagination is not a shield or combat magic. This is a real selected death, not a harmless food dispute; the caretaker witnesses the corpse and refuses the family's soothing story. No dog thought is translated into spoken dialogue.",
+          "Later Porkchop tries to recover his physical bundle. Do not let the old narrow-gap withdrawal survive as the ending. The second death is distinct, witnessed and consequential; no moral misunderstanding makes it necessary, no comic resurrection or duplicate Porkchop.",
+          "The armed convoy action carries the main conflict: the gang takes accessible critical cargo intact into Billy, destroys the retrieval capability and leaves wages/records with actual custody. Opponents can attack during it; Frank is not secretly a reserve shooter.",
+          "Caretakers retain custody of the two genuinely dead dogs after the gang takes its chosen convoy assets. Witnesses carry separate reports of Wishbone and Porkchop deaths. The contractor loses its pursuit capacity; the families’ grief and anger persist without making every witness share one reputation."
+        ]
+      },
+      "consequence": "The convoy is crippled Corpse custody, bereaved caretakers and conflicting violence reports persist. The cage consignment supplies the next concrete route.",
+      "episode_numbers": [
+        12
+      ],
+      "placements": [
+        {
+          "card": 12,
+          "episode": "IV.2",
+          "r": [
+            56,
+            60
+          ],
+          "d": [
+            204,
+            208
+          ],
+          "location": "Capital freight road, reclaimed yard and wagon court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 12
+        }
+      ]
+    },
+    {
+      "identity": "Early Cuyler (Squidbillies; provisional)",
+      "source": "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "entry_or_information_route": "The stolen cage consignment identifies a coercive transport operation. Briar is independently confronting a former Black Rose handler there, while the gang wants the handler's valuable stock and debt. Location: Noxian outskirts, transport enclosure and drained marsh. Briar refuses recapture and resents being spoken for. Her restraint, adult curiosity and blood hunger all change the fight. She can oppose a Sin's useful plan rather than arrive grateful and obedient.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Briar refuses recapture and resents being spoken for. Her restraint, adult curiosity and blood hunger all change the fight. She can oppose a Sin's useful plan rather than arrive grateful and obedient.",
+          "Starkiller is being offered a new chain of service for repairs and information; Shang Tsung sells an actual useful treatment while hiding its cost. Each reacts differently to the transport operation failing.",
+          "He boasts, uses his actual weapon/equipment and lunges into a conflict he misjudges. aware family members intervene promptly. No one waits for a fair duel.",
+          "The gang and Briar leave the operation broken but do not hold an admission vote. Briar chooses to remain nearby for a meal and an answer about where she can go, with freedom to leave."
+        ]
+      },
+      "consequence": "First meaningful Briar relationship and a ruined confinement contract. Starkiller rejects replacement ownership; Shang preserves a separate profitable interest.",
+      "episode_numbers": [
+        13
+      ],
+      "placements": [
+        {
+          "card": 13,
+          "episode": "IV.3",
+          "r": [
+            61,
+            67
+          ],
+          "d": [
+            209,
+            215
+          ],
+          "location": "Noxian outskirts, transport enclosure and drained marsh",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 13
+        }
+      ]
+    },
+    {
+      "identity": "Meatwad (Aqua Teen Hunger Force)",
+      "source": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "status": "AUTHOR_SELECTED_FUTURE_ROOMMATE_NO_FATAL_DUEL",
+      "role": "Persistent autonomous unwanted BOYS CLUB roommate after earned physical arrival; not fatality.",
+      "motive": "Genuinely curious about Chris's RDR2 screen, playful cartoon-independent behavior; do not presuppose aggression.",
+      "entry_or_information_route": "Billy buys unspecified meat-containing market food and swallows whole; an unnamed form crawls from stomach acid, reaches Chris through still-OPEN valid physical route/Billy permission. No independent street-following entry.",
+      "conflict": "Chris reacts to another unexpected room occupant; no forced death or encounter.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Audience sees nameless moving acid survivor staged as possible horror.",
+          "Chris pushes little in-game Jack off cliff while saying exact SEE YA CLIFFORD BOY!; video game affordance OPEN.",
+          "Meatwad asks exact how far are you into the game?; Chris turns before visual identity reveal.",
+          "Meatwad survives, stays as Chris's unwanted roommate."
+        ]
+      },
+      "consequence": "Ongoing Chris/Meatwad household dynamic; external holding and Briar arc remain in original V.1 elsewhere.",
+      "episode_numbers": [
+        15
+      ],
+      "placements": [
+        {
+          "card": 15,
+          "episode": "V.1",
+          "r": [
+            75,
+            81
+          ],
+          "d": [
+            223,
+            229
+          ],
+          "location": "Exterior holding and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 15
+        }
+      ],
+      "r9_20261010_author_correction": "Meatwad survives; none of these future beats has been played; acid/gameplay gates open."
+    },
+    {
+      "identity": "Charles Manson (fictional transformed Charles the Fish)",
+      "source": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Exploit the produced fish receipt and PETA bluff for food, drink and lodging.",
+      "entry_or_information_route": "After all five encounters, Chris chooses a quiet RDR2 session. The recovered corpse and chair are physically available outside Billy. Location: BELLY living area and real exterior resting place. Preserve the full Charles-fish morph and exact prior welcome line in its owning source. An actually produced fishmonger receipt has the absurd small print; Charles argues ownership, responsibility and PETA. These are self-serving claims, not new law or a prison that overrides Billy's sovereign release control.",
+      "conflict": "Exploit the produced fish receipt and PETA bluff for food, drink and lodging.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Preserve the full Charles-fish morph and exact prior welcome line in its owning source. An actually produced fishmonger receipt has the absurd small print; Charles argues ownership, responsibility and PETA. These are self-serving claims, not new law or a prison that overrides Billy's sovereign release control.",
+          "Chris is too exhausted to debate. The new resident drinks finite Pepsi, eats peanut butter, lies about jobs, and uses reachable acid rather than the bathroom. The fish no longer exists as a duplicate object. Charles is not a Sin.",
+          "Billy sincerely mourns his prehistoric classmate Hawking, remembers the wheelchair whip, sweet jumps and exactly three feet of air, then physically swallows and digests the corpse and chair. Metal residue/time and actual routing remain. Chris doubts Billy's sincerity while the audience can see genuine grief. Kaze laughs; the others retain separate responses.",
+          "Frank is exterior before the farewell, so leaving does not require an invented exit from BELLY. His only spoken farewell line is exactly “jesus christ, this gang is fucked, i got ptsd but this shit is where i draw the line”. Next morning before anyone else wakes, he is already gone. No extra exit POV, letter dialogue, cameo, rescue or later duel.",
+          "In a later quiet beat Chris reaches a child-Jack game scene, stops, and closes the game without deleting his save. Someone can sit with him without a punchline. The roommate joke and sincere loss coexist, not one cancelling the other."
+        ]
+      },
+      "consequence": "Frank is permanently off-page after enactment. Charles remains a nuisance resident. Chris's first arc closes with losses and changed family life, not a clean reset.",
+      "episode_numbers": [
+        10,
+        15,
+        46
+      ],
+      "placements": [
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 15,
+          "episode": "V.1",
+          "r": [
+            75,
+            81
+          ],
+          "d": [
+            223,
+            229
+          ],
+          "location": "Exterior holding and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "V.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 15
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Busta Rhymes (fictional, conjoined with Brian)",
+      "source": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Individually motivated participant in the linked conflict below.",
+      "motive": "Thank Chris for freedom, offer a solid and leave with his conjoined companion.",
+      "entry_or_information_route": "The last exchange counterparty is the man calling himself Colm. Chris's grief makes him insist on a direct answer and hesitate before violence; the contact chooses a genuine armed betrayal to retain money, not an accidental familiar face. Location: The exchange's remaining inland contact and courtyard. Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+      "conflict": "Thank Chris for freedom, offer a solid and leave with his conjoined companion.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+          "The fictional scientist is in his wheelchair and speaks through synthesis. His astronomical self-destruct boast promises a black hole; the device instead produces the user-selected bowel catastrophe, expelling full-sized Busta with a miniature adult Brian physically joined at the shoulder. No true blast destroys the chair, no medical reality is asserted, and Hawking dies from the earlier wound.",
+          "Busta thanks Chris for freeing him and offers a solid. Brian hijacks the moment with pride about being attached to Busta, returning after Kaze's offscreen killing, and future DJ/training threats. This return is the narrow fictional exception; no completed training, new power or omniscient plot access.",
+          "The then-current Sins roast Brian through their actual personalities and perception channels. Chris/Billy switch if Billy's exterior contribution requires it; Chris speaks through the real banjo route. Brian responds to the interruptions rather than reciting a source-engine checklist.",
+          "Brian says exactly “alrightt babe lets get outta here. time to spin some fucken drum and bass.” Busta chooses to leave with Brian still conjoined. The family secures Hawking's actual corpse and the same wheelchair. Billy's recognition starts when he can perceive the revealed person, not after an artificial weeks-long secret."
+        ]
+      },
+      "consequence": "Busta and Brian leave; gratitude is an uncalled favor, boasts are unfulfilled. Hawking is dead; corpse and chair remain for the memorial. All five Chris encounters now have actual resolutions in the future sequence.",
+      "episode_numbers": [
+        9
+      ],
+      "placements": [
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        }
+      ]
+    },
+    {
+      "identity": "Brian (fictional, conjoined on Busta Rhymes shoulder)",
+      "source": "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "Independent tiny adult body and speaking will attached to Busta; sourced over-explanation/branding/music pride, reactive hurt and exact joint exit. No private-life allegations as roast material.",
+      "motive": "Claim prestige through Busta, threaten future DJ/training prowess and respond to the Sins’ actual roast.",
+      "entry_or_information_route": "The last exchange counterparty is the man calling himself Colm. Chris's grief makes him insist on a direct answer and hesitate before violence; the contact chooses a genuine armed betrayal to retain money, not an accidental familiar face. Location: The exchange's remaining inland contact and courtyard. Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+      "conflict": "Claim prestige through Busta, threaten future DJ/training prowess and respond to the Sins’ actual roast.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+          "The fictional scientist is in his wheelchair and speaks through synthesis. His astronomical self-destruct boast promises a black hole; the device instead produces the user-selected bowel catastrophe, expelling full-sized Busta with a miniature adult Brian physically joined at the shoulder. No true blast destroys the chair, no medical reality is asserted, and Hawking dies from the earlier wound.",
+          "Busta thanks Chris for freeing him and offers a solid. Brian hijacks the moment with pride about being attached to Busta, returning after Kaze's offscreen killing, and future DJ/training threats. This return is the narrow fictional exception; no completed training, new power or omniscient plot access.",
+          "The then-current Sins roast Brian through their actual personalities and perception channels. Chris/Billy switch if Billy's exterior contribution requires it; Chris speaks through the real banjo route. Brian responds to the interruptions rather than reciting a source-engine checklist.",
+          "Brian says exactly “alrightt babe lets get outta here. time to spin some fucken drum and bass.” Busta chooses to leave with Brian still conjoined. The family secures Hawking's actual corpse and the same wheelchair. Billy's recognition starts when he can perceive the revealed person, not after an artificial weeks-long secret."
+        ]
+      },
+      "consequence": "Busta and Brian leave; gratitude is an uncalled favor, boasts are unfulfilled. Hawking is dead; corpse and chair remain for the memorial. All five Chris encounters now have actual resolutions in the future sequence.",
+      "episode_numbers": [
+        9
+      ],
+      "placements": [
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        }
+      ]
+    },
+    {
+      "identity": "Bob Ross",
+      "source": "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "A separate real fictional consciousness in Micah's body; gentle creative intent and genuine betrayal in the selected dying interval. His death remains dead.",
+      "motive": "Express gentle creative intent and betrayed trust as a literal separate consciousness dying with Micah.",
+      "entry_or_information_route": "The recovered exchange route identifies a living gunman with Micah's name. Dutch and Arthur independently verify a real sighting; Micah is working for his own pay, not secretly teamed with Jack or apparent Colm. Location: Return road and an inland exchange court. An exchange clerk and Micah's own limited account establish his independent displacement. He recognizes the Dutch/Arthur appropriate to his selected source snapshot but does not know Chris. Bob is literally another consciousness in his body, not a diagnosis that supposedly makes people violent.",
+      "conflict": "Express gentle creative intent and betrayed trust as a literal separate consciousness dying with Micah.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "An exchange clerk and Micah's own limited account establish his independent displacement. He recognizes the Dutch/Arthur appropriate to his selected source snapshot but does not know Chris. Bob is literally another consciousness in his body, not a diagnosis that supposedly makes people violent.",
+          "Micah tries to exploit Chris's fan knowledge and Arthur's hesitation to escape with the exchange's money. His gun skill, deceit and selfish survival make the confrontation dangerous without granting superhuman parity.",
+          "Bob becomes directly audible when Micah's cruelty conflicts with his wishes. Chris has evidence of the second person but not a convenient nonlethal extraction method. Micah commits to armed action and Chris chooses the fatal shot. Preserve any genuinely available alternative instead of claiming automatic lethal necessity; no established safe Bob extraction is a separate question.",
+          "In the dying interval Chris recognizes Bob, and Bob feels personally betrayed. Preserve the exact selected final words: “aint no fucken happy accident, it was never a fucken happy accident, i was wrong”. Micah's agency and Bob's reaction remain separate until both lives end.",
+          "Chris cannot turn this into a collectible victory. Arthur independently decides how to handle the Micah-related papers; Dutch tries to frame the death as closure and encounters actual refusal."
+        ]
+      },
+      "consequence": "Micah/Bob are dead after the enacted outcome; no ghost recreation. Their payment trail reveals a wage convoy protected by another displaced gunman, Jack.",
+      "episode_numbers": [
+        7,
+        8,
+        10,
+        46
+      ],
+      "placements": [
+        {
+          "card": 7,
+          "episode": "III.1",
+          "r": [
+            36,
+            41
+          ],
+          "d": [
+            184,
+            189
+          ],
+          "location": "Return road and an inland exchange court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 7
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Stephen Hawking",
+      "source": "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "role": "The actual fictional identity behind apparent Colm. Brief dying wheelchair/synth-voice reveal, failed self-destruct, Busta/Brian emergence, then real corpse/vehicle custody and Billy's memorial.",
+      "motive": "Fictional dying identity attempts the failed chair self-destruct after the fatal attack; corpse/chair custody follows.",
+      "entry_or_information_route": "The last exchange counterparty is the man calling himself Colm. Chris's grief makes him insist on a direct answer and hesitate before violence; the contact chooses a genuine armed betrayal to retain money, not an accidental familiar face. Location: The exchange's remaining inland contact and courtyard. Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+      "conflict": "Fictional dying identity attempts the failed chair self-destruct after the fatal attack; corpse/chair custody follows.",
+      "decisive_choice": {
+        "instruction": "Read the actor-specific choices in this complete shared scene chain; other actors retain their separately attributed choices.",
+        "scene": [
+          "Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+          "The fictional scientist is in his wheelchair and speaks through synthesis. His astronomical self-destruct boast promises a black hole; the device instead produces the user-selected bowel catastrophe, expelling full-sized Busta with a miniature adult Brian physically joined at the shoulder. No true blast destroys the chair, no medical reality is asserted, and Hawking dies from the earlier wound.",
+          "Busta thanks Chris for freeing him and offers a solid. Brian hijacks the moment with pride about being attached to Busta, returning after Kaze's offscreen killing, and future DJ/training threats. This return is the narrow fictional exception; no completed training, new power or omniscient plot access.",
+          "The then-current Sins roast Brian through their actual personalities and perception channels. Chris/Billy switch if Billy's exterior contribution requires it; Chris speaks through the real banjo route. Brian responds to the interruptions rather than reciting a source-engine checklist.",
+          "Brian says exactly “alrightt babe lets get outta here. time to spin some fucken drum and bass.” Busta chooses to leave with Brian still conjoined. The family secures Hawking's actual corpse and the same wheelchair. Billy's recognition starts when he can perceive the revealed person, not after an artificial weeks-long secret."
+        ]
+      },
+      "consequence": "Busta and Brian leave; gratitude is an uncalled favor, boasts are unfulfilled. Hawking is dead; corpse and chair remain for the memorial. All five Chris encounters now have actual resolutions in the future sequence.",
+      "episode_numbers": [
+        9,
+        10
+      ],
+      "placements": [
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        }
+      ]
+    }
+  ]
+}

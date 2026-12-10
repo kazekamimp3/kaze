@@ -1,0 +1,53 @@
+{
+  "commit_id": "KAZE-S3-ESKETIT-QAPX-20261008",
+  "status": "AUTHOR_COMMITTED",
+  "author_instruction": "ESKETIT QAPX — this Season 3 release only. Preserve completed work and checks. Leave pre/post-SBU staging separate. No PLAY.",
+  "author_local_time": "2026-10-08T00:27:23-10:00",
+  "scope": "Approve and commit the prepared Season 3 plan/source configuration; local status/routing repairs and dependent metadata only.",
+  "predecessor_release": {
+    "file": "KAZE_S3_REVIEWED_FULL_PLOT_RELEASE_20261008.zip",
+    "sha256": "5d0ef631506089b8683dea86216b0842e65d44231f8d48cedeb61c6701a9a497",
+    "retained_validation_checks": 32,
+    "retained_archive_verification": {
+      "passed": true,
+      "file": "KAZE_S3_REVIEWED_FULL_PLOT_RELEASE_20261008.zip",
+      "sha256": "5d0ef631506089b8683dea86216b0842e65d44231f8d48cedeb61c6701a9a497",
+      "members": 415,
+      "zip_crc_verified": true,
+      "every_member_manifest_hash_verified": true
+    }
+  },
+  "approved_configuration": {
+    "cards": 46,
+    "acts": 11,
+    "played": 4,
+    "unwritten": 42,
+    "count_origin": "ASSISTANT_PROPOSED_SUBSEQUENTLY_USER_APPROVED",
+    "plan": "topic_sources/Season_3_Full_46_Card_Master_Plan.txt",
+    "kaze_geographic_damage": "Required with intact kit and persistent consequences",
+    "jack": "Chris kills adult RDR1 Jack; real options/agency/grief retained"
+  },
+  "preserved_boundaries": {
+    "last_delivered": "S3 II.1 D173/R25",
+    "next_unwritten": "II.2 planned D174/R26",
+    "story_accepted_by_commit": false,
+    "story_time_advanced": false,
+    "played_episode_generated": false,
+    "separate_SBU_committed": false,
+    "live_project_installed": false,
+    "drive_upload_claimed": false,
+    "image_generation": "PAUSED"
+  },
+  "gates_retained": [
+    "Independent Aatrox/Fiddlesticks identity restoration",
+    "Zaahen body/chronology",
+    "Mordekaiser entry/return/sealing",
+    "Meatwad exact lethal construction",
+    "Eyehole near-fatal scene mechanics",
+    "Magneto selected complete issue",
+    "Nimbus unperformed audiovisual review",
+    "Early Cuyler remains provisional"
+  ],
+  "qapx_report": "KAZE_S3_ESKETIT_QAPX_REPORT_20261008.json",
+  "qapx_scope": "Preserve predecessor checks; execute delta/state/routing/content-preservation tests for this commit. No re-research, scene generation or performance certification."
+}

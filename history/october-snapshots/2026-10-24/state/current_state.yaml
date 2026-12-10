@@ -1,0 +1,251 @@
+branch_id: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+status: QAPX_E32_NEWER_PROJECTION_PREPARED_NOT_UI_INSTALLED
+authoritative_owner: state/E32_Current_QAPX_20261019.json
+chronology_contract:
+  continuity_anchor: Immediately after confirmed Billy Special 5 at the existing Noxian campfire.
+  next_listening_cursor: 'New main Season 3 Episode 1: newly written early Chris arc before that retained campfire.'
+  why_two_positions: An already-established later campfire and a requested fresh telling of earlier duels are
+    separate narrative positions. Earlier scenes use earlier actor knowledge, membership, inventory and injuries.
+    The Specials are not moved backward or replayed.
+  retelling_rule: Retell the five selected encounters with the complete updated character, mechanics, psychology,
+    voice and storytelling owners. Old prose is archived evidence, never a script to replay. Retain author-locked
+    outcomes/quotes and only the causal endpoints needed for the retained campfire/selected identity history.
+    New scene construction must preserve choices, valid mechanics and consequences.
+  no_duplicate_effects: One identity, one event, one resulting body/item/transfer. No rematch, mass resurrection,
+    duplicate rewards, double ability gain, in-world reset memory or additional past encounter is created.
+  other_old_S3: All unretained Season 3 events, including events earlier than the campfire in abandoned versions,
+    are excluded. The campfire exception does not preserve a whole old chronological prefix.
+  fresh_continuation: After the requested early retellings and their necessary transition, continue from the retained
+    campfire with all other selected S3 developments prospective. No automatic replay of the Specials or old main
+    episodes.
+  dates:
+    retained_S2_finale_D: 120
+    retained_ordinary_Noxus_passage_days: 28
+    historical_Noxus_arrival_D: 148
+    campfire_absolute_D: null
+    campfire_R: null
+    rule: Do not print old D215/R67 or later D293/R145 as a verified reset clock. Retelling scene dates require
+      causal reconciliation; reset WORK advances zero story days.
+retelling_entry:
+  location: Noxus, at the beginning of Chris’s selected five-encounter opening. Coastal access must be established
+    for Eyehole/Nimbus; never move the inland capital to the sea.
+  members:
+  - Kaze
+  - Chris
+  - Billy
+  - Arthur
+  - Daniel
+  - Frank Castle
+  exact_micro_positions: Not instantiated; no new opening scene written.
+  Frank: Voluntary S2 member. His selected earlier departure is reached through the retold transition; do not
+    start him already conjoined or recoverable.
+  Zid: Same original Zion/Sid identity retained; Special 4 reinstatement has not yet happened from the earlier
+    scene viewpoint.
+  Charles: Use the pre-morph single mechanical fish sign before the selected transformation; no duplicate living
+    Manson or sign.
+  Meatwad: Entry is now explicitly queued after Charles in the new telling; no earlier arrival, duplicate or premature
+    household memory. The living-household configuration at the retained anchor remains.
+  actor_knowledge: S1–2 knowledge plus information actually available by the early scene. No campfire revelations,
+    disguise spoilers, Bob discovery, later alliances, future enemy outcomes or modern outline knowledge.
+  wants: Chris’s selected opening begins from his own interest in accessible loot. The family travels and pursues
+    its own interests and freedom; no imposed mission commander, compulsory involvement or forced spectator role.
+campfire_anchor:
+  location: Noxus, existing campfire immediately after confirmed Special 5; no unsupported named city, new house
+    or Zaun relocation.
+  members:
+  - Kaze
+  - Chris
+  - Billy
+  - Arthur
+  - Daniel
+  - Zid
+  residents_not_members:
+  - Charles Manson
+  - Meatwad
+  physical_state: Billy exterior with his banjo; full-sized Chris inside BOYS CLUB/workshop with the gifted Godzilla
+    spine. Others retain their confirmed camp presence; no episode action added.
+  relationships:
+    Zid: Reinstated in confirmed Special 4; same Zion genuinely fused with Sid, not a duplicate or new recruit.
+    Chris_Billy: Two independent persons, one exterior body, real bond and shared history; Billy owns custody/routing.
+    Frank: Has left after the Chris arc. Later author-approved return remains available; the superseded never-return
+      ban is not restored. No current conjoining/separation at this anchor.
+    Briar: Independent; first interaction and voluntary unanimous admission pending.
+    Rick_Morty: Neither admitted yet; separate future decisions, not automatic package membership.
+    Charles_Meatwad_Chris: Preserve approved Shake/Meatwad/Frylock relationship dynamics without replacing identities/voices;
+      full BOYS CLUB access and Charles dedicated banjo station.
+    Brusta: Full adult Busta plus miniature adult Brian, separate minds, conjoined from retained Hawking dependency.
+      Confirmed Special 2 visit and permanent Brusta Thymes name remain; uncalled social favor to Chris. No command
+      token.
+    Sins: Chosen family of independent outlaws; refusal and unanimity matter. No obligatory Kaze command structure.
+    Dutch_Bob: Bob Ross is Dutch’s twin brother. Retain the source-approved shared Micah body and actual death/grief
+      dependency; no unrelated cameo or random bereavement.
+  custody_and_possessions:
+    Chris:
+    - Gifted Godzilla spine
+    - Gifted crucifix and crown
+    - Existing home/workshop/gaming equipment with pre-S3 salvage and source-valid access
+    - Author-approved Subaru 22B/X-wing single-vehicle configuration and independent R2
+    Billy:
+    - Mother’s banjo
+    - Black-scaled trophy cowboy hat
+    - Retained nails and spoon
+    - Existing secure BELLY storage and prison under Billy control
+    single_corpses_and_intake:
+    - 'Retained adult Jack/Clifford identity: one corpse following the selected Chris fatal encounter; no current
+      revived second body.'
+    - Hawking and same chair consumed in the retained transition; Brusta was not swallowed with them.
+    - Special 4 Scrat/acorn intake retained; no unsupported digestion/death assertion.
+    Brusta:
+    - Brian’s real unfired ray gun
+    - Phone with Brusta Thymes name; no invented stock or new powers
+    excluded: No old S3 cash balances, later houses, museum collections, boat/cargo prizes, Draven/Olaf weapons,
+      new notebook custody, later vehicle damage/fuel totals or Rick-made anatomy carried by outline wording.
+    unknown_quantities: Keep finite resources and prior holdings; do not invent exact ammo, fuel, cash, food,
+      inventory quantities or recovery percentages.
+  knowledge:
+    camp_listeners: Only what each actually witnessed/heard in the confirmed Specials and retained transition.
+      Billy’s private prehistory is not universal knowledge.
+    Chris: Retained Special gifts and conversations are known at this anchor; the spine is a trophy/workpiece,
+      not an already completed weapon.
+    Brusta: Knows actual prior interactions and the uncalled favor; no knowledge of future Sins scores or Briar/Rick
+      membership.
+    remote_actors: No shared campfire knowledge, fresh reports, telepathy or universal news. Mimir narration does
+      not inform characters.
+    superseded_S3: No memories or inferences derived solely from inactive manuscripts.
+  Charles_warden: Not appointed; volunteering/title, actual signatures by Chris and Billy, resources and construction
+    remain future. Monitor/access configuration is not prison control.
+  next_action: Unwritten; no episode or new physical act generated.
+availability:
+  Kaze: Full psychology/voice retained. Darkin, CASA, BLACKLIGHT/Black Marrow, Warwick-derived senses/recovery,
+    complete Sukuna/Shrine, independent Soul Architecture, right Sharingan/Black Fire, Nightmare and nonconflicting
+    earned physical/energy/adaptation functions remain under full owners. Saiyan/Majin ancestry, Buu package,
+    BLACKCURRENT/all electrical derivatives, Rinnegan/all dependent functions including Swap, and Kaze League
+    demon packages except Nightmare are removed. Earlier Soul Harvest, portals, generic Ki projectiles and extra
+    BLACKLIGHT weapon/elastic combat removals remain. Blood is thick, black and oozing. Matching left Eternal
+    Mangekyo remains proposed; no Susanoo or replacement birth race granted. No story event or clock changed.
+  Chris: Earlier earned serum healing retained; human running and full firearms/DeadEye/Teemo/chef/engineering
+    owners remain. Updated one Subaru/X-wing/R2 configuration is permanent, not a new acquisition quest. No future
+    first-drive memories or duplicate vehicle.
+  Billy: Earlier evolved 10ft6in/1700lb baseline and green blood. Full established immortality, no unconsciousness,
+    size-independent BELLY, real intake/contact, one exterior, secure storage and CLEAR MEAT protections. Rick’s
+    12ft6in/3000lb biomechanical body and 20m tongue remain selected future, not available at either opening position.
+  Arthur_Daniel: Preserve full pre-S3 earned builds, identity, psychology, speech and relationships. No new S3-only
+    form/item/technique inferred from a late current-status sentence. forms follow actual active-state voice rules.
+  permanent_update_rule: Later author-approved abilities/removals, voices, dynamics and vehicle/access configurations
+    survive by their explicit source scope. Descriptions of earned episode results do not become permanent updates
+    merely because copied into a character owner.
+  owner_requirement: This availability reconciliation is not a replacement for full mechanic, psychology or voice
+    owners. Resolve complete relevant owners before PLAY; read every material dependency without repeating unrelated
+    research.
+retained_world:
+  S1_S2: Unchanged, with actual injuries, deaths, relationships, property and institutional consequences.
+  deaths:
+  - Vi
+  - Jinx
+  - Caitlyn
+  - Ekko
+  - Warwick/Vander
+  - Viktor destroyed
+  - Ambessa
+  White: Alive; real cure, dominant Zaun business and initial Bilgewater foothold retained from S2. No resurrection
+    scene; his superseded S3 death is simply not this branch’s history.
+  Death_Note: Last retained S2 actual main book/fragment custody with White; watch separately evidenced and not
+    given to Sins by reset. Later notebook ownership/contact/Ryuk visibility changes reset.
+  independent_actors: Jesse remains free, 47 paid and independent, Ryuk source-bound. No automatic loyalty or
+    information transfer.
+  Thor_serpent: One closed shared D120 arrival retained. Later S3 bargains, map/letter acquisitions, fights and
+    positions reset; no duplicated crossing or guaranteed return portal.
+  S3_only_deaths: Draven, Olaf, Vecna, White and other unretained S3 deaths not established. Consequences require
+    new causes. Older S2 death facts are not undone.
+new_events: []
+inactive_old_branch:
+  filename: THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip
+  library_file_id: libfile_ec3a97f73924819192192e004e51e39e
+  sha256: 2f9e7084a3833b8c419fd0223d53a675b1631bf99d973361d0250b162e17e3db
+  scope: Inactive old Season 3 and exact pre-reset source/rollback snapshot. Not current continuity.
+  source_snapshot_directory: preserved/source_snapshot/
+  old_manuscript_directory: preserved/inactive_old_S3/
+  confirmed_specials_directory: preserved/confirmed_specials/
+  index: PRESERVATION_MANIFEST.json
+  readback: ZIP CRC and exact checkpoint/source hashes verified before saving; Library create succeeded.
+  limits: Recovered standalone E18–45 and versions are preserved. Missing standalone E1–17 are not reconstructed;
+    supplied original history bundles remain intact.
+rule: Read the branch owner first. Historic accepted-events logs and old current-status claims are evidence, not
+  automatic active Season 3 facts.
+latest_sequence_lock:
+  authority: Latest author instruction in this session, 2026-10-16 Honolulu
+  order:
+  - Eyehole Man
+  - Mr. Nimbus
+  - Micah Bell / Bob Ross
+  - adult Jack / Clifford Marston
+  - apparent Colm / Stephen Hawking
+  - Charles Manson transformation and ensuing household fallout
+  - Meatwad arrival
+  - T.P.P. formation shortly afterward
+  Eyehole_Nimbus: Consecutive. Chris’s actual near-fatal Eyehole injury and gear consequences carry into Nimbus’s
+    immediate presence. Real coastal water and actual local police-control adaptation; do not nerf Chris, Teemo
+    or serum.
+  Bob_Dutch: Dutch is Bob Ross’s TWIN BROTHER. Bob’s consciousness shares Micah’s one body after the source-approved
+    voodoo history. Chris hears/recognizes Bob before the fatal final shot; Micah draws and Chris chooses to shoot.
+    He did not seek Bob as his target, but do not falsely make Bob’s presence a discovery only after firing. Bob’s
+    locked betrayed dying words, Dutch’s genuine grief, mangoes and unfinished Tahiti painting remain.
+  Clifford: Clifford Marston is the SAME adult 19-year-old Jack Marston, post-Remember My Family 1914. Keep his
+    actual prior player/Arthur trauma and the permanent Chris-no-remorse characterization. Chris’s deliberate
+    cliff shove is not an accidental fall; one corpse/identity only. Later revival/reconstruction must be actual
+    authorized developments, not a second Jack.
+  Hawking: 'Chris first genuinely hesitates over apparent Colm without knowing the disguise. Only after the fatal
+    wound does the disguise drop: dying Hawking, actual chair, synthesized voice, failed apocalyptic boast. Hawking
+    physically shits out ONE full-sized Busta Rhymes with miniature adult Brian conjoined to his shoulder. Two
+    independent minds, not a portal substitution, arrival beside the chair, detached Brian or duplication. Hawking
+    dies from the original injury. Billy actually recognizes his prehistoric friend through a valid witnessed/audio
+    route as soon as available; no artificial delay to the Specials. Keep real grief, corpse/chair custody, Busta’s
+    uncalled favor, Brian’s roast/locked exit and their departure before the memorial intake.'
+  Charles: 'Only AFTER all five encounters: Chris tries to unwind with RDR2, and the one existing mechanical fish
+    sign transforms into Charles Manson. Preserve the exact line, receipt, source-limited psychology and actual
+    BOYS CLUB presence. No duplicate sign, premature wardenship or new prisoner authority.'
+  Meatwad: 'AFTER Charles: Billy’s bought meat-containing food, whole swallow, the moving portion, a legitimate
+    Billy-controlled internal route, Chris’s supported game-screen cliff beat and exact SEE YA CLIFFORD BOY! followed
+    by Meatwad’s how far are you into the game?'
+  TPP: Forms shortly after Meatwad in the early Noxian movement, not after a long regional tour. Preserve selected
+    actual revival/conjoining, access, separation/reconstruction and communication prerequisites where needed;
+    stage them efficiently rather than asserting them completed or inventing a free mechanism. T.P.P. is Brusta
+    Thymes, the same adult Clifford, and Dutch; Frank remains his own person and is not automatically enlisted.
+    Later rented-HQ/tattoos/rival scores remain future developments.
+  Specials: The five confirmed campfire Specials remain already-established canon and unchanged originals. They
+    are not replayed or reset to unoccurred. Earlier retelling scenes still cannot know later campfire disclosures.
+    No newly retold manuscript is created by WORK.
+author_kit_revision_20261018:
+  scope: Current character configuration and retrieval only; episode/cursor/resources/events unchanged
+  owner: authority/Resolution_Register.json#/sins_kit_revision_20261018
+  historical_mechanics: Old delivered use is preserved as history; no current BLACKCURRENT/Rinnegan/removed-demon
+    grant follows.
+KAZE_ROMANCE_ENABLED: false
+current_work_configuration: state/work/Kaze_Solo_Romance_20261018.json
+latest_delivered_episode: 20
+next_episode: 33
+current_checkpoint: state/episodes/Season_3_Episode_20_Checkpoint_Current.json
+current_female_life_owner: state/work/Female_Roster_Restoration_20261018.json
+female_roster_audit: reference/Female_Roster_Audit_20261018.json
+mode: WORK_NO_PLAY_UNTIL_AUTHOR_REQUEST
+solo_opening_region: Noxus
+champion_region_owner: reference/Female_Champion_Regions_20261018.json
+noxus_research_owner: research/Noxus_Women_20261018.md
+ensemble_focus_rule: Focus pause only; world time and Sins consequences continue.
+explicit_female_dead_exceptions:
+- Grayson
+- Sky Young
+- Cassandra Kiramman
+briar_first_meeting_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+current_author_overlay: authority/QAPX_After_E32_Author_Override_20261019.md
+narrator_from_E33: Deadpool narrator only
+Mimir_current_position: Same head on post-Valhalla Kratos hip; prior main narrator E1–32 historical
+ensemble_paused: false
+focus_mode: ENSEMBLE
+last_delivered_episode: 32
+latest_delivery_status: DELIVERED_PROVISIONAL_AUTHOR_ACCEPTANCE_NOT_ASSERTED
+Teemo_excluded: true
+Dana_Mana_restored_loyal: true
+old_E20_fields: HISTORICAL_ONLY_WHERE_CONFLICTING
+work_story_delta: 0
+

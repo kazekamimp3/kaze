@@ -1,0 +1,309 @@
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s37-SEASONS-2-3
+module_id: objectives
+policy:
+  future_objectives_are_not_survival_armor: true
+  rule: Future objectives may guide planning only among causally supported outcomes. Legitimate combat/actor causality
+    may permanently foreclose them; do not suppress competence, lethal intent, damage or death to preserve a future
+    beat.
+  s37_precedence: Explicit S37 survival/continuation authoring constraints supersede generic no-protection language
+    for the named protected set only; no impossible immunity, actor stupidity or retroactive rescue.
+active:
+- id: FIXED_ENSEMBLE_MEANINGFUL_POV
+  status: active_season_obligation_while_causally_available
+  rule: The committed S2/S3 blueprint assigns season-level portrayal for the selected ensemble while causally available.
+    S2-onset displacement is not an S2 cameo deadline for the S3 cohort. Other admitted roster identities are not
+    automatically added to this selected cast. Meaningful use remains viewpoint-bearing action/consequence; coverage
+    never creates survival, access or fight delay. Explicit S37 authoring protections are separately owned.
+- id: BILLY_CLOSED_29
+  status: future_objective
+  recognition_rule: Once Billy legitimately knows and recognizes an exact listed target with real opportunity, he
+    attempts to swallow on sight; no auto-hit.
+  completion_rule: exact intended incarnation swallowed + Chris obtains target-specific value
+  egress_rule: Billy owns current BELLY OF THE BILLY egress; no independent prisoner escape
+  refusal_escalation: Chris may call Kaze; Kaze acts independently
+  no_survival_armor: If legitimate causality permanently removes a target before completion, preserve the result
+    and reclassify the objective unless an established return route reopens it.
+- id: BANDLE_DIRECT_TEEMO_REVEAL
+  status: later_causal_destination_not_Act_I_opening
+  rule: Bandle must directly encounter Catfish Billy as Teemo's killer and exterior Chris carrying THE CRITIC with
+    Teemo soul-consciousness, preserving distinct reactions and Teemo's reunion response.
+  no_survival_armor: This destination never grants Billy/Chris/Teemo/Bandle actors survival, access, hesitation
+    or immunity. If legitimate accepted causality permanently forecloses the exact route, preserve the result and
+    reclassify rather than rig causality.
+- id: CATFISH_PENITENTIARY_CUMULATIVE_GROWTH
+  status: active_season_causal_thread
+  rule: Legitimate Billy captures may cumulatively grow MEAT CANYON into CATFISH PENITENTIARY with persistent inmate
+    society/history and on-camera scenes when materially active; no prisoner quota, fabricated inmate or prestige-based
+    capture.
+  no_survival_armor: Prison growth never spares or captures someone merely because the thread needs inmates; population
+    follows actual Billy choices and causality.
+- id: KAZE_OUTSTANDING_RUNETERRA_ASSIMILATIONS
+  status: future_objective
+  targets:
+  - Atakhan
+  - Camphor
+  - Aurelion Sol
+  - Bel'Veth
+  - Evelynn
+  - Shaco
+  rule: legitimate encounter/access/target-specific qualifying route required; no in-world checklist, forced choreography
+    or target survival protection
+- id: THE_COUNT_MAIN_CHARACTER_TRYOUTS_AND_EMERGENCY_HANDOFFS
+  status: future_presentation_objective_while_causally_available
+  rule: Each returning main character should receive at least one meaningful Arthur-authorized THE COUNT tryout
+    when legitimate opportunity/operation exists; repeat use is allowed. If Arthur cannot use it, an already-authorized
+    character may take over. Kaze first authorized use is a major episode event.
+  no_survival_armor: This objective never protects a character, forces access, teleports THE COUNT, suppresses combat,
+    or guarantees an opportunity; retire/reclassify if causality permanently forecloses a route.
+- id: CHRIS_VIOLET_ASCENDANCY_ONSCREEN
+  status: DELIVERED_PROVISIONAL_VII_2_COMPLETE_DO_NOT_REPLAY
+  rule: Successful administration is already reconciled from repaired VII.2; current-state evidence controls. Billy
+    evolution VII.3 is already delivered.
+  no_survival_armor: No participant, material or desired outcome is protected from actual causality.
+  timing_owner: state/current_state.yaml#/chris_catfish_billy
+- id: CHRIS_HIDDEN_BLADE_BUILD
+  status: CHECK_CURRENT_EVIDENCE_NOT_AUTOMATICALLY_FUTURE
+  rule: Current availability comes from state/current_state.yaml and delivered evidence. Preserve existing build/equipment
+    if evidenced; never repeat a completed build or infer missing equipment from concept art.
+  no_survival_armor: No automatic parts, capture, construction success or donor cooperation.
+enabled_not_forced:
+- id: ARTHUR_STILL_1899_GANG_REUNION
+  gate: satisfied by completed RDR2 + RDR1
+  rule: Gate satisfaction permits normal-causality meeting; it does not teleport, force forgiveness, force reunion,
+    freeze faction agency or protect Arthur/other participants from combat consequences.
+fulfilled_before_second_relaunch:
+- id: ARTHUR_WRONG_COWBOY_BLAST
+  resolution: completed in erased pre-second-relaunch history as prerequisite to current carried Cyber-Arthur
+- id: ARTHUR_RESCUE_DEATH_VISION
+  resolution: completed in erased pre-second-relaunch history; required Dutch line -> WHITE -> wake sequence remains
+    historical canon
+- id: ARTHUR_POST_CRISIS_OFFSCREEN_PROGRESSION
+  resolution: completed; Cyber-Arthur + TB cure + permanent compatible BLACKLIGHT + red cyber-eye + AllSpark/IDC
+    Power Stone integration + UNSHAKEN + HIGH NOON/THE COUNT + established weapon architecture are current carried
+    state
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed in accepted pre-reset Paragon Canon; established charging-system presentation and Black
+    Mimir reaction already occurred
+- id: CHRIS_TEEMO_REVEAL_CRITIC_REVISION_SOUL_BIND
+  resolution: completed in accepted pre-reset Paragon Canon; reveal/Mimir reaction, Teemo-derived optic/toxic revisions
+    and permanent Teemo soul-consciousness bind to THE CRITIC are current carried history
+- {}
+retired_by_s19_reset:
+- RELAUNCH_CHITAURI_TRANSPORT_PURSUIT
+- THANOS_FORCE_COMMAND_FRAGMENTATION
+- TEMPORAL_RELAUNCH_PART3_PROVISIONAL_BRANCH
+retired_by_s18:
+- Chris training as future objective
+- core THE CRITIC construction/first functional shot as future prerequisite
+- Kaze BLACKCURRENT acquisition as future objective
+- Kaze SHINIGAMI SHRINE acquisition as future objective
+- Kaze Naruto-derived ocular acquisition/destination
+retired_by_s30:
+- THE APRON
+- THE EXPEDITOR
+- MEAT THERMOMETER
+- SERVICE WINDOW
+- LAST CALL
+- FINAL DRAFT variants
+- detachable helper arm
+- Chris-made indestructible Daniel bottle commission
+regional_plan:
+  status: COMMITTED_PROSPECTIVE_CONFIGURATION_NOT_CURRENT_EVENTS
+  owner: event/season23_blueprint.md
+  next_unwritten: X.3
+  season2_remaining_cards: 19
+  season2_acts:
+  - X.3
+  - XI
+  - XII
+  - XIII
+  - XIV
+  - XV
+  - XVI
+  season3_working_cards: 24
+  season3_working_acts: 8
+  episode_count_is_working_capacity_not_inviolable_quota: true
+  calendar_origin: D0 = delivered X.2; R0 = chosen D148 first Noxus arrival; historical total elapsed unknown
+  no_forced_source_imports:
+  - Isha
+  - exact_alternate_reality_Heimer_sacrifice
+  - exact_dialogue
+  - exact_source_death_order
+  - unearned_finale_mechanics
+  future_not_state: true
+  local_scene_adaptation: Honor actual mechanics, actor agency, knowledge and consequences. Reconcile future cards
+    after actual changes; no episode number grants capability or current control.
+act_I:
+  status: HISTORICAL_OPENING_CONFIGURATION_DO_NOT_REPLAY
+  causality: Plan all three episodes as one continuous causal unit before first output. Specific user outcomes are
+    destinations; do not falsify state or physical causality. Any genuinely foreclosed prerequisite is resolved
+    explicitly in WORK, never silently faked in PLAY.
+  episodes:
+  - episode: 1
+    opening: flashback
+    required_beats:
+    - Chris reveals preserved Teemo corpse after roughly nine months
+    - 'Historical corpse check: first kicks dislodge eyes; Chris reacts to irreplaceable material; Kaze returns
+      for final real-for-real neck/spinal check'
+    - Black Mimir genuinely loses normal narration composure/rhythm at historical knowledge boundary
+    - Kaze soul prank produces the Teemo consciousness bound inside THE CRITIC; briefly orient normal Teemo
+    - hard cut to present Chris holding THE CRITIC and bitching with Teemo
+    - exact Kaze line, then immediately the Zaun hoodrat night
+    - The Last Drop with human Vander alive operating it; Benzo alive
+    - whole current group interacts naturally with Zaun
+    - theft contest
+    - Chris gets Charles, the large mechanical fish sign
+    - Kaze steals bronze bell and Piltover wayfinding sign
+    - Daniel gets vandalized portrait
+    - Arthur steals Kaze’s own sign and wins
+    exact_kaze_line: i just wanna do hoodrat shit with my friends
+    hoodrat_required_participants:
+    - Kaze
+    - Chris/Catfish Billy
+    - Daniel
+    - Arthur
+    evidence_use: Historical theft details provide objects and causal consequences, not exact replay. Property damage/ownership
+      and any later payments persist only if enacted; no compulsory comic formula.
+  - episode: 2
+    required_beats:
+    - compact earlier-history authentic 1987 Jungle Hunter encounter and legitimate kill; Kaze keeps authentic mask
+    - separate casual classic Savage Hulk encounter; ultimate separation
+    - no Avengers/Endgame, Dragon Ball or Naruto recap
+    - present Kaze naturally transfers authentic mask to Chris
+    - Arthur legitimate FULLY CHARGED THE COUNT firing opportunity in Piltover/Zaun
+    - charging sound and context-earned Mimir disruption
+    - weapon/charge/contact/environment -> destruction/injury -> function/shock -> persistent aftermath
+    count_consequences_if_caused:
+    - structural/blast damage
+    - debris/broken glass
+    - worker/civilian injuries
+    - infrastructure disruption
+    - Enforcer reports
+    - repair costs
+    - witnesses
+    - altered routes
+    - commercial impact
+    - reputation
+    - criminal opportunity
+    hulk_pin: 'Marvel Earth-616 classic Savage Hulk, Incredible Hulk (1962) #181 Wolverine/Wendigo era; never another
+      Hulk incarnation'
+  - episode: 3
+    required_beats:
+    - 'Chris primary engineering: inspection -> modification -> testing -> failure/success -> iteration'
+    - Kaze secretly links Teemo as the catch
+    - first proper full test reveals Teemo in mask
+    - unexpected irreversible Omega Squad transformation
+    - Kaze did not predict personality/history change
+    - Chris seriously demands a fix
+    - Kaze genuinely attempts reversal and fails
+    - one Teemo consciousness across THE CRITIC and mask; no physical Omega arsenal
+    orientation: Same Teemo; original life and Omega memories as lived history; war trauma, scouting/traps/survival/field
+      competence, darker gallows humor; no skin/cosmetic/AI/aimbot/drill-sergeant shorthand
+silco_bounty:
+  status: DELIVERED_PROVISIONAL_ORIGIN; present exact terms require evidence; not a new bounty instruction
+  targets:
+  - Kaze
+  - Chris/Catfish Billy shared exterior target
+  - Daniel
+  - Arthur
+  scale: approximately US$5-million-equivalent purchasing power as a large pool; plausible Runeterra value, not
+    literal unexplained USD; individual payouts may vary
+  open_market:
+  - local killers
+  - bounty hunters
+  - chem crews
+  - opportunists
+  - criminal organizations
+  agent_47_route: separate premium professional contract through intermediary / Diana-compatible route; usable target
+    intelligence, terms and payment; never random street poster
+faceoff_lanes:
+  Kaze:
+    required_distinct_earlier: Daredevil; distinct cause from Daniel encounter; no physical parity fiction
+    later: Kaze/Frank asymmetric encounter VIII.1 subject to absolute preference; 47 only through real future contract/access,
+      never compulsory matchup
+  Chris:
+    planned_major: Bullseye delivered dead IV.3; no rematch
+    later: Agent 47 counter-surveillance
+  Catfish Billy:
+    primary_local: Warwick after lifecycle gate; predator scent/blood/tracking/ambush/biting/dragging/grappling/hunting
+    optional:
+    - Zac
+    - Twitch
+    later:
+    - Tahm Kench mentor/rival; not first meeting
+    - Pyke in Bilgewater
+  Daniel:
+    required_distinct_earlier: Daredevil; separate encounter/cause from Kaze
+    conditional: Ekko through legitimate conflict
+    future: Runeterra Wukong in Ionia
+  Arthur:
+    primary: Jhin theatre resolved IV.2; no replay
+    later: Agent 47 cat-and-mouse
+    autonomy: practical outlaw, dirty tactics, Dead Eye/Cyber-eye, tracking, low-honor pragmatism; interrupts speeches;
+      Jhin uses staging/traps/precision/four motif and does not ignore a clean shot
+faceoff_policy: No guaranteed duration, fake parity, plot armor, withheld competence or immunity. Placement and
+  access must be earned.
+death_note_payoff:
+  status: DELIVERED_VI_3_REVISED_V2_DO_NOT_REPLAY
+  state_owner: state/current_state.yaml#/light_ryuk
+  rule: Light dead; recovered notebook/watch/fragment in Caitlyn custody; prescheduled Pell death during detention
+    did not exonerate Light; no new retrieval plot
+  future_owner: event/season23_blueprint.md#death-note-custody-closed-as-a-committed-prospective-chain
+act_planning_contract_owner: canon/presentation/PRESENTATION.md#s34-dramatic-tts-contract
+s37_survival_constraints:
+  protected:
+  - Kaze
+  - Chris
+  - Catfish Billy
+  - Daniel
+  - Arthur
+  - Jesse
+  Frank: Protected as an eventual joining Sin; Kaze non-retaliation/protection rule remains current. Membership
+    itself is future.
+  Heisenberg: Continues beyond Season 2; domination/cure/foreign foothold must be earned on page.
+  method: Choose feasible setups and consequences before release; serious injury, near-death, loss, damage and defeat
+    remain. No valid completed fatal outcome is later undone by author fiat.
+  other_casualties: Realistic and undisclosed. No victim/method/episode spoilers in user handoff.
+  Viktor: User-selected fatal endpoint retained in future planning, not a current death or a spoiled method.
+subplot_highways:
+  owner: event/season23_blueprint.md
+  status: PROSPECTIVE
+  routes:
+  - Grey raids -> need for care -> Viktor trust/coercion
+  - Heisenberg organization -> 47 -> finite notebook fragment -> identity investigation
+  - Mel/Rose evidence -> Caitlyn choice -> expedition resource consequence
+  - Zaun assets/Bilgewater foothold -> Noxus chosen trouble -> delayed foreign losses
+future_activation_gates:
+  completed_milestones: Check state/current_state.yaml; serum, Billy evolution, Sky/Silco/Smeech deaths, Council
+    rise/removal, Ambessa arrival are not future replays.
+  Frank_and_47: Selected enhancement designs during remaining S2, actual fabrication/consent/resources required;
+    not current at X.2.
+  Viktor: Already altered
+  Mel: Preserve only actual evidenced ability; do not replay awakening if delivered, do not import unseen IX choreography.
+  Noxian_native_phases: Use roster plus blueprint branch placements; Riven/Briar/Sion access on page, no publication-order
+    chronology.
+  unsupported_details: Gate only the specific unknown fact/ability/performance; do not redo already verified research.
+heisenberg_takeover:
+  status: COMMITTED_PROSPECTIVE
+  owner: event/season23_blueprint.md
+  starting_control_owner: state/current_state.yaml
+  end_S2: Dominant Zaun criminal power with initial Bilgewater foothold; real confirmed cancer cure; continues beyond
+    S2.
+  narration: Switch Walter to Heisenberg at local controlling-choice transition; source past not erased.
+agent_47_contract:
+  status: SMEECH_CONTRACT_COMPLETED_IN_DELIVERED_VII_3
+  current_owner: state/current_state.yaml#/imported_actors/agent_47
+  future_employment: Heisenberg payroll, independent terms and maintenance, function analogous to Mike not his voice/history;
+    not yet employed at X.2.
+count_fourth_occasion:
+  status: SOURCE_EVIDENCE_GATED_CUMULATIVE_REQUIREMENT
+  rule: At least four legitimate Arthur full-charge uses overall; inspect delivered occasions and never assume old
+    count current or delay valid fire to a quota slot.
+  state_owner: state/current_state.yaml#/arthur
+serum_acceleration:
+  status: HISTORICAL_DELIVERED_PROVISIONAL
+  administration: VII.2 repaired
+  first_Billy_evolution: VII.3 repaired
+  owner: state/current_state.yaml
+  no_replay: true

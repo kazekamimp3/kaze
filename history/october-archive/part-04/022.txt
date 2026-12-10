@@ -1,0 +1,952 @@
+    environmental_conditions: dirty water into loading cut at IV.2; later condition unknown
+    nearby_landmarks: freight platform above theatre
+    personal_observations:
+    - observers:
+      - Arthur
+      - Daniel
+      evidence: IV.2 Revised
+  river_loading:
+    name: River loading stores / outlet channel
+    vertical_district: Zaun river/dock route; exact subdistrict unknown
+    current_control: post-Urgot control unresolved
+    legitimate_access: no universal restored cart access
+    known_routes: damaged service route no longer takes a cart without serious rebuilding
+    damage: loading face/outlet wall lost; water damage persists; no repair evidence
+    important_equipment: Urgot weapon arm left; no acquisition
+    environmental_conditions: lower yard drained after shot but not restored
+    nearby_landmarks: river/channel
+    personal_observations:
+    - observers:
+      - Arthur
+      - Daniel
+      - Vi
+      - Caitlyn
+      - Kaze
+      - Chris
+      evidence: V.3; timing differs
+  evidence_storage:
+    name: Caitlyn restricted evidence storage
+    vertical_district: precise location/vertical district unknown
+    current_control: Caitlyn custody
+    legitimate_access: restricted; Kaze expressly denied evidence access
+    known_routes: retrieval through Mera -> Marlo -> Channer Yard storeroom completed
+    damage: none established
+    important_equipment: Death Note, watch and fragment
+    environmental_conditions: unknown
+    nearby_landmarks: unknown
+    personal_observations:
+    - observers:
+      - Caitlyn
+      - Daniel
+      evidence: VI.3 retrieval; Vi earlier fragment contact
+  belly:
+    name: BELLY OF THE BILLY / boys’ club / MEAT CANYON
+    vertical_district: independent internal domain
+    current_control: Billy controls egress; existing owner rules
+    legitimate_access: actual Chris/Billy and known occupants
+    known_routes: existing internal owner routes only
+    damage: no newly resolved damage state
+    important_equipment: bell above doorway; Charles near Piltover sign; RDR2 and hat-feed monitor
+    environmental_conditions: continues with either exterior; no invented inmate update
+    nearby_landmarks: boys’ club doorway
+    personal_observations:
+    - observers:
+      - Chris
+      - Billy
+      - Teemo
+      evidence: VI.3; external actors gain no private inmate knowledge
+dramatic_information_map:
+  light_case:
+    audience_knows: Light dead; prescheduled Pell death; notebook recovered
+    actor_knows:
+      Caitlyn: fragment contact, interview evidence, prisoner killing, retrieved notebook and recorded names
+      Vi: contact and interview/killing witnessed; no automatic later private reading
+      Daniel: contact, killing and recovery; chooses own cooperation
+      Kaze: contact, Light-derived interrogation, killing; later investigation details were withheld
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides: {}
+    evidence: VI.3 Revised v2
+  marcus_hit:
+    audience_knows: Renata client -> intermediary -> 47 -> Marcus kill; contribution to Urgot escape
+    actor_knows:
+      '47': own accepted contract/observations/kill
+      Renata: client terms and completion confirmation
+      Caitlyn: Marcus murdered and command crisis; exact assassin/client proof not established
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides:
+      Renata: commission not publicly disclosed by supplied evidence
+    evidence: V.2
+  vander_research:
+    audience_knows: one dead preserved body, stimulation moves muscle, no restored consciousness
+    actor_knows:
+      Singed: own tests and private research within actual observation
+      Viktor: preserved arm contraction; Vander did not return
+      Vi: body found/preserved; recovery not promised; no automatic knowledge of later tests
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides:
+      Singed: V.3 did not disclose creature tissue rationale
+    evidence: V.2/V.3/VI.3
+  brock:
+    audience_knows: Walter poisoned Brock within selected source history
+    actor_knows:
+      Walter: his own concealed poisoning
+    actor_believes: {}
+    actor_suspects: {}
+    actor_hides:
+      Walter: poisoning hidden from Jesse
+    evidence: selected post-Face Off snapshot; handoff Jesse still unaware
+consequence_debt:
+- id: CAITLYN_REFUSAL
+  status: OPEN
+  cause: VI.3 Kaze killed secured Light against instruction
+  effect: cooperation/evidence/prisoner access refused
+  closure: null
+- id: RENATA_REPAIR_BILL
+  status: OPEN
+  cause: VI.3 attack destroyed negotiated apparatus/workshop
+  effect: Renata kept floor available and billed damage; no settled payment established
+  closure: null
+- id: MARCUS_COMMAND_VACUUM
+  status: OPEN
+  cause: V.2 47 killed Marcus
+  effect: enforcement disruption contributed to Urgot escape; no automatic stable successor
+  closure: null
+- id: DAMAGED_ROUTES
+  status: OPEN
+  cause: IV.2 theatre and V.3 channel destructive victories
+  effect: freight/service access lost, Renata commercial costs; no unexplained repairs
+  closure: null
+- id: SILCO_LOST_CHEMISTS
+  status: OPEN
+  cause: VI.2 Walter/Jesse/workers broke away; VI.3 recovery failed
+  effect: Silco production slowed; Chris collaborators on Renata premises
+  closure: null
+- id: VANDER_BODY_FAMILY
+  status: OPEN
+  cause: V.1 death and Singed recovery
+  effect: family grief and Vi boundary on moving body; experiments ongoing
+  closure: null
+- id: FITTER_INJURY
+  status: OPEN
+  cause: VI.3 workshop attack bracket opened thigh
+  effect: clinic saved leg; walking impaired for a while; no complete recovery established
+  closure: null
+pressure_clocks:
+- id: VIKTOR_ILLNESS
+  status: ACTIVE_OBSERVED
+  process: serious illness with leg pain and blood cough; waiting carries risk
+  evidence: VI.3 final laboratory
+  numeric_deadline: UNKNOWN
+- id: SILCO_PRODUCTION_DISRUPTION
+  status: ACTIVE_OBSERVED
+  process: slowed production after chemists left/recovery crew failed
+  evidence: VI.3
+  numeric_deadline: UNKNOWN
+episode_delta_ledger:
+  record_domain: DELIVERED_PROVISIONAL
+  schema_owner: canon/presentation/PRESENTATION.md#s34-dramatic-tts-contract
+  records:
+  - episode: II.1/II.2
+    deaths:
+    - Grayson
+    - Benzo
+    - Deckard
+    possessions:
+    - earned mask/Omega already shown
+    - bell/sign/Charles in Billy
+    evidence:
+    - DRIVE_II_1
+    - DRIVE_II_2
+  - episode: IV.2 Revised
+    deaths:
+    - Jhin
+    damage:
+    - theatre/freight platform/service pipe
+    resources:
+    - recovered pump/gauges
+    - Walter/Jesse Silco trial
+    evidence:
+    - DRIVE_IV_2_REVISED
+  - episode: IV.3 Revised
+    deaths:
+    - Bullseye killed by Frank
+    knowledge:
+    - Kaze told Punisher finished Bullseye; no fan interaction
+    evidence:
+    - DRIVE_IV_3_REVISED
+  - episode: V.1
+    deaths:
+    - Vander
+    custody:
+    - Singed recovered/preserved one Vander body
+    evidence:
+    - DRIVE_V_1
+  - episode: V.2
+    deaths:
+    - Marcus killed by 47
+    custody:
+    - Urgot escaped after command disruption
+    knowledge:
+    - Renata completion confirmation
+    - Caitlyn lab address
+    evidence:
+    - DRIVE_V_2
+  - episode: V.3
+    deaths:
+    - Urgot
+    damage:
+    - loading face/outlet wall/service route
+    evidence:
+    - DRIVE_V_3
+  - episode: VI.1
+    knowledge:
+    - Kaze learned compatible Daniel evasion
+    evidence:
+    - DRIVE_VI_1
+  - episode: VI.2
+    possessions:
+    - Caitlyn Hextech rifle used
+    resources:
+    - Walter/Jesse break from Silco
+    - Renata workshop agreement
+    custody:
+    - restricted separate Kaze sample with Singed
+    evidence:
+    - DRIVE_VI_2
+  - episode: VI.3 Revised v2
+    deaths:
+    - Light
+    - Osric Pell
+    - raid casualties as archived, no invented names
+    injuries:
+    - Chris strapped wrist persists
+    - fitter leg saved but impaired
+    forms: []
+    knowledge:
+    - Arthur restraint turn copied
+    - four fragment contacts
+    - notebook recovery
+    relationships:
+    - Caitlyn cooperation withdrawn
+    - Daniel independent refusal
+    damage:
+    - workshop apparatus destroyed then documented rebuilding
+    elapsed_interval_days: 17
+    evidence:
+    - DRIVE_VI_3_REVISED_V2
+  coverage: Scoped reconciliation deltas only; full retrieved episode text preserved as evidence. Do not claim exhaustive
+    original historical bookkeeping or fill omissions.
+
+HISTORICAL_CONTENT_END
+
+EDITED HISTORICAL OWNER: event/objectives.yaml
+BYTE_LENGTH: 37638
+SHA256: 7907d4c729168d516fbe8c46b0cb79c3c75d847b582fac05ef08e2bd5cf6d258
+HISTORICAL_CONTENT_START
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s36-SEVEN-SINS
+module_id: objectives
+policy:
+  future_objectives_are_not_survival_armor: true
+  rule: Future objectives may guide planning only among causally supported outcomes. Legitimate combat/actor causality
+    may permanently foreclose them; do not suppress competence, lethal intent, damage or death to preserve a future
+    beat.
+active:
+- id: FIXED_ENSEMBLE_MEANINGFUL_POV
+  status: active_season_obligation_while_causally_available
+  rule: Fixed imported and fixed Season-Two Runeterra participants should receive meaningful viewpoint-bearing use
+    before season end while they remain causally available. Accepted death/destruction/permanent removal/blocking
+    may end the obligation before any POV; coverage never delays combat or grants survival.
+- id: BILLY_CLOSED_29
+  status: future_objective
+  recognition_rule: Once Billy legitimately knows and recognizes an exact listed target with real opportunity, he
+    attempts to swallow on sight; no auto-hit.
+  completion_rule: exact intended incarnation swallowed + Chris obtains target-specific value
+  egress_rule: Billy owns current BELLY OF THE BILLY egress; no independent prisoner escape
+  refusal_escalation: Chris may call Kaze; Kaze acts independently
+  no_survival_armor: If legitimate causality permanently removes a target before completion, preserve the result
+    and reclassify the objective unless an established return route reopens it.
+- id: BANDLE_DIRECT_TEEMO_REVEAL
+  status: later_causal_destination_not_Act_I_opening
+  rule: Bandle must directly encounter Catfish Billy as Teemo's killer and exterior Chris carrying THE CRITIC with
+    Teemo soul-consciousness, preserving distinct reactions and Teemo's reunion response.
+  no_survival_armor: This destination never grants Billy/Chris/Teemo/Bandle actors survival, access, hesitation
+    or immunity. If legitimate accepted causality permanently forecloses the exact route, preserve the result and
+    reclassify rather than rig causality.
+- id: CATFISH_PENITENTIARY_CUMULATIVE_GROWTH
+  status: active_season_causal_thread
+  rule: Legitimate Billy captures may cumulatively grow MEAT CANYON into CATFISH PENITENTIARY with persistent inmate
+    society/history and on-camera scenes when materially active; no prisoner quota, fabricated inmate or prestige-based
+    capture.
+  no_survival_armor: Prison growth never spares or captures someone merely because the thread needs inmates; population
+    follows actual Billy choices and causality.
+- id: KAZE_OUTSTANDING_RUNETERRA_ASSIMILATIONS
+  status: future_objective
+  targets:
+  - Atakhan
+  - Camphor
+  - Aurelion Sol
+  - Bel'Veth
+  - Evelynn
+  - Shaco
+  rule: legitimate encounter/access/target-specific qualifying route required; no in-world checklist, forced choreography
+    or target survival protection
+- id: THE_COUNT_MAIN_CHARACTER_TRYOUTS_AND_EMERGENCY_HANDOFFS
+  status: future_presentation_objective_while_causally_available
+  rule: Each returning main character should receive at least one meaningful Arthur-authorized THE COUNT tryout
+    when legitimate opportunity/operation exists; repeat use is allowed. If Arthur cannot use it, an already-authorized
+    character may take over. Kaze first authorized use is a major episode event.
+  no_survival_armor: This objective never protects a character, forces access, teleports THE COUNT, suppresses combat,
+    or guarantees an opportunity; retire/reclassify if causality permanently forecloses a route.
+- id: CHRIS_VIOLET_ASCENDANCY_ONSCREEN
+  status: future_unearned
+  rule: 'Early priority: compressed development VII; targeted successful on-page administration VIII.2, with Chris
+    gains first and unexpected Billy evolution at first post-serum exterior manifestation, targeted VIII.3. Chris
+    owns the project; Singed, Walter and Jesse contribute legitimately. Preserve required sources and real decisive
+    compatibility resolution; no repetitive laboratory circuit, invented donor or offscreen successful administration.'
+  no_survival_armor: No participant, material or desired outcome is protected from actual causality.
+  timing_owner: event/objectives.yaml#/serum_acceleration
+- id: CHRIS_HIDDEN_BLADE_BUILD
+  status: future_unbuilt_priority
+  rule: Right underside forearm/wrist Hextech hidden blade. Chris independently fabricates through real access,
+    materials, tools, time, fit and testing; no current equipment from concept art. Same priority class as serum;
+    no fixed order.
+  no_survival_armor: No automatic parts, capture, construction success or donor cooperation.
+enabled_not_forced:
+- id: ARTHUR_STILL_1899_GANG_REUNION
+  gate: satisfied by completed RDR2 + RDR1
+  rule: Gate satisfaction permits normal-causality meeting; it does not teleport, force forgiveness, force reunion,
+    freeze faction agency or protect Arthur/other participants from combat consequences.
+fulfilled_before_second_relaunch:
+- id: ARTHUR_WRONG_COWBOY_BLAST
+  resolution: completed in erased pre-second-relaunch history as prerequisite to current carried Cyber-Arthur
+- id: ARTHUR_RESCUE_DEATH_VISION
+  resolution: completed in erased pre-second-relaunch history; required Dutch line -> WHITE -> wake sequence remains
+    historical canon
+- id: ARTHUR_POST_CRISIS_OFFSCREEN_PROGRESSION
+  resolution: completed; Cyber-Arthur + TB cure + permanent compatible BLACKLIGHT + red cyber-eye + AllSpark/IDC
+    Power Stone integration + UNSHAKEN + HIGH NOON/THE COUNT + established weapon architecture are current carried
+    state
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed in accepted pre-reset Paragon Canon; established charging-system presentation and Black
+    Mimir reaction already occurred
+- id: CHRIS_TEEMO_REVEAL_CRITIC_REVISION_SOUL_BIND
+  resolution: completed in accepted pre-reset Paragon Canon; reveal/Mimir reaction, Teemo-derived optic/toxic revisions
+    and permanent Teemo soul-consciousness bind to THE CRITIC are current carried history
+- {}
+retired_by_s19_reset:
+- RELAUNCH_CHITAURI_TRANSPORT_PURSUIT
+- THANOS_FORCE_COMMAND_FRAGMENTATION
+- TEMPORAL_RELAUNCH_PART3_PROVISIONAL_BRANCH
+retired_by_s18:
+- Chris training as future objective
+- core THE CRITIC construction/first functional shot as future prerequisite
+- Kaze BLACKCURRENT acquisition as future objective
+- Kaze SHINIGAMI SHRINE acquisition as future objective
+- Kaze Naruto-derived ocular acquisition/destination
+retired_by_s30:
+- THE APRON
+- THE EXPEDITOR
+- MEAT THERMOMETER
+- SERVICE WINDOW
+- LAST CALL
+- FINAL DRAFT variants
+- detachable helper arm
+- Chris-made indestructible Daniel bottle commission
+regional_plan:
+  status: PROSPECTIVE_CONFIGURATION_NOT_CURRENT_EVENTS
+  preferred_remaining_acts:
+  - VII
+  - VIII
+  - IX
+  - X
+  - XI
+  - XII
+  optional_aftermath_act: XIII
+  old_eight_act_ceiling: removed
+  optional_act_rule: XIII only if genuine postwar consequences need a full Act to avoid a rushed status report;
+    no padding or surprise final boss
+  causal_shape: Arcane backbone, not source-scene replay, fixed choreography, compulsory source deaths or plot armor
+  mandatory_sequence_rule: plan the user-required Viktor/Sky progression; it may not be indefinitely optional or
+    delayed; earn prerequisites without disabling legitimate interventions or abilities
+  no_forced_source_imports:
+  - Isha
+  - exact_alternate_reality_Heimer_sacrifice
+  - exact_dialogue
+  - exact_source_death_order
+  - unearned_finale_mechanics
+  objectives_are_not_current_state: true
+  requirements_before_major_speaking_or_later_phase: just-in-time exact fidelity/dialogue refresh; research never
+    supplies actor knowledge
+  stages:
+    VII:
+      title: THE BODY DOESN’T BELONG TO YOU
+      pressure_process: Viktor's worsening body and competing control of biological research; no added giant montage
+      episodes:
+        '1':
+          title: VANDER’S VOICE
+          primary: Warwick activates after meaningful Singed experimentation; Vi/Jinx encounter Vander-derived recognition
+            that proves the connection without taming the predator.
+          secondary: Viktor suffers undeniable health crisis, physically descends from Piltover into Zaun to Singed,
+            obtains Shimmer and definitively chooses self-experiment with Shimmer and Hexcore.
+          smaller_payoff: Walter develops a separation/process giving a demonstrated reproducible useful bounded
+            Shimmer research component; Jesse independently reproduces it; Chris decides what it permits; Walter
+            sees his control slipping.
+          budget_resolution: research demonstration is the one compact payoff, not a third coequal subplot
+        '2':
+          title: SKY
+          primary: Viktor uses Shimmer to endure/participate in the adaptive Hexcore experiment as its connected
+            living subject; alteration becomes unstable; Sky discovers the danger and deliberately intervenes to
+            disconnect/reach/remove him; contact with the unstable interaction kills her; Viktor survives as the
+            already connected Shimmer-supported subject, not via generic immunity; he is permanently altered.
+          presentation: Viktor acts -> Sky sees danger -> Sky intervenes -> Hexcore reacts -> Sky dies -> Viktor
+            realizes responsibility. Stay with grief and bodily aftermath; no joke, unrelated cutaway or machinery
+            subplot.
+          secondary: Walter tries to make production dependent on his authority; Jesse's reproduction creates a
+            real alternative; Chris reasserts project ownership.
+          seed: Margot's professional intermediary offers 47 the Smeech contract ON PAGE; 47 independently verifies
+            intelligence and begins reconnaissance, routine/access study, method/disguise selection and isolation
+            preparation.
+        '3':
+          title: FATHERS
+          primary: Silco/Jinx/Vander/Warwick truth and political pressure collide; Silco cannot sacrifice Jinx even
+            for Zaun; preferred causal outcome makes Jinx the cause of Silco's death, without compulsory dinner-table
+            replay.
+          secondary: 47 completes the independently verified Smeech contract through earned access and method.
+          smaller_payoff: Walter sees the separate control vacuums and decides to seize Shimmer.
+          result: two unrelated political/criminal vacancies; Smeech's death destabilizes scrap access, workers,
+            industrial contacts, territory, contracts and influence, not automatic transfer of his organization
+            to Margot; this collides with Silco succession.
+    VIII:
+      title: WHO GETS TO RULE WHAT’S LEFT
+      pressure_process: rivals contest abandoned Shimmer infrastructure and production/distribution windows
+      episodes:
+        '1':
+          title: HEISENBERG
+          primary: Walter begins actual Shimmer takeover work and establishes his naturally acquired iconic outfit;
+            Frank independently attacks a Shimmer operation. Kaze properly meets Punisher and nerds out; Frank attacks
+            Kaze, who refuses retaliation; an actual third-party threat prompts Kaze's aware/able protection. Frank
+            destroys infrastructure Walter wanted; Kaze allows/protects the outcome; Walter remembers the choice.
+          constraint: Frank remains independent, suspicious and unbought by fandom; no fabricated earlier fan exchange
+        '2':
+          title: PROGRESS HAS A PRICE
+          primary: Chris resolves the final consequential VIOLET ASCENDANCY problem with legitimately involved Singed/Walter/Jesse
+            and chooses successful on-page administration after established source/access/compatibility requirements.
+            Routine development is compressed. His enhanced human performance and firearms execution receive a consequential
+            payoff; he has no idea Billy is affected.
+          consequence: Heimer begins gradual contact with and learning from Zaun/Ekko; no instant Firelight partnership
+          secondary: Piltover political/scientific core; earned public responsibility places Jayce in meaningful
+            conflict with Heimer's rational evidence-based caution; Jayce participates in/leads Heimer's political
+            removal from Council authority. Both positions are rational and the split hurts.
+          budget_resolution: Chris’s biological progress and Jayce/Heimer’s responsibility conflict form one linked
+            technology/autonomy episode; one primary and one secondary, no additional workshop tour.
+        '3':
+          title: THE WOLF ARRIVES
+          primary: Ambessa physically arrives for Mel, Hextech, instability, Black Rose/family security and reports
+            of abnormal technology/power. Rictus only within actual support. Mel recognizes strategic control behind
+            the visit; Ambessa is not all Noxus.
+          smaller_payoff: Jinx learns through a legitimate route that Piltover government discusses Zaun, Silco's
+            legacy and her as a political/security problem, helping motivate Council attack.
+          secondary: First legitimate post-serum Billy exterior manifestation exposes the permanent evolved swamp
+            predator and bayou potential to Chris. Stage a consequential reveal and relationship reaction within
+            the ongoing pressure; no forced enemy, ability checklist or separate laboratory recap. If Billy legitimately
+            manifests sooner, reveal then rather than concealing visible anatomy to preserve this slot.
+    IX:
+      title: THE ROCKET
+      pressure_process: Council deliberation/vote and expanding military/security pressure
+      episodes:
+        '1':
+          title: THE VOTE / POLITICAL PRESSURE
+          primary: Council politics over Zaun, Shimmer, Silco's death, Jinx, Hextech and Noxian security; Ambessa
+            pushes strength, Mel resists becoming her instrument, Jayce must govern, Caitlyn's independent evidence/security
+            concerns matter.
+          location: maximum Piltover height, sky, clean architecture, wealth and ordered space with Zaun visibly
+            beneath
+          secondary: legitimate information makes the Council personally/politically relevant to Jinx; establish/build/acquire
+            attack equipment before use
+        '2':
+          title: JINX ATTACKS THE COUNCIL
+          primary: Jinx attacks through branch-supported equipment; Fishbones-style rocket requires prior establishment/build/acquisition,
+            with alternative mechanics allowed if causal function is preserved. Pow-Pow and electrical Hextech sidearm
+            do not magically imply rocket possession.
+          planned_consequences: Cassandra dies from physically earned attack; Mel's dormant magic instinctively
+            protects/saves her without conscious mastery; Jayce survives only through legitimate position/protection;
+            other injuries/deaths follow actual geometry.
+          presentation: remain with impact and immediate aftermath; no minor-subplot cutaway
+        '3':
+          title: THE COMMANDER
+          primary: Caitlyn confronts Cassandra's loss; Vi confronts Jinx's responsibility; Jayce confronts government
+            crisis; Mel confronts her defensive response. Ambessa gains leverage; Caitlyn accepts expanded security
+            authority with Ambessa as powerful military/security adviser/ally.
+          consequence: harder Caitlyn grows through grief, threats, institutional collapse and responsibility; no
+            cartoon dictator; response visibly descends into Zaun
+    X:
+      title: THE CITY UNDER THE BOOT
+      pressure_process: expanding checkpoints and occupation disrupt movement, safety and production
+      episodes:
+        '1':
+          title: DOWN INTO ZAUN
+          primary: Piltover security descends through actual bridges/routes/descenders into upper Zaun and supported
+            Entresol/Lanes/depth; changing light, air, stone, crowds and industry orient the listener. Caitlyn targets
+            Jinx, Shimmer infrastructure, weapons and named criminal systems; Ambessa pushes broader measures.
+          secondary: Vi confronts Caitlyn's grief-driven conduct; Kaze owes neither side support; occupation disrupts
+            Heisenberg business and gives him independent motive
+        '2':
+          title: JINX
+          primary: Jinx becomes an ambiguous/unwilling symbol through earned graffiti, stories, copycats, colors
+            and anti-Piltover symbolism; Jinxers require just-in-time research/activation. Jinx need not want leadership.
+          secondary: Sevika pragmatically works with/contains the phenomenon; Heisenberg dislikes political chaos
+            around production/distribution
+        '3':
+          title: VANDER
+          primary: Vi/Jinx reach more Vander within Warwick without curing the predator
+          secondary: Viktor demonstrates real healing/alteration, earns followers and begins the first genuine commune
+    XI:
+      title: THE ARCANE BREAKS OPEN
+      pressure_process: deepening follower connection and Hexcore/Hexgate anomaly escalation
+      episodes:
+        '1':
+          title: THE COMMUNE
+          primary: In deep Zaun Viktor genuinely helps suffering people; earned calm, cleanliness, openness, vegetation/light
+            and recurring Hexcore motifs contrast the surroundings. Healing increasingly connects followers and
+            weakens individual boundaries; he interprets suffering/conflict through human separation, not instant
+            evil.
+        '2':
+          title: THREE MINDS
+          primary: Heimer/Ekko/Jayce investigate the Hexcore/Hexgate anomaly through their developed relationships;
+            Ekko already owns Z-Drive; no invention replay; displacement or visions require branch mechanics.
+          secondary: direct Black Rose pressure gives Mel's instinctive defense context; she consciously awakens/uses
+            magic after later-phase fidelity refresh; this materially changes Ambessa's choices
+          thematic_question_internal: What happens when humans touch systems larger than themselves?
+        '3':
+          title: THE COMMUNE FALLS
+          primary: Jayce returns from anomaly experience with changed judgment and personally chooses consequential
+            action against Viktor. Catastrophic disruption/apparent death or next state follows actual mechanics;
+            nobody substitutes for Jayce's choice.
+          secondary: commune network collapse immediately affects healed people; Warwick reacts; Vi/Jinx experience
+            fallout; Singed/Ambessa gain motive around Viktor, regeneration and Hextech
+    XII:
+      title: GLORIOUS EVOLUTION
+      pressure_process: earned military approach and spreading involuntary mass transformation
+      episodes:
+        '1':
+          title: NO MORE SIDES
+          primary: earned Ambessa reinforcements arrive through orders, transport, logistics, access and elapsed
+            time; Viktor returns further changed. His philosophy evolves from ending suffering to treating human
+            choice/separation as the flaw, toward connecting/perfecting everyone.
+          secondary: Singed/Viktor/Ambessa may further modify/weaponize the same Warwick body with memory residue;
+            Piltover/Zaun see an autonomy threat beyond their existing war; Kaze opposes from self-sovereignty,
+            not compulsory heroism
+        '2':
+          title: WAR AT THE HEXGATES
+          primary: one clearly oriented major centerpiece at Hexgates/surrounding Piltover infrastructure; understandable
+            conflict waves; each earned/present force retains its goals, no universal team
+          eligible_only_if_earned:
+          - Piltover_defenders
+          - Zaun_forces
+          - Firelights
+          - Jinx_aligned_forces
+          - Viktor_followers
+          - Ambessa_Noxians
+          - Warwick
+          - main_group
+          - independent_actors
+          count_preference: Arthur's fourth full-charge occasion preferably here; never withhold a legitimate earlier
+            fourth shot
+          count_checks:
+          - legitimate_target
+          - clear_firing_position
+          - safe_or_unsafe_background
+          - ordinary_weapons_inadequate_or_slower
+          - charging_sound
+          - mechanical_howl
+          - full_charge_result
+          - persistent_physical_consequence
+          count_rule: remain with impact; Hypercharge increases full-charge-equivalent cadence, not per-shot power;
+            maintain actual feedstock, recoil and cycling
+        '3':
+          title: THE HUMAN INSIDE THE MACHINE
+          primary: Jayce/Viktor form the ideological/emotional center around technology, suffering, progress and
+            autonomy; mass transformation ACTUALLY begins affecting people, not only a threat
+          converging_conflicts:
+          - Mel_Ambessa_family_Noxus_Black_Rose_earned_magic
+          - Vi_Jinx_Warwick_residual_identity_without_magical_restoration
+          - Ekko_existing_Z_Drive_strategic_use
+          budget_rule: intimate conflicts converge within the same primary confrontation; at most one secondary
+            and one small payoff; no separate cast tour
+          counteraction: already-established abilities, information and relationships; no arbitrary late miracle;
+            any Jayce/Viktor reconciliation earned
+  serum_timing_owner: event/objectives.yaml#/serum_acceleration
+act_I:
+  status: HISTORICAL_OPENING_PLAN_NOT_REPLAY_AUTHORITY
+  causality: Plan all three episodes as one continuous causal unit before first output. Specific user outcomes are
+    destinations; do not falsify state or physical causality. Any genuinely foreclosed prerequisite is resolved
+    explicitly in WORK, never silently faked in PLAY.
+  episodes:
+  - episode: 1
+    opening: flashback
+    required_beats:
+    - Chris reveals preserved Teemo corpse after roughly nine months
+    - 'Historical corpse check: first kicks dislodge eyes; Chris reacts to irreplaceable material; Kaze returns
+      for final real-for-real neck/spinal check'
+    - Black Mimir genuinely loses normal narration composure/rhythm at historical knowledge boundary
+    - Kaze soul prank produces the Teemo consciousness bound inside THE CRITIC; briefly orient normal Teemo
+    - hard cut to present Chris holding THE CRITIC and bitching with Teemo
+    - exact Kaze line, then immediately the Zaun hoodrat night
+    - The Last Drop with human Vander alive operating it; Benzo alive
+    - whole current group interacts naturally with Zaun
+    - theft contest
+    - Chris gets Charles, the large mechanical fish sign
+    - Kaze steals bronze bell and Piltover wayfinding sign
+    - Daniel gets vandalized portrait
+    - Arthur steals Kaze’s own sign and wins
+    exact_kaze_line: i just wanna do hoodrat shit with my friends
+    hoodrat_required_participants:
+    - Kaze
+    - Chris/Catfish Billy
+    - Daniel
+    - Arthur
+    evidence_use: Historical theft details provide objects and causal consequences, not exact replay. Property damage/ownership
+      and any later payments persist only if enacted; no compulsory comic formula.
+  - episode: 2
+    required_beats:
+    - compact earlier-history authentic 1987 Jungle Hunter encounter and legitimate kill; Kaze keeps authentic mask
+    - separate casual classic Savage Hulk encounter; ultimate separation
+    - no Avengers/Endgame, Dragon Ball or Naruto recap
+    - present Kaze naturally transfers authentic mask to Chris
+    - Arthur legitimate FULLY CHARGED THE COUNT firing opportunity in Piltover/Zaun
+    - charging sound and context-earned Mimir disruption
+    - weapon/charge/contact/environment -> destruction/injury -> function/shock -> persistent aftermath
+    count_consequences_if_caused:
+    - structural/blast damage
+    - debris/broken glass
+    - worker/civilian injuries
+    - infrastructure disruption
+    - Enforcer reports
+    - repair costs
+    - witnesses
+    - altered routes
+    - commercial impact
+    - reputation
+    - criminal opportunity
+    hulk_pin: 'Marvel Earth-616 classic Savage Hulk, Incredible Hulk (1962) #181 Wolverine/Wendigo era; never another
+      Hulk incarnation'
+  - episode: 3
+    required_beats:
+    - 'Chris primary engineering: inspection -> modification -> testing -> failure/success -> iteration'
+    - Kaze secretly links Teemo as the catch
+    - first proper full test reveals Teemo in mask
+    - unexpected irreversible Omega Squad transformation
+    - Kaze did not predict personality/history change
+    - Chris seriously demands a fix
+    - Kaze genuinely attempts reversal and fails
+    - one Teemo consciousness across THE CRITIC and mask; no physical Omega arsenal
+    orientation: Same Teemo; original life and Omega memories as lived history; war trauma, scouting/traps/survival/field
+      competence, darker gallows humor; no skin/cosmetic/AI/aimbot/drill-sergeant shorthand
+subplot_highways:
+  MURDER_INVESTIGATION:
+  - Kira
+  - Agent 47
+  - Jhin
+  - Bullseye
+  - Caitlyn
+  - Daredevil
+  - Arthur
+  - group
+  SHIMMER_CRIME:
+  - Silco
+  - Singed
+  - Jinx
+  - Sevika
+  - Firelights
+  - Walter/Jesse
+  - Renata
+  - Caitlyn
+  TECHNOLOGY:
+  - Chris
+  - Jayce
+  - Viktor
+  - Heimerdinger
+  - Ekko
+  - Jinx
+  - Ferros
+  - Predator mask
+  - THE COUNT
+  FAMILY_MONSTER:
+  - Vander
+  - Warwick
+  - Vi
+  - Jinx
+  - Silco
+  - Singed
+  - Sevika
+  - Ekko
+  CROSS_REGION:
+  - Sun Gates
+  - Shimmer freight
+  - Renata
+  - Ferros
+  - Ambessa
+  - Swain
+  - Black Rose
+  - Noxus
+causal_chain:
+- event
+- evidence
+- interpretation
+- decision
+- action
+- secondary consequence
+- collision with other systems
+early_loss_chain:
+  status: DELIVERED_PROVISIONAL_HISTORY_NOT_FUTURE
+  state_owner: state/current_state.yaml#/native_actors
+  evidence: 'II.1/II.2: Grayson and Benzo killed; Deckard killed; do not replay'
+silco_bounty:
+  status: DELIVERED_PROVISIONAL_ORIGIN; present exact terms require evidence; not a new bounty instruction
+  targets:
+  - Kaze
+  - Chris/Catfish Billy shared exterior target
+  - Daniel
+  - Arthur
+  scale: approximately US$5-million-equivalent purchasing power as a large pool; plausible Runeterra value, not
+    literal unexplained USD; individual payouts may vary
+  open_market:
+  - local killers
+  - bounty hunters
+  - chem crews
+  - opportunists
+  - criminal organizations
+  agent_47_route: separate premium professional contract through intermediary / Diana-compatible route; usable target
+    intelligence, terms and payment; never random street poster
+silco_death:
+  status: PROSPECTIVE_VII_3_USER_SELECTED_DESTINATION_NO_SURVIVAL_ARMOR
+  preferred_mechanism: Silco cannot sacrifice/trade Jinx even for Zaun; Jinx becomes cause of his death
+  exact_scene: not original tea-party shot-for-shot
+  required_causal_aftermath:
+  - chem-baron power vacuum
+  - Sevika decisions
+  - Shimmer/logistics disruption
+  - Jinx destabilization
+  - Firelight opportunity
+  - Renata opportunity
+  - Caitlyn evidence
+  - bounty/contract instability
+  - Singed resource/protection change
+  no_replacement: No Silco 2; workers, operations, contacts, grievances and Shimmer demand persist.
+inventor_thread:
+  actors:
+  - Chris
+  - Jayce
+  - Viktor
+  status: REAL_RELATIONSHIP_AND_CONFLICT_SUBPLOT
+  basis: Chris tactile teardown/repurposing/aggressive testing and learning through failure; Jayce hands-on repeatability/deployment
+    responsibility/public accountability/Hextech rigor; Viktor boundary-pushing rigorous anti-waste concern for
+    preventable suffering; it worked is not sufficient explanation
+  range:
+  - respect
+  - competition
+  - annoyance
+  - professional insults
+  - real beef
+  automatic_friendship: false
+  later_consequence: earned workshop history makes Viktor transformation personally meaningful to Chris
+walter_jesse_thread:
+  snapshot_owner: reference/imported_snapshot_fidelity.md
+  current_history_owner: state/current_state.yaml#/imported_actors
+  break_from_silco: DELIVERED_VI_2_DO_NOT_REPLAY
+  next_result: VII.1 reproducible useful bounded research component; Walter key separation/process; Jesse independently
+    reproduces; Chris decides project use; VII.2 control conflict; routine further work compressed toward VIII.2
+    administration; actual sources and decisive results still required
+  ownership: Chris owns VIOLET ASCENDANCY; Jesse is not Walter property; Singed independent
+  forbidden_shortcuts:
+  - treating_VII_1_component_as_completed_serum
+  - human_safe_treatment
+  - Viktor_cure
+  - invented_donor
+  - Hawkeye_substitution
+  - Hulk_blood_shortcut
+  - automatic_Kaze_blood_ingredient
+  - offscreen_administration
+  requirements_owner: canon/characters/chris_catfish_billy_current.md
+faceoff_lanes:
+  Kaze:
+    required_distinct_earlier: Daredevil; distinct cause from Daniel encounter; no physical parity fiction
+    later: Kaze/Frank asymmetric encounter VIII.1 subject to absolute preference; 47 only through real future contract/access,
+      never compulsory matchup
+  Chris:
+    planned_major: Bullseye delivered dead IV.3; no rematch
+    later: Agent 47 counter-surveillance
+  Catfish Billy:
+    primary_local: Warwick after lifecycle gate; predator scent/blood/tracking/ambush/biting/dragging/grappling/hunting
+    optional:
+    - Zac
+    - Twitch
+    later:
+    - Tahm Kench mentor/rival; not first meeting
+    - Pyke in Bilgewater
+  Daniel:
+    required_distinct_earlier: Daredevil; separate encounter/cause from Kaze
+    conditional: Ekko through legitimate conflict
+    future: Runeterra Wukong in Ionia
+  Arthur:
+    primary: Jhin theatre resolved IV.2; no replay
+    later: Agent 47 cat-and-mouse
+    autonomy: practical outlaw, dirty tactics, Dead Eye/Cyber-eye, tracking, low-honor pragmatism; interrupts speeches;
+      Jhin uses staging/traps/precision/four motif and does not ignore a clean shot
+faceoff_policy: No guaranteed duration, fake parity, plot armor, withheld competence or immunity. Placement and
+  access must be earned.
+arcane_candidates:
+  VANDER_WARWICK:
+  - Vander loss
+  - Singed preservation and experimentation from independent research/daughter motive
+  - pre-Viktor Warwick
+  - later Noxian exploitation or Viktor alteration only if earned
+  VIKTOR:
+  - required VII.1 urgent crisis + Shimmer choice
+  - required VII.2 Shimmer/Hexcore self-experiment -> Sky intervention/death -> permanent transformation
+  - earned healing/commune X.3-XI
+  - linked followers and weakening individuality
+  - Jayce personal disruption XI.3
+  - earned mass transformation actually affecting people XII
+  JAYCE:
+  - inventor
+  - public Hextech success
+  - celebrity
+  - political pressure
+  - Council seat
+  - security/military responsibility
+  - moral compromise/consequences
+  HEIMERDINGER_EKKO:
+  - VIII.2 Jayce participates in political removal; rational caution and real hurt
+  - gradual Zaun contact/learning with Ekko
+  - established relationship before XI anomaly work; exact source sacrifice not required
+  AMBESSA:
+  - Hextech strategic potential
+  - family pressure and Black Rose threat
+  - Piltover instability
+  - Noxian strategic interest
+  - earned arrival/militarization; Rictus lieutenant/protector
+  JAYCE_FACTORY:
+  - Jayce/Vi Shimmer-factory-type escalation if earned
+  - combat-caused child/civilian death if physically caused
+  - Jayce moral recoil
+  - Renni grievance only if corresponding loss occurs
+  CASSANDRA_CAITLYN:
+  - IX.2 Jinx Council attack with actual weapon prerequisites
+  - planned physically earned Cassandra death
+  - grief, independent evidence, institutional crisis and Ambessa influence
+  - expanded authority/harder security phase without cartoon dictatorship
+  HEXGATE_HEXCORE:
+  - anomaly pressure
+  - Jayce/Viktor/Heimerdinger/Ekko
+  - infrastructure/Hextech establishment
+  - Noxian interest
+  - Z-Drive already current; no first invention replay
+  SEVIKA_SUCCESSION:
+  - independent pragmatic lieutenant
+  - surviving power broker/stabilizer
+  - possible representative
+  - political representation only if earned; no guaranteed Council seat
+  CHEM_BARONS:
+  - Smeech
+  - Renni
+  - Margot
+  - Chross; limited evidence bounds psychology; exact dialogue refreshed before major speaking roles
+  MARCUS:
+  - Delivered death by 47 in V.2; no future alive role
+future_activation_gates:
+  Isha: causal introduction + dedicated fidelity pass
+  Jinxers: source-compatible movement development + just-in-time research
+  Mel awakened magic: IX.2 instinctive defensive activation; XI.2 conscious awakening through Black Rose conflict;
+    exact later-phase fidelity refresh before implementation
+  deep Black Rose plot: real information/access + just-in-time fidelity
+  final Jayce/Viktor reconciliation: earned philosophy/relationship progression
+  Heimerdinger alternate-reality sacrifice: only if actual anomaly causality recreates route
+  Zac/Twitch/Tahm/Pyke/Wukong: optional regional/access gates; deep voice/chronology refresh immediately before
+    consequential use
+  Smeech/Renni/Margot/Chross: Just-in-time exact fidelity/dialogue refresh before major speaking; 47 contract only
+    on-page VII.2 onward
+  Rictus: deeper episode-specific refresh before independent recurring POV/major combat
+  Urgot: legitimate release/custody/access before encounter
+  Sion: actual Noxian deployment/handling/access
+  Ambessa larger deployment: arrival VIII.3 -> influence/advice IX-X -> Singed/Viktor/Warwick strategic motive XI.3
+    -> actual forces/orders/transport/logistics/time XII
+  Viktor later phases: required fatal self-experiment VII.2; genuine healing X.3-XI.1; earned network and ideology;
+    catastrophe XI.3; mass transformation XII
+  Jinx Council attack: IX.2 destination; prior legitimate political information and actual built/acquired weapon;
+    no conjured Fishbones
+  Warwick: one preserved Vander body; meaningful Singed experiments including already delivered 17-day runway; no
+    extra giant montage or retroactive activation
+  Billy evolved baseline and exterior bayou: Successful VIOLET ASCENDANCY administration to Chris; VIII.2 target;
+    first post-serum Billy manifestation reveals outcome, VIII.3 target; no pre-serum preload.
+death_note_payoff:
+  status: DELIVERED_VI_3_REVISED_V2_DO_NOT_REPLAY
+  state_owner: state/current_state.yaml#/light_ryuk
+  rule: Light dead; recovered notebook/watch/fragment in Caitlyn custody; prescheduled Pell death during detention
+    did not exonerate Light; no new retrieval plot
+heisenberg_takeover:
+  status: PROSPECTIVE_OBJECTIVE_NOT_CURRENT_CONTROL
+  objective: take over Shimmer; success not guaranteed
+  layers:
+  - process knowledge
+  - biological/formulation expertise
+  - raw supplies/precursors
+  - production space/labor
+  - distribution/buyers
+  - protection/political leverage
+  starting_control: only part of layer 1; no automatic empire
+  independent_constraints:
+  - Jesse not property
+  - Singed independent
+  - Chris owns VIOLET ASCENDANCY
+  - Renata has infrastructure/leverage Walter lacks
+  - Sevika understands Zaun power structures Walter does not
+  causal_test: ambition generates decisions/conflict, not just dialogue
+  visual_owner: reference/imported_snapshot_fidelity.md
+agent_47_contract:
+  status: PROSPECTIVE_NOT_STARTED
+  client: Margot
+  route: professional intermediary
+  target: Smeech
+  begins_on_page: VII.2
+  planned_payoff: VII.3
+  steps:
+  - independent intelligence verification
+  - routine/access reconnaissance
+  - method/disguise selection
+  - target isolation
+  - execution and evidence suppression
+  prior_operation_owner: state/current_state.yaml#/imported_actors/agent_47
+  no_secret_intervening_job: true
+  fidelity_gate: just-in-time exact Margot/Smeech dialogue and fidelity refresh before major speaking use
+  aftermath: No automatic organizational transfer to Margot; instability in scrap, labor, industrial contacts, territory,
+    contracts and influence collides with separate Silco succession.
+act_planning_contract_owner: canon/presentation/PRESENTATION.md#s34-dramatic-tts-contract
+count_fourth_occasion:
+  status: PROSPECTIVE
+  delivered_state_owner: state/current_state.yaml#/arthur/the_count_delivered_occasions
+  preferred: XII.2
+  rule: at least fourth personally fired full-charge occasion; legitimate earlier use never withheld; actual target/line/background/ordinary-weapon
+    inadequacy/charge/howl/result/persistent aftermath; Hypercharge cadence not per-shot power
+serum_acceleration:
+  status: PROSPECTIVE_NOT_EARNED
+  administration_target: VIII.2
+  billy_reveal_target: VIII.3
+  knowledge: Chris has no idea serum will affect Billy
+  compression: Routine trials, technical exposition and repetitive development collapse into concise transitions;
+    retain only causal discoveries, consequential decisions/conflict and actual successful administration. Use already
+    elapsed research without inventing completed results.
+  prerequisites:
+  - Chris project ownership and conscious decision
+  - legitimate Singed/Walter/Jesse contributions
+  - owner-defined Extremis and Earth-1610 ocular sourcing
+  - stabilized Shimmer and legitimate Teemo material research
+  - decisive compatibility/stability resolution
+  - successful on-page administration
+  if_causally_blocked: Show the specific missing prerequisite through a consequential action and use the earliest
+    viable slot; never silently defer for filler, invent an ingredient or grant success.
+  body_reveal: Chris gets meaningful enhanced gunfighting/body/eye/stealth use before Billy dominates a showcase;

@@ -1,0 +1,248 @@
+schema_version: 3
+cutover: KAZE-CUTOVER-2026-10-05-GENII-s37-SEASONS-2-3
+module_id: unresolved
+policy: Unknown stays unknown. Character/event owners may contain narrower protected unknowns; this ledger records
+  cross-cutting/current blockers and does not erase owner-local unknowns.
+current_blockers:
+- id: CATFISH_PENITENTIARY_EXACT_ROSTER_COUNT
+  known: Selected delivered evidence establishes two captured exchange guards and VI.3 attempted restraint loosening;
+    full roster remains unknown. No older discarded-route population imported. One living Warwick is also established
+    inside Billy by retained VII/repair and X.2; sisters await visit outside.
+  unknown: Unprovided later changes, complete individual inmate identities/social map and later containment-failure
+    details; do not invent from roster membership or future plans.
+- id: SECOND_RELAUNCH_TRANSIENT_CARRYOVER
+  known: Legitimately earned permanent progression, memories and owned signature equipment carry for Kaze, Chris/Catfish
+    Billy, Arthur and Daniel.
+  unknown: Exact temporary injury/fatigue persistence, intoxication, temporary charge states and non-established
+    transient transformations. do not turn this blocker into a reason to erase known form state.
+- id: SECOND_RELAUNCH_ERASED_BRANCH_INCIDENTAL_CUSTODY
+  known: BELLY OF THE BILLY and specifically established persistent pre-second-reset possessions such as Teemo's
+    preserved remains and the current THE CRITIC/Teemo bind remain available under their owners.
+  unknown: Whether any incidental pre-second-relaunch Paragon prisoners, debris, generic salvage or other temporary
+    custody/resources cross the reset; fail closed unless explicit persistent ownership/evidence establishes an
+    exception.
+- id: COUNT_FEEDSTOCK_AND_AMMO_INVENTORY
+  known: Arthur currently owns UNSHAKEN, HIGH NOON and THE COUNT with shared feedstock-bounded generated-ammunition
+    architecture.
+  unknown: Exact compatible feedstock/material/energy reserves carried at the second-relaunch opening; derive from
+    established carried custody or later fabrication.
+- id: KAZE_BLACK_CURRENT_OFFSCREEN_ACQUISITION
+  known: BLACKCURRENT is current/earned/carried.
+  unknown: Exact unshown qualifying route/timing/access and whether Cole died; do not invent.
+- id: KAZE_SHINIGAMI_SHRINE_OFFSCREEN_ACQUISITION
+  known: Complete Sukuna assimilation/SHINIGAMI SHRINE is current/earned/carried using selected ch238 full-reincarnation
+    package.
+  unknown: Exact unshown encounter/access/assimilation choreography; do not invent.
+- id: CHRIS_CRITIC_PROVENANCE_AND_FUTURE_SERUM
+  known: Core THE CRITIC/Teemo retained; VIOLET ASCENDANCY successfully administered VII.2, Billy evolved VII.3
+    under selected repair. Prior future gate is satisfied, no repeat.
+  unknown: Unshown Critic chronology and unavailable literal VII source detail remain unknown; do not fabricate
+    recipe/dose or extra donor route. These coverage gaps do not relock earned serum.
+- id: TEEMO_REVEAL_WITNESS_SET
+  known: The preservation reveal occurred in accepted Paragon history; Chris revealed the body, Billy was surprised,
+    Kaze participated in the corpse-check/bind sequence, and Black Mimir's audience reaction occurred.
+  unknown: Exact remaining actor witness/knowledge set beyond those established participants; do not grant knowledge
+    to everyone merely because the audience saw it.
+- id: ARTHUR_LATER_FEVER_VISION
+  known: First blast/death/vision sequence is fulfilled erased-history; later repeat matches the first vision through
+    WHITE.
+  unknown: What exists after WHITE.
+- id: ARTHUR_POST_REBUILD_DEATH_NOTE_INTERACTION
+  unknown: Death Note eligibility/effect after brief death + BLACKLIGHT/cyber reconstruction; no blanket immunity.
+- id: ACTIVATION_GATED_ROSTER_SNAPSHOTS
+  unknown: Any exact source snapshot still explicitly marked protected/activation-gated by roster; resolve before
+    consequential portrayal.
+- id: ROSTER_DEEP_PROFILE_SOURCE_GAPS
+  known: 4 inherited rows retain their original missing-deep-profile gates. Thor's exact selected snapshot and bounded
+    research are now resolved in the S37 roster and embedded Crossover_Fidelity_Audit; his remaining individual
+    performance limits do not reopen that decision. Other comic-panel/gear/audio limits remain explicit.
+  affected_entity_ids:
+  - obito_uchiha
+  - jormungandr_gow_ragnarok
+  - john_marston_rdr1_post_death
+  - jack_marston_1914_adult
+  unknown: Missing deep fidelity source text and any still-unselected snapshot details.
+  resolution: Demand-load or recover material profile before dependent portrayal. Admission, current-world presence
+    and actor knowledge are not inferred from readiness.
+- known: Six form measurements approved; established gamma stages unlocked by s30 author correction; Ki removed;
+    ranged bite/acoustic kit current.
+  unknown: Ranged-bite/acoustic numeric ranges, unmapped gamma counterpart scales/labels and unshown historical
+    acquisition details. Unknown parameters do not relock approved availability.
+- id: S30_REMAINING_ART_DRAFTS
+  known: Eight approved images restored and packaged unchanged; obsolete tattoo references superseded by final Kaze
+    study.
+  unknown: Group scale remains unapproved. A future full Kaze turnaround and any unrecovered original Arthur body
+    image are not required runtime dependencies; current study/weapon companion and preserved text control.
+- id: S29_BOUNDED_FIDELITY
+  known: 63 MK + 7 targeted non-MK identities/source points committed with bounded profile evidence.
+  unknown: Consequential unsupported Kameo/brief-appearance detail, exact selected frame loadouts, original Venompool/Venom-Punisher
+    panels and full audio performance remain unaudited. Use available supported actions; gate only dependent unknowns.
+- id: S30_UNAPPROVED_BRAINSTORMING
+  known: The Seven Sins name, roles, operating defaults and S36 character profiles committed. The Unbound and old
+    nine-alignment proposals do not govern.
+  unknown: Mimir alignment, unapproved group scale, additional pairwise synergies and specific future confrontation
+    timing. No one-to-one sin mapping or further moral exceptions established.
+- id: S30_RECOVERY_EVIDENCE_GAPS
+  known: 224 visible post-s29 messages preserved in cold archive; explicit final Kaze art and seven other approved
+    assets included.
+  unknown: Redacted popup wording/selections, exact unseen five-map-addition text and unrecovered 110-anchor interactive
+    implementation; do not reconstruct from hidden state.
+- id: DANIEL_MYTHIC_PARAMETERS
+  known: 'Four approved additions: magical lock opening, immobilization spell, spear-drawn protective circle, cloud
+    somersault; three-heads/six-arms excluded.'
+  unknown: Exact ranges/durations/costs/resistance/target compatibility/circle permeability/cloud distance and speed.
+- id: S31_KAZE_LUNG_SMOKE_PARAMETERS
+  known: Kaze can deliberately exhale a large dense physically dispersible smoke cloud; current utility and compatible
+    toolkit interactions are approved.
+  unknown: Exact maximum volume, duration, generation rate, particulate chemistry, visibility-distance curve and
+    unusual biological source details. Base smoke gains no toxicity/explosion/magic/anti-sense property from these
+    unknowns.
+- id: S31_DANIEL_LIQUOR_PARAMETERS
+  known: Daniel's Wukong-like refill produces his own exceptionally potent, very flammable magical alcohol; bottle
+    remains breakable.
+  unknown: Exact ABV/equivalent potency, chemistry, flash point, refill throughput and species-specific intoxication
+    curve; none may be invented as a numeric universal.
+- id: S31_ADULT_RELATIONSHIP_OUTCOMES
+  known: Kaze romance OFF at reboot opening. Possible later enabled adult relationships remain consent/agency-bound
+    and non-graphic; no old relationship restored.
+  unknown: Any specific future hookup, group-sex outcome, jealousy/fallout, negotiated openness or relationship
+    state until actually caused on-screen.
+protected_historical_unknowns:
+- id: ARTHUR_BLAST_IMPLEMENTATION
+  known: The wrong-cowboy blast/rescue/death/vision/rebuild chain is fulfilled before the second reset.
+  unknown: Exact attacker/operator, weapon/device, location/timing and evidence-chain details not already established;
+    do not fabricate them retroactively.
+- id: ARTHUR_EMERGENCY_INITIAL_POWER
+  unknown: Exact immediately available emergency power solution used during the historical life-saving rebuild before
+    later AllSpark/IDC Power Stone integration.
+resolved_or_retired_s19:
+- id: TEMPORAL_RELAUNCH_PART3
+  resolution: superseded by explicit Second Temporal Relaunch to pilot opening; old provisional Part 3 remains zero-authority.
+- id: CURRENT_GLOBAL_COORDINATES
+  resolution: old Part-2 pursuit coordinates no longer current; second-relaunch pilot positions are separately protected
+    above.
+- id: MCU_NANO_GAUNTLET_CUSTODY
+  resolution: old post-Snap custody question erased with first-relaunch world state; current pilot sequence restores
+    pre-Snap source custody when instantiated.
+- id: BLACK_ORDER_CURRENT_COMMAND
+  resolution: old post-Thanos/Ebony command-fragmentation question erased with first-relaunch world state.
+- id: ARTHUR_PRE_BLAST_GATE
+  resolution: superseded; Cyber-Arthur/THE COUNT are current carried earned state.
+- id: TEEMO_RIFLE_SOUL_BIND
+  resolution: completed before the second reset; Teemo soul-consciousness is permanently bound to THE CRITIC, while
+    exact metaphysical irreversibility mechanism remains owner-local protected detail.
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed before the second reset with Black Mimir reaction; no first-showcase obligation remains.
+- resolution: earned before the second reset
+resolved_or_retired_s18:
+- id: KAZE_NARUTO_OCULAR_PACKAGE
+  resolution: Old Kamui/Kokugan retired; explicit s29 right Eternal Mangekyō/left Six-Tomoe replacement current.
+- id: UNCLE_RUCKUS_NARRATION
+  resolution: removed; Black Mimir sole narrator
+- id: CHRIS_MINI_BILLY_STABLE_COEXISTENCE
+  resolution: No mini-Billy in any current transition or stable state; s29 inside-out jaw switch replaces the old
+    sequence.
+resolved_or_retired_s20:
+- id: DEAD_MANS_HAND_AMMUNITION
+  resolution: deleted entirely from active/current/future/latent Arthur weapon canon; old historical mentions are
+    superseded and cannot supply rounds/mechanics
+- id: PRETTY_TAHITI_NAME_AND_HYBRID_FORM
+  resolution: superseded; current dedicated shotgun is HIGH NOON, which shares one transforming primary platform
+    with THE COUNT
+resolved_or_retired_s30:
+- id: DANIEL_FORM_ACCESS
+  resolution: All eleven existing listed forms unlocked by explicit correction; mechanics/parameters remain bounded.
+- resolution: Established gamma stages unlocked; no new acquisition scene or Ki.
+- id: DANIEL_BOTTLE_FABRICATION
+  resolution: Retired future Chris project; current breakable refill/chill bottle preserved.
+historical_protected_gap_route: archive/full_history_and_provenance.md; old dialogue/order/micropositions never
+  block the new root or become invented facts
+s33_protected_unknowns:
+- Exact reboot current micropositions, unprovided dialogue, elapsed durations and total independent chronology remain
+  uninstantiated.
+- Opening transient injuries/fatigue/form activations and exact ammunition/feedstock/salvage/prison census remain
+  unknown except explicit carried owner state.
+- Orianna exact current location/custody and detailed Arcane/clockwork-origin synthesis; no automatic old imprisonment/release/reunion
+  or cure known to Singed.
+- How restored human Vander relates moment-to-moment to adult Jinx/Ekko; no invented reconciliation conversation
+  or private shared history.
+- Exact Runeterra bounty denominations/exchange rate, future contract terms and target intelligence remain unearned.
+- Future regional travel/access, institutional knowledge, transformation timing and battle outcomes remain causal
+  and unplayed.
+- Unresolved unrelated roster identities/ontologies remain bounded in existing owners.
+- Spruce voice-specific realized duration and future generated narration require actual later PLAY; no empirical
+  audition during WORK.
+resolved_by_s33:
+- reboot numbering begins Act I Episode 1/3
+- VII–XII regional spine with conditional XIII aftermath
+- human Vander opening; Warwick future
+- human pre-transformation Viktor
+- adult post-Shimmer Jinx with living Silco
+- pre-magic Mel; living pre-arrival Ambessa
+- 'classic Savage Hulk #181 earlier encounter'
+- current Ekko Z-Drive up to 4-second actual local-world safe rewind
+- Daniel 5 foot 5, age 38; Chris 41; Billy circa1200; Arthur circa36
+- old active provisional frontier discarded
+- Kaze romance OFF
+s35_protected_unknowns:
+  billy_bayou: Formal name, reshape/closure speed and unselected detailed edge interactions remain unset; existing
+    numeric caps and exit rules are settled.
+  billy_regeneration: Whole-body/fragment reconstruction and simultaneous injury timing beyond selected arm benchmark
+    not specified. Cannot die or lose consciousness is settled.
+  serum: Successful VII.2 administration and VII.3 Billy evolution are established by retained selected repair.
+    Exact unavailable recipe/dose/dialogue remains unknown; original VIII target is superseded, not a future gate.
+  bond_separation: Billy cannot die; former mutual-death/mutual-soul-erasure clause superseded for him. Chris hazard
+    remains. Safe independent-body method and nonfatal consequences for Billy unknown; no successful separation
+    granted.
+s37_continuation_coverage:
+  exact:
+  - X.1
+  - X.2
+  - Selected replacement VIII.2 and VIII.3 inside repair
+  retained_summary:
+  - VII early serum/evolved Billy/Warwick/Silco/Smeech
+  - VIII.1 Frank/barge recovery
+  - Later amendment Cassandra death/Caitlyn appointment
+  unavailable:
+  - Full original VII episodes
+  - Full VIII.1
+  - Full IX episodes
+  protected:
+  - Exact total elapsed duration before X.2
+  - Unrecorded current actor micropositions/inventory/repair status
+  - Exact later THE COUNT full-charge total
+  - Mel awakening choreography without recovered IX transcript
+  - Death Note human succession unproved by prior pickup text
+  cursor: X.2 complete; X.3 unwritten
+  acceptance: PRE-PLAY / zero accepted remains unchanged
+resolved_by_s38:
+- Billy approximately 70 million years old; Late Cretaceous; genuine extinction-asteroid survival with details unknown
+- Optional contextual Billy-faithful bluegrass/slap-banjo freestyles, reference traits and Chris stray
+- Jaw-only swallowing; clear two-way near-instant switch narration
+- Newest Billy/Chris PNGs fully supersede older visuals; old art not supporting current authority
+s38_protected_unknowns:
+  asteroid_survival: Exact location, exposure, injuries, survival mechanism and continuously occupied geography;
+    no direct-tanking scaling
+  ancient_history: Precise birthplace/migrations, unrecorded personal memories, mentor dates and any actual Jesus
+    meeting are unestablished
+  audio: No waveform/phonetic map, mastered recording, voice clone, measured TTS duration or guaranteed engine performance
+  mask_geometry: Approved visual deployment states control appearance; no fabrication CAD tolerances or new mask/switch
+    interoperation immunity is invented
+  artifact_recovery: Earlier 450-check report retained as prior status; original machine log and S38 files were
+    not recoverable in this runtime; recovery verification separately logged
+resolved_by_s39:
+- Billy approximately 110 million years old; Early Cretaceous origin; S38 70-million-year placement superseded
+- Billy cowboy-hat material is Giganotosaurus leather; exact acquisition/origin/history remains intentionally hidden
+- Kaze Vaas-derived fidelity is core/additive, including question chains, Open Psyche, Chosen/Controlled Chaos and
+  vulnerability inversion
+- Seven Sins collision-fidelity and 30 selected social-behavior applications are committed architecture, not preplayed
+  events
+s39_protected_unknowns:
+  billy_hat: The hat's maker, acquisition event, exact age, route into possession and unrevealed relic history remain
+    unknown; material alone grants no new mechanic
+  billy_glory_days: Exact named dinosaur encounters, sports-like records, ACL/scout framing and specific personal
+    nicknames remain claims unless separately established
+  speech_examples: Illustrative brainstorm lines are calibration, not delivered dialogue/history
+  vaas_evidence: Source categories remain distinct; Insanity subjective material does not become objective Vaas
+    biography or Kaze actor knowledge
+  audio: No voice clone, waveform map, measured TTS performance or guaranteed engine prosody is created

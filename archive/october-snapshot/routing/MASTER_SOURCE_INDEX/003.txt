@@ -1,0 +1,676 @@
+      "module": "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 779668,
+      "byte_length": 13204,
+      "sha256": "05175348b0a6f66226ff79cf2a767bc508a6cc57ed47b413dd8242db3000d07b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md": {
+      "module": "canon/presentation/S3_E34_Comedy_Source_Application_20261019.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 793077,
+      "byte_length": 3110,
+      "sha256": "de8101c4aa4f4d1ca097cf536dff54042ed3c0b48071ad254e4001d0cff8ed3b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md": {
+      "module": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 796407,
+      "byte_length": 10166,
+      "sha256": "dfaab3fa5fe765cff606c85c08446886b22b4ba218d414bf0924d9fafbe15d46",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/SEASON3_ACTIVE_OUTLINE.json": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 2069664,
+      "byte_length": 231049,
+      "sha256": "e275bcc3f482403953b05b192ab77ea44689d1beb3fcd51d92f527c015fc8254",
+      "role": "current"
+    },
+    "continuity/SEASON3_NEXT.md": {
+      "module": "continuity/SEASON3_NEXT.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1024294,
+      "byte_length": 25431,
+      "sha256": "4cdf87558bf1648976f29799a31c4667e5ff096dec2eb3abe40c953dcdba97d2",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1606241,
+      "byte_length": 46055,
+      "sha256": "0091b2310947495913376e73763de48a3bc2fa7779ba8b4fd27129007bfe13c7",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md": {
+      "module": "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1095661,
+      "byte_length": 5536,
+      "sha256": "205c6656f4c3e3e27464775530e6feeb1761c703d3f6ff82e8d87f1a0eccfb4c",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md": {
+      "module": "continuity/author/S7NS_Post_E50_Fourth_Wall_Recovery_Animal_Scope_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1101437,
+      "byte_length": 8388,
+      "sha256": "c2a880dfb7418e5054670436e449ff93532ff769f8a33ffd1184c707e9abdc66",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md": {
+      "module": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1110065,
+      "byte_length": 9153,
+      "sha256": "a129fa90b130aa1f145bc3241d89b7d9238f58bc1429a73f64dbe36bbd08da31",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md": {
+      "module": "continuity/author/S7NS_Post_E50_Approvals_Kaze_Starkiller_Cast_Mobility_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1119464,
+      "byte_length": 16365,
+      "sha256": "3dbe4c9bf3bff206e28e480ae12bc00b6e6dedd1a849189bf60e15b4b0f2617f",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md": {
+      "module": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1136070,
+      "byte_length": 3338,
+      "sha256": "19cf712ee5e575e800548301434e3235e4906b7075b9328ab2313f64bd02d5b6",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md": {
+      "module": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1139652,
+      "byte_length": 11071,
+      "sha256": "964a89a4e8c4650534a5e3b26ffb9b0646a9716b11235a376ae08b5967f35b35",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md": {
+      "module": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1150963,
+      "byte_length": 1699,
+      "sha256": "d17108a9d4fe7bc7e4e19e136e2583012e34851a184d35ab0b6d6db221d4cc95",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md": {
+      "module": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1152884,
+      "byte_length": 3176,
+      "sha256": "1df13d31ef4221035dbb25eae9cf8f749db99ce40d89981beff171cdd40eed9f",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md": {
+      "module": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1156289,
+      "byte_length": 5833,
+      "sha256": "1ca0d619d1105c0e96e92da2e574c22b7e3ab94a04671ae0fb614283845c733e",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md": {
+      "module": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1162357,
+      "byte_length": 5586,
+      "sha256": "09232198aee5309267220fb97250101bc3ad2dc0b1e19e9a9d4ec7aaa2e91548",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md": {
+      "module": "continuity/author/S7NS_Deadpool_Unhinged_Comparison_Humor_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1168173,
+      "byte_length": 2634,
+      "sha256": "b274911f7fa684932bb4c05e66f8ed9091a3fdbee65f9a9f850a473750c33b38",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md": {
+      "module": "continuity/author/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1171034,
+      "byte_length": 20725,
+      "sha256": "668b9ba9028da6a6acf2b7d3cdcc11e78a61de6f4a5deaa6517a3282162ce51a",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md": {
+      "module": "continuity/author/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_20261021.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1191995,
+      "byte_length": 12365,
+      "sha256": "c549ad3306e91e5b0e8a5ff50c75511f6bc6cc49fd1756543a07376f36c86295",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md": {
+      "module": "continuity/author/S7NS_TPP_Fan_Love_Dutch_Clifford_20261022.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1204587,
+      "byte_length": 8287,
+      "sha256": "d88efb3f96aca629e1f1aeb202b17c876e0effeb4319a9fe9b980a8b4d799e99",
+      "role": "author_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md": {
+      "module": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1213076,
+      "byte_length": 20405,
+      "sha256": "38a63ab53a3bd9883dc927a78cd1f616f26ba8744c2f17bd41cdae070b14dca9",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Arcane_Storytelling_Research_and_Application.md": {
+      "module": "reference/research/Arcane_Storytelling_Research_and_Application.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 728,
+      "byte_length": 47470,
+      "sha256": "3a3d8f23a66a88e44ef9d241106c1a768c9d250283505518997aae0f77d23002",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Crossover_Fidelity_Audit.md": {
+      "module": "reference/research/Crossover_Fidelity_Audit.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 48399,
+      "byte_length": 41594,
+      "sha256": "fa932bbbcf0e9be14e992b218919734bc80b7aef7bf4395d16f60d396a556f8f",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/League_Cinematic_Evidence_Ledger.md": {
+      "module": "reference/research/League_Cinematic_Evidence_Ledger.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 90182,
+      "byte_length": 14828,
+      "sha256": "8858c122a63ab45e2981e291f755c678c67b925da88d80f827d0cfbf35769548",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Noxus_Cast_Fidelity_Research.md": {
+      "module": "reference/research/Noxus_Cast_Fidelity_Research.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 105203,
+      "byte_length": 36570,
+      "sha256": "f661f53882d00c20a5225ce2744e2f10ebed801cf535532270cc31269664faba",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/S39_Speech_Fidelity_Evidence.md": {
+      "module": "reference/research/S39_Speech_Fidelity_Evidence.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 141962,
+      "byte_length": 2970,
+      "sha256": "508470e7025b541b2d6b749d9d11ff56f7188bd89660ff90e437b7976c9d1ea4",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Billy_Music_and_Speech_Research.txt": {
+      "module": "research_sources/Billy_Music_and_Speech_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 145123,
+      "byte_length": 16013,
+      "sha256": "96aac64739dae50ed4811d84cb018e582d02e3bd5511cf129ec7898280b0fe56",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md": {
+      "module": "research_sources/Brian_Drive_Chronicles_IDC_Review_20261008.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 161328,
+      "byte_length": 1788,
+      "sha256": "876d7cb9a1922c0b701792c5d894d50b7060ae9b97becbb2e2223857f32e62fe",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Daniel_Davidson_Cummins_Speech_Research.txt": {
+      "module": "research_sources/Daniel_Davidson_Cummins_Speech_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 163327,
+      "byte_length": 18030,
+      "sha256": "01cbce810d49c6f190aae8fdfcaacaad0eef69b29fe80f34d35fad2a1c0db85f",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Daniel_Jo_Koy_Comedy_Research.txt": {
+      "module": "research_sources/Daniel_Jo_Koy_Comedy_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 181556,
+      "byte_length": 3157,
+      "sha256": "fbbcccf4230330a59120cb6411539109ad91fdcde9b2198709f0315faef13770",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Ensemble_Instigation_Research.txt": {
+      "module": "research_sources/Ensemble_Instigation_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 184902,
+      "byte_length": 17062,
+      "sha256": "22c1cdee9e940bcc08e8d80e15a751426a1d1bea54a0e449c83a48ff81d73373",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Expanded_Cast_Dependencies.json": {
+      "module": "research_sources/Expanded_Cast_Dependencies.json",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 202151,
+      "byte_length": 3603,
+      "sha256": "72f5615b96f5feb05da2e1fa791c3891ffd7c9fd507b85942b48275bf167f639",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Expanded_Feature_Audit.json": {
+      "module": "research_sources/Expanded_Feature_Audit.json",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 205935,
+      "byte_length": 9598,
+      "sha256": "5dae4d4fac31f23734264fcb2e2cebc6cc105637bd597fd5b7bc9c59c4cec3aa",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Expanded_Fidelity_Audit_Report.md": {
+      "module": "research_sources/Expanded_Fidelity_Audit_Report.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 215716,
+      "byte_length": 9465,
+      "sha256": "2af11a59d4e2999bafb9c070103ef1f2d53749b438ec07c20fde04da3555331b",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Frank_Speech_Research.txt": {
+      "module": "research_sources/Frank_Speech_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 225362,
+      "byte_length": 2221,
+      "sha256": "02f6e1555fe421027cc1b8758cd426b9e0d5bd6412109b79875c1677b72be4e2",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Heimdall_GOW_Combat_and_Fidelity_Research.txt": {
+      "module": "research_sources/Heimdall_GOW_Combat_and_Fidelity_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 227776,
+      "byte_length": 5100,
+      "sha256": "e49a0fa106465787fc8a22d1f306c5f365ef0bfa7478d2e4854e39323a08e8d8",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Heisenberg_Research.txt": {
+      "module": "research_sources/Heisenberg_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 233067,
+      "byte_length": 5025,
+      "sha256": "34b5141a627e9c2ffafe1f1a20b4fa2bdd1d4767bf736f0dc54e65e1f1bebafe",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Jormungandr_and_Thor_Research.txt": {
+      "module": "research_sources/Jormungandr_and_Thor_Research.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 238271,
+      "byte_length": 8748,
+      "sha256": "f6a32229359af1e5bdbf8605016b5edc26bc61e9d06d7158152807395ba48e1d",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Kaze_Removal_Evidence.txt": {
+      "module": "research_sources/Kaze_Removal_Evidence.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 247200,
+      "byte_length": 2918,
+      "sha256": "8bbb78ae1e0a93005eb4ff878f227bb55ee013d5a2ac2c35849a0b201ca26008",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Phish_Billy_Development_Options.txt": {
+      "module": "research_sources/Phish_Billy_Development_Options.txt",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 250301,
+      "byte_length": 4975,
+      "sha256": "171ab0446a47cd011403173ff1956876154f153a63844893c3f5b043f3711a95",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research/GOW_Baldur_Kratos_Fidelity_20261018.md": {
+      "module": "research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 255453,
+      "byte_length": 11556,
+      "sha256": "d95872553aded6ba44920f96fadb5498a5f1cf74f0a2f3ebd2de1f325a81518f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research/S7NS_E34_Comedy_Research_Routes_20261019.md": {
+      "module": "research/S7NS_E34_Comedy_Research_Routes_20261019.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 267187,
+      "byte_length": 2235,
+      "sha256": "3c490a1810d4f3af1decf6987ec75e7974371dfd4a6dec6f12abcf0e163668eb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json": {
+      "module": "continuity/work/S7NS_Brian_Slipper_Long_Con_Resume_20261022.json",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 269630,
+      "byte_length": 4052,
+      "sha256": "2daa62ba9508e2d15813a2d651b6df544d75b2af88986ea72c57b447771ff497",
+      "role": "source_audit_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md": {
+      "module": "continuity/work/S7NS_Post_E50_Buried_Character_Permissions_Audit_20261021.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 273915,
+      "byte_length": 10206,
+      "sha256": "a3babb762624207cd44703cdf723da431c513c3e8b2eac9d9331bf6cf4070277",
+      "role": "source_audit_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md": {
+      "module": "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 284357,
+      "byte_length": 19109,
+      "sha256": "ca38984d59b5bd5607f0556d84e79571a3e0c5103121c74243b671a3d56b4d95",
+      "role": "source_audit_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json": {
+      "module": "continuity/work/S7NS_Post_E50_Mask_Meta_Vehicle_Callbacks_Resume_20261021.json",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 303704,
+      "byte_length": 1987,
+      "sha256": "a6c0b1e9ec34f09d9a94a02cdc8a8e8ba50c607cc51c580345ea167ccd6e3494",
+      "role": "source_audit_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json": {
+      "module": "continuity/work/S7NS_Mahnah_Crucifix_Daynah_Trust_Chris_Exchange_Resume_20261021.json",
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 305947,
+      "byte_length": 5274,
+      "sha256": "f865a66a0d9bcdf37bf84887e45d0701505a7ecf7516f6917c938b7ce03b8aed",
+      "role": "source_audit_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/characters/dana_mana.md": {
+      "module": "canon/characters/dana_mana.md",
+      "physical_source": "dana_mana.md",
+      "byte_offset": 0,
+      "byte_length": 79337,
+      "sha256": "dea9374d91efe4a85d4e11482bb28e072fdf96ec6531b6c461db5d951835cfab",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Dana_Character_Source.txt": {
+      "module": "character_sources/Dana_Character_Source.txt",
+      "physical_source": "Dana_Character_Source 2.txt",
+      "byte_offset": 0,
+      "byte_length": 8078,
+      "sha256": "e3d7b5e377192c276c2e1ecce01440451392147360b72b84965d4c338968cc96",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/Mana_Character_Source.txt": {
+      "module": "character_sources/Mana_Character_Source.txt",
+      "physical_source": "Mana_Character_Source 2.txt",
+      "byte_offset": 0,
+      "byte_length": 8092,
+      "sha256": "0ba41abaf0c3d571a63a694b353184eb02584df03a8327f3044785d3cf5ddfbc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/author/S7NS_Cast_Focus_R8_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1936425,
+      "byte_length": 64370,
+      "sha256": "730b692450c5df83c2a17b3014c7b8cdd1492db7d1ef72a308bc6eb7d8d07f15",
+      "role": "current"
+    },
+    "research/StarWars_New_Roster_Fidelity_R19_20261023.md": {
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 311515,
+      "byte_length": 17215,
+      "sha256": "48302662cee3d9294a09a549799f0197f572bd0b8604bd4c36e3921d5bb12c31",
+      "role": "current"
+    },
+    "research/StarWars_E64_E65_Speech_Behavior_Fidelity_20261023.md": {
+      "physical_source": "19_RESEARCH(1)_R20_20261024.md",
+      "byte_offset": 329001,
+      "byte_length": 15730,
+      "sha256": "9829fd26317262de6dc2a663729fe5a43d6c913a0d12fc43a248e2c63a901e8c",
+      "role": "current"
+    },
+    "continuity/editorial/S7NS_Staged_Critique_Brainstorm_R18_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1474738,
+      "byte_length": 10354,
+      "sha256": "947c9d9f8e62a4cb31180d173955f6b9de80b81c2a455d74e9d55263e144be07",
+      "role": "current"
+    },
+    "continuity/editorial/S7NS_R11_Force_Training_Billy_Loyalty_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1485386,
+      "byte_length": 13946,
+      "sha256": "df4dd04003b9f06df12f9604810829e00d5e4529eb607521498558c439fec984",
+      "role": "current"
+    },
+    "continuity/editorial/E63_First_Revision_Comedy_Action_And_Rap_Ideas_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1499637,
+      "byte_length": 15216,
+      "sha256": "cfa3daf1bfb6bceefd7d3060c95ec01aa51a793677e78251bbe157363128c2d0",
+      "role": "current"
+    },
+    "continuity/editorial/S7NS_R12_Brian_Kratos_Mimir_Reunion_Development_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1515168,
+      "byte_length": 15011,
+      "sha256": "8423f261fbf56b4d4eb7933db9c0c04ae1a0635563bd890dfba091a99080e04c",
+      "role": "current"
+    },
+    "continuity/editorial/S7NS_Staged_Review_R17_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1530470,
+      "byte_length": 14437,
+      "sha256": "9fdf43bce3f481c3b2fccc79237e679a946944b030a933c5d84d9c898714f4ca",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Brian_Rap_Raw_TTS_Notes_R6_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1545179,
+      "byte_length": 11111,
+      "sha256": "0558ce2de7e38b1d2383d48e7bded7423111e7cd094c936769c2019ff9b2d109",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Locked_Batch_R6_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1556557,
+      "byte_length": 25101,
+      "sha256": "11717c563c7867fa92466449fae17856559b6c6c9cafa6ddacafd7bc50962acb",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Condensed_Weave_R7_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 2000975,
+      "byte_length": 41358,
+      "sha256": "61553a45660d1ec9bf0d84fc6298d9dcffdf509d3757e5103ee9931f1bcc9d35",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_RAW_R12_20261023.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1599503,
+      "byte_length": 2761,
+      "sha256": "08a072db04f2d8e050f36f50f22684bbc464c99ae390f8f53ca4079a28b130cf",
+      "role": "current"
+    },
+    "continuity/author/S7NS_Reunion_Approval_Trakata_TTS_R13_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1602558,
+      "byte_length": 3396,
+      "sha256": "85d73fb31e917ae603a303647a9840919e51a3ef37fbd53be45dfc9ab278b705",
+      "role": "current"
+    },
+    "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1656067,
+      "byte_length": 7794,
+      "sha256": "d3311c3896715566a33c2bc9ac82f3fc59370d92e8101d907c7af2d6461df7aa",
+      "role": "current"
+    },
+    "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1664026,
+      "byte_length": 43429,
+      "sha256": "f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7",
+      "role": "reference_evidence"
+    },
+    "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1707614,
+      "byte_length": 41777,
+      "sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+      "role": "reference_evidence"
+    },
+    "continuity/features/E64_E65/EDITORIAL_REVIEW_SAME_SPAN_20261023.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1749534,
+      "byte_length": 18043,
+      "sha256": "ddeb573353aee4e0c286f40c801c8e3700dfd590933e10cb1f23c0e07ec89602",
+      "role": "current"
+    },
+    "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1767737,
+      "byte_length": 7312,
+      "sha256": "105a97d4cc350f522fa4207e3545b66ca49e1a2dd0e609cc69f5d0bfed0cf948",
+      "role": "current"
+    },
+    "continuity/author/S7NS_StarWars_Roster_Current_R20_20261024.md": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1935883,
+      "byte_length": 417,
+      "sha256": "668c7343fac107376b85c5eb36be5409a4cca9f676e82cdab6bbe514f4129769",
+      "role": "current"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/SKILL.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 608915,
+      "byte_length": 7448,
+      "sha256": "6ecb01f53c656402d104afbd7e200fda69bde28e5189eabf40ca9b3ef424acc3",
+      "role": "presentation_reference"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/references/approved-references.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 616657,
+      "byte_length": 10976,
+      "sha256": "914f71105e1652309a509742037549bc11c6a02a82ece29e6db6e9dbf89ff003",
+      "role": "presentation_reference"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/references/author-directions.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 627950,
+      "byte_length": 3003,
+      "sha256": "786e6a25a55d5b3f8f201c2833171e209d0a960986129139f977f753d3818be6",
+      "role": "presentation_reference"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/references/discovery-candidates.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 631271,
+      "byte_length": 14941,
+      "sha256": "29f2d3f333231eefe33c130c4eefbfd012eea39e1fe88c5a53cc7cc576c535c2",
+      "role": "presentation_reference"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/references/learning-and-tests.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 646531,
+      "byte_length": 3761,
+      "sha256": "ce19330422c78937cfd041acce4b2d1375eb302540e197183e1c9e92a2f674cc",
+      "role": "presentation_reference"
+    },
+    "skills/s7ns-kaze-voice-creative-fidelity/references/source-register.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 650606,
+      "byte_length": 6567,
+      "sha256": "4104bb18177171e1d3e14ad72054e4a0f8ae5abb61b05ece78941930d90bbaa4",
+      "role": "presentation_reference"
+    },
+    "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 2042534,
+      "byte_length": 3307,
+      "sha256": "4d749962325593595677cb3cd04a839cd215f123a28df9365f43216e75a28825",
+      "role": "current"
+    },
+    "project_install/20261024_R21/PROJECT_INSTRUCTIONS_BEFORE.txt": {
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 490363,
+      "byte_length": 8015,
+      "sha256": "eff831b8cdc7125bc10fe9da5f7e506952a2a39990a40b78e6c19bdb4b3be8da",
+      "role": "current"
+    },
+    "project_install/20261024_R21/PROJECT_INSTRUCTIONS_READY.txt": {
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 498576,
+      "byte_length": 8037,
+      "sha256": "4dbcb61d83767f29e4e092f33d2b9ec784003bfb9888e8b0474a2bcce99ca7cf",
+      "role": "current"
+    },
+    "continuity/work/S7NS_R21_Installation_20261024.json": {
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 1605072,
+      "byte_length": 1822,
+      "sha256": "f8b1fd408f14983edd92e51cff7cf39882a594d1322ef380835bcae92643da37",
+      "role": "current"
+    }
+  },
+  "standalone_entry_points": [
+    "KAZE_READ_FIRST.txt",
+    "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+    "canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md",
+    "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md",
+    "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+    "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt",
+    "continuity/CURRENT.json",
+    "continuity/SEASON3_ACTIVE_OUTLINE.json"
+  ],
+  "mana_shoplifting_integration": {
+    "change_id": "S7NS_MANA_SHOPLIFTING_SEASON3_OUTLINE_20261021",
+    "owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+    "plan": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+    "status": "OUTLINE_ONLY_NO_NEW_EVENTS",
+    "replacement_bundle_installation": "PENDING_ACTUAL_PROJECT_UI_READBACK"
+  },
+  "R21_current_scope": {
+    "author": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+    "outline": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+    "reader": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+    "final_lyrics": "continuity/author/S7NS_Brian_Meesa_Thyself_And_Boy_FINAL_20261024.txt",
+    "rule": "Read latest standalone scoped owners before dated bundle copies. Existing full source routes remain intact; no new construction procedure."
+  },
+  "R21_policy": "Latest locators supersede same-owner older copies retained byte-for-byte. Manifest owns this index locator. Live GitHub records may advance after this package snapshot."
+}

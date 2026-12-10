@@ -1,0 +1,14 @@
+[
+  {
+    "release": "2026-10-22",
+    "module": "character_sources/Dana_Character_Source.txt",
+    "bundle": "Dana_Character_Source 2.txt",
+    "reason": "named standalone version absent from mounted sources"
+  },
+  {
+    "release": "2026-10-22",
+    "module": "character_sources/Mana_Character_Source.txt",
+    "bundle": "Mana_Character_Source 2.txt",
+    "reason": "named standalone version absent from mounted sources"
+  }
+]

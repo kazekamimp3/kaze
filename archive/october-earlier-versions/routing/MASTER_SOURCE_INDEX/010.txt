@@ -1,0 +1,2142 @@
+      "dependencies_key": "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/approved_rolloff/staged/EXACT_QUOTE_REGISTER.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      },
+      "authority_role": "approved_staged_override"
+    },
+    "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md": {
+      "purpose": "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md",
+      "search_tags": [
+        "AUTHOR-DIRECTED POST-CHRIS RESTART — 2026-10-12; INTEGRATED SOURCE CONFIGURATION, NO PLAY.",
+        "Season 3 — finalized condensed main-story outline",
+        "18. What the Label Hides — VI.3, VI.4",
+        "19. The Other Man’s Winnings — VII.1",
+        "20. The Harbor That Wasn’t There — VII.2",
+        "21. What the Water Keeps — VII.3, VII.4",
+        "22. Hospitality with Teeth — VII.5",
+        "23. The Hunted Cargo — VIII.1, VIII.2",
+        "24. The Mountain Does Not Sell Itself — VIII.3, VIII.4",
+        "25. The Names in the Sand — VIII.5",
+        "26. The Money Is Not the Point — IX.1, IX.2",
+        "27. Who Gets to Finish the Contract — IX.3, IX.4",
+        "28. Too Many Wills — IX.5, X.1",
+        "29. The Price of Keeping It — X.2, X.3",
+        "30. What a Prisoner Can Still Choose — X.4",
+        "31. The World Beneath — X.5",
+        "32. Pick the Job, Then Do It — XI.1, XI.2",
+        "33. Keep Your Name — XI.3, XI.4",
+        "Continuity"
+      ],
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "retrieval_role": "conditional_future_plan",
+      "load": "on_demand",
+      "status_policy": "PERMANENT_FULL_OWNER_RULES_RETAINED_EVENT_STATE_QUALIFIED_BY_S3_RESET_CHECKPOINT",
+      "dependency_count": 0,
+      "dependencies_key": "approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/approved_rolloff/staged/SEASON3_MAIN_CONDENSED_OUTLINE.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      },
+      "authority_role": "approved_staged_override"
+    },
+    "research/GOW_Baldur_Kratos_Fidelity_20261018.md": {
+      "purpose": "Current researched fidelity or roster reconciliation; read full owner",
+      "authority_role": "current",
+      "domain": "season3_fidelity_reconciliation",
+      "load": "on_demand",
+      "physical_source": "19_RESEARCH.md",
+      "retrieval_role": "full_owner",
+      "search_tags": [
+        "Baldur",
+        "Kratos",
+        "Deadpool",
+        "Noxus",
+        "God of War additions — researched fidelity and application",
+        "Baldur — version, psychology, voice and combat",
+        "Kratos — post-Valhalla identity",
+        "Kratos — usable combat coverage and equipment boundary",
+        "Kaze matchup interaction register — analysis, not outcomes",
+        "Evidence register and reading coverage"
+      ],
+      "dependency_count": 0,
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      },
+      "status_policy": "CURRENT_QAPX_20261019_SCOPED_UPDATE_PRESERVE_UNCHANGED_FULL_DETAIL"
+    },
+    "topic_sources/Season3_Current_Roster_Register_20261018.json": {
+      "purpose": "Current researched fidelity or roster reconciliation; read full owner",
+      "authority_role": "current",
+      "domain": "season3_fidelity_reconciliation",
+      "load": "on_demand",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "retrieval_role": "full_owner",
+      "search_tags": [
+        "Baldur",
+        "Kratos",
+        "Deadpool",
+        "Noxus",
+        "crossover_deployment\": [",
+        "native_agendas\": {",
+        "rules\": ["
+      ],
+      "dependency_count": 12,
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/topic_sources/Season3_Current_Roster_Register_20261018.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      },
+      "status_policy": "CURRENT_QAPX_20261019_SCOPED_UPDATE_PRESERVE_UNCHANGED_FULL_DETAIL"
+    },
+    "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md": {
+      "purpose": "Approved recovery/repair, craft teaching, BELLY-only mockumentary and TPP application",
+      "authority_role": "current",
+      "domain": "season3_approved_portrayal",
+      "load": "on_demand",
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "retrieval_role": "full_owner",
+      "search_tags": [
+        "healing",
+        "repair",
+        "workbench",
+        "Inside Job",
+        "Charles",
+        "Meatwad",
+        "TPP",
+        "Big Z",
+        "Cody",
+        "Approved Season 3 portrayal corrections — 17 October 2026 Honolulu",
+        "Chris: recovery and practical repair",
+        "Daniel: accelerated simian recovery — retained by later rework",
+        "Chris and Kaze: craft instruction and earned frustration",
+        "Manson & Meatwad's Inside Job",
+        "TPP: strengthen distinct engines, keep consequences",
+        "Kaze romance: preserve the complete correction",
+        "Scene preparation and whole-draft review integration"
+      ],
+      "dependency_count": 0,
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "authority/Character_Removal_20261018.json": {
+      "purpose": "Explicit current author character removal; exclusion only, no replacement character.",
+      "authority_role": "current",
+      "load": "bootstrap",
+      "dependencies_key": "authority/Character_Removal_20261018.json",
+      "physical_source": "01_BOOT_AUTHORITY.md",
+      "dependency_count": 0,
+      "search_tags": [
+        "status\": \"ACTIVE_EXPLICIT_AUTHOR_REMOVAL\",",
+        "author_date_local\": \"2026-10-17 Pacific/Honolulu\",",
+        "removed_character_ids\": [",
+        "work_story_advance\": 0,"
+      ],
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/authority/Character_Removal_20261018.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      },
+      "status_policy": "CURRENT_QAPX_20261019_SCOPED_UPDATE_PRESERVE_UNCHANGED_FULL_DETAIL"
+    },
+    "state/episodes/Season_3_Episode_19_Checkpoint_Current.json": {
+      "purpose": "Season_3_Episode_19_Checkpoint_Current.json",
+      "authority_role": "current",
+      "domain": "current_branch_evidence",
+      "scope": "state",
+      "status_policy": "Matching branch and actual author acceptance govern evidence; no new current rule from a manuscript.",
+      "load": "on_demand",
+      "dependencies_key": "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+      "search_tags": [
+        "schema_version\": \"S3_EPISODE_CHECKPOINT_E19_20261018\",",
+        "branch_id\": \"S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017\",",
+        "status\": \"DELIVERED_PROVISIONAL_FROM_NEWER_MATCHING_BRANCH_RECORD\",",
+        "episode\": {",
+        "source_reset\": {",
+        "preservation\": {",
+        "chronology_contract\": {",
+        "campfire_anchor\": {",
+        "availability_inherited\": {",
+        "opening_detail_register\": {",
+        "scene_clock\": {",
+        "roster\": [",
+        "final_positions\": {",
+        "injury_and_gear\": {",
+        "inventory_and_money_changes\": [",
+        "actor_knowledge_changes\": [",
+        "encounter_progress\": {",
+        "episode_record_contract\": {",
+        "prior_delivery_reconciliations\": [",
+        "new_arrival_scope\": {",
+        "emotional_and_relationship_continuity\": {",
+        "author_override\": {",
+        "deceased_former_members\": {",
+        "outline_delta\": {",
+        "resident_nonmembers\": {",
+        "revival_method_authorization\": {",
+        "current_resources_E11\": {",
+        "current_resources_E12\": {",
+        "TPP_current_state\": {",
+        "current_resources_E13\": {",
+        "current_resources_E14\": {",
+        "current_resources_E15\": {",
+        "geography_and_consequences_E15\": {",
+        "active_author_configuration\": {",
+        "current_resources_E16\": {",
+        "revision_authority\": {",
+        "relationship_history_E16\": {",
+        "current_resources_E17\": {",
+        "predecessor\": {",
+        "source_reset_previous\": {",
+        "current_resources_E18\": {",
+        "current_resources_E19\": {",
+        "author_removal_owner\": \"authority/Character_Removal_20261018.json\",",
+        "next_episode\": 20"
+      ],
+      "physical_source": "02_CURRENT_STATE.md",
+      "retrieval_role": "dated_delivered_evidence_not_current_cursor",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+      "full_owner_required": true,
+      "dependency_count": 0,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "state/evidence/S3_Reset_Episode_19_20261018.txt": {
+      "purpose": "S3_Reset_Episode_19_20261018.txt",
+      "authority_role": "delivered_evidence",
+      "domain": "current_branch_evidence",
+      "scope": "state",
+      "status_policy": "Matching branch and actual author acceptance govern evidence; no new current rule from a manuscript.",
+      "load": "on_demand",
+      "dependencies_key": "state/evidence/S3_Reset_Episode_19_20261018.txt",
+      "search_tags": [],
+      "physical_source": "02_CURRENT_STATE.md",
+      "retrieval_role": "manuscript_evidence",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/state/evidence/S3_Reset_Episode_19_20261018.txt",
+      "full_owner_required": false,
+      "dependency_count": 0,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/Post_Chris_Restart.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "canon/relationships/Kaze_Adult_Romance_20261018.md": {
+      "purpose": "Kaze_Adult_Romance_20261018.md",
+      "authority_role": "current",
+      "physical_source": "04_KAZE_SINS.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "Kaze",
+        "Briar",
+        "solo",
+        "romance",
+        "Isolde",
+        "Episode 20"
+      ],
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+        "history_is_not_current_state": true
+      },
+      "dependencies": [
+        "canon/characters/kaze_psychology.md",
+        "state/work/Kaze_Solo_Romance_20261018.json",
+        "state/episodes/Season_3_Episode_20_Checkpoint_Current.json"
+      ],
+      "status_policy": "CURRENT_QAPX_20261019_SCOPED_UPDATE_PRESERVE_UNCHANGED_FULL_DETAIL"
+    },
+    "state/work/Kaze_Solo_Romance_20261018.json": {
+      "purpose": "Kaze_Solo_Romance_20261018.json",
+      "authority_role": "current",
+      "physical_source": "02_CURRENT_STATE.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "Kaze",
+        "Briar",
+        "solo",
+        "romance",
+        "Isolde",
+        "Episode 20"
+      ],
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+        "history_is_not_current_state": true
+      },
+      "dependencies": []
+    },
+    "state/episodes/Season_3_Episode_20_Checkpoint_Current.json": {
+      "purpose": "Season_3_Episode_20_Checkpoint_Current.json",
+      "authority_role": "current",
+      "physical_source": "02_CURRENT_STATE.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "Kaze",
+        "Briar",
+        "solo",
+        "romance",
+        "Isolde",
+        "Episode 20"
+      ],
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+        "history_is_not_current_state": true
+      },
+      "dependencies": []
+    },
+    "state/evidence/S3_Reset_Episode_20_20261018.txt": {
+      "purpose": "S3_Reset_Episode_20_20261018.txt",
+      "authority_role": "current",
+      "physical_source": "13_SEASON3_CURRENT.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "Kaze",
+        "Briar",
+        "solo",
+        "romance",
+        "Isolde",
+        "Episode 20"
+      ],
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+        "history_is_not_current_state": true
+      },
+      "dependencies": []
+    },
+    "state/work/Female_Roster_Restoration_20261018.json": {
+      "purpose": "Female roster life/status and source-backed romance audit",
+      "authority_role": "current",
+      "physical_source": "02_CURRENT_STATE.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "female",
+        "adult",
+        "Gwen",
+        "Tristana",
+        "Camille",
+        "Samira",
+        "Jinx",
+        "Vi",
+        "Caitlyn",
+        "resurrection",
+        "romance"
+      ],
+      "dependencies": [
+        "state/work/Kaze_Solo_Romance_20261018.json"
+      ]
+    },
+    "reference/Female_Roster_Audit_20261018.json": {
+      "purpose": "Female roster life/status and source-backed romance audit",
+      "authority_role": "reference",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "female",
+        "adult",
+        "Gwen",
+        "Tristana",
+        "Camille",
+        "Samira",
+        "Jinx",
+        "Vi",
+        "Caitlyn",
+        "resurrection",
+        "romance"
+      ],
+      "dependencies": [
+        "state/work/Female_Roster_Restoration_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    "research/Female_Roster_Romance_Review_20261018.md": {
+      "purpose": "Female roster life/status and source-backed romance audit",
+      "authority_role": "reference",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "female",
+        "adult",
+        "Gwen",
+        "Tristana",
+        "Camille",
+        "Samira",
+        "Jinx",
+        "Vi",
+        "Caitlyn",
+        "resurrection",
+        "romance"
+      ],
+      "dependencies": [
+        "state/work/Female_Roster_Restoration_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    "reference/Female_Champion_Regions_20261018.json": {
+      "purpose": "Champion-only regional affiliation and source-backed Noxus solo application",
+      "authority_role": "reference",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "champions",
+        "female",
+        "Noxus",
+        "region",
+        "Mel",
+        "Nami",
+        "Riven",
+        "solo",
+        "consequences"
+      ],
+      "dependencies": [
+        "state/work/Female_Roster_Restoration_20261018.json",
+        "state/work/Kaze_Solo_Romance_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    "research/Noxus_Women_20261018.md": {
+      "purpose": "Champion-only regional affiliation and source-backed Noxus solo application",
+      "authority_role": "reference",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "champions",
+        "female",
+        "Noxus",
+        "region",
+        "Mel",
+        "Nami",
+        "Riven",
+        "solo",
+        "consequences"
+      ],
+      "dependencies": [
+        "state/work/Female_Roster_Restoration_20261018.json",
+        "state/work/Kaze_Solo_Romance_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    "state/work/Briar_First_Meeting_Author_Override_20261018.json": {
+      "purpose": "Latest author override: Kaze and Briar first meet in Noxus solo; scope and causal reconciliation",
+      "authority_role": "current",
+      "physical_source": "02_CURRENT_STATE.md",
+      "full_owner_required": true,
+      "search_tags": [
+        "Briar",
+        "first meeting",
+        "never met",
+        "Noxus",
+        "romance"
+      ],
+      "dependencies": [
+        "state/work/Kaze_Solo_Romance_20261018.json",
+        "canon/relationships/Kaze_Adult_Romance_20261018.md"
+      ]
+    },
+    "authority/QAPX_After_E32_Author_Override_20261019.md": {
+      "purpose": "QAPX After E32 Author Override 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "authority",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "bootstrap",
+      "dependency_count": 0,
+      "dependencies_key": "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "search_tags": [
+        "QAPX",
+        "After",
+        "E32",
+        "Author",
+        "Override",
+        "20261019.md"
+      ],
+      "physical_source": "01_BOOT_AUTHORITY.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/authority/QAPX_After_E32_Author_Override_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "authority/Character_Removal_Teemo_20261019.json": {
+      "purpose": "Character Removal Teemo 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "authority",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "bootstrap",
+      "dependency_count": 0,
+      "dependencies_key": "authority/Character_Removal_Teemo_20261019.json",
+      "search_tags": [
+        "Character",
+        "Removal",
+        "Teemo",
+        "20261019.json"
+      ],
+      "physical_source": "01_BOOT_AUTHORITY.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/authority/Character_Removal_Teemo_20261019.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "authority/Dana_Mana_Reinstated_20261019.json": {
+      "purpose": "Dana Mana Reinstated 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "authority",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "bootstrap",
+      "dependency_count": 0,
+      "dependencies_key": "authority/Dana_Mana_Reinstated_20261019.json",
+      "search_tags": [
+        "Dana",
+        "Mana",
+        "Reinstated",
+        "20261019.json"
+      ],
+      "physical_source": "01_BOOT_AUTHORITY.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/authority/Dana_Mana_Reinstated_20261019.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "state/E32_Current_QAPX_20261019.json": {
+      "purpose": "E32 Current QAPX 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "state",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "bootstrap",
+      "dependency_count": 0,
+      "dependencies_key": "state/E32_Current_QAPX_20261019.json",
+      "search_tags": [
+        "E32",
+        "Current",
+        "QAPX",
+        "20261019.json"
+      ],
+      "physical_source": "02_CURRENT_STATE.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/state/E32_Current_QAPX_20261019.json",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md": {
+      "purpose": "Dana Mana Restored Current Access 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "canon/characters",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "on_demand",
+      "dependency_count": 0,
+      "dependencies_key": "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "search_tags": [
+        "Dana",
+        "Mana",
+        "Restored",
+        "Current",
+        "Access",
+        "20261019.md"
+      ],
+      "physical_source": "06_OTHER_MAIN_CAST.md",
+      "retrieval_role": "CURRENT_ROUTE_EXTERNAL_COMPLETE_REQUIRED",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/canon/characters/Dana_Mana_Restored_Current_Access_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md": {
+      "purpose": "Deadpool Primary Narration After E32 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "canon/presentation",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "on_demand",
+      "dependency_count": 0,
+      "dependencies_key": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "search_tags": [
+        "Deadpool",
+        "Primary",
+        "Narration",
+        "After",
+        "E32",
+        "20261019.md"
+      ],
+      "physical_source": "18_WORLD_PRESENTATION.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md": {
+      "purpose": "Kratos Mimir Post Valhalla Companions 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "canon/characters",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "on_demand",
+      "dependency_count": 0,
+      "dependencies_key": "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+      "search_tags": [
+        "Kratos",
+        "Mimir",
+        "Post",
+        "Valhalla",
+        "Companions",
+        "20261019.md"
+      ],
+      "physical_source": "06_OTHER_MAIN_CAST.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "canon/characters/Chris_Food_Stash_20261019.md": {
+      "purpose": "Chris Food Stash 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "canon/characters",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "on_demand",
+      "dependency_count": 0,
+      "dependencies_key": "canon/characters/Chris_Food_Stash_20261019.md",
+      "search_tags": [
+        "Chris",
+        "Food",
+        "Stash",
+        "20261019.md"
+      ],
+      "physical_source": "05_CHRIS_BILLY.md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/canon/characters/Chris_Food_Stash_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md": {
+      "purpose": "Clifford Marston Visual 20261019",
+      "authority_role": "current",
+      "domain": "s7ns_qapx_latest",
+      "scope": "character_sources/crossover_extended",
+      "status_policy": "LATEST_POST_E32_AUTHOR_SCOPED_DIRECT",
+      "load": "on_demand",
+      "dependency_count": 0,
+      "dependencies_key": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "search_tags": [
+        "Clifford",
+        "Marston",
+        "Visual",
+        "20261019.md"
+      ],
+      "physical_source": "08_CROSSOVER_EXTENDED(4).md",
+      "retrieval_role": "full_owner_with_dated_scope",
+      "section_lookup": "derived/OWNER_SECTIONS.yaml#/source_sections/character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "authority/Resolution_Register.json",
+        "event_authority": "state/E32_Current_QAPX_20261019.json",
+        "history_is_not_current_state": true
+      }
+    },
+    "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md": {
+      "purpose": "Complete current Mana/TPP outline integration source",
+      "authority_role": "current",
+      "domain": "season3_outline",
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "byte_offset": 795925,
+      "byte_length": 10166,
+      "sha256": "dfaab3fa5fe765cff606c85c08446886b22b4ba218d414bf0924d9fafbe15d46",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+        "event_authority": "continuity/CURRENT.json",
+        "future_plan_is_not_occurred_history": true
+      }
+    },
+    "continuity/SEASON3_ACTIVE_OUTLINE.json": {
+      "purpose": "Complete current Mana/TPP outline integration source",
+      "authority_role": "current",
+      "domain": "season3_outline",
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "byte_offset": 806279,
+      "byte_length": 146816,
+      "sha256": "d3dc257bc1fb397a9fef9c187251d73a2b4417c8d6ee6df522f2a5a91799b7df",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+        "event_authority": "continuity/CURRENT.json",
+        "future_plan_is_not_occurred_history": true
+      }
+    },
+    "continuity/SEASON3_NEXT.md": {
+      "purpose": "Complete current Mana/TPP outline integration source",
+      "authority_role": "current",
+      "domain": "season3_outline",
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "byte_offset": 953238,
+      "byte_length": 24122,
+      "sha256": "9a7306b7dbbbc46eee7e8d95cf296fd3ade909cb9762ed96fc0cee310c7b6f41",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+        "event_authority": "continuity/CURRENT.json",
+        "future_plan_is_not_occurred_history": true
+      }
+    },
+    "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md": {
+      "purpose": "Complete current Mana/TPP outline integration source",
+      "authority_role": "current",
+      "domain": "season3_outline",
+      "physical_source": "15_SEASON3_PLOTS.md",
+      "byte_offset": 977529,
+      "byte_length": 38937,
+      "sha256": "089516bbe8cbac23e27a0dc1199833eddac4a21e9a7e03cab5d1b05557fd008f",
+      "full_owner_required": true,
+      "scope_resolution": {
+        "rule_authority": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+        "event_authority": "continuity/CURRENT.json",
+        "future_plan_is_not_occurred_history": true
+      }
+    }
+  },
+  "routing_algorithm": [
+    "Read current authority/exclusions and matching branch/state; choose responsibility, not the newest file by date.",
+    "Resolve the responsibility route, exact module/alias or complete actor/topic entry. Every manifest module must be discoverable.",
+    "Open the complete material owner and relevant explicit dependencies for mechanics, psychology, voice, relationships and source-world fidelity. Section lookup aids location; it does not replace full reading.",
+    "Resolve each actual conflict by scope, authority and branch. A plan, old CURRENT header, missing target or summary cannot silently become canon.",
+    "Use retained full-text search when names/headings do not match the request; report an actual unresolved source gap rather than assume an ability or rule is absent.",
+    "Follow the existing sole scene-decision doctrine. No PLAY, extra workflow, blanket cast fetch or new story event is authorized by retrieval work."
+  ],
+  "historical_retrieval": "Old Season3 and pre-reset owners are in external reset rollback archive; use only for specific detail/provenance. Their episode completion does not apply to new branch.",
+  "current_branch": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "opening_detail_owner": "state/E32_Current_QAPX_20261019.json",
+  "character_removal_owner": "authority/Character_Removal_Teemo_20261019.json",
+  "responsibility_routes": {
+    "current events, roster, resources and branch": [
+      "state/E32_Current_QAPX_20261019.json",
+      "state/Post_Chris_Restart.json",
+      "state/current_state.yaml"
+    ],
+    "authority and exclusions": [
+      "authority/Resolution_Register.json",
+      "authority/Character_Removal_20261018.json"
+    ],
+    "storytelling procedure and narration": [
+      "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+      "canon/presentation/PRESENTATION.md",
+      "topic_sources/Narration_and_Episode_Presentation_Source.txt"
+    ],
+    "all character and topic complete-owner lookup": [
+      "complete_sources/ACCESS_INDEX.json",
+      "routing/MASTER_SOURCE_INDEX.json",
+      "derived/OWNER_SECTIONS.yaml"
+    ],
+    "active Sins kits and available choices": [
+      "canon/characters/s37_kit_application.md"
+    ],
+    "Arthur guns, shotgun, artillery, full charge and Hypercharge": [
+      "character_sources/Arthur_Character_Source.txt"
+    ],
+    "Chris rifle, Critic, revolvers and ammunition": [
+      "canon/characters/chris_catfish_billy_future.md",
+      "character_sources/Chris_Character_Source.txt"
+    ],
+    "Billy, shared body, BELLY and custody": [
+      "character_sources/Chris_Billy_BELLY_Source.txt",
+      "canon/characters/chris_catfish_billy_current.md",
+      "character_sources/Billy_Character_Source.txt"
+    ],
+    "Daniel full kit and approved artwork": [
+      "canon/characters/daniel.md",
+      "canon/characters/daniel_repertoire.yaml",
+      "visuals/visual_manifest.yaml"
+    ],
+    "Kaze current body, eyes, powers and psychology": [
+      "canon/characters/kaze_current.md",
+      "canon/characters/kaze_future_progression.md",
+      "canon/characters/kaze_psychology.md"
+    ],
+    "relationships, ensemble and agency": [
+      "topic_sources/Group_Relationships.txt",
+      "canon/characters/global_originals.md",
+      "topic_sources/Ensemble_Scene_Application.txt",
+      "canon/relationships/Kaze_Adult_Romance_20261018.md"
+    ],
+    "combat, power interactions and fatal outcomes": [
+      "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+      "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt"
+    ],
+    "world, travel and information propagation": [
+      "topic_sources/Runeterra_World_and_Travel_Source.txt",
+      "topic_sources/Reputation_Propagation.txt",
+      "topic_sources/Season_3_Travel_and_Information_Ledger.json"
+    ],
+    "factions, retaliation and street politics": [
+      "topic_sources/Factions_and_Retaliation_Source.txt",
+      "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt"
+    ],
+    "Darkin continuity and deployment": [
+      "topic_sources/Darkin_Continuity_and_Deployment_Source.txt"
+    ],
+    "crossover snapshot and world fidelity": [
+      "topic_sources/Crossover_Entry_and_Snapshot_Source.txt",
+      "reference/imported_snapshot_fidelity.md",
+      "topic_sources/Expanded_Cast_Fidelity_Source.txt"
+    ],
+    "conditional future outline and selected developments": [
+      "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "event/objectives.yaml"
+    ],
+    "vehicles, Subaru, X-wing and R2": [
+      "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt"
+    ],
+    "Kaze adult romance, Isolde-era mechanics and solo arc": [
+      "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "state/work/Kaze_Solo_Romance_20261018.json",
+      "canon/characters/kaze_psychology.md",
+      "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "state/episodes/Season_3_Episode_20_Checkpoint_Current.json"
+    ],
+    "Female roster life, adult identity, romance retrieval": [
+      "state/work/Female_Roster_Restoration_20261018.json",
+      "reference/Female_Roster_Audit_20261018.json",
+      "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "research/Female_Roster_Romance_Review_20261018.md"
+    ],
+    "Female champion region / Noxus solo": [
+      "reference/Female_Champion_Regions_20261018.json",
+      "research/Noxus_Women_20261018.md",
+      "state/work/Kaze_Solo_Romance_20261018.json",
+      "state/work/Female_Roster_Restoration_20261018.json"
+    ],
+    "Briar current first meeting": [
+      "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+      "state/work/Kaze_Solo_Romance_20261018.json",
+      "canon/relationships/Kaze_Adult_Romance_20261018.md"
+    ],
+    "effective E32 delivery and next E33": [
+      "state/E32_Current_QAPX_20261019.json",
+      "state/Post_Chris_Restart.json",
+      "state/HOT_RUNTIME.yaml"
+    ],
+    "QAPX latest author scope/erasure/reinstatement": [
+      "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "authority/Character_Removal_Teemo_20261019.json",
+      "authority/Dana_Mana_Reinstated_20261019.json"
+    ],
+    "reinstated Dana Mana current availability": [
+      "authority/Dana_Mana_Reinstated_20261019.json",
+      "canon/characters/Dana_Mana_Restored_Current_Access_20261019.md"
+    ],
+    "newest active main narrator": [
+      "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "canon/characters/Kratos_Mimir_Post_Valhalla_Companions_20261019.md",
+      "character_sources/Black_Mimir_Narration_Source.txt"
+    ],
+    "E32 aftercare/source kit": [
+      "canon/characters/s37_kit_application.md",
+      "character_sources/Kaze_Character_Source.txt",
+      "character_sources/Arthur_Character_Source.txt",
+      "character_sources/Chris_Character_Source.txt",
+      "character_sources/Billy_Character_Source.txt"
+    ],
+    "BELLY food stash": [
+      "canon/characters/Chris_Food_Stash_20261019.md",
+      "character_sources/Chris_Character_Source.txt"
+    ],
+    "Clifford physical injuries tattoos/surgery": [
+      "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt"
+    ],
+    "world serpent mature": [
+      "character_sources/Jormungandr_Character_Source.txt",
+      "state/E32_Current_QAPX_20261019.json"
+    ],
+    "world stage living regional agency": [
+      "topic_sources/Season_3_Continuity_and_Crossover_Source.txt",
+      "event/current_roster.json"
+    ]
+  },
+  "coverage_contract": {
+    "manifest_modules": 462,
+    "all_modules_registered": true,
+    "all_COMPLETE_routes_resolved": true,
+    "missing_dependency_targets": 0,
+    "content_lookup": "Full source text remains canonical. Search tags and section headings are navigation aids, not exhaustive facts or replacement rules. If an ordinary query misses, search the full relevant owner text and follow explicit material references.",
+    "history_boundary": "Historical evidence cannot override current scoped authority or activate old-branch state. Plans/research/navigation cannot grant events or powers.",
+    "single_rule_ownership": "Consolidate amendments into the responsible current full owner. Keep superseded text in rollback/history, not another competing active grant. Update direct routes, aliases, dependencies and section positions in the same revision.",
+    "qapx_scope": "All logical owners physically routed; inherited semantic adjudication limited to scoped reviewed owners; GH full restored Dana Mana require separate retrieval",
+    "retired_character_active_routes": 0,
+    "current_source_cutover": "authority/QAPX_After_E32_Author_Override_20261019.md"
+  },
+  "latest_author_owner": "authority/QAPX_After_E32_Author_Override_20261019.md",
+  "restored_loyal_sins_owner": "authority/Dana_Mana_Reinstated_20261019.json",
+  "effective_narrator_owner": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+  "E32_delivery": "DELIVERED_PROVISIONAL_NOT_ACCEPTED",
+  "next_unwritten_main_episode": 33,
+  "mana_shoplifting_season3_integration": {
+    "change_id": "S7NS_MANA_SHOPLIFTING_SEASON3_OUTLINE_20261021",
+    "owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+    "active_outline": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+    "next_outline": "continuity/SEASON3_NEXT.md",
+    "status": "AUTHOR_SELECTED_FUTURE_OUTLINE_ONLY",
+    "locators": {
+      "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md": {
+        "module": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+        "physical_source": "15_SEASON3_PLOTS.md",
+        "byte_offset": 795925,
+        "byte_length": 10166,
+        "sha256": "dfaab3fa5fe765cff606c85c08446886b22b4ba218d414bf0924d9fafbe15d46",
+        "role": "current",
+        "domain": "season3_mana_shoplifting_integration",
+        "retrieval_role": "scoped_author_authority"
+      },
+      "continuity/SEASON3_ACTIVE_OUTLINE.json": {
+        "module": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+        "physical_source": "15_SEASON3_PLOTS.md",
+        "byte_offset": 806279,
+        "byte_length": 146816,
+        "sha256": "d3dc257bc1fb397a9fef9c187251d73a2b4417c8d6ee6df522f2a5a91799b7df",
+        "role": "current",
+        "domain": "season3_mana_shoplifting_integration",
+        "retrieval_role": "conditional_future_plan"
+      },
+      "continuity/SEASON3_NEXT.md": {
+        "module": "continuity/SEASON3_NEXT.md",
+        "physical_source": "15_SEASON3_PLOTS.md",
+        "byte_offset": 953238,
+        "byte_length": 24122,
+        "sha256": "9a7306b7dbbbc46eee7e8d95cf296fd3ade909cb9762ed96fc0cee310c7b6f41",
+        "role": "current",
+        "domain": "season3_mana_shoplifting_integration",
+        "retrieval_role": "conditional_future_plan"
+      },
+      "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md": {
+        "module": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+        "physical_source": "15_SEASON3_PLOTS.md",
+        "byte_offset": 977529,
+        "byte_length": 38937,
+        "sha256": "089516bbe8cbac23e27a0dc1199833eddac4a21e9a7e03cab5d1b05557fd008f",
+        "role": "current",
+        "domain": "season3_mana_shoplifting_integration",
+        "retrieval_role": "conditional_future_plan"
+      }
+    },
+    "prior_preview_is_not_occurred_season_history": true
+  },
+  "current_plan_override": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+  "latest_scoped_outline_author": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+  "current_locator_policy": "Use the accompanying MANIFEST exact byte offsets and hashes before historical derived section positions; live standalone owners may be newer and take scoped precedence.",
+  "schema": "S7NS_COMPLETE_SOURCE_LOCATORS_20261022",
+  "change_id": "S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022",
+  "policy": "Transport map; current byte offsets/lengths/hashes are ONLY in MANIFEST.yaml.logical_modules. Scope and actual delivery evidence control over historical labels.",
+  "start": "KAZE_READ_FIRST.txt",
+  "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md",
+  "physical_upload_aliases": {
+    "11_RUNETERRA_A_M.md": "11_RUNETERRA_A_M.md",
+    "12_RUNETERRA_N_Z.md": "12_RUNETERRA_N_Z.md",
+    "20_RESEARCH_SUPPORT.md": "20_RESEARCH_SUPPORT.md",
+    "10_RUNETERRA_CORE.md": "10_RUNETERRA_CORE.md",
+    "24_HISTORY_ARCHIVE_PART_03.md": "24_HISTORY_ARCHIVE_PART_03.md",
+    "09_RUNETERRA_APPENDIX.md": "09_RUNETERRA_APPENDIX.md",
+    "26_HISTORY_ARCHIVE_PART_05.md": "26_HISTORY_ARCHIVE_PART_05.md",
+    "21_HISTORICAL_STATE.md": "21_HISTORICAL_STATE.md",
+    "22_HISTORY_ARCHIVE_PART_01.md": "22_HISTORY_ARCHIVE_PART_01.md",
+    "27_HISTORY_ARCHIVE_PART_06.md": "27_HISTORY_ARCHIVE_PART_06.md",
+    "23_HISTORY_ARCHIVE_PART_02.md": "23_HISTORY_ARCHIVE_PART_02.md",
+    "25_HISTORY_ARCHIVE_PART_04.md": "25_HISTORY_ARCHIVE_PART_04.md",
+    "14_BILLY_SPECIALS(3).md": "14_BILLY_SPECIALS(3).md",
+    "07_CROSSOVER_CAST(3).md": "07_CROSSOVER_CAST(3).md",
+    "08_CROSSOVER_EXTENDED(4).md": "08_CROSSOVER_EXTENDED(4)(1).md",
+    "17_BELLY_COMBAT.md": "17_BELLY_COMBAT.md",
+    "18_WORLD_PRESENTATION.md": "18_WORLD_PRESENTATION(1).md",
+    "ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt": "ACTIVE_AUTHOR_UPDATE_20261017_BRIAR_KAZE_RICK_MORTY.txt",
+    "16_ROSTER_DUELS_TRAVEL.md": "16_ROSTER_DUELS_TRAVEL.md",
+    "01_BOOT_AUTHORITY.md": "01_BOOT_AUTHORITY.md",
+    "02_CURRENT_STATE.md": "02_CURRENT_STATE(1).md",
+    "03_INDEX_ROUTING.md": "03_INDEX_ROUTING.md",
+    "04_KAZE_SINS.md": "04_KAZE_SINS.md",
+    "05_CHRIS_BILLY.md": "05_CHRIS_BILLY(1).md",
+    "06_OTHER_MAIN_CAST.md": "06_OTHER_MAIN_CAST(1).md",
+    "13_SEASON3_CURRENT.md": "13_SEASON3_CURRENT.md",
+    "15_SEASON3_PLOTS.md": "15_SEASON3_PLOTS.md",
+    "19_RESEARCH.md": "19_RESEARCH(1).md"
+  },
+  "entries": {
+    "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Akali_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Akali_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Aphelios_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Aphelios_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Corki_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Corki_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Dr_Mundo_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Dr_Mundo_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Fiddlesticks_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Fiddlesticks_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Galio_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Galio_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Graves_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Graves_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Jhin_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Jhin_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Kayn_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Kayn_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Malphite_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Malphite_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Mordekaiser_Fidelity_Source.txt": {
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "logical_owner": "character_sources/runeterra_extended/Mordekaiser_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Nami_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Nami_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Praa_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Praa_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Sett_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Yone_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Yone_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt": {
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "logical_owner": "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Frank_Castle_Research_Dossier.md": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "reference/research/Frank_Castle_Research_Dossier.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/League_Comics_Evidence_Ledger.md": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "reference/research/League_Comics_Evidence_Ledger.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/research/Season2_Cast_Fidelity_Audit.md": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "reference/research/Season2_Cast_Fidelity_Audit.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Arthur_Speech_Research.txt": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Arthur_Speech_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/BELLY_Drawing_Interpretation.txt": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/BELLY_Drawing_Interpretation.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Expanded_Cast_Public_Evidence.json": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Expanded_Cast_Public_Evidence.json",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Fourth_Wall_and_Teemo_Research.txt": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Fourth_Wall_and_Teemo_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Jormungandr_GOW_Research.txt": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Jormungandr_GOW_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Nimbus_Targeted_Evidence_20261008.json": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Nimbus_Targeted_Evidence_20261008.json",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "research_sources/Street_Politics_and_Street_Smarts_Research.txt": {
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "logical_owner": "research_sources/Street_Politics_and_Street_Smarts_Research.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/runeterra/core.md": {
+      "physical_source": "10_RUNETERRA_CORE.md",
+      "logical_owner": "reference/runeterra/core.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/runeterra/key_profiles.md": {
+      "physical_source": "10_RUNETERRA_CORE.md",
+      "logical_owner": "reference/runeterra/key_profiles.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part03.txt": {
+      "physical_source": "24_HISTORY_ARCHIVE_PART_03.md",
+      "logical_owner": "archive/full_history_and_provenance.part03.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/runeterra/champion_appendix.md": {
+      "physical_source": "09_RUNETERRA_APPENDIX.md",
+      "logical_owner": "reference/runeterra/champion_appendix.md",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part05.txt": {
+      "physical_source": "26_HISTORY_ARCHIVE_PART_05.md",
+      "logical_owner": "archive/full_history_and_provenance.part05.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "derived/JOURNAL_INDEX.yaml": {
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "logical_owner": "derived/JOURNAL_INDEX.yaml",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "state/accepted_events.jsonl": {
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "logical_owner": "state/accepted_events.jsonl",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.md": {
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "logical_owner": "archive/full_history_and_provenance.md",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part01.txt": {
+      "physical_source": "22_HISTORY_ARCHIVE_PART_01.md",
+      "logical_owner": "archive/full_history_and_provenance.part01.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part06.txt": {
+      "physical_source": "27_HISTORY_ARCHIVE_PART_06.md",
+      "logical_owner": "archive/full_history_and_provenance.part06.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part02.txt": {
+      "physical_source": "23_HISTORY_ARCHIVE_PART_02.md",
+      "logical_owner": "archive/full_history_and_provenance.part02.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "archive/full_history_and_provenance.part04.txt": {
+      "physical_source": "25_HISTORY_ARCHIVE_PART_04.md",
+      "logical_owner": "archive/full_history_and_provenance.part04.txt",
+      "role": "historical_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Season_3_Billy_Special_Episode_Cards.json": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Season_3_Billy_Special_Episode_Cards.json",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/02_A_GENTLEMANS_FINAL_FITTING.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/MERGED_EPISODES/02_A_GENTLEMANS_FINAL_FITTING.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/03_THE_KING_OF_MONSTERS.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/MERGED_EPISODES/03_THE_KING_OF_MONSTERS.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/04_OLD_FRIENDS_BAD_APPETITES.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/MERGED_EPISODES/04_OLD_FRIENDS_BAD_APPETITES.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/05_THE_SKY_DONT_GIVE_A_FUCK.md": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/MERGED_EPISODES/05_THE_SKY_DONT_GIVE_A_FUCK.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json": {
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "logical_owner": "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Briar_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Briar_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Darius_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Darius_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Deadpool_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Deadpool_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Draven_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Draven_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Elise_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Elise_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Katarina_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Katarina_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/LeBlanc_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Lord_Starkiller_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Magneto_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Magneto_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Maul_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Maul_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Riddick_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Riddick_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Riven_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Riven_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Samira_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Samira_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Shang_Tsung_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Sion_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Sion_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Swain_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Swain_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Tai_Lung_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Talon_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Talon_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Van_der_Linde_Dutch_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Van_der_Linde_Dutch_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/season3/Vladimir_Character_Source.txt": {
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "logical_owner": "character_sources/season3/Vladimir_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/BRUSTA_ZID_JEALOUSY_INSERT.txt": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "approved_rolloff/staged/BRUSTA_ZID_JEALOUSY_INSERT.txt",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "approved_rolloff/staged/BRUSTA_ZID_INSERT_PLACEMENT.md": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "approved_rolloff/staged/BRUSTA_ZID_INSERT_PLACEMENT.md",
+      "role": "approved_staged_override",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md": {
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "logical_owner": "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "BELLY_Map_Remaster_Specification.txt": {
+      "physical_source": "17_BELLY_COMBAT.md",
+      "logical_owner": "BELLY_Map_Remaster_Specification.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt": {
+      "physical_source": "17_BELLY_COMBAT.md",
+      "logical_owner": "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Shared_Combat_and_Power_Rules_Source.txt": {
+      "physical_source": "17_BELLY_COMBAT.md",
+      "logical_owner": "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "event/knockturnal.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "event/knockturnal.md",
+      "role": "inherited_mechanics",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "event/objectives.yaml": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "event/objectives.yaml",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "KAZE_Character_Research_and_Application.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "KAZE_Character_Research_and_Application.txt",
+      "role": "reference_evidence",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "KAZE_Consolidated_Corrections_After_XIV2.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "KAZE_Consolidated_Corrections_After_XIV2.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "KAZE_Current_Execution_Plan.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "KAZE_Current_Execution_Plan.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "canon/presentation/PRESENTATION.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "canon/presentation/PRESENTATION.md",
+      "role": "inherited_mechanics",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/imported_snapshot_fidelity.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "reference/imported_snapshot_fidelity.md",
+      "role": "inherited_mechanics",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "reference/near_term_readiness.yaml": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "reference/near_term_readiness.yaml",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Capability_and_Speech_Overrides.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Capability_and_Speech_Overrides.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Character_Application_Routes.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Character_Application_Routes.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Continuity_Supersessions.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Continuity_Supersessions.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Crossover_Entry_and_Snapshot_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Crossover_Entry_and_Snapshot_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Darkin_Continuity_and_Deployment_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Darkin_Continuity_and_Deployment_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Ensemble_Scene_Application.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Ensemble_Scene_Application.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Expanded_Cast_Fidelity_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Expanded_Cast_Fidelity_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Factions_and_Retaliation_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Factions_and_Retaliation_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Group_Relationships.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Group_Relationships.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Reputation_Propagation.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Reputation_Propagation.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",
+      "cumulative_scope": "continuity/author/S7NS_Cumulative_Approved_Update_20261022.md"
+    },
+    "topic_sources/Validation_and_Release_Checks.txt": {
+      "physical_source": "18_WORLD_PRESENTATION(1).md",
+      "logical_owner": "topic_sources/Validation_and_Release_Checks.txt",
+      "role": "current",
+      "locator": "MANIFEST.yaml.logical_modules",

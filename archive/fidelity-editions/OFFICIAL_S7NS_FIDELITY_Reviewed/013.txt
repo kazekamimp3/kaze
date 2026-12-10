@@ -1,0 +1,1802 @@
+## EMBEDDED SOURCE 023: canon/characters/daniel_repertoire.yaml
+
+Physical source: `06_OTHER_MAIN_CAST(1).md` | Dated role: `inherited_mechanics` | SHA-256 of embedded UTF-8 text: `7d5415552070e528b186293f424ae7f37a753656643e0f491523759783032641`. Read only within its scope; later direct rulings supersede conflicts.
+
+schema_version: 3
+source_id: SRC-01
+owner_module: daniel
+scope: repertoire_definition_not_current_inventory_or_guaranteed_outcome
+availability_owner: state/current_state.yaml
+forms_in_order:
+- Base
+- Beast
+baseline_semantics: 'Latest author correction 2026-10-18 UTC: Base is ordinary state; Beast is the only transformation.
+  Retired forms and their exclusive techniques are unavailable, not future unlocks. Actual activation and outcomes
+  remain state-owned; no story event is created. The later accepted Beast and Black Myth adaptations are current
+  qualitative capabilities in an evolving author design; no occurred event is created.'
+invariants:
+  all_combat_actually_drunk: true
+  transformation_sobers: false
+  blackout_grants_new_skills: false
+  blackout_restores_event_memory: false
+  permanent_byakugan_both_eyes: true
+  feet_are_weapon_manipulators: true
+  main_weapon: spear
+  ghost_powers: false
+  clones_are_independent_Daniels: false
+  clone_transfer_requires_existing_exit: true
+  clone_transfer_heals_automatically: false
+  upgraded_bottle_requires_Chris_completion: false
+  core_speech_influences:
+  - Pete Davidson
+  - Dan Cummins
+  - Jo Koy
+  core_speech_owner: character_sources/Daniel_Character_Source.txt
+  core_speech_survives_transformations: true
+  situational_humor_in_every_context: true
+  serious_context_suppresses_humor: false
+  joke_special_requires_spoken_name_or_pun: true
+  move_sequence_forces_opponent_cooperation: false
+  no_footwear: true
+  prehensile_monkey_tail: true
+  active_weapon_set:
+  - spear
+  - chain blade
+  - shurikens
+  unintentional_sentence_forgetting: false
+  bottle_upgrade_project_status: RETIRED_NOT_COMPLETED
+  three_heads_six_arms: false
+  only_transformation: Beast
+  ice_anatomy_extent: forearms, wrists, palms and every finger; flesh/fur through elbows; short irregular transition
+    below elbows; no coating or flesh core
+  current_bottle_unbreakable: true
+  unbreakable_bottle_requires_Chris_project: false
+  bottle_durability_origin: Direct author correction; maker/acquisition incident unspecified
+  teachers:
+  - Sub-Zero
+  - Bo' Rai Cho
+  limited_fighting_hair_duplicates: true
+  hair_duplicates_are_ice_transfer_exits: false
+  Cloud_Step_transforms_body: false
+  Rock_Solid_extent: existing solid ice forearms and hands only
+families:
+- id: daniel_drunk_spins
+  category: striking
+  names:
+  - Spinning Fist Chains
+  - Sloppy-Looking Combination Strings
+  - Cold Corkscrew Punch
+  effect: Sways, apparent misses and torso rotations lead into subsequent heavy strikes; no free momentum increase.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_tumble
+  category: movement
+  names:
+  - Tumble Kicks
+  - Drunken Evasive Collapse
+  - Rolling Entry
+  - Punch-to-Fall Conversion
+  effect: Tumbling, falls and low rolls provide changing attack lines and transitions, subject to space and actual
+    control.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_grounded
+  category: movement
+  names:
+  - Grounded Drunken Fighting
+  - Passed-Out Counter
+  - Snore Bait
+  effect: Seated, prone, slumped or deceptive sleeping positions can support learned actions. Real unconsciousness
+    grants no combat senses or automatic response.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_lunge
+  category: striking
+  names:
+  - Sudden Lunging Finishers
+  - Full-Body Impact Commitment
+  effect: Planted whole-body punch, shoulder, hip, knee, elbow or tackle exploits a real opening.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_spear_support
+  category: weapon
+  names:
+  - Weapon-Assisted Drunken Movement
+  - Spear-as-Walking-Stick
+  - Spear Vault Combat
+  effect: Variable spear can support leaning, pivoting, thrusts or vaults if it and the attachment/ground sustain
+    force.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_intoxication
+  category: condition
+  names:
+  - Alcohol-State Movement Distortion
+  - Alcohol-Blackout Combat
+  - Hangover Violence
+  effect: Actual intoxication throughout; deeper impairment affects memory/judgment, never free stats, skills, sobriety
+    or automatic murder.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_projectile_vomit
+  category: cryo
+  names:
+  - Projectile Vomit
+  - Cryogenic Vomit
+  - Mid-Spin Puke Spray
+  - Frozen Puke Mine
+  effect: Expelled matter creates interruption, obstruction or a local frozen hazard; no infinite volume, poison
+    or auto-binding.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_vomit_feint
+  category: deception
+  names:
+  - Vomit Feint
+  - Vomit-to-Stop-Kick
+  - Puke-and-Punch
+  effect: A retch, spew or pretended sickness can be combined with a real strike or clinch; disgust response is
+    not guaranteed.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_fire_breath
+  category: power
+  names:
+  - Alcohol Flame Breath
+  - Blue-Flame Drunken Breath
+  - Drunken Belch Burst
+  - Bottle Spit
+  effect: Fictional supernatural alcohol-assisted ignition/projection, distinct from cold; control/fuel/target exposure
+    remain real.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_cryo_breath
+  category: cryo
+  names:
+  - Cryo Belch
+  - Drunken Cryo Breath Trail
+  effect: Localized freezing vapor or cold exhalation influences actual exposed matter/perception.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_contact_cold
+  category: cryo
+  names:
+  - Brain-Freeze Grab
+  - Cryo Stop-Hit
+  effect: Concentrated cold through valid contact on a controlled target or attacking object; no remote internal
+    freeze by sight.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_bottle_handling
+  category: weapon
+  names:
+  - Bottle Counterweight
+  - Bottoms-Up Dodge
+  - Ice Bottle Weaponization
+  - Drink-in-Hand Fighting
+  - Bottle-Hand Trap
+  effect: Real bottle mass, one-handed movement, transfer and chilling; the current bottle is unbreakable by direct
+    author correction. Hand/foot occupancy is tracked. Durability does not supply infinite striking force or automatic
+    retrieval.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_sliding_floor
+  category: movement
+  names:
+  - Slippery Drunk
+  - Frozen Floor Breakdance
+  effect: Deliberately altered surface friction supports slides, spins and disruption, not automatic enemy falls
+    or impossible traction.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_ice_improvisation
+  category: cryo
+  names:
+  - Alcohol-Ice Cocktail Arsenal
+  - Open Bar
+  - Cold One
+  effect: Creates a compatible ice spear, chain blade or shuriken, or shapes terrain/matter; no restored extra weapon
+    menu, enchanted drink or unlimited projectiles.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_thermal_combinations
+  category: power
+  names:
+  - Flame-to-Frost Switch
+  - Drunken Dragon Breath Combo
+  - Drunken Dragon Combo
+  - Fire-and-Ice Intercept
+  effect: Actual fire exposure, cooling, obscuration and follow-up interact with compatible material; no universal
+    thermal shatter or perfect trap.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_dignity
+  category: behavior
+  names:
+  - No Dignity Fighting Principle
+  - Absolute Lack of Martial Dignity
+  effect: Puking, crawling, burping, jokes, drunken posture and brutal trained capability coexist; no compulsory
+    specific physical gag or neutral reset. Situational joking persists in every context, regardless of seriousness.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_jkd
+  category: striking
+  names:
+  - Drunken Jeet Kune Do
+  - Economy Under Chaos
+  - Adapt-and-Steal Principle
+  effect: Interception, direct useful routes and adaptable learned principles expressed through drunken movement;
+    no automatic imported mastery.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_lead
+  category: striking
+  names:
+  - Drunken Straight Lead
+  - Drunken Blitz
+  - Machine-Gun Straight Punches
+  effect: Compact lead strikes and combinations are physically heavy and position-dependent, not harmless point
+    taps or automatic uninterrupted strings.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_one_inch
+  category: striking
+  names:
+  - Blackout One-Inch Punch
+  - Short-Spear One-Inch Principle
+  effect: Very short travel whole-body power applied to a hand strike or compact spear thrust. Blackout in the name
+    is not a prerequisite or power buff.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_intercept_hands
+  category: striking
+  names:
+  - Drunken Stop-Hit
+  - Intercepting Fist
+  - Half-Beat Attack
+  effect: Act during an observed attack's development using actual timing, reach and control.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_intercept_legs
+  category: striking
+  names:
+  - Intercepting Kick
+  - Lead-Leg Harassment
+  - Drunken Oblique Entry
+  effect: Low/mid-line kick interrupts approach or stance when reachable; no anatomical lock by name.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_sidekick
+  category: striking
+  names:
+  - Drunken Side Kick
+  - Burst Side-Kick Launch
+  - Side-Kick-to-Chain Conversion
+  effect: Explosive side kick and its recovery feed chain motion; target displacement depends on actual transfer/resistance.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_rhythm
+  category: deception
+  names:
+  - Broken-Rhythm Footwork
+  - False Reset
+  - Drunken Shuffle
+  - Pendulum Step
+  - Attack by Drawing
+  - Drunk-Ass Feinting
+  effect: Feints, irregular tempo, apparent disengagement and range changes bait interpretations, not mind control.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_small_openings
+  category: striking
+  names:
+  - Finger Jab / Eye-Line Threat
+  - Backfist Snap
+  - Drunken Hook Kick
+  effect: Precisely placed open-hand, backfist and hooking-kick actions; local target protection and perception
+    govern success.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_trapping
+  category: striking
+  names:
+  - Drunken Trapping Blitz
+  - Drunken Wing Chun
+  effect: Close contact/trapping and direct follow-ups beneath loose posture; Wing Chun/Hung Ga/Praying Mantis remain
+    the integrated technical foundation.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_ocular_intercept
+  category: perception
+  names:
+  - Byakugan Interception
+  - Byakugan Stop-Hit
+  - Chakra-Line Interception
+  - Counterflow
+  - See Through
+  - Resolute Counterflow — Daniel adaptation
+  effect: Perception supports early timing/placement, not infallible prediction or universally shared foreign energy
+    anatomy. Accepted Counterflow uses actual perception/timing to read commitment, slip or redirect the attack
+    and answer with an existing palm/spear strike. No new sense, automatic damage erasure or prediction of every
+    feint.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  additional_provenance: 2026-10-18 author approval of all recommended Black Myth adaptations
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_frozen_plant
+  category: movement
+  names:
+  - Frozen Side-Kick Launchpad
+  - Frozen Drunken Stance
+  - Ice-Break Power Generation
+  effect: Created ice footing provides a genuine temporary force path or breaks on launch; no force from an absent
+    support.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_floor_jkd
+  category: movement
+  names:
+  - Breakdance Jeet Kune Do
+  effect: Interceptions and quick rising/low strikes from floorwork use actual body position and timing.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_weapon_intercept
+  category: weapon
+  names:
+  - Chain Interception
+  - Spear Stop-Hit
+  effect: Chain geometry or a variable spear meets an advancing line; tangible contact/range/weapon condition remain
+    necessary.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_joke_fighting
+  category: behavior
+  names:
+  - Drunken War Cry Fake-Out
+  - Dad-Joke Interception
+  - Hold My Drink Mode
+  - Bottle Service
+  effect: Daniel always makes a situation-relevant joke, regardless of seriousness; exact joke-special delivery
+    and ongoing physics remain in force. Holding/handing the bottle is a real resource decision.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_gentle_fist
+  category: ocular
+  names:
+  - Gentle Fist foundation
+  - Chakra Point Shutdown
+  - Chakra Point Overload
+  effect: Learned/adapted targeted chakra intervention on a compatible observed system through a valid delivery
+    route.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: perception_and_precision
+- id: daniel_palm_sequences
+  category: ocular
+  names:
+  - 'Eight Trigrams: Thirty-Two Palms'
+  - 'Eight Trigrams: Sixty-Four Palms'
+  - 'Eight Trigrams: One Hundred Twenty-Eight Palms'
+  - Drunken Sixty-Four Palms
+  effect: Approved Daniel sequences; accuracy, contact and resistance govern individual hits. Count is not a guaranteed
+    completed combo.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: perception_and_precision
+- id: daniel_rotation
+  category: ocular
+  names:
+  - Eight Trigrams Palms Revolving Heaven
+  - Drunken Rotation
+  - Breakdance Eight Trigrams
+  effect: Rotational chakra-based defense/attack, potentially from earned grounded variants; not universal invulnerability
+    or free omnidirectional force.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: perception_and_precision
+- id: daniel_air_palms
+  category: ocular
+  names:
+  - Eight Trigrams Air Palm
+  - Vacuum Palm Barrage
+  - Drunken Air Palm
+  - Twin Air Palm
+  effect: Ranged palm pressure using actually supported energy delivery, direction, range and expenditure.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: perception_and_precision
+- id: daniel_cryo_meridians
+  category: ocular
+  names:
+  - Cryo Gentle Fist
+  - Frozen Tenketsu
+  - Frost Meridian Chain
+  effect: Cold plus valid internal-system targeting; no presumed compatible network, permanent universal seal or
+    auto-propagation through foreign anatomy.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_gentle_fist
+  - daniel_palm_sequences
+  modifiers:
+  - cryomancy
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: perception_and_precision
+- id: daniel_heavy_precision
+  category: ocular
+  names:
+  - One-Inch Gentle Fist
+  - Avalanche Palm
+  effect: Compact heavy physical impact combined with precise cold/energy targeting. The retired black-ice variant
+    is unavailable.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_one_inch
+  - daniel_gentle_fist
+  modifiers:
+  - cryomancy
+  - heavy_physical_impact
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: perception_and_precision
+- id: daniel_nonfrontal_tracking
+  category: perception
+  names:
+  - Byakugan Ground Hunter
+  - Blind-Angle Palm
+  - Behind-the-Back Counter
+  - Drunken Master Information Trap
+  effect: Actual expanded view aids inverted, rear and ground fighting. Blind spot, attention, barriers and physical
+    reaction still apply.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_chain_precision
+  category: weapon
+  names:
+  - Byakugan Chain Mapping
+  - Tenketsu Chain Strike
+  - Chain-Assisted Gentle Fist
+  - Eight Trigrams Chain Cage
+  effect: Track, entangle and place flexible-weapon attacks or follow-ups; cage is a formation, not magical absolute
+    barrier.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_gentle_fist
+  - daniel_weapon_intercept
+  modifiers:
+  - chain_blade
+  - Byakugan
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: weapons_and_bottle
+- id: daniel_spear_precision
+  category: weapon
+  names:
+  - Byakugan Spear Precision
+  - Telescoping Tenketsu Thrust
+  - Spear Feint → Gentle Fist
+  - Gentle Fist → Spear Expansion
+  effect: Variable range and close-hand transitions aim at observed targets; energy conduction and protection must
+    support internal effects.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_gentle_fist
+  - daniel_weapon_intercept
+  modifiers:
+  - spear
+  - Byakugan
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: weapons_and_bottle
+- id: daniel_energy_study
+  category: perception
+  names:
+  - Energy-System Diagnosis
+  - Weak-Flow Exploitation
+  - Cryo Vision Mapping
+  effect: Observe and interpret real evidence. No instant taxonomy, heat-sense upgrade by the word cryo, or automatic
+    knowledge of unknown mechanisms.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_whiteout
+  category: cryo
+  names:
+  - Whiteout Byakugan
+  - Whiteout Gentle Fist Ambush
+  effect: Snow/mist changes visibility; Byakugan may provide advantage according to its actual obstruction/access
+    rules, not universal concealment immunity.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_gentle_fist
+  - daniel_mythic_sight
+  modifiers:
+  - whiteout
+  - actual_Byakugan_visibility
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: cryomancy
+- id: daniel_frozen_rotation
+  category: ocular
+  names:
+  - Frozen Rotation
+  effect: Rotation can carry frost/particles and existing ordinary ice structures, subject to material and sustained
+    control. The retired Black-Ice variant is unavailable.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_rotation
+  modifiers:
+  - cryomancy
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: perception_and_precision
+- id: daniel_beast_ocular
+  category: ocular
+  names:
+  - Beast Byakugan
+  - Beast Gentle Fist
+  - Beast Sixty-Four
+  effect: Earned Beast output preserves trained accuracy rather than replacing it; precision still needs actual
+    control.
+  availability: Beast
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_gentle_fist
+  - daniel_palm_sequences
+  modifiers:
+  - Beast
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: perception_and_precision
+- id: daniel_ocular_behavior
+  category: behavior
+  names:
+  - No Ceremony Rule
+  - Alcohol-Blackout Byakugan
+  - What I do? rule
+  - Daniel-specific synthesis principle
+  effect: Daniel's own drunken body language and missing-memory rule remain; learned ocular arts do not create later
+    event memory.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_clone_misdirection
+  category: clone
+  names:
+  - Cold Snap Clone
+  - Ice Coffin Fake-Out
+  - Clone Reversal
+  effect: A maintained shell/decoy and actual body transfer can bait an incorrect target; no guaranteed contact
+    escape or fooled observer.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_clone_exit
+  category: clone
+  names:
+  - Shatter Step
+  - Clone Shatter Counter
+  - Whiteout Clone
+  - Drunken Fake-Out Clone
+  effect: Breakout shards/vapor support real motion and obscuration; shell destruction alone does not auto-project
+    every desired effect.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_cryoshoulder
+  category: striking
+  names:
+  - Cold Shoulder
+  effect: Heavy shoulder check with local cryomantic reinforcement; mandatory name/pun from Daniel.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_head_cold
+  category: striking
+  names:
+  - Brain Freeze
+  effect: Byakugan-guided head/upper-body cryo strike OR approved frozen-puke-to-head usage. Same joke alias, distinct
+    valid delivery routes.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_rocks
+  category: striking
+  names:
+  - On the Rocks
+  effect: Physical slam/throw followed by contact freezing OR puke/freeze setup plus punishment; intentional shared
+    alcohol-joke alias.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_neat
+  category: striking
+  names:
+  - Neat
+  effect: One very hard direct punch without an ice gimmick; mandatory alcohol pun/name.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_double
+  category: striking
+  names:
+  - Double Shot
+  effect: Two quick precisely selected physical strikes; actual openings and timing required.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_cryo_traces
+  category: visual_behavior
+  names:
+  - Bottle Temperature Tell
+  - Localized Snowfall
+  - Breakdance Frost Mandala
+  - Chain Frost Tracer
+  - Spear Frost Wake
+  effect: Visible cold/ice traces track actual state and movement; do not create truth-sensing bottle HUD or extra
+    energy beams.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_spear_feints
+  category: weapon
+  names:
+  - Spear Length Feint
+  - Broken Spear Rhythm
+  effect: Use variable length and expectation against an opponent; current reach and actual extension timing govern.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_joint_control
+  category: weapon
+  names:
+  - Three-Section Cryo Lock
+  - Instant Thaw Release
+  effect: Ice temporarily stiffens selected articulated joints; removal releases that brace, not arbitrary heating
+    mastery.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_multivector
+  category: perception
+  names:
+  - Byakugan Weapon Orbit
+  - Byakugan Aerial Mapping
+  - Byakugan Landing Selection
+  - Mid-Flip Target Change
+  effect: Track usable lanes, available supports and perceived targets while rotating; no infinite attention or
+    fabricated landing surface.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_friendplay
+  category: behavior
+  names:
+  - Friendly Clone Competition
+  - Cryomancer Bartender Precision
+  - Mutual One-Upmanship Rule
+  effect: Harmless contests, beverage precision and reciprocal social play when actual relationships and conditions
+    permit.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_lucha
+  category: movement
+  names:
+  - Drunken Lucha Movement
+  - Body-as-a-Weapon Philosophy
+  effect: Whole-body attacks and deceptive rotation use actual leverage, gravity, anatomy, grip and source-defined
+    force.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_headscissors
+  category: movement
+  names:
+  - Hurricanrana Family
+  - Drunken Hurricanrana
+  - Frankensteiner-style Drop
+  effect: Leg-grip rotational takedowns; no cooperation, universal neck anatomy or wrestling safety protection assumed.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_twirl
+  category: movement
+  names:
+  - Tilt-a-Whirl Transitions
+  - Satellite Rotation
+  - Opponent-as-a-Pivot
+  effect: Rotate around a real opponent/contact, choose exit by position; countergrips/flight/mass/resistance can
+    change the result.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_ddt
+  category: movement
+  names:
+  - Tornado DDT-style Attacks
+  - Drunken Tornado DDT
+  effect: Rotational drop from actual gripping position; grounded consequence not guaranteed if the opponent denies
+    leverage.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_wheelbarrow
+  category: movement
+  names:
+  - Wheelbarrow Transitions
+  - Wheelbarrow Counter Flow
+  - Catch-to-Flip Counter
+  effect: Being caught changes the available pivot and options, not automatic helplessness or automatic reversal.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_springboards
+  category: movement
+  names:
+  - Springboard Combat
+  - Drunken Springboard
+  - West-Coast-Pop-style Follow-Up
+  effect: Real surfaces/supports launch an aerial impact or transition; no nonexistent ring ropes.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_six_one_nine
+  category: movement
+  names:
+  - 619-style Attack
+  - Cryo 619
+  - Chain-Line 619
+  effect: Horizontal support, maintained ice rail or tensioned anchored chain may serve as a rotating kick axis
+    when load/geometry permit.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_corkscrew_air
+  category: movement
+  names:
+  - Corkscrew Aerials
+  - Drunken Corkscrew Kick
+  - Moonsault-style Reorientation
+  - Standing Flip Entries
+  effect: Actual launch, rotation and reachable attack; His established strength is not unrestricted airborne reposition
+    or teleportation.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_inverted
+  category: movement
+  names:
+  - Handstand Fighting
+  - Handstand Drunken Sway
+  effect: Hands support movement while legs/prehensile feet fight or wield; no extra limbs or simultaneous incompatible
+    limb duties.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_breakdance
+  category: movement
+  names:
+  - Windmill Attack Flow
+  - Flare Fighting
+  - Airflare Combat
+  effect: Ground/air rotational transitions create genuine reach and movement under actual support/control conditions.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_freeze_pose
+  category: deception
+  names:
+  - Freeze-Pose Fake-Out
+  - Cryo Freeze Pun
+  effect: Brief breakdance freeze can lead to a strike/clone exit/other valid movement; cold pun does not freeze
+    time.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_headscissor_chain
+  category: weapon
+  names:
+  - Headscissor-to-Chain Bind
+  - Hurricanrana-to-Ice Clone
+  effect: Combine real leg/chain control or transfer after a completed movement; compatible geometry and established
+    exit required.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_spear_aerial
+  category: movement
+  names:
+  - Spear-Assisted Body Orbit
+  - Pole-Vault Lucha
+  - Spear-Assisted Body Rotation
+  effect: A planted/supported spear creates a physical rotation axis and launch; usable tip/shaft strength and ground
+    matter.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_chain_aerial
+  category: movement
+  names:
+  - Chain Swing Aerials
+  - Chain Swing
+  effect: Actual chain anchor converts existing momentum into pendulum movement; no grappling teleportation.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_simian_climb
+  category: movement
+  names:
+  - Large-Enemy Climbing Combat
+  - Drunken Monkey Climb
+  effect: Climb structures or sufficiently large living terrain through real grips and mobility; opponents retain
+    agency and counters.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_momentum_transition
+  category: movement
+  names:
+  - Momentum Theft
+  - Miss-to-Spin Conversion
+  - No Pose Reset
+  - Continuous Kinetic Sentence
+  effect: Reuse an actual committed movement or residual rotation if control permits; does not steal energy magically.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_rebounds
+  category: movement
+  names:
+  - Wall-Run Rotation
+  - Ice-Wall Rebound
+  - Clone Springboard
+  - Drunken Human Pinball
+  effect: Short legitimate contact on walls/ice/clones/anchors can redirect; supports may break and no infinite
+    rebound gain occurs.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_aerial_intercept
+  category: movement
+  names:
+  - Drunken Aerial Interception
+  - Simian Lucha Impact
+  effect: Intercept or throw in the air through actual available force/position; not harmless sport choreography.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  retired_aliases:
+  - Saiyan Lucha Impact
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_cryo_rotation
+  category: visual_behavior
+  names:
+  - Cryo Rotation Trail
+  effect: Frost follows actual rotation; ordinary ice supports require sufficient material strength. Retired black-ice
+    support is unavailable.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_beast_acrobatics
+  category: movement
+  names:
+  - Beast Aerial Violence
+  effect: Beast amplifies Daniel's already learned acrobatics without sobriety or perfect precision.
+  availability: Beast
+  provenance: explicit_user_selected_Daniel_adaptation
+  application_of:
+  - daniel_lucha
+  - daniel_breakdance
+  - daniel_corkscrew_air
+  modifiers:
+  - Beast
+  consolidation: Named application of retained mechanics; does not independently grant a second power source or
+    bypass parent limits.
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_resistance
+  category: rule
+  names:
+  - No Wrestling Choreography Protection
+  effect: Every named maneuver still faces real size, anatomy, counteraction, flight, grip, strength, timing and
+    environment.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: drunken_simian_martial_arts
+- id: daniel_foot_weapons
+  category: weapon
+  names:
+  - Prehensile Foot-Weapon Combat
+  - Raiden-style Foot-Weapon Breakdance
+  effect: Natural gripping feet wield and transfer weapons during inverted rotations; not imported cyborg hardware.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: weapons_and_bottle
+- id: daniel_frozen_spew
+  category: cryo
+  names:
+  - Frozen Spew
+  - SEE FOOD
+  effect: Vomit plus deliberate freezing in flight or at contact; SEE FOOD has its exact mandatory three-beat bit.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_puke_glacier
+  category: cryo
+  names:
+  - Puke Glacier
+  effect: A larger actual spread frozen across terrain creates slick obstruction; no environmental mass manufactured
+    by title.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_cold_lunch
+  category: cryo
+  names:
+  - Cold Lunch
+  effect: Quick frozen-puke projectile; mandatory name or food/cold joke.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_freeze_eject
+  category: cryo
+  names:
+  - Freeze & Eject
+  effect: Expelled matter supplies setup and Cryomancy a local obstruction/trap; no automatic immobilization.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_blizzard_barf
+  category: cryo
+  names:
+  - Blizzard Barf
+  effect: Wider actual spray combined with cold mist/frost; affected area follows delivery and power.
+  availability: base_kit
+  provenance: explicit_user_selected_Daniel_adaptation
+  primary_foundation: cryomancy
+- id: daniel_mythic_sight
+  category: perception
+  names:
+  - supernatural sight
+  effect: See Ryuk/supernatural presences and supported traces/disguises; no automatic identification, private knowledge
+    or universal concealment bypass.
+  availability: base_kit
+  provenance: s29 explicit user approval
+  primary_foundation: perception_and_precision
+- id: daniel_hair_tools
+  category: mischief
+  names:
+  - hair tools / scouts / decoys
+  effect: Tools and small scouts/decoys; not ice-clone transfer exits or full-power duplicate Daniels.
+  availability: base_kit
+  provenance: s29 explicit user approval
+  primary_foundation: mythic_tricks
+- id: daniel_spear_resize
+  category: weapon
+  names:
+  - size-changing spear
+  effect: Change spear size through the approved mythic function; no invented infinite range or mass.
+  availability: base_kit
+  provenance: s29 explicit user approval
+  primary_foundation: weapons_and_bottle
+- id: daniel_shurikens
+  category: weapon
+  names:
+  - shurikens
+  effect: Actual throwing/ice-made projectiles with real paths and quantities; no guaranteed hit.
+  availability: base_kit
+  provenance: s29 explicit user approval
+  primary_foundation: weapons_and_bottle
+- id: daniel_magical_lock_opening
+  category: mythic_application
+  names:
+  - Magical lock opening
+  effect: Approved qualitative function; exact material parameters/interoperability remain in Daniel owner. No universal
+    bypass or automatic success.
+  availability: current_author_approved
+  provenance: post_s29_user_accepts_all_suggestions_except_three_heads_six_arms
+  primary_foundation: mythic_tricks
+- id: daniel_immobilization
+  category: mythic_application
+  names:
+  - Immobilization spell
+  effect: Brief magical hold creates an opening for repositioning, a weapon setup or a chosen joke. Retains actual
+    target resistance, compatibility and interruption limits. Not physical ice encasement, time stop or guaranteed
+    permanent helplessness. Exact quantitative limits remain unchosen.
+  availability: current_author_approved
+  provenance: post_s29_user_accepts_all_suggestions_except_three_heads_six_arms
+  additional_provenance: 2026-10-18 author-approved refinement of the existing spell
+  primary_foundation: mythic_tricks
+- id: daniel_protective_circle
+  category: mythic_application
+  names:
+  - Spear-drawn protective circle
+  effect: Approved qualitative function; exact material parameters/interoperability remain in Daniel owner. No universal
+    bypass or automatic success.
+  availability: current_author_approved
+  provenance: post_s29_user_accepts_all_suggestions_except_three_heads_six_arms
+  primary_foundation: mythic_tricks
+- id: daniel_cloud_somersault
+  category: mythic_application
+  names:
+  - Cloud somersault
+  effect: Approved qualitative function; exact material parameters/interoperability remain in Daniel owner. No universal
+    bypass or automatic success.
+  availability: current_author_approved
+  provenance: post_s29_user_accepts_all_suggestions_except_three_heads_six_arms
+  primary_foundation: mythic_tricks
+- id: daniel_cloud_step
+  category: cryo
+  names:
+  - Cloud Step — Daniel adaptation
+  effect: Briefly conceal actual Daniel while leaving an ice double; physically reposition and strike from an unexpected
+    angle. No mist-body transformation, intangibility, automatic teleport, healing or duplicated inventory. Actual
+    perception can defeat concealment. A separately combined ice transfer still requires an already-established
+    exit.
+  availability: base_kit
+  integrates_with:
+  - daniel_clone_misdirection
+  - daniel_clone_exit
+  unknowns:
+  - exact duration
+  - range
+  - resource use
+  - unestablished concealment interactions
+  provenance: 2026-10-18 explicit author approval following the researched Daniel adaptation proposal
+  primary_foundation: cryomancy
+- id: daniel_rock_solid
+  category: cryo
+  names:
+  - Rock Solid — ice-forearm adaptation
+  effect: Briefly compress/reinforce existing solid ice forearms/hands at impact for a timed deflection and counter.
+    Upper arms remain flesh/fur. Actual timing, angle, force and material strength govern success; no universal
+    immunity, full-body form or new black-ice material.
+  availability: base_kit
+  integrates_with:
+  - daniel_contact_cold
+  - daniel_ocular_intercept
+  provenance: 2026-10-18 explicit author approval following the researched Daniel adaptation proposal
+  primary_foundation: cryomancy
+- id: daniel_pluck_of_many
+  category: mischief
+  names:
+  - A Pluck of Many
+  - Fighting Hair Duplicates
+  effect: Create a small temporary group of tangible, weaker and destructible hair duplicates in Daniel's likeness
+    for coordinated physical martial/weapon attacks and distraction. Construct weapon imitations are not actual
+    copied inventory. No independent full Daniel powers, Beast transformations, replicated ocular systems, spellcasting
+    or recursive clones; no automatic remote sensory link or ice-transfer exits. Exact count/range/duration/output
+    remain unchosen.
+  availability: base_kit
+  integrates_with:
+  - daniel_hair_tools
+  construct_type: hair_magic_not_ice_clone
+  provenance: 2026-10-18 explicit author approval following the researched Daniel adaptation proposal
+  primary_foundation: mythic_tricks
+- id: daniel_beast_spear_finisher
+  category: weapon
+  names:
+  - Focused Beast Spear Thrust
+  effect: Concentrate Daniel's amplified physical force and cryomancy into one powerful physical piercing spear
+    thrust. Actual aim, reach, contact and resistance govern the result. No automatic armor bypass, copied Special
+    Beam Cannon or currently approved ranged discharge.
+  availability: Beast
+  application_of:
+  - daniel_spear_precision
+  modifiers:
+  - Beast
+  - concentrated_cryomancy
+  provenance: 2026-10-18 explicit author approval following the researched Daniel adaptation proposal
+  primary_foundation: weapons_and_bottle
+identity: mythic simian Cryomancer trained under Sub-Zero of the Lin Kuei and Bo' Rai Cho; former Saiyan-hybrid
+  identity superseded
+author_correction_owner: canon/characters/daniel.md
+retired_forms:
+- Super Saiyan
+- Super Saiyan 2
+- Super Saiyan 3
+- Super Saiyan 4
+- Super Saiyan God
+- Super Saiyan Blue
+- Cryo Beast
+- Black-Ice Beast
+- Absolute Beast
+training_scope: 'Teachers: Sub-Zero of the Lin Kuei and Bo'' Rai Cho. Their incarnations, timeline, training order/duration,
+  rank, membership and incidents remain unchosen. Only selected abilities are granted.'
+retired_families:
+- id: daniel_cryo_beast_points
+  category: ocular
+  names:
+  - Cryo Beast Tenketsu Freeze
+  effect: Earned Cryo Beast cold throughput combines with a legitimate point-targeted strike.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Cryo Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_black_ice_beast_palm
+  category: ocular
+  names:
+  - Black-Ice Beast Palm
+  effect: Earned dense black-ice structure and concentrated physical/internal targeting at valid contact.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Black-Ice Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_absolute_trigrams
+  category: ocular
+  names:
+  - 'Absolute Beast: Eight Trigrams Collapse'
+  effect: Maximum approved integrated perception/movement/output/cold expression, not a one-hit kill or automatic
+    target collapse.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Absolute Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_absolute_acrobatics
+  category: movement
+  names:
+  - Absolute Beast Drunken Acrobatics
+  effect: Apex output/control through the same drunken simian movement; no new unearned realm access.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Absolute Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_black_barf
+  category: cryo
+  names:
+  - Black-Ice Barf
+  effect: Frozen vomit reinforced with earned dense dark cryomantic material; not universal corrosion or permanent
+    sealing.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Black-Ice Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_black_ice_palm
+  category: ocular
+  names:
+  - Black-Ice Palm
+  effect: Compact heavy physical impact combined with precise cold/energy targeting. Black-ice material requires
+    its own earned availability.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Black-Ice Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_black_ice_rotation
+  category: ocular
+  names:
+  - Black-Ice Rotation
+  effect: Rotation can carry frost/particles and earned ice structures; material/sustaining state applies. Black-Ice
+    variant requires Black-Ice Beast.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Black-Ice Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+- id: daniel_black_ice_launch
+  category: visual_behavior
+  names:
+  - Black-Ice Launch Point
+  effect: Frost follows actual rotation; strong black-ice support only with corresponding earned material state.
+  availability: retired_unavailable
+  provenance: explicit_user_selected_Daniel_adaptation
+  prior_availability: Black-Ice Beast
+  retirement_reason: Exclusive to a form removed by the 2026-10-18 Beast-only author correction; not inherited by
+    Base or Beast.
+scope_review_families:
+- id: daniel_shapeshift
+  category: mischief
+  names:
+  - shape-changing
+  effect: Change shape without copying powers, memories, soul identity or unobserved facts.
+  availability: held_pending_author_scope_decision
+  provenance: s29 explicit user approval
+  prior_availability: base_kit
+  open_question: Does Beast-only also remove the previously approved disguise/mobility shape-changing spell? No
+    active additional body form until resolved.
+working_revision_status: AUTHOR_APPROVED_ADDITIONS_DESIGN_STILL_OPEN_NOT_PROJECT_INSTALLED
+families_role: Detailed technique/application reference. The five core_kit_foundations consolidate retrieval without
+  deleting effects, names, provenance, distinctions or joke obligations.
+beast:
+  only_transformation: true
+  status: author_accepted_after_research
+  amplifies:
+  - strength
+  - speed
+  - reactions
+  - durability
+  - cold_output
+  - ordinary_ice_density
+  - contact_freezing
+  - local_freezing_rate
+  control: Deliberately approach the edge of manageable output and pull back while retaining choice, intelligence,
+    humor and actual intoxication; Sub-Zero training supports control.
+  movement: Explosive bursts through actual learned movement and physical trajectories, not automatic teleportation
+    or autonomous reactions.
+  physical_finisher: daniel_beast_spear_finisher
+  unchosen:
+  - exact trigger
+  - duration
+  - cost
+  - multiplier
+  - upper limits
+  - dedicated Beast sheet
+  - optional ranged spear discharge
+  retired_form_powers_inherited: false
+  scope: One amplifier across the five foundations, not another list of independently acquired copies of every technique.
+core_kit_foundations:
+  drunken_simian_martial_arts:
+    name: Drunken simian martial arts
+    scope: Retained bodily movement/striking/grappling, real intoxication, Bo' Rai Cho training and expressive technique
+      applications.
+    technique_ids:
+    - daniel_drunk_spins
+    - daniel_tumble
+    - daniel_grounded
+    - daniel_lunge
+    - daniel_intoxication
+    - daniel_vomit_feint
+    - daniel_fire_breath
+    - daniel_sliding_floor
+    - daniel_thermal_combinations
+    - daniel_dignity
+    - daniel_jkd
+    - daniel_lead
+    - daniel_one_inch
+    - daniel_intercept_hands
+    - daniel_intercept_legs
+    - daniel_sidekick
+    - daniel_rhythm
+    - daniel_small_openings
+    - daniel_trapping
+    - daniel_ocular_intercept
+    - daniel_frozen_plant
+    - daniel_floor_jkd
+    - daniel_joke_fighting
+    - daniel_nonfrontal_tracking
+    - daniel_energy_study
+    - daniel_ocular_behavior
+    - daniel_cryoshoulder
+    - daniel_head_cold
+    - daniel_rocks
+    - daniel_neat
+    - daniel_double
+    - daniel_cryo_traces
+    - daniel_multivector
+    - daniel_friendplay
+    - daniel_lucha
+    - daniel_headscissors
+    - daniel_twirl
+    - daniel_ddt
+    - daniel_wheelbarrow
+    - daniel_springboards
+    - daniel_six_one_nine
+    - daniel_corkscrew_air
+    - daniel_inverted
+    - daniel_breakdance
+    - daniel_freeze_pose
+    - daniel_spear_aerial
+    - daniel_chain_aerial
+    - daniel_simian_climb
+    - daniel_momentum_transition
+    - daniel_rebounds
+    - daniel_aerial_intercept
+    - daniel_cryo_rotation
+    - daniel_beast_acrobatics
+    - daniel_resistance
+  cryomancy:
+    name: Cryomancy
+    scope: Ice anatomy, cold, terrain, constructs and ice-clone misdirection/transfer; Cloud Step and Rock Solid
+      adaptations.
+    technique_ids:
+    - daniel_projectile_vomit
+    - daniel_cryo_breath
+    - daniel_contact_cold
+    - daniel_ice_improvisation
+    - daniel_whiteout
+    - daniel_clone_misdirection
+    - daniel_clone_exit
+    - daniel_frozen_spew
+    - daniel_puke_glacier
+    - daniel_cold_lunch
+    - daniel_freeze_eject
+    - daniel_blizzard_barf
+    - daniel_cloud_step
+    - daniel_rock_solid
+  perception_and_precision:
+    name: Perception and precision
+    scope: Permanent Byakugan, supernatural sight, precision arts and Counterflow through actual perception/timing.
+    technique_ids:
+    - daniel_gentle_fist
+    - daniel_palm_sequences
+    - daniel_rotation
+    - daniel_air_palms
+    - daniel_cryo_meridians
+    - daniel_heavy_precision
+    - daniel_frozen_rotation
+    - daniel_beast_ocular
+    - daniel_mythic_sight
+  weapons_and_bottle:
+    name: Weapons and bottle
+    scope: Spear, chain blade, shurikens, hand/foot transfers, size-change, unbreakable liquor bottle and physical
+      Beast spear finisher.
+    technique_ids:
+    - daniel_spear_support
+    - daniel_bottle_handling
+    - daniel_weapon_intercept
+    - daniel_chain_precision
+    - daniel_spear_precision
+    - daniel_spear_feints
+    - daniel_joint_control
+    - daniel_headscissor_chain
+    - daniel_foot_weapons
+    - daniel_spear_resize
+    - daniel_shurikens
+    - daniel_beast_spear_finisher
+  mythic_tricks:
+    name: Mythic tricks
+    scope: Hair utility/fighting constructs, cloud travel, lock opening, Immobilize and protective circle.
+    technique_ids:
+    - daniel_hair_tools
+    - daniel_magical_lock_opening
+    - daniel_immobilization
+    - daniel_protective_circle
+    - daniel_cloud_somersault
+    - daniel_pluck_of_many
+
+
+END EMBEDDED SOURCE 023.
+
+
+---
+
+## EMBEDDED SOURCE 024: canon/characters/global_originals.md
+
+Physical source: `06_OTHER_MAIN_CAST(1).md` | Dated role: `inherited_mechanics` | SHA-256 of embedded UTF-8 text: `bfa165bb0247390e31be2d6ab80e21533154516b86715d37d0ec346cdc17278b`. Read only within its scope; later direct rulings supersede conflicts.
+
+CURRENT CUMULATIVE SCOPE — 2026-10-22 / S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022
+Authority: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+Latest selected portrayal does not enact a scene. Actual endpoint: Episode50, no51. The older complete source body follows as dated evidence; its mechanics remain valid where unchanged.
+
+### DAYNAH
+Spoken/TTS name: Daynah; canonical/search identity Dana. Full conversational range, craft, competence, jokes and capacity to instigate remain.
+Primary hurt in Mahnah's theft/gambling arc: family deception, concealment and exclusion. Do not automatically make the offense theft/gambling/enabling itself. He raised Mahnah from puppyhood; protective disappointed-father energy extends toward the group, oldest by ordinary human-year comparison with ancient nonhuman Billy separate.
+HURT_EXPRESSED_THROUGH_ANGER: earned Hulk/gamma/Kahuna forms express the emotional injury through anger, concrete accusations, refusal and physical intensity. Active gamma/Kahuna forms, including Sovereign, keep third-person Daynah speech, intelligence, memory, skill and agency. Baseline keeps normal speech. Existing Storm Oath exact-wording exception remains. No new form, automatic transformation every slight, stupidity or universal shouting.
+
+### KAZE_CHRIS_ANIMALS
+Kaze uniquely knows how to get under Chris's skin: familiar triggers, precise timing, bait, overhelp, favors and withheld details. Preserve Chris's competence, counterplay and real attachment.
+Kaze is naturally petty and refuses the chance of an enemy loose end harming family. An enemy affiliate's sincere promise does not satisfy him; if a Sin releases that enemy, Kaze intends killing THE RELEASED ENEMY, not the Sin. He may use an opponent's animal as leverage and deliberately kill it AFTER compliance. Do not sanitize this motive or invent guilt to justify victims. Other actors retain agency. Frank remains absolutely protected by his existing exception.
+Chris's willingness to kill opposition-owned animals depends on context. Mahnah has apex-predator hunting/eating behavior toward smaller animals and sometimes larger prey, eating edible prey raw including bones when time permits. He remains a nonverbal canine without Ki. The rest of the gang DO_NOT_OPERATE_SAME_AS_KAZE_CHRIS_MAHNAH; Arthur retains maximum low honor without automatically inheriting their exact animal stance.
+
+### FOURTH_WALL
+Kaze, Chris and Billy already possess literal fourth-wall awareness (Chris learned from Billy). Mahnah retains separate silent canine awareness. Daniel's awareness is historical; he is dead. Other Sins don't automatically inherit permission.
+POKER_REALIZATION_SELECTED_E50_REVISION_UNWRITTEN: intrusive impending feeling builds for Kaze, he spaces out/refocuses and remembers their ability, brings Chris/Billy into it, they recognize current Wade/Deadpool narrator and notice Mimir no longer narrates. Recollection order open, no new unlock/amnesia spell/new narrator transition. Wade already narrates since33.
+They can hear/address/argue/roast Wade back in sustained exchanges; irritation doesn't automatically mean enmity. They may ask actual mystery answers. Wade MAY disclose a TRUE ESTABLISHED answer or withhold by mood/choice. Actual disclosed information persists in actor knowledge. No always-refuse mystery protection, invented answer to unresolved author unknown, automatic omniscience, source-document access or physical Wade arrival.
+
+### APPROVED_RELATIONSHIP_MENU
+1. Kaze/Chris: expertise, overhelp, favors/advice as ammunition, unique natural instigator correction.
+2. Chris/Daynah: familiar arguments and recognizable concealed details, family-trust hurt.
+3. Daynah/Mahnah: puppyhood routines, learned cues and recognizable evidence.
+4. Kaze/Arthur: private disagreement can influence later choices.
+5. Arthur/Chris: competent cooperation, precise insults, coordinated Clifford bullying.
+6. Arthur+Chris/Clifford: on-sight personal hazing, accumulated resentment and changed choices.
+7. Billy/Chris: competing memories, disputed details, struggle for floor, sometimes useful lore.
+8. Charles/Meatwad: manufactured authority versus trust and companionship, before departure.
+9. Charles/Shake: temporary alliances undone by credit/control, before departure.
+10. Brian/DrEvil: apparent recognition/belonging used for sole-motive ultimate reversal; final correction controls.
+11. Brian/Dutch: desperate appeal met by deliberate distance and late-useless help.
+12. Dutch/Arthur: loaded familiarity, selective generosity, loyalty accusations over Bob's death.
+13. Dutch/Clifford: distinct accounts of family/history and loyalty.
+14. DrEvil/Kaze: personal amusement and siding about Brian.
+15. DrEvil/Dutch: cooperation/authority friction; Clifford fan-act enabling is unintended.
+16. Returning Keke/Kaze: protection may become intrusive and meet resistance.
+17. Returning Keke/Chris: care versus independent decisions.
+18. Kratos/Mimir: familiar correction, recollection and practical care.
+19. Thor/older WorldSerpent: history complicates choices without obligatory rematch.
+20. Swain/Darius: agree threat, disagree cost, issue consequential order.
+
+---
+PRESERVED COMPLETE EARLIER OWNER (scoped conflicts above supersede):
+
+CURRENT INHERITANCE NOTICE: authority/Resolution_Register.json and the current dedicated character/topic owner govern each same-responsibility conflict. This full inherited owner supplies all unchanged mechanics, not a second current cursor, schedule, roster selection or power grant. Historical labels do not elevate retired clauses.
+
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+## PURPOSE AND AUTHORITY
+This file owns the current KAZE ANIME canon for the seven original leads: Kaze, Chris/Catfish Billy, Brian, Zion, Daniel. Kratos was separately recruited on-screen as the official additional squad member for the completed Dragon Ball campaign, never replaced or renumbered the Main Seven, and has since parted ways with Kaze after that campaign. His recruitment-era rules remain historical canon and reactivate only if later causality legitimately reunites him with the group. It supersedes older Dragon Ball sandbox guesses and any INTER-DIMENSIONAL CABLE-specific character ontology when those older rules conflict with this KAZE ANIME continuity.
+
+The separate **KAZE — Psychological, Personality & Speech Character Bible** now owns Kaze-specific psychology, personality, emotional logic, decision behavior, natural speech fidelity, and movement/physical/behavioral/vocal portrayal fidelity. This Main Seven Canon continues to own Kaze's identity, morality/brutality, relationships, powers, mechanics, metafictional permissions, and project-specific behavioral consequences. The Psychological Bible's physical-fidelity rules govern portrayal but do not create, remove, or override explicit power mechanics owned here. If an apparent conflict remains, classify it by responsibility first: Main Seven controls identity, morality/brutality permissions, relationships, powers, mechanics, metafictional permissions, and hard project consequences; the Psychological Bible controls psychology, speech, decision process, and portrayal. Apply the global authority hierarchy to any true same-responsibility conflict. If the controlling value is genuinely unresolved, preserve it as unresolved rather than inventing a reconciliation.
+
+Global precedence is owned by `SRC-00` / `authority/RUNTIME.md` and is not duplicated here. `SRC-05` owns the current clock and accepted playback state; `SRC-07` owns protected unknowns. Within that routing, this source owns Main Seven identity, powers, relationships, morality/brutality permissions, and character mechanics. Unknown stays unknown.
+
+## GLOBAL MAIN-SEVEN RULES
+- The seven must remain behaviorally, visually, mechanically, and comedically distinct.
+- Species diversity is intentional. Earthlings are allowed, but do not default the cast to interchangeable humans.
+- Similar powers require separate provenance when they come from different systems.
+- All meaningful character development must occur on-screen through pressure, choice, consequence, and changed behavior. Do not move decisive maturity, loyalty, trust, recruitment, death, transformation, acquisition, or relationship change between episodes.
+- Training may compress repetition, drills, travel, failures, conditioning and incremental improvement. **Montage the repetition; dramatize the breakthroughs.** The s11 Chris-specific fast-track overlaps earned Arthur practice, causally available salvage hunts and engineering; routine material acquisition can receive a concrete compressed mini-scene, while decisive acquisitions, deaths, recruitment, assimilation, first successful major tests and irreversible relationship changes remain fully dramatized. Elapsed time advances the whole world, not only the training room.
+- Never universalize one character's unique ability to their species.
+- Exact numerical power levels are NOT assigned unless the user later locks them.
+- Power can be enormous without a fabricated Scouter number.
+- Within the original Main Seven, Kaze, Catfish Billy, Chris and reworked Daniel possess literal fourth-wall/audience awareness. Kaze/Billy had their independent routes; Chris learned from Billy without retroactive private knowledge; Daniel has the expressly approved rework permission. Shared reciprocal narrator banter/roast relays route to `canon/presentation/PRESENTATION.md`. Other actors require their own source-supported meta route
+- KAZE ANIME is separate from INTER-DIMENSIONAL CABLE. Imported traits become KAZE ANIME canon only where this file or a newer user instruction explicitly carries them over.
+
+
+### KNOCKTURNAL ACTIVE ORIGINAL-CHARACTER SET
+
+For the active Second Temporal Relaunch at the pilot opening, the original-character set is **Kaze, Chris/Catfish Billy, and Daniel**. Daniel is a returning developed traveler in this branch, not a later rediscovery/rejoin.
+
+**Zion is explicitly removed from KNOCKTURNAL by the newest user correction.** His prior KNOCKTURNAL lane, scenes, off-camera presence, and downstream event consequences are void. He receives no fallback/re-entry route unless a newer explicit user instruction restores him. **Brian** and other prior traveling members are likewise not automatically active. Daniel's first-relaunch asleep-in-Runeterra rediscovery remains erased-history only; in the Second Temporal Relaunch he travels back with Kaze/Chris-Billy/Arthur and begins from the pilot opening with his legitimately earned permanent progression/memories. This event-specific cast rule does not erase broader non-KNOCKTURNAL canon unless separately stated.
+
+
+## CURRENT SIZE-SCALE OWNER ROUTES
+The former duplicated scale table is retired. Current measurements, equipment-state distinctions and relative scale come from the individual owners and state; generated art never overrides newer text corrections. Kaze: `canon/characters/kaze_current.md`; Chris/Billy pre-serum: `canon/characters/chris_catfish_billy_current.md`; Billy permanent post-serum baseline: `canon/characters/chris_catfish_billy_future.md#s35-permanent-evolution`; Daniel: `canon/characters/daniel.md`. Compare the actors' actually active forms rather than imposing a permanent cross-form height ranking. The old scale values are preserved only in the predecessor archive.
+
+## ORIGIN STORY STATE — HISTORICAL ORIGINAL-SERIES PILOT BASELINE
+The following baseline governed the beginning of the pilot episode. At that opening, no later episode, training arc, recruitment, assimilation, death, sword evolution, relationship development, transformation unlock, or permanent consequence was already completed merely because its destination was documented in this file. The current playback override immediately below now controls the active clock.
+
+For interpreting the historical original-series pilot baseline, this file distinguishes:
+- **original-series-pilot opening canon:** identity, personality, birth biology, innate/base abilities, pre-original-series-pilot bonds, mission motive, and equipment explicitly established as present at the opening;
+- **then-future roadmap canon:** committed destinations and mechanics that activate only when their prerequisite event is depicted in continuous story; milestones since depicted are active under the current playback override;
+- **unresolved material:** facts still requiring a user decision.
+
+Earned-on-screen rule:
+1. Training-derived skills and relationships activate only after the relevant training is shown.
+2. Recruits are not current squad members until their recruitment occurs on-screen.
+3. Assimilations, Soul Harvest gains, sword renames/evolutions, and imported nature layers do not exist before their qualifying events.
+4. Named deaths—including Teemo's—had not occurred at original-series pilot start and must occur on-screen before becoming current story history.
+5. Brian begins intact. His severed-head state cannot be used until the complete transition is shown.
+6. Kratos begins outside the group. His post-Valhalla provenance controls his later portrayal, but recruitment had not occurred at original-series pilot start.
+7. Future mechanics may be foreshadowed only through already-valid pilot abilities; foreshadowing cannot grant the completed reward early.
+8. Once a milestone is shown, its documented permanent consequences become active from that point forward.
+
+This was an origin-state rollback, not deletion of the approved roadmap. It did not erase intended later canon or change Kaze's main Dragon Ball extermination goal.
+
+### CURRENT PLAYBACK ROUTE
+The historical original-series pilot baseline above is provenance context only. Current accepted playback, void-state boundaries, Season Two opening spine, global destination routing, and current checkpoint are owned by `SRC-00` + `SRC-05`; unresolved implementation details are owned by `SRC-07`. This file does not duplicate those volatile values.
+
+
+################################################################################
+
+- Kaze: detailed transformation visuals, exact unlock events, exact numerical multipliers, and any form-specific costs not otherwise established.
+- Kaze permanent-death condition: intentionally mysterious.
+- Kaze sword: **The Oblivion Tempest** is the historical first-Season-Two-start stage; **The Black Marrow is current carried state** at the Second Temporal Relaunch opening under the post-Mercer living-weapon redesign. Its singularity, indestructibility, living organic geometry, left-hip/right-hand formation-draw/dismissal behavior, and non-automatic-infection rule are resolved. Exact unrecovered transition choreography from The Oblivion Tempest, complete energy-conduction list beyond committed overlays, and any later post-Black-Marrow title/evolution remain unresolved until earned/locked.
+- Kaze Darkin inheritance: Aatrox-specific memories, personality, named techniques, World Ender, vessel-building, combat experience, and full moveset remain excluded; no additional Darkin inheritance beyond the committed general package may be invented without approval.
+- Kaze meta-breaking limitation: intentionally mysterious; even whether Kaze fully understands it is audience-unknown.
+- External-source conduits: whether every permanent conduit becomes a full remote body/space/curse combat route.
+- Fear Avatar: normal merged-state damage relationship outside the separately resolved fully scaled merged distributed-damage application.
+- Hex/Curse Stacking: exact mark-combination rules.
+- Kaze: any sword evolution/name **after The Black Marrow** remains unresolved until explicitly established. The Black Marrow itself is already a hard post-Mercer destination with Kaze's current owner controlling its earned post-Mercer visual presentation; historical scenes still obey their state gate.
+- Season Two pilot implementation: the opening spine is fixed, but Norra's exact motive/knowledge/access route, first retaliation actors, information chain, regional escalation, intermediate battles/consequences, and Kaze's exact reactions remain story-discovered rather than preassigned.
+The oath wording itself is resolved.
+- Catfish Billy: unselected intermediate forms remain unspecified and unavailable; the s35 serum evolution is a permanent baseline, not an additional required transformation mode.
+- Catfish Billy post-mentor training: which mentor pairing was clearly hardest for him.
+- Catfish Billy marsupial pocket: complete inventory, capacity limits, and every possible retrieval maneuver remain unresolved; its combat-item-storage function and the confirmed Pocket Sand/aluminum-bat uses are resolved.
+- Catfish Billy hat: exact origin/history/full mechanics intentionally hidden.
+- Catfish Billy final-form numerical power level.
+- Brian: exact learned Ki/martial-arts techniques and any special transformations.
+- Brian: exact identity of the enemy-created mechanism and scene-specific location/antagonist circumstances that produce the committed beheading mechanics.
+- Zion: exact learned Ki/martial-arts techniques and any special transformations.
+- Daniel: `daniel.md` and its repertoire define the selected rework; exact origin/energy interoperability, form costs/limits and future new-form thresholds, clone-transfer limits, spear/footwear interface, retired Chris bottle-upgrade proposal and entry details remain under SRC-07. Vastayan magic is removed, not unresolved.
+
+
+## Source relationships and current adult-romance scope
+
+Other characters retain source-supported independent relationships. Kaze romantic behavior is OFF under current_state.KAZE_ROMANCE_ENABLED; later direct toggles create only prospective possibilities. `authority/ENGINE.md` owns the global relationship rule; `kaze_psychology.md` owns Kaze’s adult chemistry behavior. Preserve family, partners and existing loyalties without manufacturing encounters or outcomes.
+
+## S30 GROUP RECOVERY BOUNDARIES
+The recovered conversation reports shared banter and talking through serious disagreements across all members; exact popup wording/choices were redacted. Treat that as an attributed assistant summary, not verbatim user testimony or a mandatory reaction script. Explicit later owner-level behavior approvals control. THE UNBOUND is a superseded unaccepted name proposal; The Seven Sins is the committed S36 gang name. Earlier nine-alignment proposals are historical, non-governing interpretations, not character rules; consult S36 individual decision profiles. Mimir alignment remains unresolved. Kaze's established villain-protagonist identity remains.
+
+Other members' further pairwise interactions and combat/everyday synergies remain open for brainstorming. No hidden Work-only proposal, missing popup or unseen “five additions” list is reconstructed as canon.
+
+## Reboot roster recognition
+Chris may obsessively fan out; Kaze filters recognition through mocking, curiosity, excitement, dismissal and dark humor; Daniel through jokes, impressions, questions and drunken enthusiasm Recognition grants no hidden weaknesses, exact current loadouts, private plans/events, unobserved transformations or precise snapshot knowledge. Other actors do not automatically share this media knowledge or understand opaque Chicago slang.
+
+
+<a id="s36-seven-sins"></a>
+## S36 THE SEVEN SINS — GROUP OPERATING CONTRACT
+
+Committed by explicit esketit qapx on 2026-10-05. Owns group identity, roles and operating defaults; individual moral profiles remain in character owners. This configuration creates no story, recruitment, knowledge acquisition or elapsed time.
+
+```yaml
+name: The Seven Sins
+classification: Chosen-family gang; morally mixed independent members
+membership:
+- Kaze
+- Chris
+- Catfish Billy
+- Daniel
+- Arthur
+membership_ontology: Seven members/persons; Chris and Billy remain independent persons sharing one exterior body.
+  No additional body, recruit, split or revival is created. Historical Main Seven is a separate roster designation.
+leadership: No permanent boss. Relevant expertise guides the situation; anyone can refuse and the others work around
+  it.
+bonds:
+- Genuine love and chosen family
+- Shared pleasure, adventure and chaos
+- Mutual protection and survival
+- Shared ambitions and practical benefits
+operating_pattern: Pursue separate interests and regroup; a default, not mandatory scene splitting.
+emergency_support: Refusing a plan does not cancel emergency support. Back their own first and argue afterward;
+  protect their own regardless of outside blame and address responsibility privately. Actual awareness, access and
+  capability still govern aid.
+internal_boundaries:
+- Deliberate betrayal or selling a member out
+- Trying to control or coerce a member
+- Stealing or sabotaging something important to a member
+- Knowingly endangering someone a member loves
+conflict: Separate goals are respected unless they directly harm another member. Others mediate without binding
+  final authority; if neither backs down, hold off the disputed action and keep talking.
+first_response_to_violation: Confrontation and a chance to make it right.
+enforcement:
+  usual_enforcer: Kaze
+  scope: Any serious violation, usually after a warning; repeated deliberate betrayal included.
+  response: Beats the violator to teach them a lesson.
+  challenge: Anyone can challenge or intervene if punishment is considered unfair.
+  aftermath: The member stays; the matter is settled unless they repeat it. This is social resolution, not erasure
+    of injuries, damage, knowledge or relationship consequences.
+  distinction: Not punishment for mere disagreement, plan refusal or peaceful departure; no automatic unchallengeable
+    command authority, guaranteed hit, kill permission or magical compliance.
+peaceful_departure: Respect it; they remain loved and welcome back.
+new_family_membership: Everyone must agree before a newcomer becomes family. Approval here does not create any new
+  recruitment event.
+roles:
+  Kaze: Ace / enforcer
+  Chris: Gunslinger / inventor
+  Arthur: Heavy gunner / marksman
+  Catfish Billy: Predator / captor
+  Daniel: Trickster / skirmisher
+role_policy: Specialties, not limits, compulsory forms or prescribed choreography. Full earned kits and independent
+  agency remain active.
+symbolism: No one-to-one assignment of seven deadly sins is established.
+behavior_policy: Default dispositions, not mandatory reactions. No numerical morality, universal alignment or invented
+  missing values.
+```
+
+
+<a id="s36-evolving-reputation"></a>
+## S36 EVOLVING GANG NAME AND REPUTATION
+
+The Seven Sins is the selected current gang name, not an immutable future title or proof of existing public knowledge. As story progresses, actual deeds, witnesses, survivors, rumors, propaganda, institutions and encounters can change its reputation, public names, aliases and epithets. The gang may itself adopt a changed name through an on-page decision; do not silently rename it or force a scheduled rebrand. Outsider labels may differ from the name members use. No assigned seven-sins personality system follows from a name.
+
+Reputation is local, audience-specific and evidence-driven, not a universal fame/fear score. Track who knows which name, what deeds they attribute to whom, confidence or disputed claims, actual information carriers, delay and resulting behavior. A faction may fear, admire, hate, dismiss, misunderstand or remain unaware of the gang; public claims need not be true. Distinguish individual notoriety from group attribution, actual membership from public assumptions, established deeds from claims and current names from historical aliases. No audience-to-actor knowledge leak or automatic recognition across regions/universes.
+
+Current_state owns only actual earned public-knowledge/reputation/name deltas through existing knowledge/belief, relationship, institutional, information-map and consequence records. Materialize sparse records when a deed or explicit story decision earns them, retaining source, audience, carrier/time or unknown, former names and consequences. This configuration alone adds no public notoriety, current rumor, renaming event, introduction or story time. Prior legitimate information does not vanish when a name changes. Use earned reputation to affect recognition, access, alliances, hostility, bounties, pursuit, trade and intimidation only where the actor's goals, evidence and available institutions support it; no guaranteed fear or surrender.
+
+
+## S36 EVOLVING INTIMIDATION
+Intimidation changes with actual deeds, reputation, recognized name/alias, visible presence, demonstrated capability, delivery of threats and the target's experience. A previously dismissed gang may later inspire dread; a bluff exposed or failure witnessed can weaken its credibility. Direct menace can matter without prior fame; reputation can arrive before the gang does. Individual members can intimidate differently and their notoriety does not automatically transfer to all members.
+
+Resolve each target's response from what they perceive/believe, their goals, attachments, courage, resources, authority and ability to resist or escape. Outcomes can include fear, hesitation, bargaining, bluffing, appeasement, retreat, surrender, defiance, prepared countermeasures or retaliation; none is guaranteed by a label or name. Fear is not loyalty, surrender is not affection and public bravado is not proof of no fear. No universal intimidation meter, automatic aura/hypnosis, invented supernatural effect or forced cowardice. Existing explicit abilities keep their own mechanics. Record actual intimidation-driven knowledge, behavior, access/control, relationships and consequence debt in current_state; never pre-create an encounter in WORK/QA.
+
+
+<a id="s37-kit-and-state-routing"></a>
+## S37 current-state and full-kit routing
+
+Retrieve canon/characters/s37_kit_application.md for the committed efficient-use contract and signature behavior, together with this complete mechanic owner. Current availability is state/current_state.yaml and topic_sources/Current_Continuity_Source.txt at XIV.2 D70. Earned Billy evolution and other retained progression stay current; the separately unearned Chris VIOLET ASCENDANCY still requires legitimate development and administration. Forward applications, Frank/47 enhancements and future story cards are configuration only until delivered. Explicit protection rules are in event/objectives.yaml#/s37_survival_constraints. No role label replaces the full kit.
+
+## S38 Billy / Chris current-authority routing
+S38 prehistoric Billy, his fresh optional stalking freestyles, the required contextual Chris stray, Slap Banjo and explicit two-way switch grammar are owned by `canon/characters/chris_catfish_billy_current.md#s38-prehistoric-origin` and its following S38 sections. `canon/presentation/PRESENTATION.md#s38-billy-musical-tts` owns narration/TTS. Use newest approved Billy/Chris PNGs only for current visuals; older art is historical, not supporting reference. Jaw-only swallowing and whole-exterior bond inversion are distinct. No extra body, automatic sound effect, forced fear, forgotten full kit or new elapsed time is created.
+
+<a id="s39-core-speech-policy"></a>
+## S39 CORE FIDELITY — ADDITIVE IDENTITY AND RESPONSIBILITY
+
+Committed by explicit ESKETIT QAPX after the author selected the complete speech, individual-behavior and group-interaction batches. These additions are part of each affected member's **core** speech/behavior, not occasional impressions. Prior vocabulary, cadence, knowledge, humor, cultural background, emotional range, relationships and exact signature triggers remain except where the author explicitly replaced a specific rule. Core means the combined character generates each response; it does not require every influence in every sentence, a joke quota or a personality rotation.
+
+Authoritative detailed routes:
+- Kaze: `kaze_psychology.md#s39-kaze-core-fidelity` with all preceding nonconflicting Kaze fidelity and exact current mechanics in his existing owners.
+- Catfish Billy: `chris_catfish_billy_current.md#s39-billy-core-speech`; the Tahm Kench-derived foundation remains, enriched by Southern speech and prehistoric glory-days behavior.
+- Chris: `chris_catfish_billy_current.md#s39-chris-core-speech`; existing Filthy Frank/grotesque humor, chef/RDR2/fabrication/loot voice plus heavy Theo Von-derived bizarre associative humor.
+- Daniel: `daniel.md#s39-daniel-social-fidelity` and his full existing joke-special owner; friendly, sharp, genuinely drunk mythic-simian mischief is preserved.
+- Arthur: `other_originals.md#s39-arthur-social-fidelity` with his exact original/weapon/fidelity owners; low-honor frontier voice, judgment and independence remain.
+
+Teemo remains one consciousness across current gear, with his established voice, information and agency. Black Mimir retains all ordinary non-dialogue narration. Nobody gains another person's accent, powers, biography, source knowledge or universal meta-awareness through a joke. These owners describe Seven Sins behavior; they do not change source characters such as Vaas, Hulk, Kratos or the real performers.
+
+<a id="s39-group-interactions"></a>
+## S39 SEVEN SINS — COLLISION FIDELITY AND SOCIAL CONTINUITY
+
+**Collision fidelity:** each person's immediate desire and established speech puts pressure on the others. Conversation is reciprocal action, not seven sequential performances. A member can interrupt, refuse a premise, leave, change the subject, make a better point, deliberately misunderstand, be genuinely wrong or choose not to participate. Nobody exists to supply another's monologue or punchline. Serious scenes retain all voices; pressure alters expression, not identity.
+
+The gang's chosen-family love, moral mixture, independent goals, right to refuse, nonpermanent leadership and unanimous newcomer admission remain. Conversational advantage is not command authority. Casual body-language joking never substitutes for actual required consent. Public loyalty does not erase a serious private disagreement or compel a mechanically impossible rescue.
+
+### Previously selected pairwise and ensemble applications
+
+| Interaction | Core reciprocal possibilities and limits |
+|---|---|
+| Kaze / Chris | A psychological spiral can collide with bizarre, filthy association. Kaze may reject it, laugh, become interested or incorporate the comparison. Chris can challenge an unfunny premise. No automatic interruption or incompetence to feed Kaze. |
+| Kaze / Billy | Kaze's psychological precision and Billy's appetite/bargain/ancient storytelling can compete over the meaning of an analogy. Either can improve, undermine, steal or reject the other's point. Billy's tale is not automatically true. |
+| Kaze / Arthur | Arthur can refuse the emotional game, answer plainly, walk away or supply a dry observation that genuinely interests Kaze. His restraint is not immunity to fear or a guarantee of social victory. |
+| Kaze / Daniel | Daniel can reverse a question, feed an association, identify a pretext or deliberately bait a spiral. Their strategic affinity and friendly competition remain; neither reads minds or always wins. |
+| Chris / Billy | Billy often wants an account appreciated; Chris can derail its subject with bizarre specificity, gross humor or a technical objection. Billy can return to his unfinished story later. All interaction respects one exterior body and established interior/exterior audio access. |
+| Chris / Arthur | RDR2 admiration, fabrication/weapon competence and bizarre questions can meet Arthur's dry practical voice. Arthur can occasionally be genuinely interested, not always the person who says stop. Chris retains fandom without turning Arthur into his game knowledge. |
+| Billy / Arthur | Elaborate ancient hospitality/storytelling meets selective frontier patience and dry counterattack. They may connect through hunting, food, animals or loss, or decline the invitation. Shared topics do not create an unplayed bonding event. |
+| Daniel / everyone | He can recognize an inviting setup, start a conversation chain, imitate, misdirect, provide a pun or leave others arguing. He can misjudge the day or be caught and roasted. Friendly trickster identity and actual drunkenness remain. |
+| Whole group | Allegiances within a roast or argument can change as interests and jokes change. A member can help someone they just insulted. No fixed relay, scripted unanimous laugh or compulsory escalating argument. |
+
+### S39-G01 — Earned micro-language
+Shared shorthand can condense a genuinely remembered incident into a few words. It must arise from an established event and an actually used or learned expression; no retrospective dictionary, inherited catchphrase or invented years of inside jokes. Existing Teemo incidents may supply legitimate material without inventing a previously spoken phrase. New shorthand records its origin, who heard it, the understood meaning and later changes only when relevant events occur.
+
+### S39-G02 — Different readers of Kaze
+These are fallible domains of attention, not exclusive expertise, perfect diagnostics or compulsory reactions. They can disagree because several motives coexist; nobody completely decodes him or loses the ability to learn.
+
+### S39-G03 — Kaze learning the others' tells
+Kaze can notice overexplaining, unusual quiet, bodily tension, repeated handling of an object or a change in a friend's normal phrasing. A tell derives from actual familiarity and present evidence, not a magic lie detector or a fixed one-to-one emotional code. He can comment, be wrong, be corrected or leave it alone. Do not add a new tobacco habit to Arthur or infer private biography from a gesture.
+
+### S39-G04 — Informal response to Kaze's dangerous curiosity
+The others may recognize a developing idea and independently shift: object, protect a vulnerable person/object, check position, tease, watch, follow or choose not to interfere. This is accumulated informal coordination, not a newly installed formal protocol, automatic veto or compulsory beat sequence. Kaze's competence remains; chosen curiosity can nevertheless create real problems for others. Bets do not materialize money or shared attendance.
+
+### S39-G05 — Veteran calm versus actual changed danger
+The gang need not panic at a familiar, survivable Kaze stunt merely because an outsider does. Calm follows what they actually know and see. An unfamiliar weapon, unexpected injury, changed firing line or collateral threat may prompt immediate action. Familiarity does not prove immunity, supply an unknown counter, erase damage or make protection of others optional for an unearned joke.
+
+### S39-G06 — Speech-generated rumor and false lore
+Chris's absurd account or Billy's exaggeration can be believed, carried, distorted and become a rumor with real effects. Keep the speaker's claim, its truth, witness, carrier, audience, delay and consequence separate. Installation creates no rumor or new public feat. The gang may later encounter a distorted version if a real information route exists. Evolving reputation remains local and evidence-dependent, never instant omniversal fame.
+
+### S39-G07 — Differently unreliable historians
+Billy may rely on ancient presence while ego, appetite, uncertainty or grievance colors the account. Chris may cite a dubious acquaintance, a half-remembered reference or a developing absurd scenario. Either can be right, wrong, joking or uncertain; neither receives perfect memory or a fabricated historical acquaintance by speaking. Their different relationship with evidence should remain legible rather than treating all colorful dialogue as narrator fact.
+
+### S39-G08 — Paleontology as personal argument
+Billy may enjoy a museum as a reminder, resent a reconstruction, dispute an interpretation or obsess over a small alleged error. Real old experience can coexist with bad recollection, exaggeration and a petty preference. A scholar may be right. Billy's presence in the prehistoric world does not certify every species-specific claim, grant knowledge of every fossil, or prove his claimed encounter with the pictured individual.
+
+### S39-G09 — Mundane dinosaur names
+Billy may assign ordinary personal names to enormous prehistoric animals or use them in stories, contrasting with scientific nomenclature. Names such as Earl, Big Shirley and Raymond were illustrative examples, not automatically installed named historical individuals. The possibility is committed; any particular name, animal, encounter or hat donor stays an attributed tale or must be separately grounded. No new acquisition chronology follows.
+
+### S39-G11 — Thought larger than expression
+
+### S39-G12 — Reliable and fraudulent translation
+Chris may invent an absurd interpretation and be corrected. Either role can vary with motives; Arthur can deliberately mislead and Chris can help honestly. Translators do not replace his agency, make his own meaning inaccessible by default, or dictate what he intended.
+
+### S39-G14 — Nonverbal suspicion, not lie detection
+Humans can misinterpret the cue. Stress/fear scent is not deception detection, and apparent relaxation does not prove honesty. Neither a bark nor Mimir's narration supplies a full translated proposition or private knowledge that the dog could not obtain.
+
+### S39-G15 — Daniel's conversation chain reactions
+Daniel can understand enough of his friends' interests to start a chain with a well-placed remark. Other people's independent responses, mood and competing interests decide the outcome. He may realize he misjudged an emotional moment, get embarrassed, repair it or make it worse. This supplements sharp, friendly, dad-joke-heavy Wukong-like mischief; it does not restore the discarded selfish-calculator/thief personality or make him permanently manipulative.
+
+### S39-G16 — Arthur's specific group fatigue
+Arthur may recognize the opening of a familiar kind of story and decline before it expands. His weariness is specific and varied, not universal grumpiness or a no-dialogue limit. He may occasionally start the very digression he usually dislikes because it amuses or serves him. He remains capable of warmth, independent stories, low-honor cruelty and serious action rather than becoming a one-line sitcom straight man.
+
+### S39-G17 — Tactical use of natural conversation
+Arthur or another member can exploit an actual distraction, story, quarrel or misunderstanding while pursuing a concrete objective. The listener may ignore the talk, notice movement or refuse to cooperate. No automatic deception success, slowed opponent, magical distractibility or covert agreement is manufactured. A friend remains an independent participant rather than an ability that can be activated by requesting a story.
+
+### S39-G18 — Argument inheritance
+A remembered unresolved argument can return across a scene boundary or after legitimate time has passed. A member may discover a better point later, refuse to resume or not remember enough to continue. Preserve who heard what and the actual issue rather than resetting or endlessly replaying the same joke. Carrying an argument does not insert a two-day interval, sleep or offscreen conversation during WORK.
+
+### S39-G19 — Embarrassment and social memory
+Real witnessed mistakes, failed boasts, sentiment or mispronunciations can become ammunition. Recall is bounded by memory, witness and actual recording; Daniel's blackout does not preserve an unseen episode. No retroactive humiliating feat or magical permanent memory is created. Trauma is not automatically a permitted joke; each person's boundaries, motives and willingness to go too far remain meaningful and consequential.
+
+### S39-G20 — Voice as one impersonation clue
+An unexpected register, wrong relational response, unfamiliar habit or mismatch with observed state can raise suspicion of impersonation. It is evidence, not a password system or proof: the real member may be tired, changing, deliberately acting or simply direct, and an impostor may imitate well. A single first-person gamma utterance, a normal Kaze answer or an Arthur story does not auto-fail identity. Combine legitimate sensory, contextual and behavioral evidence; no new anti-disguise power.
+
+### S39-G21 — Distinct silences
+Every meaning is context-dependent. Quiet does not certify a hidden attack or emotional injury. Friends can notice a genuine change from a person's pattern without the narrator declaring a universal silence code.
+
+### S39-G22 — Humor as fallible emotional information
+A familiar joke receiving an unusual response, Chris not joining an argument or Arthur patiently hearing Billy can alert someone to changed mood or need. The inference can be wrong; lack of laughter is not proof of distress. This is ordinary relational sensitivity, not a diagnostic power. Members may offer company, practical help, distraction, a question or space through their own voices.
+
+### S39-G23 — Gradual return of ordinary banter after harm
+At a legitimate later opportunity a member can cautiously resume ordinary joking and observe the response. A returned roast can signal a small reconnection without erasing grief, injury, consequences or disagreement. No mandatory joke at a death, forced grief punchline, instant recovery, automatic emotional cure or invented passage of time. Silence and continued pain remain possible.
+
+### S39-G24 — Kaze's questioning can fail with family
+
+### S39-G25 — Answers can hurt Kaze
+A sincere answer to a question about himself can be more intimate or painful than Kaze expected. He can pause without a comeback, reconsider, react badly, repair or change subjects. This is selected reciprocal vulnerability, not a mandatory humbling, universal truth delivered by another member or compulsory emotional breakthrough. Actual relationship evidence supplies the stakes.
+
+### S39-G26 — Body-language consensus and disputed counts
+The gang may read or jokingly miscount looks, movements, silence and interest before speaking. A dog standing for food is not a vote on a complex human proposition. Formal obligations, including unanimous newcomer admission and resolution of incompatible goals, still require genuine agreement. Kaze claiming several yeses is a claim or joke, not a new majority-vote authority. No standing hierarchy is installed.
+
+### S39-G27 — Outsiders misreading hierarchy
+An outsider may assume Kaze commands everybody, then misread internal refusal or insults as disloyalty. The gang's actual responses can revise that model. No automatic revelation scene or required collective threat follows; awareness, access, priorities and individual loyalty matter. The Seven Sins remain chosen family with independent agency, not a conventional organization with Kaze as an unquestionable boss.
+
+### S39-G28 — Enemies misreading disagreements
+An adversary can mistake a member's complaint for an exploitable fracture. Sometimes the inference is wrong; sometimes the disagreement is real and materially useful. Allegiance cannot be bought by one generic offer, but genuine conflict is not made harmless by the family label. Existing serious-violation rules, warnings, challenge rights and independent moral profiles control consequences.
+
+### S39-G29 — Contradictory eyewitness reputation
+Reports may also be false. Track what was actually seen, the claimant, carrier, audience, uncertainty and resulting response; no installed massacre, new victim, already-circulating legend or universal fear. Names and intimidation evolve through events, not this configuration.
+
+### S39-G30 — Distinct relationships with bullshit
+Kaze may recognize and admit bad faith; Chris can elaborate an absurd comparison or uncertain anecdote; Billy may see exaggeration as storytelling; Arthur can deliver dry invention while complaining about the others; Daniel can use mischief and deliberate verbal deception These are differences of motive and expression, not fixed truthfulness rankings, intelligence nerfs, blanket dishonesty or restored superseded personalities.
+
+### State, knowledge and continuity application
+Commit the architecture now; actual shorthand, names, learned tells, arguments, private memories, public rumors, witnesses and emotional deltas enter existing `current_state` records only after real events support them. Use the established knowledge/belief/relationship/reputation/consequence framework rather than inventing a second state database. Their provenance and audience matter. Earlier example dialogue remains calibration, not delivered history; illustrative Earl/Peanut/scout/ACL stories never become objective biography by approval alone.
+
+**Chris/Billy body/audio firewall:** two independent persons, one exterior body. An exchange involving BELLY uses only the source-established outward banjo audio and whatever inward channel is actually established. THE FLESHLIGHT remains silent one-way video, not inbound hearing; do not create a missing channel to service repartee. An inactive partner cannot point, grin, touch an exterior object, fire a gun or share an exterior seat. Billy alone yields to Chris; closure safely ends the exterior bayou. A conversational role never overrides custody, location, physics or this agency.
+
+**Whole-kit and pacing firewall:** no plot, fight or dialogue must wait for all seven voices. No forced monologue, repair-service reframing, lab padding or joke rotation. Full powers, exact signature triggers, independent objectives, causal timing and the current one-primary/one-secondary presentation contract stay active. This batch adds no story, delivery, acceptance, elapsed time, recruit, new communication link, fame or power.
+
+
+END EMBEDDED SOURCE 024.
+
+
+---
+
+## EMBEDDED SOURCE 025: canon/characters/other_originals.md
+
+Physical source: `06_OTHER_MAIN_CAST(1).md` | Dated role: `inherited_mechanics` | SHA-256 of embedded UTF-8 text: `df77b8c0e4fd6ebeb10b00abd7fb39248d7ea697aa4de3a33a89667e36717544`. Read only within its scope; later direct rulings supersede conflicts.
+
+CURRENT CUMULATIVE SCOPE — 2026-10-22 / S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022
+Authority: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+Latest selected portrayal does not enact a scene. Actual endpoint: Episode50, no51. The older complete source body follows as dated evidence; its mechanics remain valid where unchanged.
+
+### BRIAN_BODY_AND_SLEEP
+Brian remains the same independent miniature adult founder/DJ, with agency, actual organic legs after Tracy's fatal host theft42 and actual shaved head48. No Brian Griffin substitution, repeated conjoined return or head transformation.
+Rest the oversaturated Busta Rhymes gag substantially; occasional fresh earned recurrence only. Increase varied tiny hands/feet, reach, sightline, climbing and ordinary-object scale humor without changing size.
+NUMERIC_HEIGHT_PROPOSED_ONLY: 2 feet6 /30 inches /76.2cm barefoot is a proposal awaiting author selection. No exact current height or weight is locked.
+Sleep behavior recurs occasionally, not every night:
+- Stage1 seated sleep: opening/closing knees, hip thrusts and effort grunts, actually witnessed50.
+- Stage2 sleepwalking: handling random things/food and cold-coffee spill called hot, actually shown50.
+- CHRIS_SHIRT_LASSO_SELECTED_UNENACTED: Brian approaches Chris sleepwalking, removes shirt, spins it like a lasso and throws it away, turns his back/exposes bright white hairy buttocks. Chris says “BRIAN WHAT THE FUCK”, kicks his leg; Brian wakes, pulls up shorts and acts like nothing happened. Needs real proximity; first-time TPP witnesses may add comedy, not a mandatory every-night routine.
+- TRISTAN_LEFT_SLIPPER_EYES_CLOSED: new real account explicitly supplied by Tristan. Tristan is on phone; sleepwalking Brian approaches, removes his LEFT slipper and examines it with EYES CLOSED. Source witness/contributor is Tristan, not Chris. Selected future adaptation, not occurred50. Kaze is natural suggested self-insert witness; preserve phone detail with real prop access, no new present inventory or invented injury/medical cause. This supplements the repertoire; no forced stage ordering.
+
+### BILLY_CLIFFORD_HOUSEHOLD
+Billy tells substantial unsolicited lore/glory-day stories, even to an uninterested opponent MIDFIGHT while actions continue. Actual history/clearly framed boasts, one exterior and independent choices remain. Billy/Chris compete over memories/floor and useful knowledge.
+Clifford trauma-dumps unasked at inappropriate times; he is articulate and remembers grievances.
+Frylock is still ALIVE after50; selected permanent Shake-caused acid death is pending, with hover ability/Billy sovereignty and actual causality preserved.
+After Frylock dies, Shake and Meatwad leave by OWN CHOICE; neither needs to die. Real egress/possessions/camera choices must occur. Charles stays. Until departure their separate roommate relationships remain available.
+Actual deaths: Daniel by TaiLung36–38/discovered40/buried41; Tracy by Brian42; Cartman/Jimmy/Timmy by Starkiller39–40; Keke by Maul46; Maul by Kaze46. Shang Tsung/Riddick have unfinished endorsed compact fatal-arc development, exact killers/timing open. Tai Lung's later closure was only possible; no newly guaranteed death. Austin Powers character remains excluded.
+
+---
+PRESERVED COMPLETE EARLIER OWNER (scoped conflicts above supersede):
+
+NEWEST R4 AUTHOR-LOCK (9 OCT 2026) — read topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md, section AUTHOR-LOCKED BILLY BACKSTORY R4. Epic genuine Godzilla/Billy fight with godzilla incarnation/era/winner open; Zion (STAYS A YORDLE) soul unexpectedly combines with Sid's; former member Zion inexplicably appears in ancient history, forgot why, and Billy can sincerely derail his own narration in confusion; Gnar is Billy's MATERNAL UNCLE and real friend, unexpectedly arrives present Noxian campfire, kin recognize yordle heritage but primitive Gnar language is not magically translated; overwhelmingly NONVERBAL natural dinosaurs; Chris can interrupt Billy's Billy-only first-person special and pitch gang-budget angle through legal Monitor 2 / banjo channels; user dialogue preserved in controlling owner; Chris IDC history adapted to Anime, IDC-specific cosmic ontology not imported. Maintain existing 30 selections and 4 current special cards / B.1 replay hold / B.2 unwritten / IV.3 D215 R67 / original 46 main cards. No PLAY by configuration.
+
+CURRENT INHERITANCE NOTICE: authority/Resolution_Register.json and the current dedicated character/topic owner govern each same-responsibility conflict. This full inherited owner supplies all unchanged mechanics, not a second current cursor, schedule, roster selection or power grant. Historical labels do not elevate retired clauses.
+
+# KAZE VS. MULTIVERSE — MODULAR CHARACTER CANON
+
+> Current logical owner; availability comes from `state/current_state.yaml`. Provenance does not override live canon.
+
+
+# 4. BRIAN
+################################################################################
+
+Species: Earthling — LOCKED.
+The prior Machine Mutant assignment is superseded and must not be restored unless the user explicitly changes Brian again.
+
+POWER / USEFULNESS LANE:
+Brian is intentionally in the comparatively low-tier Earthling lane relative to the major monsters of the cast. This is a relative narrative/combat position, not an exact numerical power level and not a claim that he can never train or improve. He may learn ordinary Earthling martial arts and Ki skills through training, but no exotic species package carries him.
+
+Narrative role: the group's "smartest man" and primary diegetic exposition voice, while retaining his comic liability and ego-sensitive character engine.
+Combat role: low-tier technical fighter historically; after the severed-head transition below he remained an active living severed head for a substantial period. **Newest accepted MAIN CANON supersession: Kaze later permanently killed Anime Brian. Brian is now dead; the exact accepted part/method is unrecovered and must not be invented.**
+

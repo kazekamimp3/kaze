@@ -1,0 +1,685 @@
+### Controlled hunting and grotesque presentation
+Available attacks: bite-and-wrench, sustained crushing clamp, momentum-driven swimming bite, repeated release/reposition bites, clamping whole-body death roll, drowning drag, waterline/upward ambush, collision attack and tail sweep. Actual contact, force, target durability, leverage and surroundings govern results; influence does not guarantee dismemberment or a hit.
+
+Instincts strengthen ambush, isolation, relentless physical-clue pursuit, escape interception and playing with prey, all under Billy's control. Long stillness can break into an explosive lunge; stalking crouch uses tail balance; huge mass passes through mud/water with barely a ripple; head slowly turns before the body. Surface watching, submerged stalking, patient circling, attacks from below, blood-trail pursuit and deceptively sleepy attention fit his existing intelligence. A faint wake may disappear as he submerges; concealment does not erase every physical clue.
+
+Horror details are situational, not a checklist: driftwood-like stillness; barbels touching before the bite; clinging swamp debris; eye-shine behind clouded protective eyelids; open mouth mistaken for a hollow beneath roots; a low bellow felt through contact; a patient touch before a grab; an unseen polite conversation followed by an unhurried return to its interrupted topic. Deep chest-heavy bellows carry over water, wet growls underlie ordinary speech, gills flutter and throat clicks investigate prey; silence may precede an explosive snarl.
+
+Grotesque body detail remains bodily: teeth bulge/rotate beneath gums and old teeth are spat out; sequential gripping throat folds move during intake; crown, cheeks, jaw and neck enlarge in stages; the capture-stage throat pouch can show movement before passage. Scutes lift over wet healing seams; exposed gill tissue shows green vessels; regenerating limbs appear beneath membrane, fingers separate and claws emerge; uneven smile folds, independently probing barbels during restful stillness, slime-sheet shedding, casual self-maintenance and mud expelled from temporary healing pores can be shown. Billy cannot lose consciousness. Already routed/preserved BELLY occupants do not become exterior moving bulges or digestion fuel by implication. Green blood is not acidic/toxic by color.
+
+The serum amplifies existing demonic hospitality, patience, appetites and cultivation of dependence as defined in the current personality owner. It does not overwrite his humor, sincerity, petty concerns, affection, stupidity or chosen restraint. Music and welcome through fog remain favored dramatic tools; reveal and intensity vary with context.
+
+<a id="s35-exterior-bayou"></a>
+### Exterior swimmable bayou overlay — future serum ability
+
+This unnamed ability creates a **supernatural bayou overlay on land without excavating underlying space**. It is distinct from BELLY OF THE BILLY, its internal CATFISH BAYOU development and MY NAME IS MUD's six-foot grave. Exterior immersion never automatically swallows a person, adds prison custody or opens a route into the stomach.
+
+- A fully spread circle has **500-meter radius / 1-kilometer diameter**. Maximum total footprint is **250,000π square meters (about 785,398 m²)**. The connected shape may stretch up to **5 kilometers between its farthest points** while respecting that same area budget; these are simultaneous area and diameter constraints, not a five-kilometer radius.
+- Spreads outward to maximum size in **10 seconds**. Deepest channels/ambush pools reach **100 meters** of supernatural depth. Deep murky channels, ambush pools, sucking mud, unstable banks, firm ground, cypress-like trees, exposed roots, hanging moss, low fog, floating vegetation and dense reeds are available. Billy can reshape channels/pools/mud/firm ground while active. No separate animated-root attack or current-control power is selected.
+- Billy chooses whether to anchor the overlay or have it follow him. If it moves away from submerged people, their occupied sections remain anchored and connected until they leave; the rest follows Billy. Connecting corridors and occupied sections count against the footprint and five-kilometer span. Following expansion cannot violate either cap: it must stop/reallocate unoccupied area or await release/exit rather than sever or silently erase an occupied section. Full control and person-position sensing remain throughout connected sections.
+- **Selective submersion:** Billy chooses who can enter the depths. Selected people's footing immediately becomes water, with falling/swimming/physical escape then resolving normally; unselected people meet solid ground. This is not automatic immobilization or instant drowning. Existing buildings remain visible above; Billy can swim beneath their footprints and emerge through selected floors. No automatic collapse, excavation or wholesale building erasure.
+- Billy senses **every person's position throughout the overlay**, including its connected anchored portions. This does not disclose thoughts, intentions, identity or weaknesses. Broader object omniscience is not granted.
+- A submerged target can return through openings Billy leaves accessible. Other surface exits require breaching the barrier: **attacks that could breach Billy's evolved hide can breach it**. No automatic unbreakability, regeneration of the barrier or stronger threshold is implied. Bayou escape uses this rule, not BELLY's separate permission-only egress.
+- Remains until **Billy dismisses it or switches to Chris**. Billy cannot die or lose consciousness; those are not shutdown triggers. On closure, people and objects still underwater **rise to corresponding surface positions as the depths recede**. Closure is not a crushing/burying/telefrag mechanic. Actual prior injuries, losses, environmental consequences and acquired knowledge persist; closure does not undo them.
+
+No formal ability name, new cooldown, mandatory announcement, added resource tax, fixed reshape/closure speed or numeric held-object camouflage cap has been selected. These unknowns cannot be silently turned into extra powers or convenient constraints. No serum benefit is available before successful administration.
+
+
+<!-- S35_EVOLUTION_PARAMETERS:BEGIN -->
+```yaml
+schema_version: 1
+status: COMMITTED_DESIGN_FUTURE_UNEARNED
+activation:
+  trigger: successful_VIOLET_ASCENDANCY_administration_to_Chris
+  permanent_billy_baseline: true
+  separate_transformation_required: false
+  chris_knows_beforehand: false
+baseline:
+  height_inches: 126
+  weight_lb: 1700
+  strength_ratio: 5
+  movement_speed_ratio: 3
+  reaction_rate_ratio: 3
+  comparable_physical_injury_resistance_ratio: 10
+regeneration:
+  lost_arm_seconds_unfed: 600
+  organic_digesting_rate_ratio: 3
+  works_without_feeding: true
+  preserved_occupants_count_as_feeding: false
+camouflage:
+  coverage: [body, clothing, deliberately_held_objects]
+  control: [intentional, automatic_danger_response]
+  rapid_movement_more_visible: true
+bayou:
+  maximum_circular_radius_m: 500
+  maximum_total_area_pi_m2: 250000
+  maximum_connected_diameter_m: 5000
+  maximum_depth_m: 100
+  full_spread_seconds: 10
+  location_modes: [anchored, following]
+  occupied_sections_remain_connected: true
+  anchored_sections_count_against_area: true
+  selections: Billy_controls_depth_access
+  closed_surface_threshold: attacks_that_breach_evolved_hide
+  sensing: all_person_positions_without_thoughts
+  shutdown: [Billy_dismissal, switch_to_Chris]
+  closure_occupants: rise_to_corresponding_surface
+  grants_BELLY_custody: false
+```
+<!-- S35_EVOLUTION_PARAMETERS:END -->
+
+
+<a id="s37-kit-and-state-routing"></a>
+## S37 current-state and full-kit routing
+
+Retrieve canon/characters/s37_kit_application.md for the committed efficient-use contract and signature behavior, together with this complete mechanic owner. Current availability is state/current_state.yaml, which reconciles delivered X.2. Pre-administration labels describe historical gates, not a relock after earned VII.2/VII.3 progression. Forward applications, Frank/47 enhancements and future story cards are configuration only until delivered. Explicit protection rules are in event/objectives.yaml#/s37_survival_constraints. No role label replaces the full kit.
+
+HISTORICAL_CONTENT_END
+
+
+<a id="s39-approved-batch"></a>
+## S39 APPROVED CORE FIDELITY CUTOVER — 2026-10-06
+Transaction: S39-CORE-SPEECH-PSYCHOLOGY-GROUP-ESKETIT-QAPX-20261006
+Authority: repeated user “lock in all that” approvals in the current conversation followed by “esketit qapx”. This is configuration commitment, not story acceptance. The supplied initial staging file predates later expanded approvals; its old proposal/staged labels are cold evidence only. All 129 indexed behavior records and the static age/material replacements are selected. The interrupted shortlist supplies no additional unseen idea.
+
+Predecessor: KAZE-CUTOVER-2026-10-06-GENII-s38-BILLY-FREESTYLE-VISUALS
+Predecessor current_state SHA256: dc1f615e8aa375da16d8271ff1c5abf57fb37be69d8a83238970f876889e565b
+Predecessor MANIFEST SHA256: ad6513d486705ae9f77290806a556f720ebed47b309e9ab338499e8cb51aab89
+Supplied stage SHA256: fc10ad4c44f73d93a9b52543c99a9ec61050e5ba93e2955059ec8abbbc34176a
+Story generated/accepted/elapsed seconds: 0 / 0 / 0. Selected X.2 → X.3, accepted PRE-PLAY remain separate. All old archive bytes and journal rows remain unchanged. Live Project UI installation and external Drive writes: not claimed/performed.
+
+### Author-selected structured coverage, not events
+```json
+{
+  "transaction": "S39-CORE-SPEECH-PSYCHOLOGY-GROUP-ESKETIT-QAPX-20261006",
+  "cutover": "KAZE-CUTOVER-2026-10-06-GENII-s39-CORE-FIDELITY",
+  "source": "Explicit user locks in current conversation, followed by esketit qapx",
+  "core_rule": "These additions are COMMITTED CORE FIDELITY, not optional impressions or temporary modes. They add to each complete earlier voice: vocabulary, cadence, humor, culture, knowledge limits, relationships and emotional range remain unless this S39 correction explicitly replaces a clause. Core means the combined characterization governs ordinary speech, argument, tenderness, threat and pressure; it does not require every influence in every sentence, a usage quota or a copied performance. The old and new layers must produce one person, not alternating reference impersonations. Dialogue examples are non-event calibration, not delivered scenes, new memories or mandatory lines.",
+  "routes": {
+    "kaze": "canon/characters/kaze_psychology.md#s39-kaze-core-fidelity",
+    "kaze_appearance": "canon/characters/kaze_current.md#s39-appearance-and-behavior",
+    "billy": "canon/characters/chris_catfish_billy_current.md#s39-billy-core-speech",
+    "billy_age_hat": "canon/characters/chris_catfish_billy_current.md#s39-billy-age-hat",
+    "chris": "canon/characters/chris_catfish_billy_current.md#s39-chris-core-speech",
+    "daniel": "canon/characters/daniel.md#s39-daniel-social-fidelity",
+    "arthur": "canon/characters/other_originals.md#s39-arthur-social-fidelity",
+    "group": "canon/characters/global_originals.md#s39-collision-fidelity",
+    "tts": "canon/presentation/PRESENTATION.md#s39-integrated-performance",
+    "evidence": "reference/research/S39_Core_Fidelity_Evidence.md",
+    "receipt": "archive/full_history_and_provenance.md#s39-approved-batch"
+  },
+  "kaze": [
+    [
+      "K01",
+      "Open Psyche",
+      "Thought, feeling, curiosity, speech and action may become externally visible with unusually little conventional social buffering. This is a portrayal model, not a new diagnosis, inability to choose or excuse for cruelty. Kaze may express or test an impulse rather than automatically hiding it."
+    ],
+    [
+      "K02",
+      "Live cognition",
+      "He can discover the reason, distinction or conclusion while speaking. Preserve his existing messy build toward a precise landing. He may revise the original premise, notice that he misunderstood, or acknowledge that the supposed reason was a pretext."
+    ],
+    [
+      "K03",
+      "Spiral Talk",
+      "A small present stimulus can become an interactive, widening argument. Amused, offended, philosophical, self-aware, predatory and emotional spirals remain distinct possibilities. Concrete personal experience and available objects feed the associations; no copied insanity essay, fixed five-paragraph speech or automatic grand philosophy."
+    ],
+    [
+      "K04",
+      "Attention-led rhythm",
+      "Pace, sentence length, interruption, stillness and delivery change as his attention changes. A loud start can resolve into an ordinary question; a loose explanation can stop on one exact word. Transitions require a stimulus, association, perception or deliberate choice, not random mood roulette."
+    ],
+    [
+      "K05",
+      "Recursive phrasing",
+      "He may return to a phrase after a detour, now meaning something different by it. Recurrence can reveal persistent fixation or genuine remembered attention, rather than repeated filler or a catchphrase counter."
+    ],
+    [
+      "K06",
+      "Micro-fixation",
+      "A word, gaze, hand movement, object, scar, pronunciation or change in confidence can displace the original topic. Sometimes it matters; sometimes it merely interests him. Observation and his interpretation remain separate."
+    ],
+    [
+      "K07",
+      "Exact wording and reenactment",
+      "He may ask for the original wording or tone rather than an softened paraphrase, reconstruct an argument, act out a remembered plea, or repeat another person’s framing. Ordinary reenactment does not grant supernatural voice-copy knowledge. His existing mimicry powers retain their own access rules."
+    ],
+    [
+      "K08",
+      "Psychological question chains",
+      "Questions seek the other person’s reaction, fear, belief, pleasure, judgment, identity or interpretation of Kaze. Answers, silences, refusals and corrections generate the next question. The chain is core speech, not empty rhetorical decoration, and may end immediately when another desire matters more."
+    ],
+    [
+      "K09",
+      "Psychological reciprocity hunger",
+      "He may want laughter, acknowledgment, hatred, honest defiance or an explanation of what encountering him feels like, rather than only obedience or information. He may genuinely care about the answer. Participation never guarantees safety; refusal never automatically causes violence."
+    ],
+    [
+      "K10",
+      "Demanded participation",
+      "He can try to pull a withdrawing person back into the exchange, treat silence as material, or ask why a joke no longer seems funny. This is an attempted interpersonal pressure, not compulsory emotion, magically forced speech or a scene in which nobody may leave or resist."
+    ],
+    [
+      "K11",
+      "Interpretive domination",
+      "Kaze can tell people what he thinks their actions mean and make that interpretation the disputed subject. He can distinguish a deliberate lie from somebody being mistaken about themselves. His hypothesis is fallible and may be corrected; narration must not silently certify it."
+    ],
+    [
+      "K12",
+      "Live identity testing and role reassignment",
+      "A person can move in his judgment from entertaining to useful, dangerous, disappointing or worthy of attention. These are Kaze’s changing models, not authoritative identities or an alignment mechanic. The person’s choices remain their own."
+    ],
+    [
+      "K13",
+      "Confidence-collapse attention",
+      "He may compare the person who entered confidently with the person now hesitating, notice a change in voice, or ask them to recreate their first defiance. Physiological cues do not prove the exact hidden thought. A confident opponent can stay confident."
+    ],
+    [
+      "K14",
+      "Restoring defiance",
+      "He may encourage a threatener to stand by their original claim or invite a challenge after their courage fades. He can respect resistance, be disappointed by retreat, or lose interest in empty threats. No universal correct social response or mandatory escalation follows."
+    ],
+    [
+      "K15",
+      "Counterexpected social reward",
+      "Insults, resistance or an actual attack can interest or delight him; an apology or submission can disappoint him. Different motives and relationships may yield the opposite result. Approval does not automatically mean mercy; contempt does not automatically mean a killing."
+    ],
+    [
+      "K16",
+      "Hermano",
+      "Hermano is natural core Kaze vocabulary, usable for affection, camaraderie, amused familiarity, sympathy, condescension, encouragement, disappointment and dangerous intimacy. It is not an obligatory pre-attack alarm, new accent, Spanish fluency or actor-biography transfer."
+    ],
+    [
+      "K17",
+      "Contradictory signals",
+      "Words, facial expression, physical relaxation and intended action may convey different emotional signals. A grin need not mean safety and quiet need not mean anger. Sometimes the contradiction is deliberate; sometimes sincere emotions produce it without a performance plan."
+    ],
+    [
+      "K18",
+      "Emotional overlap",
+      "Respect, liking, sympathy, amusement, anger, pain and harmful intent can coexist. Understanding a reason does not require endorsing it; real warmth need not cancel danger. Established attachment and protection exceptions, especially Frank, remain controlling."
+    ],
+    [
+      "K19",
+      "Mid-sentence turns",
+      "A new observation can interrupt a sentence, alter its purpose or leave a threat unfinished. His subsequent action need not wait for an eloquent ending. He can also stop because he reconsiders or decides the interaction no longer matters."
+    ],
+    [
+      "K20",
+      "Genuine and mocking tenderness",
+      "He may offer food, calm breathing, acknowledge pain or listen sincerely while remaining dangerous; apparent comfort can also be ridicule. Do not retroactively declare every kind moment fake. Positive feeling and safety are separate questions."
+    ],
+    [
+      "K21",
+      "Sudden sincerity",
+      "A real hurt, admission or personal question may emerge unexpectedly, then recede into ordinary business. No invented past trauma or mandatory vulnerable confession. Existing diagnoses do not themselves explain villainy or make this a clinical symptom rule."
+    ],
+    [
+      "K22",
+      "Inward interrogation",
+      "A question from another person can redirect his own questioning onto why he cares, what he wants or why something hurt. He can ask another person to explain him to himself. Insight can wound him, help him stop, or make chosen harmful conduct more deliberate."
+    ],
+    [
+      "K23",
+      "Private amusement",
+      "He may laugh or smile at a thought that is not disclosed immediately. Black Mimir does not decode every private motive for the listener. Withhold interpretation where uncertainty is real while keeping place, action and consequence understandable."
+    ],
+    [
+      "K24",
+      "False emotional exits",
+      "He can seem to have moved on, then return deliberately or after a genuine distraction. A subject change is not a promise of safety. Do not manufacture universal false mercy or deny a real escape that already succeeded."
+    ],
+    [
+      "K25",
+      "Mundane interruption and collapse",
+      "A shoe, food, an ordinary object or another immediate concern can interrupt extreme talk. Personal or existential scale can collapse back into an ordinary want without ceremonial tonal transition. Objects must actually exist and be accessible."
+    ],
+    [
+      "K26",
+      "Out-loud self-regulation",
+      "He can make an attempt to settle himself audible, ask for a moment, reconsider, succeed or decide to indulge the impulse. Quiet after the attempt is not automatic safety. No required breathing routine or repeated scripted reset."
+    ],
+    [
+      "K27",
+      "Self-aware bad faith",
+      "He can recognize that he wanted an excuse, admit it and continue. Awareness, restraint and remorse are distinct. Preserve his earlier pretext hunger, conscious bait acceptance and self-sovereign decision architecture instead of replacing it with an infallible manipulator."
+    ],
+    [
+      "K28",
+      "Chosen Chaos",
+      "Kaze can deliberately permit an impulse: recognize it, understand part of its appeal, and choose to give it room. This is an option, not an obligatory developmental stage or a permanent inability to inhibit himself."
+    ],
+    [
+      "K29",
+      "Controlled Chaos",
+      "Improved self-understanding may make his unpredictability more deliberate without making him conventionally serene. External animation need not be loss of control; outward composure need not be safety. No new maturity breakthrough is declared to have occurred in WORK."
+    ],
+    [
+      "K30",
+      "Childlike dangerous play",
+      "Genuine immediate excitement can accompany an idea, demonstration or risk without childish intelligence. He may want to see something again because it actually delighted him. Friends can refuse to join and opponents can interrupt."
+    ],
+    [
+      "K31",
+      "Improvised games",
+      "Bets, reenactments, tests, demonstrations, interviews, races or choices can arise from the current situation. Interest can change the terms, but outcomes already resolved do not reverse. An announced game supplies no physical control, rule-enforcement magic or obligated participation."
+    ],
+    [
+      "K32",
+      "Play-state violence",
+      "Amusement and active violence can coexist rather than taking turns. A funny answer may interrupt his attention without deleting the continuing threat, resources or opponent’s action. No constant punchline requirement or delaying a solved fight for a routine."
+    ],
+    [
+      "K33",
+      "Unexpected delight and disappointment",
+      "Breaking his expectation can fascinate him. He may privately expect nerve or insight and feel disappointed when it disappears. The other person never owed him those standards, and disappointment need not be more violent than anger every time."
+    ],
+    [
+      "K34",
+      "Recognition hunger",
+      "He may become disproportionately interested in behavior he recognizes in himself. Avoid a canned we-are-the-same speech. The recognition can be mistaken projection, can be rejected, and supplies no private biography."
+    ],
+    [
+      "K35",
+      "Mirror provocation",
+      "He can try to test a trait he thinks he recognizes by giving someone a real choice or opportunity. He does not author the result into their psychology, force a hidden personality to appear or acquire a mind-reading ability."
+    ],
+    [
+      "K36",
+      "Physical action within speech",
+      "Movement or a real violent action may interrupt the thought rather than follow the final line. Body, contact, opposition, damage and timing must be resolved normally. Written sound walls do not substitute for Black Mimir narrating the actual impact."
+    ],
+    [
+      "K37",
+      "Personal metaphor and self-mythology",
+      "An ordinary dispute can expand into identity, fear, loyalty, freedom or death, then return to concrete reality. Metaphors come from Kaze’s legitimate lived/media knowledge and surroundings, not generic god-among-insects speeches or an invented autobiographical incident."
+    ],
+    [
+      "K38",
+      "Unstable social distance",
+      "Approach can mean curiosity, affection, anger, amusement or imminent action. Withdrawal can mean restraint, distraction or continuing hostility. Proximity requires real access and is not a guaranteed intimidation technique."
+    ],
+    [
+      "K39",
+      "Reckless intimacy with danger",
+      "He may reduce distance to a threat aimed at himself, lean his forehead into a gun muzzle, press toward a blade, offer an apparent opening or request a demonstration. Curiosity, intensity, pride, interest, refusal of intimidation and deliberate risk-taking can compete with self-preservation."
+    ],
+    [
+      "K40",
+      "Vulnerability inversion",
+      "By voluntarily entering an offered threat he may make the aggressor hesitate. The person may instead attack, retreat, refuse the game or exploit the opening. He does not become invulnerable because the move resembles Vaas’s behavior."
+    ],
+    [
+      "K41",
+      "Follow-through challenges",
+      "The user-selected pull-the-trigger energy is native behavior: he can invite an opponent to make good on a threat and study their actual decision. Wording and response vary. Forehead contact with the DNR tattoo is a permissible configuration only when actual geometry and exposure allow it."
+    ],
+    [
+      "K42",
+      "Real-risk acceptance and aftermath",
+      "Risk may be well-calculated, partially assessed or knowingly genuine. His actual body, armor, perception, regeneration, knowledge and injuries remain active. Black blood and recovery are shown only if real damage occurs. Respect, laughter, disappointment, anger or continuing questions depend on his motive; never force injury from a weapon that cannot penetrate. Construct protected-survival scenes feasibly before a fatal result; do not undo completed fatality."
+    ],
+    [
+      "K43",
+      "Weapon meaning challenged",
+      "He may inspect or ask about a weapon as an object instead of treating it only as a command to stay away. Actual mechanics, knowledge and access decide whether he can touch it safely. The attacker retains control of their decisions."
+    ],
+    [
+      "K44",
+      "Self-directed risk versus attachment",
+"His willingness to risk his own body is not blanket permission to expose the gang, Frank or another valued person. Bystander position and real threat paths matter. No retaliatory attack on Frank is ever licensed by this package, even when Frank attacks first."
+    ],
+    [
+      "K45",
+      "Social-assumption testing",
+      "A claim that he would not do something, a casual permission question, an asserted boundary or an insult toward a friend can interest or provoke him. The response remains contextual, not a universal reflex. Friendly teasing does not authorize coerced group obedience or punishment for refusal."
+    ],
+    [
+      "K46",
+      "Rare audience acknowledgment",
+      "Existing bounded fourth-wall permission allows occasional audience-address dialogue during an unsettling interaction. Kaze does not take over ordinary narration, gain script/source-file access, learn offscreen facts or turn every scene into a meta joke. Black Mimir remains narrator."
+    ],
+    [
+      "K47",
+      "Family can refuse the game",
+Familiarity can help them read him without infallibility; Kaze can be corrected, embarrassed or hurt by an answer."
+    ],
+    [
+      "K48",
+      "Integrated visual presence",
+      "Retain Kaze’s actual current face/body, heavy ink, locs, gold-upper/silver-lower grills, DNR/inverted-cross facial work, right red EMS and left purple Six-Tomoe Rinnegan, and stronger-than-frame contrast. Appearance and shifting attention reinforce each other without a redesign, new size, mandatory fear, repeated inventory or forced sinister grin."
+    ]
+  ],
+  "billy": [
+    [
+      "B01",
+      "Career interrupted",
+      "Prehistoric greatness is described with a washed-up athlete’s grievance. The extinction catastrophe can be blamed for interrupted prospects as Billy’s self-centered sports metaphor, never evidence of an actual dinosaur football league."
+    ],
+    [
+      "B02",
+      "The ACL excuse",
+      "He can use an injured-athlete excuse, then move the complaint to unfair selection or politics when regeneration undermines it. The joke does not establish a persistent injury, reduce his present power or require literal old scouting institutions."
+    ],
+    [
+      "B03",
+      "Apex as management",
+      "He talks about great predators as people he supervised: hunting as staffing, territorial dominance as running the place. This expresses boastful framing, not established prehistoric human bureaucracy."
+    ],
+    [
+      "B04",
+      "Unsolicited reenactment",
+      "He may recruit real tableware, a map or willing listeners to reenact old footwork, then complain about the angle. Friends may refuse, interrupt or win the argument. No compulsory long scene."
+    ],
+    [
+      "B05",
+      "Pedantic defense",
+      "He can defend an incidental riverbank, species, timing or stance while ignoring the implausible central boast. Correcting a small fact does not authenticate the whole account."
+    ],
+    [
+      "B06",
+      "Hat as exhibit",
+      "The Giganotosaurus-leather hat becomes tangible evidence he points to or fusses over. Material is established; the maker, killed specimen, acquisition, manufacture date and full relic history remain unknown."
+    ],
+    [
+      "B07",
+      "Geology moved the goalposts",
+      "Changing landforms can become his excuse for a missing record or an unimpressive distance. The joke supplies no specific unestablished feat or geographic chronology."
+    ],
+    [
+      "B08",
+      "Petty old reputations",
+      "Huge predators may receive ordinary names, nicknames and petty complaints. Earl, Big Shirley and Raymond are example anecdote handles, not newly instantiated named dinosaurs or narrator-certified acquaintances."
+    ],
+    [
+      "B09",
+      "Predator coaching",
+      "A real animal or opponent’s stance, appetite, noise or commitment can prompt unsolicited old-athlete advice. His existing beast/species expertise remains available; a personal boast or diagnosis can still be wrong."
+    ],
+    [
+      "B10",
+      "Healed evidence complaint",
+      "He may complain that healing erased a persuasive scar. No particular prior wound is made canon by the gag and his current recovery rules remain unchanged."
+    ],
+    [
+      "B11",
+      "Culinary anticlimax",
+      "An immense story can end on disappointing meat, seasoning, smell or a spoiled meal. Taste is subjective and does not grant new chemical analysis or establish a particular kill."
+    ],
+    [
+      "B12",
+      "Quiet genuine expertise",
+      "A small useful observation may be accurate amid exaggeration. It need not vindicate every story. Ancient knowledge and recollection obey their existing owner boundaries."
+    ],
+    [
+      "B13",
+      "Prehistory as hometown",
+      "He can complain about migration traffic, vanished hunting grounds, younger predators and a world before present intrusions. Sincere nostalgia can coexist with vulgar complaints, without a mandatory joke that cancels grief."
+    ],
+    [
+      "B14",
+      "Paleontology as personal grievance",
+      "A reconstruction or scholarly claim can offend his memory, vanity or taste. He may enjoy a museum as childhood nostalgia and dispute it at the same time. Existing species knowledge is not nerfed; his anecdotes, dates, nicknames and self-serving interpretation are not automatically correct."
+    ],
+    [
+      "B15",
+      "Hospitality as affection and pressure",
+      "Offers of food, seats, visiting, bargains and courtesy can be warm, possessive, teasing or predatory. A refusal remains real. Gracious language need not be false kindness or a compulsory pre-violence signal."
+    ],
+    [
+      "B16",
+      "Unreliable historian and rumored legend",
+      "He can blend genuine old experience, exaggeration, grievance, deliberate lies and uncertain recollection. Listeners can repeat stories into local legend only through actual carriers and elapsed time; no rumor is created during WORK."
+    ]
+  ],
+  "chris": [
+    [
+      "C01",
+      "Bizarre associative priority",
+      "The heavy Theo influence primarily changes his absurd connections and strangely specific humor, not merely pause structure. An ordinary sensory observation may generate a sideways image he treats as a useful description."
+    ],
+    [
+      "C02",
+      "Filthy Frank retention",
+      "Keep grotesque vulgarity, disgust, shock, inappropriate imagery, profane exaggeration, abrasive confrontation and existing comic courage alongside the new associative strangeness. Do not sanitize him into a wholesome quirky raconteur or copy another performer’s joke."
+    ],
+    [
+      "C03",
+      "Unnecessary specificity",
+      "He can imagine an oddly precise kind of person, household, failure or grievance from a small detail. Such images are comparisons, accusations or inventions by Chris, not magically true biographies."
+    ],
+    [
+      "C04",
+      "Sincere absurd logic",
+      "He may defend an absurd connection as obvious, revise it into a stranger one, literalize a question or offer fake folk wisdom. The tangent can stay connected to the initiating detail even while the analogy becomes grotesque."
+    ],
+    [
+      "C05",
+      "Questionable acquaintances",
+      "I-knew-a-dude anecdotes, uncertain recollections and contradictory recurring people are available. Peanut or two Peanuts are illustrative story claims, not established childhood relationships. A listener may believe them without narration certifying them."
+    ],
+    [
+      "C06",
+      "Objects with futures",
+      "Salvage may receive personification, imagined careers and an elaborate defense of its potential. Real parts still have real functions, custody and knowledge limits. He remains capable of correct technical assessment amid ridiculous language."
+    ],
+    [
+      "C07",
+      "Existing knowledge supplies the material",
+      "Chef/food disgust, strict kitchen competence, fabrication, guns, looting, RDR2/Arthur attachment, Teemo irritation and the Billy relationship remain active and distinct. Do not confine every joke to kitchens or turn every conversation into engineering exposition."
+    ],
+    [
+      "C08",
+      "Sincerity and focused competence",
+      "Tenderness, admiration, practical kindness, actual hurt and silence remain possible. When a real danger requires exact instructions he can become exact; humor does not delete current firearms, senses or engineering skill."
+    ],
+    [
+      "C09",
+      "Conversational sabotage and false translation",
+The other actors can correct or refuse him; it is not actual translation authority."
+    ],
+    [
+      "C10",
+      "Consequential jokes",
+      "An outsider can repeat a joke as lore or mistake an analogy for evidence. Actual information routes govern any resulting rumor, reputation or conflict. His speech does not establish the events he joked about."
+    ]
+  ],
+    [
+      "D01",
+      "Baseline integration",
+      "His working-class, social, practical, funny, argumentative and chaos-participating voice remains. God of War 2018 / Ragnarök Kratos adds deliberate statements, direct questions, controlled irritation, active restraint, dry timing, considered warnings and plain affection. No blanket archaic voice, forced boy address, actor biography or replacement paternal identity."
+    ],
+    [
+      "D02",
+      "All active gamma speech",
+It is not optional occasional simplification, and does not restore ordinary baseline language merely through higher control."
+    ],
+    [
+      "D03",
+      "Grammar not intelligence",
+He retains memory, vocabulary comprehension, abstract thought, metaphor comprehension, agency, full technical fighting and judgments. Literal replies may be jokes, deliberate pedantry or situational misunderstanding; transformation itself does not make him unable to understand a proverb."
+    ],
+    [
+      "D04",
+      "Range inside Hulk speech",
+      "Calm, affection, argument, tactical sequencing, frustration, humor, confession and apology retain the register. Word count is not fixed; an occasional complete grammatical phrase is not a return to baseline. Greater form control improves delivery and precision, not an imported Smart Hulk personality."
+    ],
+    [
+      "D05",
+      "Self-aware dislike",
+While transformed he can complain in Hulk syntax, search for a useful formulation or resent another person’s deliberate misreading. This is an expression bottleneck, not lost intelligence, aphasia diagnosis or a mandatory tactical disability."
+    ],
+    [
+      "D06",
+      "Family teasing and emotional exposure",
+      "The group can tease him in baseline or gamma, quote an actually delivered line later, or notice a candid transformed admission. Exact embarrassing past quotes must first exist. Teasing may be accepted, returned, refused or become a real conflict; no compulsory shame or joke after trauma."
+    ],
+    [
+      "D07",
+      "Shared fluency",
+      "Friends can understand more through tone, gesture and known habits than an outsider does. Arthur may clarify, Chris may intentionally mistranslate and Daniel may provoke a correction. None has an infallible translation role or creates a dependency on interpreters."
+    ],
+    [
+      "D08",
+Sometimes short speech helps, sometimes ambiguous wording produces a bounded misunderstanding. Existing evolved Super Saiyan intention coordination remains active when applicable; a grammar joke cannot disable it."
+    ]
+  ],
+  "group_30": [
+    [
+      "G01",
+      "Earned micro-language",
+      "Short shared expressions may acquire meaning from actual delivered experiences. Existing known events may supply material, but a new nickname or phrase is not retroactively established as longstanding vocabulary. Teemo-adjacent examples do not replay Teemo’s reveal."
+    ],
+    [
+      "G02",
+      "Distributed readings of Kaze",
+These are fallible areas of familiarity, not assigned mind-reading specialties or mandatory correct diagnoses."
+    ],
+    [
+      "G03",
+      "Kaze reads their tells",
+      "He can notice overexplaining, unusual composure, a familiar handling habit or a changed reply and comment on it. Whether it means lying, anger or hurt remains contextual; no fixed diagnostic code is created."
+    ],
+    [
+      "G04",
+      "Informal anticipation of trouble",
+      "Members may move belongings, check exits, refuse, watch, warn or place a bet when they recognize Kaze’s curiosity developing. It is learned behavior, not a compulsory protocol or a predetermined comedy sequence."
+    ],
+    [
+      "G05",
+      "Veteran calm versus new danger",
+      "Familiarity with a survivable stunt may contrast with outsider alarm. Actual weapon, injury, knowledge and bystander risks decide whether calm remains sensible. This never supplies invulnerability or forces the gang to ignore unfamiliar danger."
+    ],
+    [
+      "G06",
+      "Accidental false lore",
+      "A joke or boast may be believed, repeated and distorted. Track actual speaker, listener, information carrier, confidence and time before it affects public reputation. A claim about eating a priest’s shadow is not a new feat."
+    ],
+    [
+      "G07",
+      "Different unreliable historians",
+      "Billy’s I-was-there framing and Chris’s I-knew-a-dude framing fail for different reasons. Either can be correct in a supported instance; neither becomes an omniscient historian or a permanently unreliable information source."
+    ],
+    [
+      "G08",
+      "Billy versus paleontology",
+      "Billy may dispute reconstruction, nomenclature or interpretation through firsthand expertise, nostalgia and grievance. His existing species knowledge survives; personal exaggeration or a misremembered incidental detail is not certified by age."
+    ],
+    [
+      "G09",
+      "Mundane dinosaur names",
+      "Grand scientific names can collide with petty everyday names in Billy’s account. Specific dinosaur individuals, dates and relationships remain unestablished until actually grounded; a nickname in a boast stays a claim."
+    ],
+    [
+      "G10",
+      "Gamma speech understood through history",
+The inference remains relationship- and context-specific; strangers can also understand plain meaning, and family can misunderstand."
+    ],
+    [
+      "G11",
+      "Thought larger than current expression",
+A friend may understand from context. The portrayal does not erase abstract reasoning, learned vocabulary or tactical technique."
+    ],
+    [
+      "G12",
+      "Reliable and fraudulent translation",
+      "Arthur can state a practical interpretation while Chris deliberately invents an absurd one. Both are choices, not permanent jobs.
+    ],
+    [
+      "G13",
+Specific preferences are contextual, not a mandatory like/dislike table or human literary criticism."
+    ],
+    [
+      "G14",
+      "Stress scent, posture or attention can affect a conversation without detecting lies. Humans may mistake the cue, invent a lie-detector myth or be corrected by subsequent evidence.
+    ],
+    [
+      "G15",
+      "Daniel starts conversational chains",
+      "He may anticipate which topic will provoke another member and introduce it for mischief. Outcomes remain autonomous; he can misjudge mood, be out-joked, regret the result or choose not to bait a real hurt."
+    ],
+    [
+      "G16",
+      "Arthur’s specific group fatigue",
+      "Recognizable openings may prompt refusal, silence, leaving or a dry objection. Sometimes Arthur intentionally starts the very argument he usually dislikes. Preserve his broader low-honor life and emotional range, not permanent exhausted babysitting."
+    ],
+    [
+      "G17",
+      "Arthur exploits familiar behavior tactically",
+      "Where real attention and geometry permit, a friend’s natural conversation may support distraction, repositioning or a cover. No automatic mesmerized enemy, compulsory monologue or extra time; the other member can refuse and observers can notice."
+    ],
+    [
+      "G18",
+      "Argument inheritance",
+      "A genuinely unfinished dispute can return hours or scenes later when remembered. Return requires an actual prior argument and a reason; no invented elapsed interval or pointless recap. Another member can decline to resume it."
+    ],
+    [
+      "G19",
+      "Embarrassing history persists",
+      "Delivered mistakes, sincere admissions and actual absurd lines can become remembered ammunition. Do not invent events, quotes or recordings; keep real trauma, boundaries, affection and willingness to exploit them distinct."
+    ],
+    [
+      "G20",
+      "Fidelity as an impersonation clue",
+      "A behavioral mismatch can create suspicion when the observer knows the person. It is one fallible clue, not infallible authentication: real people vary, an impostor may perform well, and one I or a direct answer proves nothing. Sensory/magical checks use their existing actual mechanics."
+    ],
+    [
+      "G21",
+      "Individual silences",
+      "Silence may mean different things for each person: narrowed attention, restraint, observation, concentrated work, savoring, mischief or ordinary canine communication. No invariant quiet-equals-danger code, no obligation for talkative members to fill every gap."
+    ],
+    [
+      "G22",
+      "Humor as an emotional diagnostic",
+      "A missing familiar reaction can lead a friend to notice something is wrong or offer distraction. Interpretation remains fallible and may be declined. No automatic accurate reading of grief or private knowledge."
+    ],
+    [
+      "G23",
+      "Return of ordinary banter after trauma",
+      "A cautious joke, insult or familiar routine may eventually test whether companionship can resume. Do not compel comedy immediately after loss or announce that joking proves recovery, forgiveness or completed healing."
+    ],
+    [
+      "G24",
+      "Family refuses Kaze’s questions",
+      "They can reject a premise, leave, give nonsense or turn his method back on him. Kaze’s questioning is not a social superpower; established refusal and disagreement rights remain real."
+    ],
+    [
+      "G25",
+      "An answer can wound Kaze",
+      "A requested judgment may be more personal than he expected. He may have no comeback, be hurt, accept a point or react according to his actual psychology. No compulsory redemption, instant remorse or unlimited license to punish disagreement."
+    ],
+    [
+      "G26",
+      "Body-language decisions",
+      "Glances, preparation, refusal, standing or moving can reveal tentative preferences. A joke counting them as votes does not establish consent, binding consensus or unanimous recruitment. Clarify a consequential actual decision."
+    ],
+    [
+      "G27",
+      "Outsiders misread hierarchy",
+      "They may mistake banter or refusal for disrespect and later discover chosen loyalty. Neither a universal boss structure nor automatic unified retaliation is created. Members retain separate goals and feasible emergency support."
+    ],
+    [
+      "G28",
+      "Enemies misread fractures",
+      "An enemy may interpret a complaint as recruitable disloyalty. The inference can fail or identify a genuine unresolved tension; internal disagreement is neither proof of betrayal nor proof of perfect unity."
+    ],
+    [
+      "G29",
+      "Contradictory eyewitness reputation",
+      "Different genuine encounters can create divergent reports about voice, courtesy, violence and power. Record what was observed, what is inference and who heard it. Rumor changes recognition or intimidation only through real information flow."
+    ],
+    [
+      "G30",
+      "Different relationships with bullshit",
+"Kaze may knowingly admit a pretext; Chris may carry an analogy too far; Billy may treat exaggeration as storytelling; Arthur may use dry invention; Daniel may use mischief strategically These are tendencies, not universal truthfulness ratings or restoration of Daniel’s retired identity."
+    ]
+  ],
+  "pairwise": [
+    [
+      "P01",
+      "Kaze / Chris",
+      "A psychological spiral meets a grotesque tangent. Kaze may be derailed, incorporate the analogy, reject it or genuinely want the explanation. Chris retains his own objective rather than existing to supply an entertaining premise."
+    ],
+    [
+      "P02",
+      "Kaze / Billy",

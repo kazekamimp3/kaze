@@ -1,0 +1,21 @@
+# S7NS cast and faction handoff
+
+S7NS is Kaze’s serialized crossover audio fiction. This is a WORK reference for a model with no previous context. It does not advance fiction. Load only the files relevant to the requested character, faction and branch. Preserve actual dialogue, lyrics, deliberate profanity, cruelty, agency, gags and their consequences. Do not invent replacements for missing source.
+
+## Fast retrieval
+
+1. Open 00_CAST_INDEX.tsv and search any name or alias. For automated ingestion, use 00_RETRIEVAL_INDEX.json. The index gives the primary file and routed supporting evidence.
+2. Open 00_BRANCH_AND_AUTHORITY.txt. Name the branch before reading a dated status, relationship, power or cast/scene state.
+3. For a Sin, look in 01_SINS. For other recurring figures and dated crossover owners, look in 02_SUPPORTING_CAST. For T.P.P., BELLY, JackOff, the Two Sesame Streets and other operations, go to 03_FACTIONS_AND_SYSTEMS. For individual introduced or roster-selected pirate contacts, use 04_PIRATE_AND_CROSSOVER_CAST.
+4. Each main file starts with identity, aliases, branch scope and the character or group's specific scene rules. Where available, the full detailed dossier follows. The last part routes exact source text. Open the actual owner if the scene depends on a power, unabridged dialogue, a history reveal, equipment or prior consequences.
+5. 05_HISTORY_AND_PROTECTED_TEXT holds the classic T.P.P. scene beats, Chris and Billy origin handoffs, Kaze deep dive, performance routing and connected-record notes. 06_SOURCE_OWNERS holds full verified source extracts. Search 00_SOURCE_MANIFEST.json by original logical path, alias or output filename. An owner’s preserved historical or proposed material does not become active canon.
+6. Before any scene, check real presence, present body, custody, who knows what, what each person wants and who can refuse. Use the most specific current approved branch instruction. Ask the author about a consequential open field if the scene cannot proceed faithfully without it.
+
+## Common searches
+
+- B. Moo / Bee Moo → Brian_B_Moo.txt, Brian_Performance_Routing.txt, TPP_Tampon_Pandemic_Productions.txt. Identify the four-ton, conjoined, or separate mini-adult state before writing.
+- What Jack knows, VR fishing, mistaken Vader gift or submarine prank → Clifford_Marston.txt and Classic_TPP_Scene_Beats.txt. The [full classic archive](https://chatgpt.com/library?file_id=libfile_51ab6b42e1f8819184891d548e59df7d&account_id=personal) is available separately.
+- Who is actually outside Billy, where a stored object is or who has warden access → BELLY_BOYS_CLUB_Penitentiary.txt and the linked exact switch/access owner.
+- THE CRITIC and Chris playing RDR2 → Chris.txt plus the linked rifle, behavior, inventory and part-origin evidence.
+- Ship crash, first walker, Daynah reveal and Charles’s exit → S7NS_Gang_Operations.txt plus the individual pirate contact and relevant faction book.
+- Branch constraints, unresolved placement, no invented crew → 00_BRANCH_AND_AUTHORITY.txt.

@@ -1,0 +1,310 @@
+[
+  {
+    "name": "24_HISTORY_ARCHIVE_PART_03.md",
+    "member": "source/05_history/24_HISTORY_ARCHIVE_PART_03.md",
+    "archive": "archive/originals/chronology-01.zip",
+    "bytes": 1478327,
+    "sha256": "2fbd86926ed8f41d02ba3f11b3a60afbc25f4e60cf1424d7a0b6ae73ab996620"
+  },
+  {
+    "name": "26_HISTORY_ARCHIVE_PART_05.md",
+    "member": "source/05_history/26_HISTORY_ARCHIVE_PART_05.md",
+    "archive": "archive/originals/chronology-01.zip",
+    "bytes": 1470359,
+    "sha256": "c172b13162af3dbb8f3fd7836a4f3d7587d214d7f94e646bfb90e1cb0dba9367"
+  },
+  {
+    "name": "21_HISTORICAL_STATE.md",
+    "member": "source/05_history/21_HISTORICAL_STATE.md",
+    "archive": "archive/originals/chronology-01.zip",
+    "bytes": 1176940,
+    "sha256": "140f1aa336f1a577f4d4248d7f2e2773a7d7962777ebd4ad1bf0f8f12efc48ee"
+  },
+  {
+    "name": "22_HISTORY_ARCHIVE_PART_01.md",
+    "member": "source/05_history/22_HISTORY_ARCHIVE_PART_01.md",
+    "archive": "archive/originals/chronology-02.zip",
+    "bytes": 1474897,
+    "sha256": "13d4c498bd37def3f2dcecb749a3929c8a3841dd2830d50def4642df703d6790"
+  },
+  {
+    "name": "27_HISTORY_ARCHIVE_PART_06.md",
+    "member": "source/05_history/27_HISTORY_ARCHIVE_PART_06.md",
+    "archive": "archive/originals/chronology-02.zip",
+    "bytes": 1139900,
+    "sha256": "f194ca8f9d40228be12d89d8f3615d0bd0454859394c0a943875b33c91a769d6"
+  },
+  {
+    "name": "23_HISTORY_ARCHIVE_PART_02.md",
+    "member": "source/05_history/23_HISTORY_ARCHIVE_PART_02.md",
+    "archive": "archive/originals/chronology-02.zip",
+    "bytes": 1798617,
+    "sha256": "60cd1cb622239a725601d20932816d737596d707636c7ac6ac21e96a4379dfb7"
+  },
+  {
+    "name": "25_HISTORY_ARCHIVE_PART_04.md",
+    "member": "source/05_history/25_HISTORY_ARCHIVE_PART_04.md",
+    "archive": "archive/originals/chronology-03.zip",
+    "bytes": 1471780,
+    "sha256": "96f43d656becb4b8a64d336ba6108d908ccbad2bdaa7d883c1cfcb32adf5ae2b"
+  },
+  {
+    "name": "11_RUNETERRA_A_M.md",
+    "member": "source/02_runeterra/11_RUNETERRA_A_M.md",
+    "archive": "archive/originals/project-sources-01.zip",
+    "bytes": 74307,
+    "sha256": "e344e9baf81065f25198aac35c3cb563f218a1b01aac24597a8f294968ee14b9"
+  },
+  {
+    "name": "12_RUNETERRA_N_Z.md",
+    "member": "source/02_runeterra/12_RUNETERRA_N_Z.md",
+    "archive": "archive/originals/project-sources-01.zip",
+    "bytes": 80084,
+    "sha256": "c86a95b278811724448fa5a35e1900eeae38faeecbdbfa3d0e1b76f729db4ada"
+  },
+  {
+    "name": "20_RESEARCH_SUPPORT.md",
+    "member": "source/04_world_research/20_RESEARCH_SUPPORT.md",
+    "archive": "archive/originals/project-sources-01.zip",
+    "bytes": 201818,
+    "sha256": "a93e28e3a036da0cea8ba357b9b2d6c89b88ea5a30e2397495d3f1c9f71a93a9"
+  },
+  {
+    "name": "10_RUNETERRA_CORE.md",
+    "member": "source/02_runeterra/10_RUNETERRA_CORE.md",
+    "archive": "archive/originals/project-sources-01.zip",
+    "bytes": 1038839,
+    "sha256": "58559fb3571364fcea85d9388a69d2bc770e91921377499fe24fae4d2a4efb04"
+  },
+  {
+    "name": "09_RUNETERRA_APPENDIX.md",
+    "member": "source/02_runeterra/09_RUNETERRA_APPENDIX.md",
+    "archive": "archive/originals/project-sources-01.zip",
+    "bytes": 2354712,
+    "sha256": "3a1f521feff8c62421b80bc6ee4e2ea16264747edb3476ea7af09eb9a053bd37"
+  },
+  {
+    "name": "15_SEASON3_PLOTS.md",
+    "member": "source/03_season3/15_SEASON3_PLOTS.md",
+    "archive": "archive/originals/project-sources-02.zip",
+    "bytes": 1233572,
+    "sha256": "b1bb68395c2f92a6b34192c8d29abc6fcdede31bbbc66e6b51dfe63d363b4c5d"
+  },
+  {
+    "name": "02_CURRENT_STATE(1).md",
+    "member": "source/00_authority/02_CURRENT_STATE(1).md",
+    "archive": "archive/originals/project-sources-02.zip",
+    "bytes": 1035651,
+    "sha256": "6da42e7579fb40edac3f49565ccd0c9f3ec079139c8e5839556aa884c8dd6eca"
+  },
+  {
+    "name": "03_INDEX_ROUTING.md",
+    "member": "source/00_authority/03_INDEX_ROUTING.md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 3015276,
+    "sha256": "6e629d7a35c6f74367918a6c36b57d83666dfabee57d901a2fe32993e958b7d1"
+  },
+  {
+    "name": "04_KAZE_SINS.md",
+    "member": "source/01_character_owners/04_KAZE_SINS.md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 390851,
+    "sha256": "85f7312f574af2a1950aa4f80ed1a6bc9ebfab0c071e75700c0fdb7e04869db8"
+  },
+  {
+    "name": "05_CHRIS_BILLY(1).md",
+    "member": "source/01_character_owners/05_CHRIS_BILLY(1).md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 606164,
+    "sha256": "4ce1d1f2945b15b8ee1b47fadc6568511f80fa95081a09025148e04e15f85800"
+  },
+  {
+    "name": "06_OTHER_MAIN_CAST(1).md",
+    "member": "source/01_character_owners/06_OTHER_MAIN_CAST(1).md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 377983,
+    "sha256": "7208666d9f886c6554fbb7435cdaee56e873c87f0f6178011963ba2bfcdbd2ce"
+  },
+  {
+    "name": "07_CROSSOVER_CAST(3).md",
+    "member": "source/01_character_owners/07_CROSSOVER_CAST(3).md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 92997,
+    "sha256": "b7a8d9eeb70a551d043a937c5988f8a9d39b539bca61b9e2026c5abc4607cd59"
+  },
+  {
+    "name": "08_CROSSOVER_EXTENDED(4)(1).md",
+    "member": "source/01_character_owners/08_CROSSOVER_EXTENDED(4)(1).md",
+    "archive": "archive/originals/project-sources-03.zip",
+    "bytes": 206809,
+    "sha256": "20bb53a3e30ceb72f1fab924ded78cf0ad06b61fdf5467b76809f619c0242538"
+  },
+  {
+    "name": "13_SEASON3_CURRENT.md",
+    "member": "source/03_season3/13_SEASON3_CURRENT.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 1089992,
+    "sha256": "63ecf60e2b686facdde9a526898c93d58786ab744f6c8320a3d4e03c95485422"
+  },
+  {
+    "name": "14_BILLY_SPECIALS(3).md",
+    "member": "source/01_character_owners/14_BILLY_SPECIALS(3).md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 308529,
+    "sha256": "d4bd7dead6c89bfcb8b6b8cf48eed7e0c58439b2f307e06258e30d34108732fb"
+  },
+  {
+    "name": "16_ROSTER_DUELS_TRAVEL.md",
+    "member": "source/03_season3/16_ROSTER_DUELS_TRAVEL.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 1007570,
+    "sha256": "4d211b1e8eedcf6d580224a308ae1e9db10127d72ae18957af7c71afb51e3d9a"
+  },
+  {
+    "name": "17_BELLY_COMBAT.md",
+    "member": "source/03_season3/17_BELLY_COMBAT.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 22703,
+    "sha256": "02e08b8555bb8a9527819c14ee490f699e52c832bf2e0eccccd1746020c8f1bc"
+  },
+  {
+    "name": "18_WORLD_PRESENTATION(1).md",
+    "member": "source/04_world_research/18_WORLD_PRESENTATION(1).md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 578436,
+    "sha256": "b41b291990c44c0be9a0a2c35225edd9e1cea79bbb865eb82ed86bdea12dabc9"
+  },
+  {
+    "name": "19_RESEARCH(1).md",
+    "member": "source/04_world_research/19_RESEARCH(1).md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 311336,
+    "sha256": "8b2a459ba2d6a21adcc4cdec0b0c213d0e4e29f6ba79a3f4570db7b61e680b18"
+  },
+  {
+    "name": "dana_mana.md",
+    "member": "source/01_character_owners/dana_mana.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 79337,
+    "sha256": "dea9374d91efe4a85d4e11482bb28e072fdf96ec6531b6c461db5d951835cfab"
+  },
+  {
+    "name": "MANIFEST.yaml",
+    "member": "source/06_manifests/MANIFEST.yaml",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 337244,
+    "sha256": "4d4ec12142131ea9858a20bf6844fff018312db4e633d68d0e360bac3a18dd50"
+  },
+  {
+    "name": "01_BOOT_AUTHORITY.md",
+    "member": "source/00_authority/01_BOOT_AUTHORITY.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 474268,
+    "sha256": "4841a244fc829e949c2b8f816eb345b4558dae195618cb48456f2d901c8e8c12"
+  },
+  {
+    "name": "19_RESEARCH(1)_R20_20261024.md",
+    "member": "source/04_world_research/19_RESEARCH(1)_R20_20261024.md",
+    "archive": "archive/originals/project-sources-04.zip",
+    "bytes": 344823,
+    "sha256": "2601ffdaff592b4919d5fa272b4d8930060625964ab52fd46bbeed4d8aeb3cac"
+  },
+  {
+    "name": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+    "member": "source/04_world_research/18_WORLD_PRESENTATION(1)_R21_20261024.md",
+    "archive": "archive/originals/project-sources-05.zip",
+    "bytes": 687264,
+    "sha256": "f6b8553af56dcb5d0cd3aa4384741c9d36597e393bff811708fedd4a864acb7a"
+  },
+  {
+    "name": "01_BOOT_AUTHORITY_SPACE_20261024.md",
+    "member": "source/00_authority/01_BOOT_AUTHORITY_SPACE_20261024.md",
+    "archive": "archive/originals/project-sources-05.zip",
+    "bytes": 524545,
+    "sha256": "9a92bb8e4d32ca4b208b4912ee316966df2f4c2b44132e6e19a688703b12b98e"
+  },
+  {
+    "name": "02_CURRENT_STATE_SPACE_20261024.md",
+    "member": "source/00_authority/02_CURRENT_STATE_SPACE_20261024.md",
+    "archive": "archive/originals/project-sources-05.zip",
+    "bytes": 2058342,
+    "sha256": "f8877526acfd122f66e0025d5e23f61ea2eb3fb537c6bf7feffcb57200b0d9a1"
+  },
+  {
+    "name": "03_INDEX_ROUTING_SPACE_20261024.md",
+    "member": "source/00_authority/03_INDEX_ROUTING_SPACE_20261024.md",
+    "archive": "archive/originals/project-sources-06.zip",
+    "bytes": 3614995,
+    "sha256": "c4dbf24318e8db9b519c1489522c237f19a5a38ea042ab55a9da2e960e0ce033"
+  },
+  {
+    "name": "15_SEASON3_PLOTS_SPACE_20261024.md",
+    "member": "source/03_season3/15_SEASON3_PLOTS_SPACE_20261024.md",
+    "archive": "archive/originals/project-sources-07.zip",
+    "bytes": 2673388,
+    "sha256": "a3ad4eba9c7c74d4160ab82b16f627d2325fd683357b9e45592eb64576b8a7c6"
+  },
+  {
+    "name": "MANIFEST_SPACE_20261024.yaml",
+    "member": "source/06_manifests/MANIFEST_SPACE_20261024.yaml",
+    "archive": "archive/originals/project-sources-07.zip",
+    "bytes": 231335,
+    "sha256": "49acfad805f76d73bc56957b16797c85c06f43342956c55abe80973825263228"
+  },
+  {
+    "name": "Dana_Character_Source_2.md",
+    "member": "source/01_character_owners/Dana_Character_Source_2.md",
+    "archive": "archive/originals/project-sources-07.zip",
+    "bytes": 8078,
+    "sha256": "e3d7b5e377192c276c2e1ecce01440451392147360b72b84965d4c338968cc96"
+  },
+  {
+    "name": "Mana_Character_Source_2.md",
+    "member": "source/01_character_owners/Mana_Character_Source_2.md",
+    "archive": "archive/originals/project-sources-07.zip",
+    "bytes": 8092,
+    "sha256": "0ba41abaf0c3d571a63a694b353184eb02584df03a8327f3044785d3cf5ddfbc"
+  },
+  {
+    "name": "S7NS_Acts_1-22_Scripts(1).zip",
+    "archive": "archive/originals/S7NS_Acts_1-22_Scripts(1).zip",
+    "bytes": 130035,
+    "sha256": "805160ffe00e90504036b03bd0d4596a071a631353d220ed19374930829ad73e"
+  },
+  {
+    "name": "S7NS_PirateSaga_Scripts.zip",
+    "archive": "archive/originals/S7NS_PirateSaga_Scripts.zip",
+    "bytes": 244777,
+    "sha256": "716f05e79bf2b0f6ac8ac37868ce18e7912f4fd6e396421831f96a18c699a198"
+  },
+  {
+    "name": "S7NS_PirateSaga_Handoff(1).zip",
+    "archive": "archive/originals/S7NS_PirateSaga_Handoff(1).zip",
+    "bytes": 119801,
+    "sha256": "3b6522e5e0be810dcd24d2a3c3012c9d9816f108ebb320d226b21d4b80115d78"
+  },
+  {
+    "name": "S7NS_AI_Fidelity_Pack.zip",
+    "archive": "archive/originals/S7NS_AI_Fidelity_Pack.zip",
+    "bytes": 1169781,
+    "sha256": "431be1be0e798781b75d762a8ca2f8bd582101460fcb442961274cc7b7cd08e6"
+  },
+  {
+    "name": "S7NS_Remastered_Scripts_Acts01-22.zip",
+    "archive": "archive/originals/S7NS_Remastered_Scripts_Acts01-22.zip",
+    "bytes": 298064,
+    "sha256": "70e7508673c3b1caad9cbb2b14dc7b7ad9a6bc525ecd18bf97ebda1c510a68f4"
+  },
+  {
+    "name": "S7NS_VENICE_NEXT.zip",
+    "archive": "archive/originals/S7NS_VENICE_NEXT.zip",
+    "bytes": 1248633,
+    "sha256": "259d7d20102fb3c49c1d7169bf7ed758e29a994be129ccd9e23eebf634034d17"
+  },
+  {
+    "name": "S7NS_chapters_23-35.zip",
+    "archive": "archive/originals/S7NS_chapters_23-35.zip",
+    "bytes": 44462,
+    "sha256": "f45123955055c791492118250a5b4666a111dd3e3a1788ac695bf6cbb9c271ae"
+  }
+]

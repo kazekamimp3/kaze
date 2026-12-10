@@ -1,0 +1,17 @@
+CURRENT CUMULATIVE SCOPE — 2026-10-22 / S7NS_CUMULATIVE_REPLACEMENT_PATCH_20261022
+Authority: continuity/author/S7NS_Cumulative_Approved_Update_20261022.md
+Latest selected portrayal does not enact a scene. Actual endpoint: Episode50, no51. The older complete source body follows as dated evidence; its mechanics remain valid where unchanged.
+
+### STARKILLER_KEKE_CALLBACKS
+KAZE_SOLO_INQUIRY: credible report of another lightsaber user → tells gang he goes ALONE to avoid more losses/guilt → obtains Maul hilt from actual custodian ARTHUR → seeks Starkiller to ASK association/involvement in Keke/Daniel deaths. Initial intent is inquiry; outcome depends on actual response, no preset duel/confession/alliance. No TPP/Clifford/R2 attendance forced into first meeting. Gang still lacks Daniel killer identification.
+Starkiller's actual coastward transport objective and debut39–40 remain; dead Maul can't enter a future bargain.
+KEKE_REGROWTH_SELECTED_NOT_STARTED: future Groot-derived regrowth specifically permitted. Original death/burial remains, pear tree separate, no already-saved core retcon, instant return, automatic full membership or general resurrection. Trigger/timescale/memory/identity details OPEN.
+Possible later Kratos+SAME physical Mimir encounter after narrator recognition, timing open. Brian's living-severed-head period carried at Daynah's REAR HIP is real prior history; subsequent death and tiny-body return remain. Callbacks need actual encounter/information, not teleportation/another head transformation. Broader relationship memory should recur.
+
+---
+PRESERVED COMPLETE EARLIER OWNER (scoped conflicts above supersede):
+
+# K.K. (Keke) — E34 delivered application, complete source preserved
+This scoped E34 state is NOT a substitution for full connected GitHub owner `character_sources/KK_Keke_Complete_Character_Source_20261019.md`; retrieve that FULL owner for biology/ten abilities/utility/voice/risks, unchanged. K.K. is a tall 20-foot tree-centered independent Groot-lineage hybrid, NOT Marvel mutant, with second hybrid component unknown; original ordinary timber walking stick, nonhuman mature intelligence and gently uncanny original speech.
+E33 actual origin: Chris unintentionally buys rare vegetable-looking seed, plants and waters in protected BELLY garden; K.K. fully grown the next day and born. E34 physical Billy-approved exit, outdoor sunlight, learns personal property/violence, deliberately kills an attacking hatchet man by grounded living wood grip, sustains bandaged forearm wound, independently challenges Kaze's choice to watch and gets his admission, spends given silver on small pear tree. At E34 end he travels inland with Kaze/Arthur/Daniel/Dana/Mana/Billy voluntarily as a guest, NOT A SIN. No narrator-only omniscient history or automatic allegiance.
+Author-approved future creativity explores full source-valid wood/plant/healing/support/compression possibilities and tree-first social logic, new relationships with people who actually meet him, affection and chilling ruthlessness from choice—not mandatory kills or auto-morality lessons. Could oppose Kaze, learn from Chris/Billy/Dana/Arthur/Daniel/Mana or future re-access to Shake/Frylock/Meatwad/Charles; contact and environmental prerequisites govern. All powers remain bounded by biology, geometry, resources, physical access and actual time. Unanimous Sin admission has not occurred. Work patch generates no scene.

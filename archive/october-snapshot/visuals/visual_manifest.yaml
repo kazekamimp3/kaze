@@ -1,0 +1,152 @@
+assets:
+- path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+  byte_length: 959662
+  sha256: 1e20e659d2623b3e5a0428bb61e630539cf4139e4932f6c07c6edd28eda051ce
+  role: appearance_only_visual
+  representation_of: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.png
+  matches_original_bytes: false
+  visual_identity_unchanged: true
+  unavailable_original_fingerprint:
+    path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.png
+    byte_length: 3376631
+    sha256: 4b3ade16e3d98cd14540e5ebd3c5ea16105cb8dc4d130659923bbd0569d8a330
+- path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  byte_length: 801443
+  sha256: 72a7674cc8b2f4904d6a7988618f2feee1d089c8a97502efdcdeeb7656f4d4dc
+  role: appearance_only_visual
+  representation_of: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- path: 10_CHRIS_OFFICIAL_REFERENCE.jpeg
+  byte_length: 979725
+  sha256: a35b0f83a6f1ba054dca1d634a73bfc9c81e3613c2ce5827783b7387756112b5
+  role: appearance_only_visual
+  representation_of: 10_CHRIS_OFFICIAL_REFERENCE.png
+  matches_original_bytes: false
+  visual_identity_unchanged: true
+  unavailable_original_fingerprint:
+    path: 10_CHRIS_OFFICIAL_REFERENCE.png
+    byte_length: 3614641
+    sha256: 139715a293fe5c866bde9f942b844725c73f64fb196fe735931be92fabbd5a8c
+- byte_length: 716456
+  sha256: 55b042b8f1514d7cd2152939d10c51b7bfd1a63e2d5ae0013297c8502b6215a4
+  role: appearance_only_visual
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- byte_length: 882466
+  sha256: 3006499782c2d0a0451740949e738ca2954f564102e8f7a5893476f417fffa5a
+  role: appearance_only_visual
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- path: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+  byte_length: 983730
+  sha256: 841763b5828725399196c6c1baa6044281731539007c5f9570e2ebdc10daa0f6
+  role: superseded_Daniel_visual_likeness_and_history_only
+  representation_of: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+  superseded_by: exec-f713f675-e2b5-42d5-8881-56c3a4a46ae8.png
+- path: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+  byte_length: 1029681
+  sha256: 423b507227e86a99e1f44df74c28ba690dc85f135efc5a8dd734e7a059fc10f4
+  role: appearance_only_visual
+  representation_of: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- path: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+  byte_length: 346219
+  sha256: 1358b31001963bfc52c19632c881e047c37ddcbc94c2728d06cf71e35772e40d
+  role: reference_geography_visual
+  representation_of: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- path: IMG_3302.jpeg
+  byte_length: 244962
+  sha256: 0e8c7f8d4652f3ea49c4958dc33d475ffe667b9f9ded37cec9f4bdae9f822061
+  role: original_BELLY_layout_reference_text_corrections_control
+  representation_of: IMG_3302.jpeg
+  matches_original_bytes: true
+  visual_identity_unchanged: true
+- path: 16_BUSTA_BRIAN_CONJOINED_OSTRICH_RANCH_REFERENCE.png
+  byte_length: 2799373
+  sha256: 742ff1c1bbfaa6dd9cc9b30ed83784a91cf72401cff49ae23831f1008bb719ef
+  role: author_approved_fictional_Busta_Brian_conjoined_visual_REFERENCE_ONLY
+  source: User-approved rendered composite; bright daylight ostrich ranch for black bucket-hat legibility
+  story_location_claim: false
+  art_creates_abilities: false
+- path: exec-f713f675-e2b5-42d5-8881-56c3a4a46ae8.png
+  byte_length: 3117783
+  sha256: a1134bd53aa8f93ac8630d791a24e501fe5cc3a7767264e2b8de08390354ce1a
+  dimensions:
+  - 1024
+  - 1536
+  role: author_approved_current_Daniel_visual
+  approval_quote: lock it in. much better
+  approval_date_utc: '2026-10-18'
+  text_owner: canon/characters/daniel.md
+  source: Existing approved generated artwork; this rework creates no new image
+  packaged_in_this_text_patch: false
+  art_alone_grants_powers: false
+authority: Current author-approved image 16 Busta + tiny shoulder Brian daylight OSTRICH ranch is a visual REFERENCE,
+  not in-world ostrich location, hospital or historical event. Existing 9 references preserved, text has precedence;
+  Billy current hat origin is Big Ass Nigga Saurus leather not old Giganotosaurus.
+map_image_generation: PAUSED_BY_USER
+recovered_bytes_not_new_av_certification: true
+available_attached_representations:
+  08_CATFISH_BILLY_OFFICIAL_REFERENCE.png:
+    packaged_path: 08_CATFISH_BILLY_OFFICIAL_REFERENCE.jpeg
+    byte_length: 959662
+    sha256: 1e20e659d2623b3e5a0428bb61e630539cf4139e4932f6c07c6edd28eda051ce
+    matches_original_bytes: false
+  09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg:
+    packaged_path: 09_KAZE_OFFICIAL_VISUAL_REFERENCE.jpeg
+    byte_length: 801443
+    sha256: 72a7674cc8b2f4904d6a7988618f2feee1d089c8a97502efdcdeeb7656f4d4dc
+    matches_original_bytes: true
+  10_CHRIS_OFFICIAL_REFERENCE.png:
+    packaged_path: 10_CHRIS_OFFICIAL_REFERENCE.jpeg
+    byte_length: 979725
+    sha256: a35b0f83a6f1ba054dca1d634a73bfc9c81e3613c2ce5827783b7387756112b5
+    matches_original_bytes: false
+  13_DANIEL_OFFICIAL_REFERENCE.jpeg:
+    packaged_path: 13_DANIEL_OFFICIAL_REFERENCE.jpeg
+    byte_length: 983730
+    sha256: 841763b5828725399196c6c1baa6044281731539007c5f9570e2ebdc10daa0f6
+    matches_original_bytes: true
+    current_visual_status: superseded_for_Daniel_current_design; retained likeness/history evidence
+  14_ARTHUR_WEAPON_REFERENCE.jpeg:
+    packaged_path: 14_ARTHUR_WEAPON_REFERENCE.jpeg
+    byte_length: 1029681
+    sha256: 423b507227e86a99e1f44df74c28ba690dc85f135efc5a8dd734e7a059fc10f4
+    matches_original_bytes: true
+  15_RUNETERRA_REFERENCE_ATLAS.jpeg:
+    packaged_path: 15_RUNETERRA_REFERENCE_ATLAS.jpeg
+    byte_length: 346219
+    sha256: 1358b31001963bfc52c19632c881e047c37ddcbc94c2728d06cf71e35772e40d
+    matches_original_bytes: true
+  IMG_3302.jpeg:
+    packaged_path: IMG_3302.jpeg
+    byte_length: 244962
+    sha256: 0e8c7f8d4652f3ea49c4958dc33d475ffe667b9f9ded37cec9f4bdae9f822061
+    matches_original_bytes: true
+representation_rule: 'Seven originals match their recorded hashes. Billy and Chris use the supplied JPEG representations
+  of the approved PNG designs; original PNG bytes are not claimed. Logical old filenames resolve through MANIFEST
+  aliases. No redesign or generated replacement. Exception: the author-approved 2026-10-18 Daniel artwork above
+  supersedes his former current design. Other asset identities and historical inspection claims are unchanged.'
+current_inspection: All nine available original representations sampled in one contact sheet during this audit.
+  This does not certify every small label or continuous performance.
+daniel_current_visual:
+  path: exec-f713f675-e2b5-42d5-8881-56c3a4a46ae8.png
+  sha256: a1134bd53aa8f93ac8630d791a24e501fe5cc3a7767264e2b8de08390354ce1a
+  owner: canon/characters/daniel.md
+  retrieval: Exact approved image already supplied in the conversation; this text replacement does not duplicate
+    or claim a newly installed image attachment.
+kaze_author_revision_20261018:
+  status: TEXT_CONFIGURATION_ONLY_NO_NEW_IMAGE
+  owner: canon/characters/kaze_future_progression.md
+  blood: black, thick, viscous, oozing
+  right_eye: existing red Sasuke Eternal Mangekyo Sharingan retained
+  left_eye: Rinnegan removed; replacement appearance/function pending
+  proposal_only: matching Sasuke Eternal Mangekyo Sharingan; not approved or generated
+  prior_art_scope: Compatible likeness/body/tattoos/clothing remain; older left Rinnegan imagery and electrical/demon
+    effects cannot override current removal.

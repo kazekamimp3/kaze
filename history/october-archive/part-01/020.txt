@@ -1,0 +1,533 @@
+      - Whether Kaze and Doom separated and Kaze returned to Piltover
+      - Whether Camille confronted Kaze and he refused return
+      - Whether Caitlyn began the Marek Venn investigation with Kaze
+      - Whether Arthur returned after the Van der Linde visit
+      - Whether the revolver reached mechanically functional status
+      - Whether the three promised Chitauri were released
+    recent_repetition_warning: 'Function-level comparison: curiosity -> investigate -> useful lead -> interesting next actor/object/location
+      -> useful lead is a novelty conveyor even when replacing the workshop loop. Information can terminate, ordinary intervals
+      are legal, and independent consequences/camera centers need no Kaze discovery. Do not force a different loop.'
+    user_corrections:
+      inmate_driven_ecosystem: true
+      mixed_species_recurring_population_direction: true
+      prison_updates_brief_occasional: true
+      chris_not_default_warden: true
+      kaze_interest_and_impatience_have_causal_effect: true
+      boredom_not_compulsory_destruction: true
+      wider_ensemble_not_subordinate_to_local_workshop: true
+      retroactive_capture_or_gang_insertion: false
+      story_restart: false
+      anti_novelty_conveyor: true
+      causal_latency_without_added_aggression: true
+      doctor_kaze_science_joke_saturated: true
+      camera_starvation_post_playback: true
+      snowball_consequence_chains: true
+      narration_production_bleed_hard_reject: true
+      dialogue_function_repetition_reject: true
+  negative_facts:
+    - No second Zaun arrival, second Jayce/Caitlyn capture or repeated Tony reveal.
+    - No yordle release, homeward escort, farewell or recapture.
+    - No living Sanctuary II crew in object storage.
+    - No more than one exterior Chris/Billy body.
+    - No new actor knowledge from roster/source retrieval.
+    - No current-world replay of earned gamma or ordinary THE COUNT acquisition.
+    - No automatic acceptance from ESKETIT or PLAY.
+    - No return to the Caitlyn-briefing cursor; it is the verified predecessor, not the newest endpoint.
+    - Caitlyn and Jayce are free, not current inmates.
+    - No surviving detached hand remains in Jayce workshop.
+    - Orianna is currently imprisoned; her capture is not repeated.
+    - No unsupported industrial site, missing-half trail or second-boundary evidence is active.
+    - No replay of user-confirmed Jungle Hunter/Hulk/Swain/Doom encounters.
+    - No assumption that s26 last-observed positions are synchronized current positions after later playback.
+    - Three promised Chitauri are free; no repeated release or yordle release.
+    - The Chris/Jayce revolver is mechanically functional; further specs/tests remain unknown. No repaired Camille cable
+      unit or Sun Gates inferred.
+    - Caitlyn’s relationship does not give Vi automatic case knowledge.
+    - No retroactive Vi, Jinx, Viktor, Heimerdinger or institutional cameo in delivered scenes.
+    - 'No replay/off-camera fabrication of Predator-mask handoff: handoff already occurred on-screen; first Teemo-mask/Omega
+      prank has NOT occurred yet.'
+    - Orianna is free with Singed/lab unless later moved; she is not a current MEAT CANYON prisoner.
+    - Jungle Hunter mask belongs to Chris, not Kaze, at current provisional boundary.
+    - 'Current known MEAT CANYON total is 9,999: 9,996 Chitauri + 3 Bandle yordles.'
+    - Ekko current Z-Drive/hoverboard/mask/melee kit is not removed by older snapshot gating.
+    - Chris exterior does not automatically leave THE CRITIC inside BELLY.
+    - Current Teemo is not Omega Squad yet; Omega transition is future first-test event.
+    - No Ferros omniscient observer/tracker branch.
+    - No automatic exclusive Kaze/Jinx relationship or ownership.
+  protected_unknowns:
+    - Exact audience episode number
+    - Exact elapsed story seconds and unshown remote timings
+    - Unshown imported locations and unrecovered snapshots
+    - Temporary injuries/forms not established by valid prose
+    - Detailed shared-versus-adjacent captive cell layout from conflicting duplicate prose
+    - Exact remaining elapsed duration and unobserved travel of remote actors
+    - Any final closure of the workshop/harbor scar not narrated
+    - Exact final condition of injured workers and inmates beyond observed injuries
+    - Hulk incarnation in the user-confirmed encounter
+    - Exact Swain/Doom exchange payloads, route directions and dialogue; cannot reconstruct from preservation summary
+    - Exact post-s26 transcript and final delivered line; no complete transcript is claimed from section 32.
+    - Exact current micro-locations, synchronized remote endpoints and order between independent newest events.
+    - Camille repair state/location beyond the confirmed confrontation; Kaze now knows her name.
+    - Exact survivor dispositions beyond Chitauri regrouping and allied captives/listening; no total force/captive 
+      count.
+    - Exact Venn alias, clue carrier, visitor identification, Vi notification and investigator knowledge of true cause.
+    - Revolver modification specifications, which gun was modified, test payload and further reliability/performance.
+    - Three freed Chitauri current location, release choreography and equipment beyond established evidence.
+    - Exact final Predator-mask function performance before testing; only one lens flicker is delivered current evidence
+    - Exact latest written Death Note name/victim/result after the newest boundary
+    - Exact chronology among later independent Kira/Camille/Zaun/Arthur/Renata/Warwick centers
+    - Exact future Omega-transition metaphysical mechanism beyond committed result; no off-screen occurrence
+  update_contract: Advance this namespace only from actually delivered/verified continuation or explicit local 
+    correction. Keep accepted root untouched until explicit story acceptance. Supersede derived standalone exports when 
+    this revision changes.
+  completed_events_order: Index, not an invented total timestamp order; causal dependencies below control.
+  causal_order:
+    -   - W-MCU-THANOS-DEATH
+        - W-SANCTUARY-CAPTURE
+    -   - W-SANCTUARY-CAPTURE
+        - W-PRISON-COUNT-10003
+    -   - W-ARTHUR-HYPERCHARGE
+        - W-NANO-TO-TONY
+    -   - W-NANO-TO-TONY
+        - W-LEAVE-BATTLEFIELD
+    -   - W-TONY-ARTHUR-REBUILD-DISCLOSURE
+        - W-LEAVE-BATTLEFIELD
+    -   - W-LEAVE-BATTLEFIELD
+        - W-ARRIVE-ZAUN
+    -   - W-ARRIVE-ZAUN
+        - W-CAPTURE-JAYCE
+    -   - W-CAPTURE-JAYCE
+        - W-CAPTURE-CAITLYN
+    -   - W-CAPTURE-CAITLYN
+        - W-TRACKER-PATROL-RESOLVED
+    -   - W-TRACKER-PATROL-RESOLVED
+        - W-CAITLYN-BRIEFING-START
+    -   - W-CAITLYN-BRIEFING-START
+        - W-RELEASE-CAITLYN-JAYCE
+    -   - W-RELEASE-CAITLYN-JAYCE
+        - W-SANCTUARY-INSPECTION-RECORDS
+    -   - W-SANCTUARY-INSPECTION-RECORDS
+        - W-RELEASE-CHITAURI-TECHNICIAN
+    -   - W-RELEASE-CHITAURI-TECHNICIAN
+        - W-THREE-CHITAURI-RELEASE-AGREEMENT
+    -   - W-UPPER-ROUTE-AND-TREATMENT-HANDOFF
+        - W-ORIANNA-CAPTURE
+    -   - W-ORIANNA-CAPTURE
+        - W-MEAT-CANYON-BOTTLENECK-CONFLICT
+    -   - W-WORKSHOP-HAND-EXAMINATION
+        - W-CAMILLE-CABLE-THEFT
+    -   - W-CAMILLE-CABLE-THEFT
+        - W-SUN-GATES-DAMAGE-AND-EXTRACTION
+    -   - W-SUN-GATES-DAMAGE-AND-EXTRACTION
+        - W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS
+    -   - W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS
+        - W-KAZE-LEAVES-WORKSHOP-STREET
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-JUNGLE-HUNTER-1987-KILLED-MASK-RETAINED
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-KAZE-HULK-ENCOUNTER
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-KAZE-NOXIAN-INFORMATION-ACCESS
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-KAZE-SWAIN-EXCHANGE
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-KAZE-LEARNS-DOOM-ROUTE
+    -   - W-KAZE-LEAVES-WORKSHOP-STREET
+        - W-KAZE-DOOM-INITIAL-EXCHANGE
+    -   - W-KAZE-NOXIAN-INFORMATION-ACCESS
+        - W-KAZE-SWAIN-EXCHANGE
+    -   - W-KAZE-SWAIN-EXCHANGE
+        - W-KAZE-LEARNS-DOOM-ROUTE
+    -   - W-KAZE-LEARNS-DOOM-ROUTE
+        - W-KAZE-DOOM-INITIAL-EXCHANGE
+    -   - W-KAZE-DOOM-INITIAL-EXCHANGE
+        - W-KAZE-DOOM-VOLUNTARY-SEPARATION
+    -   - W-KAZE-DOOM-VOLUNTARY-SEPARATION
+        - W-KAZE-RETURN-PILTOVER
+    -   - W-CAMILLE-CABLE-THEFT
+        - W-CAMILLE-PERSONAL-CONFRONTATION
+    -   - W-MAREK-VENN-DEATH-NOTE
+        - W-MAREK-VENN-INVESTIGATION
+    -   - W-THREE-CHITAURI-RELEASE-AGREEMENT
+        - W-THREE-PROMISED-CHITAURI-RELEASED
+    -   - W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS
+        - W-CHRIS-JAYCE-MECHANICALLY-FUNCTIONAL
+  projection_application: For this requested continuation, pending_event reality/knowledge/custody/cursor overrides 
+    corresponding accepted baseline fields only within PROVISIONAL. Unchanged earned mechanics inherit accepted owners. 
+    Read pending event/global-onset/MCU changes before instantiating a scene; do not restart the accepted pre-Snap 
+    branch. Absent unshown details remain unknown, not automatically completed.
+  base_accepted_projection_sha256: 16ef46e4ecc71092a852afebe4d2b4285010f88f298c38649c1b10eaa21fc88e
+  projection_sha256: 510fe6d7b6cc65838234d2638dd94b01c8d6da7590b700150d0fb7f507f431e0
+  predecessor_working_checkpoint_id: S30-WORKING-USER-CONFIRMED-PILTOVER
+  predecessor_working_revision: 6
+  predecessor_working_projection_sha256: c499faf236167e4c258f75ebc9ce3a33fb34da54b240872a84588ed326616f71
+  accepted_domain_sha256: 8790b7a55bc41b7922eed2daac8a170a0aef994f5a1576bfd50c8ccc30cb0400
+  suffix_evidence: archive/full_history_and_provenance.md#s30-newest-user-addendum
+  recovery_lineage:
+    - checkpoint_id: S24-WORKING-ZAUN-CAITLYN-BRIEFING
+      revision: 1
+      projection_sha256: 7e58796b29069c7c90018ea98e0a1e7da564056671d2a89c37a84b2d700b4974
+      role: uploaded s25 package provisional predecessor
+    - checkpoint_id: S25-WORKING-PILTOVER-KAZE-STREET
+      revision: 2
+      projection_sha256: f948c5040b73034444d03440196c2f3f8128ce2e4dd10a47126117a9031d36de
+      role: recovered delivered suffix; staged repair before configuration commit
+    - checkpoint_id: S25-WORKING-PILTOVER-KAZE-STREET
+      revision: 3
+      projection_sha256: 49cb66336c855b0e204e797c78f803b89e5053c8ff0fb75fc808dfabc702b5eb
+      role: Complete supplied s26 working prefix; preserved as predecessor, not current cursor
+    - checkpoint_id: S27-WORKING-KAZE-DOOM-LOCAL-REPAIR
+      revision: 4
+      projection_sha256: eef14820adab86fb51822fc412e44250f4db77178e7075b9ad255bbeaa95e348
+      role: Validated s27 candidate; same provisional story cursor, configuration now committed
+    - checkpoint_id: S27-WORKING-KAZE-DOOM-LOCAL-REPAIR
+      revision: 5
+      projection_sha256: 86ee43de17324e8c95f2652861f669622862719b28a478e09ef8c73e55e85ace
+      role: Exact completed Living World predecessor; earlier completed events retained. Latest explicit user facts 
+        supersede only corresponding current observations.
+    - checkpoint_id: S32-WORKING-POST-PLAYBACK-CORRECTED
+      revision: 7
+      projection_sha256: 510fe6d7b6cc65838234d2638dd94b01c8d6da7590b700150d0fb7f507f431e0
+      role: Explicit 2026-10-02 post-playback corrective patch; later delivered provisional facts recorded without 
+        acceptance.
+  configuration_rebind:
+    transaction_id: S31-PLAYBACK-REALISM-ESKETIT-2026-10-01
+    status: COMMITTED_CONFIGURATION_NOT_STORY_ACCEPTANCE
+    authorization: User esketit + full validation/corrective clean-cutover request 2026-10-01
+    newly_generated_story_events: 0
+    recovered_previously_delivered_fact_records: 11
+    story_time_delta: 0
+    story_acceptance: false
+    reason: Playback-realism, research-utilization, social, visual, ability and violence configuration; retained 
+      revision-6 provisional story cursor and all completed event/custody/knowledge facts.
+  local_repair:
+    authority: Newest user SCOPED EXECUTION PATCH REQUEST sections 3–4
+    status: APPLIED_COMMITTED_CONFIGURATION_STORY_REMAINS_PROVISIONAL
+    accepted_domain_changed: false
+    story_time_delta: 0
+    restart: false
+    rejected_claims:
+      - anonymous displaced industrial structure as established geography/evidence
+      - conclusions dependent solely on that structure
+      - missing half may leave a trail progression if solely structure-dependent
+      - second-boundary research progression if solely structure-dependent
+    independent_support_rule: Retain only conclusions with a complete valid support set independent of rejected 
+      evidence. No substitute site identified; none inserted.
+    rejected_claims_have_actor_knowledge_effect: false
+    replacement_site:
+    original_later_transcript_available: false
+    valid_initial_dialogue_status: Preserved as completed history; verbatim unavailable, not rewritten or replayed
+    preserved_independent_centers:
+      - Arthur/Van der Linde
+      - Chris/Jayce
+      - Light/Ryuk
+      - Ferros
+      - Chitauri
+      - MCU
+      - MEAT CANYON
+    unrecovered_later_deltas: Section 32 explicitly resolves the bounded fields recorded in revision 6. Unprovided 
+      detail remains protected; original industrial-site rejection and unrelated history are unchanged.
+  observation_validity:
+    default_for_unchanged_reality_and_open_threads: Earlier observations remain historical/persistent only to the extent
+      their nature supports it; transient current positions are not frozen.
+    latest_explicit_source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+    later_independent_history: Section 32 confirmed facts supersede earlier corresponding observations, without 
+      reconstructing unsupplied prose.
+    material_gap_policy: Resolve only materially dependent unknowns; no restart, invented chronology or actor knowledge.
+  knowledge_facts:
+    - id: KAZE_HAS_CAMILLE_MECHANISM
+      fact: Kaze retains Camille’s damaged assembly
+      known_by:
+        - actor: Kaze
+          basis: Possession and refusal
+        - actor: Camille
+          basis: Theft/direct confrontation
+        - actor: Chris
+          basis: Prior explicit knowledge entry; exact owner identity not necessarily known
+        - actor: designated Ferros personnel
+          basis: Prior Camille report; recipients bounded to actual handlers
+      unsupported_recipients:
+        - Vi
+        - Caitlyn
+        - all Council members
+        - all Ferros employees
+      recipient_note: List is supported recipients, not proof no other unknown witness exists. No remote current visual 
+        tracking inferred.
+      sources:
+        - W-CAMILLE-CABLE-THEFT
+        - W-CAMILLE-FERROS-REPORT
+        - W-CAMILLE-PERSONAL-CONFRONTATION
+    - id: KAZE_KNOWS_CAMILLE_NAME
+      fact: Camille Ferros’s name
+      known_by:
+        - actor: Kaze
+          basis: Newest user-confirmed delivered state
+      sources:
+        - W-CAMILLE-PERSONAL-CONFRONTATION
+    - id: MAREK_PRIVATE_CAUSE
+      fact: Light killed Marek Venn using the Death Note
+      known_by:
+        - actor: Light Yagami
+          basis: Confirmed perpetrator action and device operation
+      unknown_recipients:
+        - Ryuk
+      not_granted_to:
+        - Caitlyn
+        - Kaze
+        - Vi
+        - Enforcers
+      sources:
+        - W-MAREK-VENN-DEATH-NOTE
+    - id: CAITLYN_VISITOR_CLUE
+      fact: Unidentified young man asked for Venn by an alias before his death
+      known_by:
+        - actor: Caitlyn
+          basis: User explicitly confirms she learned it
+      carrier_identity: UNKNOWN
+      not_granted_to:
+        - Vi
+        - Kaze
+      sources:
+        - W-CAITLYN-UNIDENTIFIED-VISITOR-CLUE
+    - id: VENN_INVESTIGATION
+      fact: Caitlyn investigated Venn’s unexplained death with voluntary Kaze assistance
+      known_by:
+        - actor: Caitlyn
+          basis: Personal participation
+        - actor: Kaze
+          basis: Personal participation
+      unknown_recipients:
+        - Vi
+      sources:
+        - W-MAREK-VENN-INVESTIGATION
+    - id: AVENGER_COMMS
+      fact: Avengers are listening to Chitauri military communications
+      known_by:
+        - actor: participating Avengers
+          basis: User-confirmed local operation; individual identities not supplied
+      payload: UNKNOWN
+      sources:
+        - W-MCU-ALLIED-CAPTURES-COMMS
+  interruption_boundary:
+    kind: USER_CONFIRMED_POST_PLAYBACK_BOUNDARY_NOT_ACCEPTED
+    boundary_id: S32-POST-PLAYBACK-CORRECTIVE-BOUNDARY
+    predecessor_checkpoint: S30-WORKING-USER-CONFIRMED-PILTOVER
+    predecessor_revision: 6
+    predecessor_projection: c499faf236167e4c258f75ebc9ce3a33fb34da54b240872a84588ed326616f71
+    completed_frontier:
+      - W-KAZE-DOOM-VOLUNTARY-SEPARATION
+      - W-KAZE-RETURN-PILTOVER
+      - W-CAMILLE-PERSONAL-CONFRONTATION
+      - W-MAREK-VENN-DEATH-NOTE
+      - W-MAREK-VENN-INVESTIGATION
+      - W-CAITLYN-UNIDENTIFIED-VISITOR-CLUE
+      - W-ARTHUR-RETURN-FROM-VAN-DER-LINDE
+      - W-CHRIS-JAYCE-MECHANICALLY-FUNCTIONAL
+      - W-THREE-PROMISED-CHITAURI-RELEASED
+      - W-MCU-CHITAURI-REGROUPING
+      - W-MCU-ALLIED-CAPTURES-COMMS
+      - W-KAZE-JINX-TWO-HOOKUPS
+      - W-KAZE-VI-CAITLYN-PUBLIC-DRINK
+      - W-CAMILLE-JAYCE-QUESTIONING
+      - W-KAZE-CAMILLE-TEA-AGREEMENT
+      - W-LIGHT-VARIED-METHOD-WAVE
+      - W-ARTHUR-PILTOVER-GAMBLING-KIRA-WITNESS
+      - W-ORIANA-RELEASED-TO-SINGED
+      - W-ZERI-FIRELIGHT-MEDICINE-LOGISTICS
+      - W-RENATA-SUN-GATES-LEVERAGE
+      - W-JUNGLE-HUNTER-MASK-HANDOFF-CHRIS
+      - W-CHRIS-PREDATOR-MASK-INTEGRATION-START
+      - W-WARWICK-SEVIKA-RECOGNITION
+      - W-SINGED-ORIANA-WARWICK-OBSERVATION-PROPOSAL
+      - W-EKKO-JINX-FIRELIGHT-CONTINUATION
+    total_order_known: false
+    newest_single_completed_event: UNKNOWN
+    exact_prose_anchor:
+    unfinished_action: Light has written another name; result not supplied. Other live pressures continue independently.
+    simultaneous_pressures_pointer: /pending_event/open_threads
+    spent_resources_pointer: /pending_event/reality
+    injuries_pointer: /pending_event/reality
+    knowledge_pointer: /pending_event/knowledge_facts
+    unsent_uncommitted_suffix: NONE_SUPPLIED; never treat reconstructed prose as delivered
+    source: Explicit user POST-PLAYBACK CORRECTIVE PATCH 2026-10-02
+  projection_hash_method: S32 deterministic canonical JSON of pending_event with projection_sha256 omitted and 
+    current-lineage self hash normalized to SELF; derived views must exact-copy this selected hash.
+configuration_s29:
+  status: HISTORICAL_CONFIGURATION_RECEIPT_SUPERSEDED_WHERE_S30_CORRECTS
+  authorization: User esketit 2026-10-01
+  scope: Approved staged character/roster/fidelity batch and necessary consistency edits only
+  story_event_delta: 0
+  story_time_delta: 0
+  accepted_parts_changed: false
+  new_CRE_modules: false
+  no_acquisition_scenes_invented: true
+  Chris_serum: Previous current-completion assertion superseded only for Chris; independent Arthur rebuild and 
+    Critic/Teemo history preserved
+unsettled_limits: Historical s29 limits only Unspecified 
+    numeric ranges remain unknown.
+configuration_s30:
+  status: COMMITTED_AUTHOR_CONFIGURATION_NOT_STORY_ACCEPTANCE
+  transaction_id: S30-APPROVED-POST-S29-COMMIT-2026-10-01
+  authorization: Current user esketit + full validation/corrective clean-cutover request, 2026-10-01
+  scope: Approved post-s29 visual, behavior, project-priority and form-availability corrections; unresolved proposals 
+    remain drafts
+  story_event_delta: 0
+  story_time_delta: 0
+  accepted_parts_changed: false
+  new_CRE_modules: false
+  no_acquisition_scenes_invented: true
+  visual_reference_count: 8
+  group_scale: UNAPPROVED_DRAFT_EXCLUDED
+  retired_future_projects:
+    - THE APRON
+    - THE EXPEDITOR
+    - MEAT THERMOMETER
+    - SERVICE WINDOW
+    - LAST CALL
+    - FINAL DRAFT / variants
+    - detachable helper arm
+    - Chris-made Daniel bottle upgrade
+  story_checkpoint_preserved: S27 rev5 working continuation; accepted PRE-PART-1 root and zero accepted parts
+configuration_s31:
+  status: COMMITTED_AUTHOR_CONFIGURATION_NOT_STORY_ACCEPTANCE
+  transaction_id: S31-PLAYBACK-REALISM-ESKETIT-2026-10-01
+  authorization: User esketit + full project validation/corrective clean-cutover request, 2026-10-01
+  scope: Playback momentum; living-Runeterra research utilization; ensemble/Vi presence; Death Note anti-drag; Kaze 
+    social/visual/DNR/lung-smoke; Daniel liquor; hard-R violence, injury, gore, blood colors and adult non-graphic 
+    presentation
+  story_event_delta: 0
+  story_time_delta: 0
+  accepted_parts_changed: false
+  pending_event_revision_changed: false
+  no_new_encounter_or_hookup_invented: true
+  no_story_acceptance: true
+  current_blood_colors:
+    Kaze: BLACK
+    Catfish_Billy: GREEN
+  current_kaze_eyes:
+    right: red Sasuke Eternal Mangekyo Sharingan pattern
+    left: purple Sasuke Six-Tomoe Rinnegan pattern
+    historical_white_eyes_current_authority: false
+  story_checkpoint_preserved: S30-WORKING-USER-CONFIRMED-PILTOVER revision 6 / accepted PRE-PART-1 root / zero accepted 
+    parts
+configuration_s32:
+  transaction_id: S32-POST-PLAYBACK-CORRECTIVE-ESKETIT-2026-10-02
+  status: COMMITTED_CONFIGURATION_AND_PROVISIONAL_CORRECTION_NOT_STORY_ACCEPTANCE
+  authority: Explicit user esketit after staged batch
+  accepted_story_unchanged: true
+  accepted_parts: 0
+  pending_story_accepted: false
+  elapsed_story_time_delta_by_work: 0
+  pending_event_revision: 7
+  scope:
+    - post-playback fidelity/living-world corrections
+    - explicit delivered provisional state corrections
+    - Chris Jungle Hunter mask design/future Teemo prank architecture
+    - Kaze BLACKLIGHT/Black Marrow baseline correction
+    - Kaze integrated body-horror/eyes/BLACKCURRENT/SHINIGAMI SHRINE execution
+  future_events_not_materialized:
+    - Predator-mask first full test
+    - Teemo second binding/Omega transition
+    - Kaze failed removal attempt
+    - completed mask sensor suite
+    - functional Arthur link if build has not reached it in PLAY
+
+```
+
+
+## STAGED DRIVE MASTER AT CUTOVER — HISTORICAL PLANNING EVIDENCE
+Evidence only. Original source text follows, including superseded instructions/status; active owners and newest corrections control. UTF-8 captured-text SHA256: f7c75e54ab7a30ea4103353acc149e09f7aa92d82f887f633152177c42adc63c
+
+﻿SEASON 2 REBOOT — CHECKPOINTS & CANON
+STAGED MASTER — NOT COMMITTED. This preserves the current reboot plan, corrections, fidelity findings, and checkpoint decisions. The live project/source set does not change until “esketit.”
+1. REBOOT FOUNDATION
+Rebuild Season 2 from the Second Temporal Relaunch / PRE-PART-1 root. Google Drive playback checkpoints are continuity/evidence banks, not scripts that must be replayed word-for-word. Preserve strong events, consequences, earned traveler progression and character discoveries; cut filler, repeated conversations, correction artifacts and invalid portrayals.
+KAZE_ROMANCE_ENABLED starts FALSE. No Kaze flirting, sexual pursuit, hookups, Kaze-centered romance progression or sexualized Kaze appraisal in the reboot. Old hookup material from the discarded playback route is not automatically recreated. Other characters’ independent relationships remain normal.
+PLAY format: one Act = three connected 25–30 minute Spruce-TTS episodes. PLAY delivers Episode 1/3; NEXT delivers 2/3; NEXT delivers 3/3; the next PLAY starts the next Act.
+2. BLACK MIMIR — ABSOLUTE FIREWALL
+In PLAY, every non-dialogue sentence is Black Mimir telling the story as himself. There is no neutral narrator.
+ZERO production bleed: no QA, patch notes, source-reader logic, mechanics validation, continuity correction commentary, safeguard explanations, rejected alternatives, authorial commentary, compiler language, or references to acts/episodes/scenes/plots as production objects. Show only the realized fictional world.
+Narration leans new-viewer-friendly. On a character’s first meaningful appearance, Mimir briefly orients the listener through appearance, behavior, important powers/equipment, relationships and only the backstory needed for the moment. He never reveals protected/private information just because the audience would benefit.
+Omega Squad Teemo must be explained for first-time viewers: establish normal Teemo first; at the transformation, explain naturally that the same Teemo consciousness now carries the war-scarred Omega Squad personality, memories, tactical competence, trauma and darker humor. No physical Omega arsenal materializes.
+3. CHARACTER / VOICE / NAMING LOCKS
+Kaze: remove Yasuo-derived wind technique everywhere in reboot use. Preserve the rest of the current integrated kit. Kaze never says “finna.” Remove “merch it” from his default reboot vocabulary. Chicago-rooted slang may not carry necessary meaning to strangers who clearly would not understand it; if Kaze uses opaque slang anyway, misunderstanding must be possible.
+Only Kaze and Black Mimir use “nigga” as part of normal vocabulary. Do not spread it to Chris, Daniel, Catfish Billy, Arthur, Runeterra characters or imported characters.
+Recognition does not grant exact snapshot knowledge, private plans, hidden weaknesses or unobserved events.
+Superhero/villain presentation names stay iconic by default: Daredevil, Bullseye, Hulk, etc. Do not casually replace them with civilian/legal names in narration. Real identities appear only when legitimately known and materially relevant; the primary display/reference name remains the superhero/villain name.
+Ages: Daniel 5'5", 38; Chris 41; Catfish Billy roughly 1,200 years old; Arthur Morgan about 36 in the 1899 source window.
+4. ACT I — LOCKED OPENING
+Episode 1 opens in flashback: Chris reveals Teemo’s corpse had been preserved roughly nine months; Mimir increasingly loses his normal narration rhythm at the absurdity; preserve the corpse-check / Kaze soul-prank / THE CRITIC origin. Hard-cut to present-day Chris holding THE CRITIC and bitching with Teemo.
+Immediately after the present-day setup, Kaze says exactly: “i just wanna do hoodrat shit with my friends”. Episode 1 then contains the Zaun hoodrat night and theft contest: Chris gets Charles; Kaze steals the bronze bell and Piltover sign; Daniel gets the vandalized portrait; Arthur steals Kaze’s own sign and wins.
+Episode 2 includes compact dramatized earlier-history flashbacks: Kaze legitimately encounters and kills the authentic 1987 Jungle Hunter Predator and keeps the mask; separately Kaze casually crosses paths with the project-pinned classic Savage Hulk and they ultimately go separate ways. Back in the present, Kaze naturally gives the Predator mask to Chris.
+Arthur gets a legitimate fully charged THE COUNT firing opportunity in Piltover/Zaun. Destruction has real consequences: blast geometry, structural damage, debris, injuries if caused, damaged infrastructure, repair costs, Enforcer reports, witness accounts, altered routes, reputation and economic/criminal consequences persist.
+Episode 3 develops Chris’s Predator-mask engineering through inspection → modification → testing → failure/success → iteration. Kaze secretly makes Teemo the “catch.” First proper full test reveals Teemo in the mask and unexpectedly converts him permanently into Omega Squad Teemo. Chris seriously demands a fix; Kaze genuinely tries and fails. One Teemo consciousness remains across THE CRITIC and mask.
+5. CHRIS / JAYCE / VIKTOR — INVENTOR BEEF
+Do not make them an automatic genius friendship. Chris is a scavenger/field inventor: teardown, tactile learning, repurposed components, ugly-but-functional iteration, aggressive testing. Jayce is hands-on but more formal, repeatable, civic-minded and accountable for deployment. Viktor pushes boundaries but is extremely rigorous and refuses to accept instinct without explanation.
+They can respect each other and still develop real professional hostility. Jayce can see Chris as brilliant but dangerously irresponsible; Chris can see Jayce’s process as bureaucratic overkill; Viktor can understand Chris’s instinct while shredding weak reasoning. Chris can resent being treated as the uneducated man at the bench.
+Viktor reboot pin: living human Progress-Day-era Hextech co-inventor, seriously ill, Jayce partnership active, stabilized portable Hextech achieved, before Hexcore/Shimmer self-transformation and before Sky’s death.
+6. PILTOVER / ZAUN — SIX-ACT BLOCK
+Acts I–III are overwhelmingly Piltover/Zaun. Act IV begins the outward slow burn. Act V is roughly 70% Piltover/Zaun / 30% next-region pressure. Act VI approaches 50/50 while major local threads reach earned new states. Act VII onward allows Noxus to become primary without freezing Piltover/Zaun.
+Act I: Teemo cold open/present day, hoodrat night, Predator-mask provenance/handoff, Arthur THE COUNT consequences, inventor friction, Omega Teemo first-test payoff, small seeds of Kira/Warwick/Agent 47/Jhin/Silco.
+Act II: Silco/Shimmer infrastructure becomes visible; Firelights push back; Warwick/Vander rises; Agent 47 learns the city and earns a real contract route; Jhin’s first killings remain initially isolated; Daredevil begins street-level intervention; Walter/Jesse enter Zaun’s chemistry/crime ecosystem; Caitlyn accumulates distinct strange cases.
+Act III: patterns become recognizable. Kira escalates with varied methods; Agent 47 proves a professional pattern; Jhin’s ritual/art signature emerges; Daredevil follows Shimmer upward and has distinct faceoffs with Kaze and Daniel before alliance; Singed becomes interested in Walter; Firelight/Silco pressure increases; inventor beef worsens; Silco hears credible reports about Bullseye.
+Act IV: Silco gives Bullseye a compartmentalized trial contract; Daredevil hunts the connection; Chris gets a Bullseye combat lane; Arthur moves toward Jhin through evidence; Walter/Jesse finally reach Singed then Silco; Caitlyn clearly separates multiple offender profiles. Noxian trade/intelligence consequences begin late in the Act.
+Act V: Daredevil and Caitlyn develop evidence-based cooperation despite his history with Kaze/Daniel; Caitlyn/main-group assistance becomes systematic; Light pressure closes; Agent 47 may target someone whose death alters another subplot; Arthur/Jhin approaches direct confrontation; Walter/Singed/Silco destabilizes; Sun Gates contraband reaches cross-regional markets and Noxian notice.
+Act VI: Light detention/interrogation payoff uses corrected Ryuk rules and Kaze’s full interrogation stack; the pre-scripted bathhouse death still occurs while Light is detained; the Death Note hiding place is empty; Silco/Warwick/Vander can collide once Silco legitimately learns who Singed’s monster is; movement toward Noxus becomes earned; Sion becomes an appropriate early Noxian brute collision.
+7. SUBPLOT HIGHWAYS
+Murder/investigation: Kira, Agent 47, Jhin, Bullseye, Caitlyn, Daredevil, Arthur, Chris/Omega Teemo, Daniel and Kaze. Caitlyn keeps offender patterns separate until evidence connects anything.
+Shimmer/organized crime: Silco, Singed, Jinx, Sevika, Firelights, Sun Gates, Walter/Jesse, Renata, Bullseye and Caitlyn. Silco is alive in the reboot and retains his revolutionary crime-lord/father role. Singed remains autonomous.
+Technology/weapons: Chris, Jayce, Viktor, Heimerdinger, Ekko, Jinx, Camille/Ferros, Predator mask and THE COUNT.
+Zaun family/monster: Warwick/Vander, Vi, Jinx, Silco, Singed, Sevika and Ekko. Silco learning Warwick is Vander is an earned future emotional bomb, not starting knowledge.
+Cross-region: Sun Gates, Silco smuggling, Renata, Ferros, Noxian traders/intelligence, Swain, Black Rose, Urgot’s Noxian origin and Singed’s wider strategic value. Noxus becomes relevant because cargo, information, contracts and people actually cross borders.
+8. CAITLYN — MULTI-CASE DETECTIVE CENTER
+Caitlyn may investigate Kira, Agent 47, Jhin, Bullseye, Silco/Shimmer crime and unrelated ordinary murders simultaneously. She does not collapse them into one conspiracy.
+Kira: supernatural remote/control pattern involving names/faces. Agent 47: physical infiltration, disguises, engineered accidents, poison and professional evidence suppression. Jhin: theatrical ritualized murders communicating through composition. Bullseye: physically committed kills with extreme but real projectile geometry. Silco: organized crime, corruption, contraband, coercion and disappearing witnesses.
+Main-group assistance stays specialty-based: Arthur tracking/shooting/criminal instincts; Chris/Omega sensor/evidence work once earned; Daniel unusual perception/access; Kaze interrogation/perception; Vi local Zaun knowledge; Ekko/Firelight neighborhood intelligence; Daredevil sensory/street investigation. Caitlyn still separates observation, inference and proof.
+9. FACE-OFF LANES
+Kaze: Daredevil first; later an Agent 47 assassination problem if a real contract puts Kaze on 47’s list. Daniel: Daredevil; later Ekko if genuine conflict earns it. Mundo → Sion during Noxus transition. Chris: Bullseye direct combat; later Agent 47 counter-surveillance/paranoia. Arthur: Jhin primary; later Agent 47 cat-and-mouse.
+No matchup gets fake parity, plot armor or required fight duration. If one actor has decisive mechanics and truly wants the opponent dead, story importance cannot create extra phases.
+10. SILCO — SHIMMER, BULLSEYE, BOUNTIES, MAIN GROUP
+Silco is alive at reboot opening. His organization moves Shimmer through smugglers, corrupt intermediaries, factories, freight and Sun Gates-connected routes. Sevika is a major operational lieutenant. Jinx remains his adoptive daughter and operative without being reduced to a weapon. Singed remains a strategic scientific partner, not a mindless employee.
+Bullseye reaches Silco slowly: reputation → verification through Silco’s network → compartmentalized trial job → increased access only if results and Bullseye’s own motives support it. Silco cannot purchase permanent obedience.
+Silco eventually places hits on the entire main group after they materially interfere with his interests: Kaze; Chris/Catfish Billy as the shared-body linked target; Daniel; and Arthur.
+Use a large underworld bounty pool worth roughly US$5-million-equivalent purchasing power rather than literal modern US dollars in Runeterra. Individual payouts can differ by threat/priority. The open bounty attracts local killers, bounty hunters, chem crews and other criminals.
+Agent 47 is handled separately for fidelity: Silco routes a premium professional contract through an intermediary into 47/Diana’s contract world. 47 does not react to a random Zaun wanted poster. The contract needs usable target intelligence, terms and payment that make professional sense. Freelancer-style operating methods are usable; procedural Freelancer missions are not treated as literal canonical history.
+11. WALTER / JESSE → SINGED → SILCO
+Walter and Jesse start low in the ecosystem. Local chemistry competence gets noticed before Singed cares. Singed investigates, then meets them. Silco only learns of them after a valid route makes their value visible.
+This may echo a Gus-style structural problem without copying Gus. Silco wants useful production/science inside a revolutionary criminal state; Walter’s ego resists control; Singed is more advanced in biological experimentation and may find Walter’s dominance contest irrelevant; Jesse responds strongly to Shimmer’s human cost. Walter/Jesse remain post-Face Off, pre-Brock-revelation.
+12. FIDELITY CORRECTIONS / GATES
+Ekko Z-Drive: Arcane-primary reboot. It rewinds actual local time/world state, not only Ekko’s body. Standard safe operational rewind is up to four seconds. Ekko retains memory of erased intervals. Beyond four seconds is dangerous overclock behavior, not normal use.
+Daredevil and Bullseye: Born Again Season 2 Episode 7 window already selected by project source; no later finale/CIA knowledge. Bullseye is unstable and self-directed, not Silco’s obedient henchman.
+Agent 47: mature post-HITMAN 3 47 with renewed Diana partnership. Freelancer-style methods are appropriate; exact procedural Freelancer contract history is not treated as fixed canon.
+Light: experienced post-Higuchi/Yotsuba-memory-return Kira. Ryuk: bored autonomous spectator, not an intelligence service. Silco deep-fidelity pass complete. Omega Squad Teemo fidelity ready. Walter/Jesse fidelity ready. Urgot/Mundo/Jhin/Sion source roles ready, with placement/access still requiring real causality.
+13. EXECUTION PRIORITY
+Before PLAY, silently verify continuity → character fidelity → knowledge boundaries → complete current toolkit/equipment → physical causality → independent centers → Black Mimir narration → zero production bleed → dialogue individuality → persistent consequences. Never announce this checklist inside PLAY.
+Corrections use preserve valid prefix + replace only faulty material + continue. No restart, replay or silent deletion of unaffected events. New-viewer clarity does not authorize omniscience.
+This Drive document is the readable staged reboot master. Later material changes should produce dated/versioned checkpoint snapshots while this master remains the consolidated current staged view. Live project authority still belongs to the controlling source set after explicit commit.
+14. ARCANE CAUSAL BACKBONE — EARLY LOSSES
+Arcane has regional plot gravity: its major relationship collapses, political rises, technological transformations and criminal power shifts actively steer Piltover/Zaun. The crossover may bend, interrupt or complicate those trajectories, but it does not reduce Arcane to background cameos.
+Act I hoodrat night should reach The Last Drop while Vander and Benzo are still alive. This lets the audience meet Vander as the undercity stabilizer and Benzo as Ekko’s mentor/father-figure-adjacent influence before either is lost. Grayson is also still alive as Piltover’s senior Enforcer/Sheriff figure maintaining the uneasy arrangement with Vander.
+Do not overload Act I with all of their deaths. Preferred pacing: Act I establishes the living equilibrium; early Act II breaks it. Silco’s operation and Shimmer-enhanced Deckard cause Grayson and Benzo’s deaths while Marcus survives. The exact branch choreography may differ from Arcane, but Silco remains the indirect architect and the deaths must have the same kind of structural consequences.
+Benzo’s death materially wounds Ekko and removes a trusted Zaun mentor/community anchor. It should deepen Ekko’s distrust of Silco’s order and strengthen the emotional basis of his Firelight leadership rather than functioning as a one-scene casualty.
+Grayson’s death removes a comparatively pragmatic Piltover-Zaun stabilizer. Marcus eventually inherits the Sheriff/Enforcer leadership position and becomes increasingly compromised by Silco. That succession changes policing, corruption, information flow, and Caitlyn’s institutional environment.
+This is a deliberate Second Temporal Relaunch branch: mature identities such as adult Jinx and adult Ekko can coexist with restored foundational figures like Vander, Benzo, Grayson and Silco at the opening. Do not pretend this is untouched Arcane chronology. The branch restores selected people/states, then allows Arcane’s major causal pressures and losses to reassert themselves through current-world causality.
+15. ARCANE REGIONAL PLOT AUTHORITY — EIGHT-ACT SPINE
+Arcane now owns substantial regional plot gravity in Piltover/Zaun. Its major political rises, relationship losses, technological transformations, criminal succession and Noxian interference actively steer the region. KAZE VS. MULTIVERSE may interrupt, bend or complicate those trajectories through real causality; it may not flatten Arcane into background cameos or force source milestones when current mechanics/agency genuinely prevent them.
+Acts I–VIII are the recommended Piltover/Zaun block. Act I establishes the living equilibrium and crossover intrusion. Acts II–IV break the equilibrium and deepen independent criminal/investigative/Hextech threads. Act V begins strong Noxian pressure. Act VI contains major power-vacuum/transformation consequences. Acts VII–VIII resolve or stabilize the Piltover/Zaun regional crisis while Noxus becomes an equal and then primary center.
+Act I begins with Vander alive and operating The Last Drop; Benzo and Grayson are alive; Marcus is still below Grayson; Silco is alive and building power; adult Jinx and adult Ekko exist by explicit temporal-relaunch branch override. Warwick does NOT exist at the opening. There is one active Vander-derived body: human Vander.
+Preferred early loss chain: Act I lets Vander/Benzo/Grayson matter. Early Act II allows Silco’s operation and Shimmer-enhanced Deckard to kill Grayson and Benzo while Marcus survives. Benzo’s death materially shapes Ekko. Grayson’s death removes a Piltover-Zaun stabilizer and opens Marcus’s eventual rise to Sheriff/Enforcer leadership under Silco’s corruption/leverage.
+Vander’s later apparent death/loss creates the route for Singed to preserve and experiment on him. That produces Warwick. The existing mature pre-Viktorized Season 2 Episode 6-style Warwick profile becomes a FUTURE transformation destination, not the reboot opening state. Later Viktor/Singed/Noxian events may transform Warwick further only when earned.
+Jayce starts politically low despite his technical importance and rises toward public Hextech fame and a Council seat. User-locked Mercury Hammer availability is preserved as a deliberate branch/equipment override even if its source chronology is earlier than Arcane; political status still develops rather than being preloaded.
+Heimerdinger begins as Piltover founder/elder scientist and Council authority. His caution comes from centuries of witnessing arcane danger. Jayce/Viktor political-scientific conflict can eventually remove him from Council power; his later relationship with Ekko/Firelights should grow from that displacement and from learning to solve problems WITH Zaun rather than only warn about them.
+Viktor begins as the locked late-Season-1 human inventor snapshot: living, seriously ill, pre-Hexcore/Shimmer self-transformation and pre-Sky death. His Hexcore obsession, Singed contact, Sky loss, transformation, commune/healing phase, connected followers and eventual glorious-evolution threat are slow-burn developments across multiple Acts rather than preloaded abilities.
+Mel begins as the politically skilled Piltover councillor/patron who sees revolutionary potential in Hextech, opposes careless war, and maintains a complicated relationship with Jayce and her estranged Noxian mother. Her Black Rose/magical awakening is a later development, not starting equipment.
+Ambessa begins off-screen as a living Noxian general/Medarda matriarch at a pre-Piltover-arrival stage after family/Black Rose pressure makes Hextech strategically attractive. Her eventual Piltover arrival should be caused by Hextech, family politics and Noxian security needs, creating the natural Act V+ Noxus bridge. She is ruthless, politically cunning and family-driven; not a generic warlord or all-Noxus commander.
+Singed starts as Silco’s quiet, clinical scientific partner with the daughter/Orianna motive and independent agenda. He creates Shimmer, later preserves/transforms Vander into Warwick, becomes relevant to Viktor’s bodily desperation, and can later work with Ambessa/Noxian interests. He uses patrons as much as they use him.
+Silco eventually dies in a source-reflective tragedy rather than remaining permanently protected. The preferred emotional mechanism preserves the core Arcane irony: Silco cannot sacrifice Jinx even for Zaun, and Jinx ultimately becomes the cause of his death. Exact staging need not copy the original dinner-table scene.
+Silco’s death causes real succession: Sevika decisions, chem-baron competition, Shimmer/logistics disruption, Firelight openings, Renata opportunities, Caitlyn evidence, Jinx destabilization, Bullseye losing a patron, contract/bounty instability and Singed losing one layer of protection/resources.
+A later Jinx attack on the Piltover Council and Cassandra Kiramman’s death are important Arcane-backbone candidates because Cassandra’s loss materially changes Caitlyn’s politics, grief and tolerance for force. Do not stage this early; preserve it as an earned source-reflective pressure unless current branch causality legitimately produces a different outcome.
+Marcus’s eventual death is also source-relevant after his corruption arc. He is not a permanent Sheriff. If retained, his death should matter institutionally rather than merely remove a named character.
+16. FINAL FIDELITY AUDIT — DEEP / REFRESH PASSES
+Viktor: FULL deep pass complete. Reboot-start pin is late Season 1 human inventor before Hexcore/Shimmer self-transformation and before Sky’s death. Dry, intense, idealistic, rigorous, impatient with preventable suffering; later transformation changes him over time rather than revealing a preexisting Machine Herald persona.
+Jinx: deep refresh/reboot reconciliation complete. Reboot pin is adult post-Singed Shimmer treatment, with Silco alive by branch override. Mature inventor/weapons competence, Vi/Ekko history, abandonment trauma and Silco father/daughter bond remain. Do not import Season 2 consequences that require Silco’s prior death until re-earned.
+Ambessa: deep pass complete for planned role. Noxian general + Medarda matriarch; fox-and-wolf strategic doctrine, ruthless family protection, political manipulation and direct battlefield competence. Starting branch excludes later finale death and later knowledge. Her personal warband is not all Noxus.

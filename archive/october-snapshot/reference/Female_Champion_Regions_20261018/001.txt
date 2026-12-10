@@ -1,0 +1,1502 @@
+{
+  "status": "SOURCE_BACKED_REFERENCE_NOT_ACTOR_PLACEMENT",
+  "scope": "Existing project female champions; not NPCs. Includes separate youthful/nonhumanoid entries for geographic completeness, not blanket adult eligibility. Norra explicitly LoR-only.",
+  "region_rule": "Lore affiliation, birthplace, operating area, game-card region and current branch location are different fields. Never infer geography from physical owner filename.",
+  "entries": [
+    {
+      "name": "Ambessa Medarda",
+      "key": "ambessa",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#ambessa",
+      "source_role": "Living Noxian general/Medarda matriarch, before Piltover arrival/finale death",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED",
+        "selected_point_or_bounds": "Living Noxian general/Medarda matriarch, before Piltover arrival/finale death",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_ambessa",
+          "BIO_mel",
+          "ARC_CHAR",
+          "ARC_CAST"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "672b6b2d076422ad1775e927c7541c48467117b55f674cf1b634c32be16e012a",
+      "region_affiliation": "Noxus",
+      "region_note": "Noxian general and Medarda matriarch; a Piltover campaign or source-file grouping does not make her Piltovan.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Briar",
+      "key": "briar",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#briar",
+      "source_role": "Escaped hemomantic living weapon",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "12975ae78ad3a65ee0fce245fdb9417b32322108c77df2ab432abaebfdb01ebb",
+      "adult_evidence": "Adult blood-magic person in retained permanent character owner; old E16 relationship superseded by first-meeting override.",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends",
+      "current_relationship_override": "state/work/Briar_First_Meeting_Author_Override_20261018.json"
+    },
+    {
+      "name": "Cassiopeia",
+      "key": "cassiopeia",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#cassiopeia",
+      "source_role": "Du Couteau political operator transformed by Shuriman curse",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2d59098a46a3cdefa8e33a52b34829f11d9bc0e2f0ae6da9397e0e5fde783bc7",
+      "region_affiliation": "Noxus",
+      "region_note": "Noxian Du Couteau identity; transformed in Shurima. Transformation location is not a change of allegiance.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Elise",
+      "key": "elise",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#elise",
+      "source_role": "Noble cult recruiter and spider transformation bearer",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "9879ce3ba3627a838ddf1b878bcad81a885c104bd4b8bc989b76004ed6897d9e",
+      "region_affiliation": "Noxus",
+      "region_note": "Noxian identity with Shadow Isles connection; individual journey must be established.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Katarina",
+      "key": "katarina",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#katarina",
+      "source_role": "Du Couteau assassin",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Legacy failed-assignment biography is earlier than later Katarina comic developments; father disappearance/death and allegiance phase protected.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Legacy failed-assignment biography is earlier than later Katarina comic developments; father disappearance/death and allegiance phase protected."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "29e50d1a32731a895cfd7f96eed65fbf649c6fc3e3fd18d5518ff5306ff6abce",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "LeBlanc",
+      "key": "leblanc",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#leblanc",
+      "source_role": "Black Rose matron and illusionist",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current matron profile; do not identify the Faceless as LeBlanc. Illusion reach is not omniscient information or unlimited physical travel.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current matron profile; do not identify the Faceless as LeBlanc. Illusion reach is not omniscient information or unlimited physical travel."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "779a8dd61806a403f48b3b4dac5a8b1a039864489656d96aa2321805e4c8fb74",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Riven",
+      "key": "riven",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#riven",
+      "source_role": "Disillusioned Noxian veteran and exile",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exile, surrendered prisoner and Sentinel-era participant are distinct phases. Current custody/progression cannot be selected for convenience.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Exile, surrendered prisoner and Sentinel-era participant are distinct phases. Current custody/progression cannot be selected for convenience."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "c689f6439794c1917a0fccba4a838a3db6447cf19d460d04658e5c8d9d055f2c",
+      "region_affiliation": "Noxus",
+      "region_note": "Noxian-born exile with Ionian residence/history. Later capture/return needs selected source phase or actual branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Samira",
+      "key": "samira",
+      "group": "Noxus",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#samira",
+      "source_role": "Mercenary; former specialist soldier",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "7d2e8343793df14e7cd84fbeb16652254ee297a409dcd8037bddfb6254ca87f3",
+      "region_affiliation": "Noxus",
+      "region_note": "Shuriman-born; Noxian mercenary affiliation. Restored life does not restore looted weapons.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Annie",
+      "key": "annie",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#annie",
+      "source_role": "Child pyromancer",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Child; no adult romantic framing. Bio and later Ravenbloom/LoR school events require chronological selection.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Child; no adult romantic framing. Bio and later Ravenbloom/LoR school events require chronological selection."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b58a75b1bab6338ebd93932e4269a49f44ed09d37e0b64161e6502e0a890bcda",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Rell",
+      "key": "rell",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#rell",
+      "source_role": "Escaped academy weapon and rebel",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "086b001f312650422dac5b5b6d3b191d4afc18690b6eca8b06dba1628a48476b",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Mel Medarda",
+      "key": "mel",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#mel",
+      "source_role": "Season-1-style councillor/patron before awakened magic",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED",
+        "selected_point_or_bounds": "Season-1-style councillor/patron before awakened magic",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_mel",
+          "ARC_CHAR",
+          "ARC_CAST"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "9602023e4b3e4299a955c14e321fe58e8b6728866071fb6c0158c42f3ba2c978",
+      "region_affiliation": "Noxus / Piltover",
+      "region_note": "Noxian origin/Medarda ties and Piltover political career. Public later return to Noxus and later upgrades do not establish this branch location or abilities.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Caitlyn Kiramman",
+      "key": "caitlyn",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#caitlyn",
+      "source_role": "High-level early investigator; rifle and Caitlyn/Vi relationship retained; no early authoritarian phase",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED",
+        "selected_point_or_bounds": "High-level early investigator; rifle and Caitlyn/Vi relationship retained; no early authoritarian phase",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_CHAR",
+          "ARC_S1",
+          "BIO_caitlyn"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "032005066edf98e21694b2fdc1efe90705efbbb94e7da0fdde96eb235357d08b",
+      "region_affiliation": "Piltover",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Camille Ferros",
+      "key": "camille",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#camille",
+      "source_role": "Principal Intelligencer of Clan Ferros; family enforcer and political/economic operator.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Mature League principal intelligencer, source body compatible with actual branch encounter",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Crystal provenance/century chronology not reconciled by invention; damaged cable and orders owned by state",
+        "excluded": "Keep body/function and family history where compatible; brackern-crystal monopoly chronology conflicts with newer continuity and is excluded from present claims. Repair and present workshop knowledge unresolved.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_camille"
+        ]
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "c8fac41499112a02f6b6f6f200febde319bcc332ef62bc0fda6184d5c2345665",
+      "region_affiliation": "Piltover",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Orianna",
+      "key": "orianna",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#orianna",
+      "source_role": "Ball-equipped clockwork person as explicit profile/equipment pin; Singed daughter relation; exact physical-origin synthesis protected",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED_BOUNDED",
+        "selected_point_or_bounds": "Ball-equipped clockwork person as explicit profile/equipment pin; Singed daughter relation; exact physical-origin synthesis protected",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_orianna",
+          "ARC_CHAR",
+          "ARC_EPISODES",
+          "S30_STATE"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "a3c3dacefe3ef6f051dec1eafd34e6023849e363eaf5763934ef0222f6c51a5c",
+      "region_affiliation": "Piltover",
+      "region_note": "Piltover champion affiliation; use the retained Arcane/clockwork snapshot for origin/body specifics, not an incompatible composite.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Seraphine",
+      "key": "seraphine",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#seraphine",
+      "source_role": "Singer with Zaunite immigrant parents; public bridge between audiences.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Legacy brackern crystal consciousness is gated against current crystal/Arcane continuity; no soul omniscience or forced audience agreement.",
+        "excluded": "Legacy brackern crystal consciousness is gated against current crystal/Arcane continuity; no soul omniscience or forced audience agreement.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_seraphine"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b10aa9e45e62a3a28d0f649da50bf2d828916f4143d57c00d424eaf0a69024d7",
+      "region_affiliation": "Piltover",
+      "region_note": "Piltover-born to Zaunite parents; twin-city ties, not a Zaun birthplace assumption.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Vi",
+      "key": "vi",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#vi",
+      "source_role": "Adult Vi with Atlas Gauntlets; Caitlyn relationship and Zaun/family history retained",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED",
+        "selected_point_or_bounds": "Adult Vi with Atlas Gauntlets; Caitlyn relationship and Zaun/family history retained",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_CHAR",
+          "ARC_S1",
+          "ARC_EPISODES",
+          "BIO_vi"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "2ef8db5385037dcb6e463f3f74d2c0be3e12e2bae2cb3ad57d8fd4d6b9d1627d",
+      "region_affiliation": "Zaun / Piltover",
+      "region_note": "Zaun origin and Piltover Enforcer affiliation; retained branch relationships override later public outcomes.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Jinx",
+      "key": "jinx",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#jinx",
+      "source_role": "Adult post-Singed Shimmer treatment; Silco alive by explicit temporal branch; no post-Silco S2 outcomes",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED",
+        "selected_point_or_bounds": "Adult post-Singed Shimmer treatment; Silco alive by explicit temporal branch; no post-Silco S2 outcomes",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_CHAR",
+          "ARC_S1",
+          "ARC_CAST",
+          "BIO_jinx",
+          "BIO_ziggs"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "e96b4d7907f60fd93c639531faa602993340546e621f1940eeeac876d5cc10df",
+      "adult_evidence": "Full current native owner explicitly selects adult post-Singed Shimmer phase, not Powder.",
+      "region_affiliation": "Zaun",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Renata Glasc",
+      "key": "renataglasc",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#renataglasc",
+      "source_role": "Chem-baron and Glasc Industries owner; commercial patron/creditor.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Established Glasc proprietor and chem-baron",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Not retroactively a Silco subordinate; detailed market saturation and weapon activation conditional",
+        "excluded": "No free global mind control, universal product ownership or current command over Arcane barons; exact company reach/current shipments unknown.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_renataglasc"
+        ]
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "fc8b2e6f66bca848768aa5a11f03d5bc8b6b7db507ac6353a8d72b6bba418aef",
+      "region_affiliation": "Zaun",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Zeri",
+      "key": "zeri",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#zeri",
+      "source_role": "Community-backed electrical fighter; working-class neighbor.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Post-community-built-rifle League profile",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Specific Arcane episode insertion and current patrol unknown",
+        "excluded": "No automatically commanded resistance faction, infinite electricity grid access or inherited knowledge of Kaze.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_zeri"
+        ]
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "6e28c35cddb364f66a42d3132b5d44d4d0dccc72bdb95015c1299d4fd54ce5f1",
+      "region_affiliation": "Zaun",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Janna / Jan’ahrem",
+      "key": "janna",
+      "group": "Piltover and Zaun",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/key_profiles.md#janna",
+      "source_role": "Wind spirit worshipped by sailors and vulnerable communities.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "No omniscience, guaranteed rescue, universal control of all air or automatic awareness of all killings.",
+        "excluded": "No omniscience, guaranteed rescue, universal control of all air or automatic awareness of all killings.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_janna"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2f757621929e1b77a2772c065048c28ce44337d9b6f8dfc574c9d439240ded30",
+      "region_affiliation": "Zaun",
+      "region_note": "Zaun patron with ancient Shuriman worship roots; not an ordinary citizen or a free relocation.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Ahri",
+      "key": "ahri",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#ahri",
+      "source_role": "Vesani-descended vastaya traveler",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Pre/post Vesani discovery and Ruined King journey separated; consumed memories are limited glimpses.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Pre/post Vesani discovery and Ruined King journey separated; consumed memories are limited glimpses."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2beec082f4aefe29656ed389bca4228f4d4fa4770265b3cf17b9e418cb312723",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Akali",
+      "key": "akali",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#akali",
+      "source_role": "Independent former Fist of Shadow",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No current duty to obey Shen; childhood phase not current adult identity.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. No current duty to obey Shen; childhood phase not current adult identity."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "8cbe5f2275e0f1d480d06f382b3b7c66cdfc55a4e7c1490d4b3d72c8ce1217a9",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Irelia",
+      "key": "irelia",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#irelia",
+      "source_role": "Xan Irelia; resistance figure",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unified standing army or universal command from fame.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. No unified standing army or universal command from fame."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "b5685b678be133a246f9ee8d293d3f69e5aa8678a6b8e0288838acad4343ccce",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Karma",
+      "key": "karma",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#karma",
+      "source_role": "Darha; reincarnated spiritual leader",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Past-life memory is not all-world omniscience; followers may disagree.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Past-life memory is not all-world omniscience; followers may disagree."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "1b73e433225dde203a3cdf3bb297136595b6a6d8702f3d91d6593c0e58eb31ce",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Lillia",
+      "key": "lillia",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#lillia",
+      "source_role": "Fae dream-tender",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Dream access follows actual mechanics, never unrestricted thought-reading.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Dream access follows actual mechanics, never unrestricted thought-reading."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "83605a053c9cb40d31265b610b100a1c5790e83fc41a2e0565bfb1b03bf6eb6e",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Syndra",
+      "key": "syndra",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#syndra",
+      "source_role": "Mage resisting control",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Do not synthesize ancient imprisonment, awakening and current location without snapshot.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Do not synthesize ancient imprisonment, awakening and current location without snapshot."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "7d3adc63e173636921bd33c09c460f200bf79e51e129ae8b633a4c1fcead8785",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Xayah",
+      "key": "xayah",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#xayah",
+      "source_role": "Lhotlan rebel",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No compulsory hostility to every individual human.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. No compulsory hostility to every individual human."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "cb7ddc0ecd75b40f1eb8aae91d9cb9bb2002af3827d6bfa70b4b568ba70b853f",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Yunara",
+      "key": "yunara",
+      "group": "Ionia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#yunara",
+      "source_role": "Former Kinkou Fist of Shadow; relinquished role to guard Temple of Twilight",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Ancient diary recollections and translator comments are distinct evidence. Vision/memory uncertainty is explicit. Later return/cinematic host conflict is selected separately.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Ancient diary recollections and translator comments are distinct evidence. Vision/memory uncertainty is explicit. Later return/cinematic host conflict is selected separately."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "746f38619236cee29f4b70636a8f1039d5c2a9427f9b4ac806d884bbd3ac2310",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Fiora",
+      "key": "fiora",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#fiora",
+      "source_role": "Laurent head and duelist",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "After Laurent succession; family feud does not compel new combat.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. After Laurent succession; family feud does not compel new combat."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b04641a01876b306df30071bdd771bc8e2870b767112ea2c3783d04738005c9c",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Kayle",
+      "key": "kayle",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#kayle",
+      "source_role": "Winged justice figure",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Historical protector and absent celestial seeker separated; worship is not an instant summons.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Historical protector and absent celestial seeker separated; worship is not an instant summons."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "08eae25dd98debf3efb4fa5683f24538551ce2b7e94d1c900d9f9e3654ba4adc",
+      "region_affiliation": "Demacia",
+      "region_note": "Demacian legacy; Targonian/celestial origin and later route matter. No present Demacian location inferred.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Morgana",
+      "key": "morgana",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#morgana",
+      "source_role": "Veiled One; protector of penitents",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Mythic legacy does not put her beside every persecuted mage.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Mythic legacy does not put her beside every persecuted mage."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "db9efd0c883362c75c3c43c44e6816f7c8e4eb4cfc8e9ad99df6e9e99cc36b16",
+      "region_affiliation": "Demacia",
+      "region_note": "Demacian identity and legacy; Targonian/celestial origin also retained.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Lux",
+      "key": "lux",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#lux",
+      "source_role": "Crownguard light mage and Illuminator helper",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Secret young mage, public rebel crisis and Terbisia leadership are separate phases.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Secret young mage, public rebel crisis and Terbisia leadership are separate phases."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "23c3d48a0f496fae974128854d2e007ae232e245c758ae6655ff4390f5a5ae50",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Poppy",
+      "key": "poppy",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#poppy",
+      "source_role": "Keeper of Orlon hammer",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Quest belief is not evidence that someone else is destined to receive hammer.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Quest belief is not evidence that someone else is destined to receive hammer."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "456c0e71cd79b06931817b234f0b4f8b4e3c8632c9a4a860dd477b211c8282dd",
+      "region_affiliation": "Demacia",
+      "region_note": "Demacian allegiance and long service; Bandle/yordle origin is secondary.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Quinn",
+      "key": "quinn",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#quinn",
+      "source_role": "Ranger-knight sponsored by Buvelles",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Aerial sight remains local; remote scouting requires actual flight and report.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Aerial sight remains local; remote scouting requires actual flight and report."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "cf32e40486012b77ed9cad86cc1bc17c437730b56b8ca0e5cd411dae2b063c19",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Shyvana",
+      "key": "shyvana",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#shyvana",
+      "source_role": "Half-dragon royal protector",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Bio origin, Ruined possession and later aftermath cannot coexist; no current persecution or romance assumed.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Bio origin, Ruined possession and later aftermath cannot coexist; no current persecution or romance assumed."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "4ec75abc444d51f96de5fc264ba20d0cc305b67e834bf03532fd839a9a303921",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Sona",
+      "key": "sona",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#sona",
+      "source_role": "Buvelle musician and mage",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Post-Jarvan III assassination text does not date every other actor; secret magic and public activism bounded.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Post-Jarvan III assassination text does not date every other actor; secret magic and public activism bounded."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "635a0a8963098ee6075ed93b73619d65262222e036277913c70eab3ef4fa14ca",
+      "region_affiliation": "Demacia",
+      "region_note": "Demacian affiliation, Ionian birth; both retained.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Vayne",
+      "key": "vayne",
+      "group": "Demacia",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#vayne",
+      "source_role": "Shauna Vayne; monster hunter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Sentinel participation does not erase earlier prejudice; no invented current assignment.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Sentinel participation does not erase earlier prejudice; no invented current assignment."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "45ac284bfb6d76d727e250ce4d8e0518a54d7ffc724736ebe1fe49559d59c454",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Ashe",
+      "key": "ashe",
+      "group": "Freljord",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#ashe",
+      "source_role": "Avarosan warmother",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Reincarnation is followers belief, not proven identity; coalition members keep interests.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Reincarnation is followers belief, not proven identity; coalition members keep interests."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "ca8ead310cf814aa902c1a7901b9f46aff99ddb8e17c5cb7110e48402bdfbd8b",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Aurora",
+      "key": "aurora",
+      "group": "Freljord",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#aurora",
+      "source_role": "Bryni vastaya spirit researcher",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Spirit access not universal portal travel or knowledge of every spirit.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Spirit access not universal portal travel or knowledge of every spirit."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "36fafa853d3dc85f0c0a7533a8b30280af50a858c49eec8c50d95225583384de",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Lissandra",
+      "key": "lissandra",
+      "group": "Freljord",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#lissandra",
+      "source_role": "Frostguard ruler and keeper of buried catastrophe",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Saint persona differs from hidden history; no general public knowledge of Watchers.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Saint persona differs from hidden history; no general public knowledge of Watchers."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "642bdd95b94d2f523127b23b4fad367216aab8235701c06087126e62224e80eb",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Sejuani",
+      "key": "sejuani",
+      "group": "Freljord",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#sejuani",
+      "source_role": "Winter Claw warmother",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Do not infer biological fatherhood from Udyr connection or universal Winter Claw obedience.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Do not infer biological fatherhood from Udyr connection or universal Winter Claw obedience."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "1dd2be88b02bd8a7423e7a6602e580532b13de30892204f450b66a1fc2489369",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Anivia",
+      "key": "anivia",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#anivia",
+      "source_role": "Reborn Freljord guardian spirit",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Tribal songs are attributed traditions; no automatic current manifestation or audience.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Tribal songs are attributed traditions; no automatic current manifestation or audience."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "af8ca676fb85f39e0601d1af6680e6283337bed40989b5610590f07ee02dda20",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Illaoi",
+      "key": "illaoi",
+      "group": "Bilgewater and the seas",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#illaoi",
+      "source_role": "Truth Bearer of Nagakabouros",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Divine testing is not universal mind-reading; Ruined King expedition not current location.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Burning Tides, Ruined King and Sentinels outcomes are separate phases. No automatic global Ruination or current fleet restoration. Divine testing is not universal mind-reading; Ruined King expedition not current location."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "43074f77f98f5947bf12f9abe217aae7889d2749f3529907ccdd6359009cdc63",
+      "region_affiliation": "Bilgewater",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Miss Fortune",
+      "key": "missfortune",
+      "group": "Bilgewater and the seas",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#missfortune",
+      "source_role": "Sarah Fortune; captain and bounty hunter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No automatic queen or formal government; current truce and revenge phase protected.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Burning Tides, Ruined King and Sentinels outcomes are separate phases. No automatic global Ruination or current fleet restoration. No automatic queen or formal government; current truce and revenge phase protected."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "f414084d5fc16970ab87693c9a00a4e6266c3c5faf4341e4f51423442e9d3e43",
+      "region_affiliation": "Bilgewater",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Nilah",
+      "key": "nilah",
+      "group": "Bilgewater and the seas",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#nilah",
+      "source_role": "Kathkan ascetic monster hunter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Post-Ruination research journey is source chronology, not imposed branch history; emotional joy does not mean moral indifference.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Burning Tides, Ruined King and Sentinels outcomes are separate phases. No automatic global Ruination or current fleet restoration. Post-Ruination research journey is source chronology, not imposed branch history; emotional joy does not mean moral indifference."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "8b99bc259c4c17b107b14b37c3a1b1a7511d8a75348ca1f4688ce27db79e0d02",
+      "region_affiliation": "Bilgewater",
+      "region_note": "Bilgewater operating association, Kathkan origin; no claim that she was born in Bilgewater.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Gwen",
+      "key": "gwen",
+      "group": "Shadow Isles",
+      "adult_status": "ADULT_ROMANCE_PORTRAYAL_FROM_PRIOR_AUTHOR_ELIGIBILITY_SELECTION",
+      "source": "reference/runeterra/champion_appendix.md#gwen",
+      "source_role": "Living doll and defender",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Emergence and later Sentinel campaign separate; not Isolde replacement body.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Emergence and later Sentinel campaign separate; not Isolde replacement body."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "2c3ff2c3bdac0fafe2f86676417850d87f06d31db967989f0c712312a810f8c1",
+      "adult_evidence": "Recovered user Sep12 2026 eligible-romance list names Gwen; current request again names her. No exact biological/human age invented. Her doll origin alone is not proof of age or a license for child portrayal.",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Shadow Isles story association; Camavor/Isolde origin and actual roaming route remain distinct.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Kalista",
+      "key": "kalista",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#kalista",
+      "source_role": "Composite vengeance specter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Fading memories prevent perfect recollection; contract not automatic knowledge of every betrayal.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Fading memories prevent perfect recollection; contract not automatic knowledge of every betrayal."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "7d90e2b1a95f1e7cc15e5a853821bd2cca9464008a64dc1b2e89dca41d634b0a",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Camavorian origin, Shadow Isles revenant identity; no automatic humanization or release.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Senna",
+      "key": "senna",
+      "group": "Shadow Isles",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#senna",
+      "source_role": "Returned Sentinel of Light",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Childhood, lantern captivity, returned state and later Isolde extraction/revival are distinct phases.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Childhood, lantern captivity, returned state and later Isolde extraction/revival are distinct phases."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "caa3d84b81b723982c6b16625068c5cca5512291ca1c9634edf5f65c56e4316a",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Transregional Sentinel; Shadow Isles/Black Mist story association is not nationality or present residence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Vex",
+      "key": "vex",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#vex",
+      "source_role": "Disaffected yordle and Shadow companion",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Pre-help versus rejected romantic motive phases distinct; no current alliance default.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Pre-help versus rejected romantic motive phases distinct; no current alliance default."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "a82ceaaceab1442cbd7af394bcaaa1a055051a3507652bf645504c290481c849",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Bandle origin; Shadow Isles association; youthful depiction not adult-romance cleared.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Sivir",
+      "key": "sivir",
+      "group": "Shurima and Ixtal",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#sivir",
+      "source_role": "Mercenary captain and imperial descendant",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No automatic loyalty to Azir or hereditary office; survival does not remove past injury history.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. No automatic loyalty to Azir or hereditary office; survival does not remove past injury history."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "6f9f80acad086e30ef16a1ede0b432b0d4f74ed68dda9cbe8d8295ee93103f14",
+      "region_affiliation": "Shurima",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Taliyah",
+      "key": "taliyah",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#taliyah",
+      "source_role": "Nomadic stoneweaver",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Rumor Azir seeks enslavement is her received fear, not objective policy; age and travels source-bounded.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. Rumor Azir seeks enslavement is her received fear, not objective policy; age and travels source-bounded."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "8b1b3c9f3839c047799871c5b7ef5a9c79e666645019248cff08c6d30eacadc5",
+      "region_affiliation": "Shurima",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Naafiri",
+      "key": "naafiri",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#naafiri",
+      "source_role": "Darkin distributed across dune-hound pack",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No free humanoid body or omniscient control of unrelated hounds.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. No free humanoid body or omniscient control of unrelated hounds."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2466747810d78ae319cc65e2b6ff0f63c8ccfd791431314d4aee977a713b1161",
+      "region_affiliation": "Shurima",
+      "region_note": "Shuriman Darkin identity in a hound pack; no human body granted.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Kai'Sa",
+      "key": "kaisa",
+      "group": "Shurima and Ixtal",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#kaisa",
+      "source_role": "Human survivor bonded to Void carapace",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Research knowledge of family does not grant reunion/recognition; child catastrophe and adult survivor phases separate.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Research knowledge of family does not grant reunion/recognition; child catastrophe and adult survivor phases separate."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "8fcfe5e9087b5ea8353a761a523d4f3de8c0b34c6dd5499cf1189fe905fa9d5d",
+      "region_affiliation": "Shurima / Void",
+      "region_note": "Shuriman human survivor with Void symbiosis; not a Void-born creature.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Rek'Sai",
+      "key": "reksai",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#reksai",
+      "source_role": "Xer'Sai brood mother and apex predator",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Not a generic general under every Void leader; apparent no-escape source rhetoric not automatic outcomes.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Not a generic general under every Void leader; apparent no-escape source rhetoric not automatic outcomes."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "b7bb12aeb0ed48838e659ec5facc70ca4f4a133abad225140ed4f7b46b950f54",
+      "region_affiliation": "Shurima / Void",
+      "region_note": "Void creature hunting beneath Shurima; not an adult humanoid woman.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Bel’Veth",
+      "key": "belveth",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#belveth",
+      "source_role": "Lavender Sea emergent empress",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Threatened future total consumption is ambition, not achieved omniscience or inevitable branch outcome.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Threatened future total consumption is ambition, not achieved omniscience or inevitable branch outcome."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "f5829034e219054d296cbfec6c82a1a1bbd8a79c851da6258017b067b03cf01b",
+      "region_affiliation": "Void",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Neeko",
+      "key": "neeko",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#neeko",
+      "source_role": "Oovi-Kat survivor and shapeshifter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Emotional impressions do not grant complete memories, passwords or omniscience; lost tribe not silently repopulated.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Emotional impressions do not grant complete memories, passwords or omniscience; lost tribe not silently repopulated."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "c70950521d846120967d817ecae16a2f29878ab2f218d4c40f517fa198297d42",
+      "region_affiliation": "Ixtal",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Nidalee",
+      "key": "nidalee",
+      "group": "Shurima and Ixtal",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#nidalee",
+      "source_role": "Pakaa pack leader and territorial protector",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Origins still unresolved; no automatic hostility to each Kiilash or established current couple status.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Origins still unresolved; no automatic hostility to each Kiilash or established current couple status."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "2a7a26a5905370fec4cab1d3c52e7a221971b2c0338b127e650f561c52c0a7bd",
+      "region_affiliation": "Ixtal",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Qiyana",
+      "key": "qiyana",
+      "group": "Shurima and Ixtal",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#qiyana",
+      "source_role": "Youngest Yunalai and ambitious claimant",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Nine older sisters, ten daughters total; not already empress; prior imprisonment followed source release not new branch event.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Nine older sisters, ten daughters total; not already empress; prior imprisonment followed source release not new branch event."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "e375d049361e75927d5ce67ec954595880b21c3da4942ba3f8b4295b88ea9d91",
+      "region_affiliation": "Ixtal",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Zyra",
+      "key": "zyra",
+      "group": "Shurima and Ixtal",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#zyra",
+      "source_role": "Plant-human predator born in catastrophe",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unified command of all plants; precise origin intent remains protected.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. No unified command of all plants; precise origin intent remains protected."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "81eda5f4a21221ab15155776830de233adeef3420bdbe32c16e360cb8fc24961",
+      "region_affiliation": "Ixtal",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Diana",
+      "key": "diana",
+      "group": "Targon",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#diana",
+      "source_role": "Aspect of the Moon",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Older biography friendship supplemented by official romance; no reconciled partnership or known current location assumed.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. Older biography friendship supplemented by official romance; no reconciled partnership or known current location assumed."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "10f41b63ac3e3424ec942da5630442d3833f5daabf32f77ddc41ee6ec6816a89",
+      "region_affiliation": "Targon",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Leona",
+      "key": "leona",
+      "group": "Targon",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#leona",
+      "source_role": "Solari champion and Aspect host",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Religious influence is not proven sole command of every priest or tribe.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. Religious influence is not proven sole command of every priest or tribe."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "24701f602a792f8a4c912131c5f23ab59f34f80674f18ad9a0826ca2a25afda0",
+      "region_affiliation": "Targon",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Soraka",
+      "key": "soraka",
+      "group": "Targon",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#soraka",
+      "source_role": "Celestial healer in vulnerable mortal form",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Healing costs and mortal form matter; cannot force moral choices or resurrect arbitrarily.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. Healing costs and mortal form matter; cannot force moral choices or resurrect arbitrarily."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "c9b145ffe2444a929945108f3ea130c72aa8243ca2f57a753c18900b98c8cad8",
+      "region_affiliation": "Targon",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Zoe",
+      "key": "zoe",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#zoe",
+      "source_role": "Aspect of Twilight host and cosmic messenger",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unlimited knowledge despite great power; child-presenting character excluded from adult romance mechanics.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. No unlimited knowledge despite great power; child-presenting character excluded from adult romance mechanics."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "a2860fd768185180a0c6121d15b6f4149b9734716d16bab45e5f9ee886844041",
+      "region_affiliation": "Targon",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Nami",
+      "key": "nami",
+      "group": "Bilgewater and the seas",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#nami",
+      "source_role": "Marai Tidecaller seeking moonstone",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Moonstone delivery not completed by assumption; no present location inferred from quest. LoR partners supplement without forcing simultaneous travel.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Moonstone delivery not completed by assumption; no present location inferred from quest. LoR partners supplement without forcing simultaneous travel."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "91322ca0de495313c4358ff762856cb18a2c22113a4b1084c941709f52df2d74",
+      "region_affiliation": "Marai seas / Targon connection",
+      "region_note": "Marai sea home and Targonian pact. A Bilgewater LoR card region does not make her a Bilgewater native.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Tristana",
+      "key": "tristana",
+      "group": "Bandle and transregional",
+      "adult_status": "AUTHOR_CONFIRMED_18_RETAINED_CHARACTER_SETTING",
+      "source": "reference/runeterra/champion_appendix.md#tristana",
+      "source_role": "Bandle Gunners leader and patrol defender",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No romance assumed from Rumble approval-seeking; actual branch encounter/custody state controls.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. No romance assumed from Rumble approval-seeking; actual branch encounter/custody state controls."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "a272cc6f387faa9685286409f8ccdd38020fa00cdeff6dec18867a5076882818",
+      "adult_evidence": "User Sep10 2026 04:07:16Z explicit age18; recovered old owner v2.11.1 line708. Age retained independently of superseded sex/death/travel events.",
+      "region_affiliation": "Bandle City",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Lulu",
+      "key": "lulu",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#lulu",
+      "source_role": "Wandering yordle enchanter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unrestricted wish power or current Ionia location from biography.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. No unrestricted wish power or current Ionia location from biography."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "f21e23af696b80edce362f13e3882a0c56231c4fe7f3c8b6030604a7711eaca6",
+      "region_affiliation": "Bandle City",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Yuumi",
+      "key": "yuumi",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#yuumi",
+      "source_role": "Magical cat and Norra familiar",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Norra author-known death is not automatically Yuumi knowledge; torn pages and destination constraints persist.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. Norra author-known death is not automatically Yuumi knowledge; torn pages and destination constraints persist."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "97bd7282908d886b910cade09bacfa629be8a7643282e16c02bf8a1bf69939f1",
+      "region_affiliation": "Bandle City",
+      "region_note": "Bandle magical cat; not an adult-woman romance entry.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Norra",
+      "key": "norra",
+      "group": "Bandle and transregional",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#norra",
+      "source_role": "Portal Mistress and librarian",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "SOURCE profile only: KAZE Norra death/current guarded gateway remains controlling; no research resurrection.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. SOURCE profile only: KAZE Norra death/current guarded gateway remains controlling; no research resurrection."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "65e5f84f65aecd519166beab4483a93b6448a854f4c5ab22353d2ec69ffdb81e",
+      "region_affiliation": "Bandle City",
+      "region_note": "Bandle City; Legends of Runeterra champion, not a League of Legends playable champion.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "Legends of Runeterra"
+    },
+    {
+      "name": "Evelynn",
+      "key": "evelynn",
+      "group": "Bandle and transregional",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#evelynn",
+      "source_role": "Agony-feeding demon and manipulative predator",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Predatory manipulation is not consensual romance. No universal immunity, allure compulsion or shared demon intelligence assumed.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Predatory manipulation is not consensual romance. No universal immunity, allure compulsion or shared demon intelligence assumed."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "75aade5e3d20ec765f87dad1a0e0da8fe9bd9b873b2a5de0b65c02d4d8e786e3",
+      "region_affiliation": "Runeterra / transregional",
+      "region_note": "Lore association; actual current location requires branch evidence.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    },
+    {
+      "name": "Kindred",
+      "key": "kindred",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#kindred",
+      "source_role": "Lamb and Wolf; paired faces of death",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Two aspects under one champion identity; no automatic knowledge of all deaths or authority over every crossover afterlife.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Two aspects under one champion identity; no automatic knowledge of all deaths or authority over every crossover afterlife."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "9d92a68184255f3b497d0d756e203b4e98b2e174c84cf32c3520d75f35208d8b",
+      "region_affiliation": "Runeterra / transregional",
+      "region_note": "Kindred is the Lamb-and-Wolf pair; Lamb is the female component, not both members.",
+      "location_rule": "This register grants no present location, encounter, knowledge or relationship.",
+      "champion_game": "League of Legends"
+    }
+  ],
+  "excluded_nonchampion_examples": [
+    "Isolde",
+    "Alune",
+    "Sevika",
+    "Grayson",
+    "Sky Young",
+    "Cassandra Kiramman",
+    "Indari",
+    "Soreana",
+    "Lani",
+    "Miel",
+    "Xolaani and other nonchampion Darkin followers"
+  ],

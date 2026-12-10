@@ -1,0 +1,1427 @@
+{
+  "schema": "S7NS_CURRENT_SOURCE_ROUTER_V2",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "as_of": "2026-10-24",
+  "last_delivered_episode": 67,
+  "next_episode": 68,
+  "delivery_status": "DELIVERED_PROVISIONAL",
+  "author_acceptance": "NOT_ASSERTED",
+  "delivery_ledger": "continuity/DELIVERY_LEDGER.json",
+  "delivery_reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+  "manuscript": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024.txt",
+  "manuscript_git_blob_sha1": "a1140aaddba4332c1c496407cbd3603a406b8804",
+  "manuscript_sha256": "4bcb86f3b376f782878edbf80e9a229e8baec0f0f04f1adbf7eb1754a5ec0f02",
+  "checkpoint": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Checkpoint.json",
+  "state_owner": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+  "state_rule": "Actual complete66–67 delivered provisionally. Current request replays exact saved66–67 without further time advance. Next NEW68; acceptance NOT_ASSERTED.",
+  "complete_previous_current_record": {
+    "repository_full_name": "kazekamimp3/kaze808",
+    "path": "continuity/CURRENT.json",
+    "ref": "01b6159119fdedfe3094af582019debe4928637c",
+    "git_blob_sha1": "e7858c1f63c9469456e41eb6820b0d39fbd6e655",
+    "readback_verified": true,
+    "scope": "The ENTIRE previous CURRENT JSON, including E34 installation receipts, earlier research, previous episode/recovery records, scoped configurations, exact feature paths and all staged-package hashes, remains unchanged at this immutable revision. Historical work pointers there do not supersede this current workflow receipt. Consult it for any unchanged prior metadata rather than assuming absence."
+  },
+  "continuation_authorization": {
+    "status": "DRAFT_GENERATION_AUTHORIZED_PLAY_HELD",
+    "authorized_episode_span": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "requested_pairs": [
+      [
+        60,
+        61
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        68,
+        69
+      ]
+    ],
+    "play_authorized": false,
+    "basis": "User: generate episode pairs; once fully generated save to draft; user will say when to send. Later extends sequence through69.",
+    "outline_authority": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+    "draft_guard": "Preserve authorized draft-only spans; revise R6-dependent60–63 before building onward; new67–69 planning follows retained movements, not old R6 numbers. NoPLAY."
+  },
+  "prepared_episode": null,
+  "active_outline": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+  "next_outline": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+  "current_E36_E38_restaurant_backstory_outline": "continuity/editorial/E36_E38_Chinese_Restaurant_Skim_Milk_Three_Part_Story_Brief_20261019.md",
+  "outline_rule": "Read selected_chronology_Eyeholes_Space_20261024 and latest scoped author section; retain nonconflicting R21 pending arcs. Earlier cursor/outline work notes are historical.",
+  "latest_direct_author_scope": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+  "latest_R3_author_observed_blob_sha1": "fcbe7c0b015fbb5a6447ea3bac9be1d76ac2b883",
+  "Chris_full_CORE_speech_owner": "canon/presentation/Chris_CORE_TheoVon_Surreal_Speech_Fidelity_20261019.md",
+  "Chris_full_original_owners": [
+    "character_sources/Chris_Character_Source.txt",
+    "canon/characters/chris_catfish_billy_current.md"
+  ],
+  "current_Chris_dairy_paranoia_owner": "canon/characters/Chris_Skim_Milk_Trauma_Paranoia_20261019.md",
+  "Chris_scope_rule": "The old filename is not authority to impose paranoia. Newer R3 controls: original Theo-informed CORE speech, accurate recognition of actual skim milk, literal selected childhood incident and childhood-only telling; rejected false-perception/paranoia and later revenge requirements remain withdrawn. Preserve all originals and separate future telling from historical selection.",
+  "earlier_restaurant_author_source": "continuity/author/S7NS_E35_Chris_Skim_Milk_E36_E38_Author_20261019.md",
+  "default_PLAY_format": "TWO_CONSECUTIVE_EPISODES_ONE_SEAMLESS_FEATURE_UNLESS_OVERRIDDEN",
+  "default_PLAY_format_owner": "canon/presentation/S7NS_Two_Episode_Seamless_Feature_PLAY_Default_20261020.md",
+  "sole_storytelling_procedure": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+  "optional_technique_catalog": "reference/research/Season3_140_Technique_Catalog_20261010.csv",
+  "narrator": "Deadpool/Wade only; knows only actually verbally narrated history through54 and newly narrated observable action/evidence. NOT omniscient, no canon-file intelligence, no mystery-answer dispatch. Prior54disclosures preserved; hearing permissions unchanged.",
+  "narrator_research": [
+    "research/Deadpool_Three_Film_Transcripts_Fourth_Wall_DeepPass_20261019.md",
+    "research/Rick_ATHF_Trover_TPP_Comedy_Dialogue_DeepPass_20261019.md"
+  ],
+  "KAZE_ROMANCE_ENABLED": false,
+  "Briar_active_plot": false,
+  "ensemble_paused": false,
+  "focus_mode": "ENSEMBLE",
+  "latest_scoped_roster_author": "continuity/author/KK_Keke_and_Zid_Scoped_Esketit_20261019.json",
+  "current_material_changes": {
+    "E35_exterior": "Billy sole exterior with Kaze, Arthur, Daniel, Dana, Mana and guest K.K. at inland stream.",
+    "E35_BELLY": "Chris full-size inside with Charles Manson, Meatwad, Shake and Frylock. No new life from the E35 puppet.",
+    "E35_KK": "Not a Sin. Bandaged forearm; walking stick and empty tub; the one pear tree is planted by the stream.",
+    "E35_TPP": "Dutch, adult Clifford with supported walking/wheelchair, conjoined actual Tracy and miniature adult human Brian, Cartman/Coon, Jimmy and Timmy fleeing exposed rented HQ. 82 tracked silver, ledger and unpaid debts; no new base.",
+    "E35_resources": "Kaze personal0/common2120/Daniel110; two E31 chests unopened/uncounted; no E35 shots. Read full checkpoint for remaining custody and knowledge.",
+    "protected_scopes": "Dana/Mana loyal, Zid not Sin and forced betrayal canceled, K.K. voluntary guest, Teemo excluded active, Mimir physically with Kratos since E33, one older world serpent, no instant worldwide reports."
+  },
+  "feature_E33_E35_status": "PREPARED_REVIEWED_SAVED_NOT_YET_PLAYED_TO_CHAT",
+  "feature_E33_E35_final": "continuity/features/E33_E35/S3_Under_New_Management_Complete_Directors_Cut_FINAL.txt",
+  "feature_E33_E35_paired_checkpoint": "continuity/features/E33_E35/S3_Under_New_Management_Complete_Directors_Cut_Checkpoint.json",
+  "feature_E33_E35_directors_cut_audit": "continuity/editorial/E33_E35_Under_New_Management_Feature_Directors_Cut_Audit_20261019.md",
+  "current_four_app_substantive_brainstorm_PLAY_workflow": "canon/presentation/S7NS_Four_Connector_Integrated_Brainstorm_PLAY_Workflow_20261019.md",
+  "workflow_contract_observed_blob_sha1": "0d06c7e6c0cde5bccbccd283f1da43176d044b3e",
+  "work_status": "WORK ONLY: S7NS_EYEHOLES_DUELS_SPACE_20261024 future development installed in connected owners; four-app readbacks recorded in installation receipt. No PLAY or episode draft. Project attachment/settings refresh not performed.",
+  "work_resume_checkpoint_latest": "continuity/work/S7NS_EYEHOLES_DUELS_SPACE_20261024_Installation.json",
+  "work_change_id": "S7NS_EYEHOLES_DUELS_SPACE_20261024",
+  "historical_prior_milk_checkpoint": "continuity/work/RESUME_CHECKPOINT_E35_CHRIS_MILK_FOUR_APP_QAPX_20261019.json",
+  "superseded_candidates": "Earlier R2 five-bundle and eight-bundle milk story packages must not overwrite newer R3 work. Final package is workflow-only: one BOOT bundle plus manifest/settings, 27 others unchanged.",
+  "current_workflow_package": "continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json",
+  "project_e34_attachment_readback_receipt": "continuity/work/PROJECT_E34_ATTACHMENT_INSTALL_READBACK_20261019.json",
+  "project_e34_attached_sources_verified": true,
+  "project_e34_manifest_sha256": "6656390221fc0c1f59e4af1daaa450ace40c1e927ed6dba08fa3cb182e45a160",
+  "project_e34_verified_logical_owners": 471,
+  "new_workflow_Project_UI_install_verified": false,
+  "new_workflow_custom_instructions_UI_verified": false,
+  "original_manuscripts_or_checkpoints_rewritten": false,
+  "story_days_advanced_by_work": 0,
+  "history_unchanged": true,
+  "latest_R5_MO_POWAH_author": "continuity/author/S7NS_E35_MO_POWAH_Pure_Dickhead_Joke_20261019.md",
+  "latest_R5_MO_POWAH_author_blob_sha1": "d777a9e61550231c7874f3abadb2ff4f08fbfeaa",
+  "R5_MO_POWAH_status": "Chris intentionally trolls a perfectly competent chef to be a dickhead; chef changes nothing, Chris pretends correction worked. Not a milk/cooking grievance. Future E36–38 ONLY.",
+  "latest_direct_author_revision": "continuity/author/S7NS_E36_E38_Two_Threads_Billy_Oneup_R2_20261021.md",
+  "E36_E38_research_revision": "continuity/editorial/E36_E38_Theo_TPP_Fissure_Revision_Research_R1_20261019.md",
+  "feature_E36_E38_current": {
+    "status": "E36_E38_TWO_THREADS_BILLY_R2_DELIVERED_PROVISIONAL",
+    "span": [
+      36,
+      37,
+      38
+    ],
+    "original_saved_manuscript": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_FINAL.txt",
+    "original_saved_checkpoint": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_Checkpoint.json",
+    "delivery_reconciliation": "continuity/features/E36_E38/DELIVERY_RECONCILIATION_R1_20261019.json",
+    "author_selected_revision": "continuity/author/E36_E38_Directors_Cut_Corrections_R1_20261019.md",
+    "revision_research": "continuity/editorial/E36_E38_Theo_TPP_Fissure_Revision_Research_R1_20261019.md",
+    "revised_manuscript_status": "REVISED_R8_DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "chat_byte_identity": "NOT_MACHINE_VERIFIED",
+    "story_days_advanced_by_work": 0,
+    "revised_cut_title_selected": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+    "title_select_status": "AUTHOR_SELECTED_FOR_REVISED_CUT_ONLY",
+    "author_approved_prior_revisions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selective_Wade_Chris_planets": "AUTHOR_APPROVED_AS_OPTIONAL_CASE_BY_CASE_ARRANGEMENT_WADE_SOLE_NARRATOR_CHRIS_EYEWITNESS",
+    "personal_roast_cookie_setup": "AUTHOR_SELECTED",
+    "personal_cookie_raw_lines": "BRAINSTORM_NOT_FINAL",
+    "individual_new_kaze_fortune": "AUTHOR_SELECTED_EXACT_OPTION_B",
+    "new_research": "continuity/editorial/E36_E38_Rick_Trover_Speech_And_Fortunes_R2_20261019.md",
+    "author_latest": "continuity/author/E36_E38_Directors_Kaze_OptionB_TwistApproval_R3_20261019.md",
+    "kaze_fortune_selected_exact": "Your greatest enemy is five peaceful minutes, Kaze. And somehow, that motherfucker keeps beating you.",
+    "kaze_fortune_status": "AUTHOR_SELECTED_EXACT_OPTION_B",
+    "approved_third_feature_twists": [
+      {
+        "id": 1,
+        "name": "Kaze cookie delayed callback",
+        "status": "AUTHOR_SELECTED_FOR_REVISED_CUT_ONLY"
+      },
+      {
+        "id": 2,
+        "name": "TPP contradictory public heroism from real rescue and crime witness accounts",
+        "status": "AUTHOR_SELECTED_FOR_REVISED_CUT_ONLY"
+      },
+      {
+        "id": 3,
+        "name": "Bastion undercity strategic consequences from physical fissure",
+        "status": "AUTHOR_SELECTED_FOR_REVISED_CUT_ONLY"
+      }
+    ],
+    "other_fortune_words": "BRAINSTORM_NOT_FINAL",
+    "research_latest": "continuity/editorial/E36_E38_HighOnLife_RickTranscript_DeepResearch_R3_20261019.md",
+    "active_fissure_revision": "AUTHOR_SELECTED_FUTURE_ALL_NOXUS_VISIBLE_PHYSICALLY_COHERENT_BRANCHING",
+    "fissure_geographic_scope": "entire Noxus, not merely restaurant to Immortal Bastion",
+    "localization_detail": "source-valid geography and terrain interactions to be enacted during revised E36–38, no remote news magic",
+    "arthur_unified_3form_upgrade": "AUTHOR_SELECTED_DESIGN_NOT_YET_PLAYED",
+    "arthur_reconfiguration": "two UNSHAKEN revolvers physically join into HIGH NOON; HIGH NOON shifts into THE COUNT; either joined mode physically rips into the original revolver pair",
+    "arthur_ordinary_count_mode": "AVAILABLE_NOW; scene underuse was authoring error",
+    "arthur_full_charge": "NO_NEW_FULL_CHARGE_SHOTS_UNLESS_DIRECT_AUTHOR_SPECIFICALLY_REQUESTS",
+    "arthur_hypercharged": "NO_HYPERCHARGED_SHOTS_OR_HYPERCHARGE_ACTIVATION",
+    "old_forced_full_charge_goal": "SUPERSEDED_FOR_FUTURE_PLAY",
+    "shock_language_scope": "AUTHOR_SELECTED_MORE_CREATIVE_CONTEXTUAL_PROFANITY_AND_GENUINE_SHOCK",
+    "additional_R4_author": "continuity/author/S7NS_R4_Shock_Slang_Arthur_COUNT_Bastion_Author_20261019.md",
+    "additional_R4_research": "continuity/editorial/S7NS_R4_Shock_Slang_Noxus_Aftermath_Research_20261019.md",
+    "additional_R5_author": "continuity/author/S7NS_R5_Arthur_Unified_Weapon_Noxus_Wide_Fissure_20261019.md",
+    "additional_R5_research": "continuity/editorial/S7NS_R5_Rick_Morty_Creators_Reddit_DeepResearch_20261019.md",
+    "source_integrity_audit": "continuity/work/S7NS_R5_Original_Owner_Integrity_And_Conflict_Audit_20261019.md",
+    "story_effect": "R2 events provisional as actually delivered; gang ignorant of Daniel death at end38.",
+    "R8_manuscript": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_FINAL_20261019.txt",
+    "R8_checkpoint": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_Checkpoint_20261019.json",
+    "R8_manuscript_sha256": "056544d5f8f79d7464ece7e7420da38f5981a127a37abba74d5b624e2c82659b",
+    "R8_manuscript_git_blob_sha1": "9f154bb2348cb5f021425b9cc37d399708c971bd",
+    "R8_checkpoint_git_blob_sha1": "8420a0a5bcf41f2c03aa421e2180ef5dfadbcc1e",
+    "R8_body_words": 12573,
+    "R8_drive_manuscript_id": "1TMEt5GKWgMitE_L1RdbVbjGeeNa99Ub0",
+    "R8_drive_checkpoint_id": "1c659vTOTkDGMrmudQTdFzQ0qKA3Qur4U",
+    "R8_saved_pair_readback": "GITHUB_BLOB_MATCH_AND_DRIVE_RAW_BYTE_EQUALITY_BOTH_PASS",
+    "R8_render_authorization": "Latest direct user: oh okay. yeah revise e36-38. Render exact saved full feature now; do not ask again.",
+    "revised_manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+    "revised_checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+    "revision_delivery_receipt": "continuity/features/E36_E38/R8_CHAT_DELIVERY_RECONCILIATION_20261020.json",
+    "latest_R9_author_owner": "continuity/author/S7NS_R9_Two_Episode_Play_Default_After_R8_20261020.md",
+    "default_next_feature_episode_count": 2,
+    "revised_story_events": "PROVISIONAL_AS_DELIVERED_IN_R8",
+    "prepared_latest_revision_20261021": {
+      "change_id": "S7NS_E36_E38_SHITTY_WALL_REVISED_PLAY_20261021",
+      "status": "DELIVERED_PROVISIONAL_BEFORE_R2_REWORK",
+      "episode_span": [
+        36,
+        37,
+        38
+      ],
+      "same_span_revision": true,
+      "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+      "manuscript_sha256": "018f2a103e18448e15484700d70b2e0e3f78597c0745e26d3684735bee9ff7c1",
+      "manuscript_git_blob_sha1": "9194e35797bdf5d76830ce97ee5072b6d2ae00bb",
+      "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+      "drive_manuscript_id": "1Vj3zjuD8SwhY32O_5mgEuL9EBQVOKXJHmQKebWlMn10",
+      "drive_checkpoint_id": "1Ll9M6Hmu399TCpcsipaZGoKttKLi4NIf1oz0yiQLDgY",
+      "author_acceptance": "NOT_ASSERTED",
+      "next_action": "Preserved historical delivered cut; current revised candidate is Two Threads/Billy R2. No acceptance inferred.",
+      "future_dependencies": "Daniel absent from restaurant and presumed gallivanting. Fatal rematch/discovery and other selected cast cuts/Dr Evil later. Rework dependent E39–40 material before any replay; preserve author-reported delivery discrepancy.",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED",
+      "delivery_basis": "Whole preceding chat response visible; opening spoon scene and final 'Noxus would have to be considerably more inventive.' line; current user requests specific further repairs."
+    },
+    "prepared_two_thread_Billy_R2_20261021": {
+      "change_id": "S7NS_E36_E38_TWO_THREADS_BILLY_ONEUP_R2_20261021",
+      "status": "DELIVERED_PROVISIONAL",
+      "episode_span": [
+        36,
+        37,
+        38
+      ],
+      "same_span_revision": true,
+      "author_owner": "continuity/author/S7NS_E36_E38_Two_Threads_Billy_Oneup_R2_20261021.md",
+      "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+      "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+      "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+      "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+      "checkpoint_git_blob_sha1": "ddb3fb7d6291b5551117f194b6230fb9206313bd",
+      "drive_manuscript_id": "1GZxyroAb0hYOQ6ywOxxjX93sSjgGrVWlQmd9e-l3xVg",
+      "drive_checkpoint_id": "1M_GPi-bvzX40QL30awEk_Ye3FNBUOoIIeB4dQUt8NRM",
+      "author_acceptance": "NOT_ASSERTED",
+      "next_action": "Continue from this delivered version. Prepared next pair separately.",
+      "continuity_boundary": "Daniel fatal rematch depicted in prepared candidate; gang ignorant until realistically elapsed days/evidence. TPP harbor outcomes absent,82silver unchanged. Frylock/other deaths/Dr Evil later.",
+      "readbacks": {
+        "GitHub_manuscript": true,
+        "GitHub_checkpoint": true,
+        "Drive_manuscript_native_index_exact": true,
+        "Drive_checkpoint_native_index_exact": true,
+        "Airtable_episode_hash_status": true,
+        "Notion_new_section_hash": true
+      },
+      "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    }
+  },
+  "prior_e35_last_individual_delivery": {
+    "as_of": "E35 delivered provisionally. Persistent four-app workflow saved and mirrored; workflow-only Project package staged. Newer R3 Chris scope preserved. E36–38 unwritten and not PLAY-authorized.",
+    "last_delivered_episode": 35,
+    "manuscript": "continuity/episodes/E35/S3_Episode_35_A_Controlled_Environment.txt",
+    "checkpoint": "continuity/episodes/E35/S3_Episode_35_Checkpoint.json",
+    "current_sha": "bab63f048d031924cc714a4f99dec55780d030f2"
+  },
+  "latest_R2_author_owner": "continuity/author/E36_E38_Directors_Title_Fortune_Speech_Approval_R2_20261019.md",
+  "E36_E38_deep_comedy_research_R2": "continuity/editorial/E36_E38_Rick_Trover_Speech_And_Fortunes_R2_20261019.md",
+  "latest_R3_author_owner": "continuity/author/E36_E38_Directors_Kaze_OptionB_TwistApproval_R3_20261019.md",
+  "E36_E38_deep_comedy_research_R3": "continuity/editorial/E36_E38_HighOnLife_RickTranscript_DeepResearch_R3_20261019.md",
+  "latest_R5_author_owner": "continuity/author/S7NS_R5_Arthur_Unified_Weapon_Noxus_Wide_Fissure_20261019.md",
+  "latest_R5_screenwriting_research": "continuity/editorial/S7NS_R5_Rick_Morty_Creators_Reddit_DeepResearch_20261019.md",
+  "latest_R5_integrity_audit": "continuity/work/S7NS_R5_Original_Owner_Integrity_And_Conflict_Audit_20261019.md",
+  "authority_note_R5": "NEW author physical UNSHAKEN<->HIGH NOON<->THE COUNT one-body design and ENTIRE-NOXUS damage outrank old staged E35 snapshots and old independent-small-gun model for future scene work. Source modules retain original bytes. Exact last delivered E38 original only.",
+  "latest_R6_author_owner": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+  "Arthur_R6_weapon_owner": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+  "R7_screenwriting_research": "continuity/editorial/S7NS_R7_RickExpanded_Arcane_Writers_Corpus_20261019.md",
+  "R7_post_special_proposed_subplots": "continuity/editorial/S7NS_R7_Post_E38_Ensemble_Subplot_Proposals_20261019.md",
+  "R7_selected_forward_direction": {
+    "Arthur_showcase": "AUTHOR_SELECTED_FUTURE_STORY; no specific date or target",
+    "Noxian_investigation": "AUTHOR_SELECTED_FUTURE_STORY; actual clues needed",
+    "ensemble_post_E38": "AUTHOR_SELECTED_PRIORITY_TO_INTERCONNECTED_NOXUS_AND_CROSSOVER_AGENCY",
+    "montage_compression": "AUTHOR_SELECTED_WHEN_ROUTINE_TIME_HAS_NO_MEANINGFUL_CHOICES",
+    "detailed_subplot_options": "PROPOSED_NOT_SELECTED",
+    "source_truth": "Original E36–38 provisional preserved. R8 revised same E36–38 feature now prepared and exact-paired-saved for immediate authorized rendering. E39 not authorized."
+  },
+  "default_PLAY_episode_count": 2,
+  "next_prospective_episode_batch": [
+    68
+  ],
+  "latest_R9_author_owner": "continuity/author/S7NS_R9_Two_Episode_Play_Default_After_R8_20261020.md",
+  "completed_revised_feature": "E36_E38_TWO_THREADS_BILLY_R2_FULL_CHAT_DELIVERED_PROVISIONAL",
+  "latest_prepared_feature_E39_E40": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+  "current_prepared_episode_count": 0,
+  "current_prepared_drive_id": "1rqxEn8UYi0INi1j-BvfYTr4lOYKT9V2h",
+  "current_prepared_full_sha256": "a615f876363b1c69ae02f2fe26d23a7b6c445ee0c0fde7df8d778c9f09257993",
+  "authorial_fidelity_v1_1": {
+    "change_id": "S7NS_AUTHORIAL_FIDELITY_ACTIVE_COMEDY_V11_20261020",
+    "selection": "AUTHOR_SELECTED_BY_EXPLICIT_ESKETIT",
+    "dedicated_owner": "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md",
+    "qa_integration": "Use within existing full-draft/read/repair/full-final-reread doctrine; active AI originality and exact authorial fidelity; no new workflow",
+    "canonical_note": "Examples are evidence, not new plot; latest R3 skim-milk scope and delivered E36-38 R8 override retired later revenge",
+    "active_presentation_default_owner": "canon/presentation/S7NS_Two_Episode_Seamless_Feature_PLAY_Default_20261020.md",
+    "local_changed_only_project_bundle": "PREPARED_VALIDATED_PROJECT_UI_INSTALL_PENDING_READBACK",
+    "project_attachment_readback": "NOT_VERIFIED",
+    "connected_apps": "PER_DESTINATION_RECEIPTS_REQUIRED",
+    "author_acceptance": "NO_EPISODE_ACCEPTANCE_INFERRED",
+    "story_time_delta": 0
+  },
+  "source_directions_update": {
+    "change_id": "S7NS_SOURCE_DIRECTIONS_PLAIN_LANGUAGE_20261021",
+    "start": "KAZE_READ_FIRST.txt",
+    "complete_source_locations": "routing/MASTER_SOURCE_INDEX.json",
+    "plain_language_owner": "canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md",
+    "authorial_fidelity_owner": "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md",
+    "episode_delivery_discrepancy": "Newest exact39–40 R2 full response reconciled in this conversation; older Ground Has Witnesses author-report discrepancy preserved as historical, not denial or current cursor.",
+    "project_attachment_installation": "INSTALLED_READBACK_20261021",
+    "no_story_change": true,
+    "project_installation_readback": {
+      "status": "INSTALLED_READBACK",
+      "date": "2026-10-21",
+      "project": "S7NS",
+      "method": "Cloud Browser project Sources + Project settings",
+      "attachments": {
+        "boot": {
+          "name": "01_BOOT_AUTHORITY.md",
+          "bytes": 470182,
+          "sha256": "c4c5be51a70b1aac74ac6cdecdc533109600d65b3437ad0a53169b6738d03d5d",
+          "download_exact_match": true
+        },
+        "manifest": {
+          "name": "MANIFEST.yaml",
+          "bytes": 326643,
+          "sha256": "4f2ff659385f02d35883aab9303ee9ca3f72c0ed5f924c5cd36949397ce65cbf",
+          "download_exact_match": true
+        }
+      },
+      "old_attachments_absent": [
+        "01_BOOT_AUTHORITY(7).md",
+        "S7NS_FOUR_APP_WORKFLOW_MANIFEST(5).yaml"
+      ],
+      "settings": {
+        "characters": 7843,
+        "closed_reopened_exact_match": true,
+        "plain_language_and_source_fallback_present": true
+      },
+      "other_sources_preserved": true,
+      "episode_text_changed": false,
+      "story_time_advanced": 0
+    }
+  },
+  "author_selected_E36_E38_revision_20261021": {
+    "change_id": "S7NS_E36_E38_CAST_TRIM_DANIEL_DR_EVIL_20261021",
+    "status": "AUTHOR_SELECTED_PLAN_SAVED_VERIFIED_NO_PLAY",
+    "owner": "continuity/author/S7NS_E36_E38_Cast_Trim_Daniel_DrEvil_20261021.md",
+    "owner_blob_sha1": "093686f376d4c421a34472231788d3dd0c9dbecc",
+    "prior_scoped_character_corrections": "continuity/author/S7NS_R10_KK_Billy_Clifford_Fidelity_Corrections_20261020.md",
+    "editorial": "All seven brainstorm improvements approved; South Park City Wall/Mongolians reference controls wall staging.",
+    "selected_deaths": [
+      "Frylock by Shake-caused acid accident, permanently",
+      "Cartman/Jimmy/Timmy by Lord Starkiller",
+      "K.K by Maul",
+      "Daniel by Tai Lung revenge after independently opting out of restaurant",
+      "Tracy Morgan by adult miniature Brian's deliberate parasite-assisted host theft"
+    ],
+    "Daniel_survival_override": "EXPLICIT_AUTHOR_REVOCATION_OF_DANIEL_ONLY_OLDER_S37_SURVIVAL_GUARANTEE; all others unchanged",
+    "Daniel_knowledge": "Gang initially assumes gallivanting; learns after realistically elapsed days by evidence/body; culprit knowledge requires evidence.",
+    "Brian_latest": "Dr Evil's SCOTTY relationship counterpart in miniature Mini-Me-like physical silhouette; keeps own voice/agency, no biological father-son relation or extra actual Scott/Mini-Me.",
+    "Austin_Powers_character": "EXCLUDED_FROM_FUTURE_PLANS; film research references retained",
+    "first_impressions": "All crossover badasses: consequential hype entrances effective for audio; no manufactured parity or capability inflation.",
+    "revision_dependency": "R8 restaurant Daniel attendance and prepared E39–40 dependent ensemble scenes incompatible with new revision; preserve originals and repair before revised delivery. No occurred deaths or life/inventory/delivery edits by WORK.",
+    "Drive_handoff_id": "1b98368OqDRdoSg1QdeNs-JX_BpdUEPyHOxU1Auk5_XI",
+    "Notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "Airtable_decision_id": "rec8rj0RM6O4wFPix",
+    "Library_plan_id": "libfile_d98f90cd8b9c81918d8d8b1c55b75001",
+    "verification": {
+      "GitHub": "full owner exact text match",
+      "Notion": "new scoped section and newest SCOTTY correction fetched",
+      "Drive": "full content fetched; SCOTTY correction present; raw byte hash not asserted",
+      "Airtable": "exact record ID fetched; newest SCOTTY correction and complete author decision present"
+    },
+    "story_time_advanced": 0,
+    "manuscripts_changed": false,
+    "project_UI_installation": "NOT_CHANGED_OR_CLAIMED"
+  },
+  "Dr_Evil_full_fidelity_owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+  "TPP_author_selected_leadership_20261021": {
+    "change_id": "S7NS_DR_EVIL_TPP_LEADERSHIP_FULL_FIDELITY_20261021",
+    "status": "ENACTED_E42",
+    "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+    "owner_blob_sha1": "1228409d598af2679dfd70dd77d62f92ae1416ea",
+    "leader": "Dr Evil, through meaningful source-compatible resources",
+    "right_hand": "Dutch",
+    "Brian": "SCOTTY relationship role; retains own miniature adult body/voice/agency",
+    "Clifford": "FIELD_ENFORCER_SECURITY_AUTHOR_APPROVED; Dr Evil will gift a real working laser-beam lightsaber",
+    "research": "Scene-level texts from three films, two screenplay drafts, Myers/Roach/costume-designer interviews and supplementary contributor commentary; full audiovisual review not claimed",
+    "resources": "Author selected substantive advantage; exact starting assets and extraction snapshot remain recommendations, not current inventory",
+    "Austin_Powers": "character excluded from future plans; film sources retained",
+    "earlier_cast_plan": "continuity/author/S7NS_E36_E38_Cast_Trim_Daniel_DrEvil_20261021.md",
+    "receipts": {
+      "GitHub": "full source exact text readback PASS",
+      "Airtable": {
+        "id": "reckSUM6E1u8nfin8",
+        "readback": "PASS exact record ID"
+      },
+      "Notion": {
+        "id": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+        "readback": "PASS new section fetched"
+      },
+      "Drive": {
+        "id": "1e_vyM4Qnovn1PejVs16IzLCj-_yY2QRs8t5eMj6gL8Q",
+        "readback": "PASS complete native document text fetched; raw byte hash not asserted"
+      },
+      "Library": {
+        "id": "libfile_ed0dc01cdeb481918ac426b7a00640fd",
+        "status": "saved"
+      }
+    },
+    "manuscripts_changed": false,
+    "story_time_advanced": 0,
+    "Project_UI": "NOT_CHANGED"
+  },
+  "Clifford_laser_lightsaber_20261021": {
+    "change_id": "S7NS_CLIFFORD_DR_EVIL_REAL_LASER_LIGHTSABER_20261021",
+    "status": "GIFT_ENACTED_E42_RETAINED_E50",
+    "giver": "Dr Evil",
+    "recipient": "adult Jack/Clifford Marston",
+    "weapon": "real working lightsaber using real laser beams",
+    "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+    "scope": "Explicit fictional technology; actual possession/acquisition/handoff needs authorized scene; no automatic Force powers or Jedi mastery. Color and precise engineering unselected.",
+    "story_time_advanced": 0,
+    "gift_motive_and_reveal": {
+      "change_id": "S7NS_DR_EVIL_CLIFFORD_VADER_FAN_GIFT_REVEAL_20261021",
+      "status": "ENACTED_E42",
+      "motive": "Dr Evil big fan; has only seen Clifford masked/suited and genuinely mistakes him for actual Darth Vader",
+      "sequence": "Real laser-beam lightsaber handed over and accepted; roughly 1–2 minutes later Clifford sincerely unmasks to thank Dr Evil respectfully face-to-face; Dr Evil discovers truth only then; socially too late to retract freshly accepted gift, Clifford keeps weapon",
+      "protected": "Genuine error and courtesy, no planned scam/mocking present; no magical transfer rule or actual Vader import",
+      "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+      "latest_continuation": "S7NS_DR_EVIL_CLIFFORD_DUTCH_RDR_RELATABLE_BOSS_20261021"
+    },
+    "evidence": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "Dr_Evil_RDR_relatory_boss_scene_20261021": {
+    "change_id": "S7NS_DR_EVIL_CLIFFORD_DUTCH_RDR_RELATABLE_BOSS_20261021",
+    "status": "CHAIN_ENACTED_E42_E44_NO_REPLAY",
+    "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+    "sequence": [
+      "Conceal Vader mistake and wait for Clifford's name",
+      "Jack introduces himself and unsolicited trauma-dumps",
+      "Dr Evil apologetically dismisses him using FAKE important call",
+      "Privately asks Dutch who cowboy dressed as Vader is",
+      "Dutch credits Arthur's RDR2/RDR1 game-origin explanation through actual conversation",
+      "Own shipboard henchmen/team, NOT TPP, research both games during a separate interval",
+      "Next evil-plan meeting: boss tries cringe RDR references to seem cool/relatable and prove prior fandom",
+      "Dutch and Clifford internally cringe but publicly play along because boss"
+    ],
+    "preserved": "Gift stays real and retained; sincere thanks; no admission or public correction resolving the embarrassment",
+    "knowledge": "No automatic full-game future knowledge for Dutch; author-selected meta-knowledge route must occur; research access/results belong to actual crew",
+    "brainstorm": "Call staging, chronology confusion, rehearsal, fact misuse and reaction variants remain PROPOSED, not locked dialogue or performed events"
+  },
+  "TPP_memes_Brian_founder_name_dispute_20261021": {
+    "change_id": "S7NS_TPP_MEMES_SPOILER_BRIAN_FOUNDER_TRADEMARK_20261021",
+    "status": "MEETING_DISPUTE_ENACTED_E44_E45_RIGHTS_UNSETTLED",
+    "owner": "canon/characters/Dr_Evil_Fidelity_and_TPP_Leadership_20261021.md",
+    "prior_eight_suggestions": "APPROVED_CONSTRUCTION_OPTIONS",
+    "meme_knowledge": "Crew supplies actual RDR2 fan memes; Dutch/Jack unfamiliar with memes; recognize own history separately",
+    "Clifford_changes": "unfinished face/body tattoos, slightly bent neck; Dr Evil wrongly assumes source research incomplete; branch history is real cause",
+    "spoiler": "Accidental slip allowed as possibility; precise fact unselected; genuine knowledge consequence cannot be reset",
+    "Brian": "IN_UNIVERSE_FOUNDER_CREATOR_AND_NAME_ORIGINATOR_OF_TPP; recognizes loss of control",
+    "second_meeting": "Dr Evil announces calculated copyright/trademark plan over TPP; provokes Brian's petty founder/name/authority dispute",
+    "legal_effect": "plan announced, not completed proven title/control transfer; no invented universal IP registry",
+    "story_time_advanced": 0
+  },
+  "prepared_same_span_revision_20261021": {
+    "change_id": "S7NS_E36_E38_SHITTY_WALL_REVISED_PLAY_20261021",
+    "status": "DELIVERED_PROVISIONAL_BEFORE_R2_REWORK",
+    "episode_span": [
+      36,
+      37,
+      38
+    ],
+    "same_span_revision": true,
+    "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+    "manuscript_sha256": "018f2a103e18448e15484700d70b2e0e3f78597c0745e26d3684735bee9ff7c1",
+    "manuscript_git_blob_sha1": "9194e35797bdf5d76830ce97ee5072b6d2ae00bb",
+    "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+    "drive_manuscript_id": "1Vj3zjuD8SwhY32O_5mgEuL9EBQVOKXJHmQKebWlMn10",
+    "drive_checkpoint_id": "1Ll9M6Hmu399TCpcsipaZGoKttKLi4NIf1oz0yiQLDgY",
+    "author_acceptance": "NOT_ASSERTED",
+    "next_action": "Preserved historical delivered cut; current revised candidate is Two Threads/Billy R2. No acceptance inferred.",
+    "future_dependencies": "Daniel absent from restaurant and presumed gallivanting. Fatal rematch/discovery and other selected cast cuts/Dr Evil later. Rework dependent E39–40 material before any replay; preserve author-reported delivery discrepancy.",
+    "chat_byte_identity": "NOT_MACHINE_VERIFIED",
+    "delivery_basis": "Whole preceding chat response visible; opening spoon scene and final 'Noxus would have to be considerably more inventive.' line; current user requests specific further repairs."
+  },
+  "prepared_E39_E40_after_new_E36_E38": {
+    "change_id": "S7NS_E39_E40_PREPARED_AFTER_SHITTY_WALL_R2_20261021",
+    "episode_span": [
+      39,
+      40
+    ],
+    "title": "A Place to Wait",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+    "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+    "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "3b35951d42f29b33643b818105e7829f05028c25",
+    "drive_manuscript_id": "18qCfA1-zrgwgP3St_jtYSOm5QAEU1t45YpMuya8Yn9M",
+    "drive_checkpoint_id": "1_Lk4RZvgSpmLBVmQw3XT1bC4SrJJNy8egOYWotcyu7Y",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Prepare episodes39–40 using all four plugins; preparation only.",
+    "next_action": "Continue from complete actually delivered40; do not replay unless requested.",
+    "four_app_readbacks": {
+      "GitHub": true,
+      "GoogleDrive_native_index": true,
+      "Airtable_episode_rows": true,
+      "Notion_latest_section": true
+    },
+    "boundary": "New39–40 candidate deaths/discovery/resources not occurred state until full actual PLAY. Original36–38 R2 already delivered provisionally.",
+    "delivery_reconciliation": "S7NS_E39_E40_R2_CHAT_RECONCILE_20261021",
+    "basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+    "original_preparation_status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED"
+  },
+  "prepared_two_thread_Billy_R2_20261021": {
+    "change_id": "S7NS_E36_E38_TWO_THREADS_BILLY_ONEUP_R2_20261021",
+    "status": "DELIVERED_PROVISIONAL",
+    "episode_span": [
+      36,
+      37,
+      38
+    ],
+    "same_span_revision": true,
+    "author_owner": "continuity/author/S7NS_E36_E38_Two_Threads_Billy_Oneup_R2_20261021.md",
+    "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+    "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+    "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "ddb3fb7d6291b5551117f194b6230fb9206313bd",
+    "drive_manuscript_id": "1GZxyroAb0hYOQ6ywOxxjX93sSjgGrVWlQmd9e-l3xVg",
+    "drive_checkpoint_id": "1M_GPi-bvzX40QL30awEk_Ye3FNBUOoIIeB4dQUt8NRM",
+    "author_acceptance": "NOT_ASSERTED",
+    "next_action": "Continue from this delivered version. Prepared next pair separately.",
+    "continuity_boundary": "Daniel fatal rematch depicted in prepared candidate; gang ignorant until realistically elapsed days/evidence. TPP harbor outcomes absent,82silver unchanged. Frylock/other deaths/Dr Evil later.",
+    "readbacks": {
+      "GitHub_manuscript": true,
+      "GitHub_checkpoint": true,
+      "Drive_manuscript_native_index_exact": true,
+      "Drive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_status": true,
+      "Notion_new_section_hash": true
+    },
+    "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "checkpoint_git_blob_sha1": "c719f39bd220075bdafd637c66fd32271679be34",
+  "prepared_E39_E40_A_Place_To_Wait_R2_20261021": {
+    "change_id": "S7NS_E39_E40_PREPARED_AFTER_SHITTY_WALL_R2_20261021",
+    "episode_span": [
+      39,
+      40
+    ],
+    "title": "A Place to Wait",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+    "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+    "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "3b35951d42f29b33643b818105e7829f05028c25",
+    "drive_manuscript_id": "18qCfA1-zrgwgP3St_jtYSOm5QAEU1t45YpMuya8Yn9M",
+    "drive_checkpoint_id": "1_Lk4RZvgSpmLBVmQw3XT1bC4SrJJNy8egOYWotcyu7Y",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Prepare episodes39–40 using all four plugins; preparation only.",
+    "next_action": "Continue from complete actually delivered40; do not replay unless requested.",
+    "four_app_readbacks": {
+      "GitHub": true,
+      "GoogleDrive_native_index": true,
+      "Airtable_episode_rows": true,
+      "Notion_latest_section": true
+    },
+    "boundary": "New39–40 candidate deaths/discovery/resources not occurred state until full actual PLAY. Original36–38 R2 already delivered provisionally.",
+    "delivery_reconciliation": "S7NS_E39_E40_R2_CHAT_RECONCILE_20261021",
+    "basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+    "original_preparation_status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED"
+  },
+  "current_actual_after_E40": {
+    "evidence": "S7NS_E39_E40_R2_CHAT_RECONCILE_20261021",
+    "scene_end": {
+      "elapsed": "Three nights after restaurant/Tai Lung encounter; discovery on fourth morning, return before dark. WORK itself advances zero story time.",
+      "Sins": "Kaze, Chris exterior, Arthur, loyal male Daynuh/Dana, nonverbal male Mahnuh/Mana and independent K.K at original stream/pear bank. Daniel dead body recovered from lime-cut crusher yard, wrapped and laid on firm ground, not buried.",
+      "Daniel_knowledge": "Gang and BELLY residents now know Daniel is dead by actual discovery/feed. No identification of Tai Lung. Battle damage and another participant's blood/fur are clues, not solved attribution.",
+      "Daniel_custody": "110-silver purse remains fastened to dead body, unopened and not inherited. Kaze carried real spear from yard, now placed beside body. Chris recovered intact bottle, takes one drink at end and retains it in hand; no replenishment/new liquid quantity.",
+      "Chris_Billy": "Chris exterior with headlamp and existing weapons. Billy full-sized inside with Charles, Meatwad, Frylock and Shake. Third-day search physically exchanges to Billy exterior/Chris inside then back that evening; actual feed/banjo routes preserved.",
+      "Kaze": "Deliberately exposes own name and rupture claim to tollkeeper/runner. Tiny spear puncture healed; no armor auto-deployment, no new power/weapon. Keeps prior fortune and cloth rendezvous marker. Does not destroy crime scene.",
+      "Arthur": "Revolver drawn, no shot. Took bunk blanket before departing tollhouse; used it around Daniel. No free ammo/COUNT charge. Existing system unchanged.",
+      "KK": "Alive, woody guest, no blood/bandages. Ordinary stick retained; supports return crossing with rooted weight. Pear tree still standing, empty tub at bank.",
+      "TPP": "Dutch, supported adult Jack/Clifford and conjoined actual Tracy/miniature adult human Brian survive. Cartman/Jimmy/Timmy permanently killed by Starkiller in freight-gate encounter. Bodies left to freight guards, names supplied by Dutch. Survivors take paid three-night back room of net-mender near port, wheelchair-accessible ramp; scene last shown first morning, later routine time not invented as completed new work.",
+      "Starkiller": "First full appearance. Dark-ending post-reconstruction Sith Stalker, custom unstable black blade, source-bounded cart/gate telekinesis and saber cut. Cartman tries to command/recruit, Jimmy tries to stop/help, Timmy attempts escape. Decisive lethal gate action, no detailed child gore/parity/long duel. Takes local coast map toward harbor for transport/information, no allegiance earned or ship acquired.",
+      "Noxus": "Local constable preserves complete Chris-signed order book. Separate real tollkeeper and runner accounts give district captain Kaze's name/description and voluntary rupture claim. Reports travel by longer surviving roads; captain forwards descriptions, keeps garrison at real crossings. No automatic Swain identity knowledge. At Bastion Orra exposes newer ironwork, Swain/Darius guard marked access while search/shoring proceeds; hidden faction/door contents unknown.",
+      "tollhouse": "Seized without fatalities, occupants leave with wage/till box. Kitchen supplies consumed/carried, crossbow/bolts left, bunks blanket acquired. Sins vacate after messenger, no permanent base or cash gain."
+    },
+    "resources": {
+      "common_silver": 2120,
+      "Kaze_personal_silver": 0,
+      "Daniel_personal_silver": 110,
+      "Daniel_silver_status": "UNOPENED_PURSE_ON_RECOVERED_BODY_NOT_COMMON",
+      "TPP_start": 82,
+      "TPP_room": 6,
+      "TPP_food": 4,
+      "TPP_end": 72,
+      "older_TPP_debts": "Unpaid, other older funds unknown separate",
+      "E31_chests": "Both unopened/uncounted",
+      "new_firearm_shots": 0,
+      "ammunition": "No refill, unknown reserves",
+      "new_inventory": "Arthur tollhouse bunk blanket used as shroud; Chris partial flour/onions/pork supplies, finite unknown remainder; camera unchanged. Household peanut butter partly diluted/wasted by Shake, finite remainder not counted.",
+      "new_deaths": "Cartman/Jimmy/Timmy; Daniel death occurred in preceding feature and is discovered here. No adult tollhouse/freight-guard deaths.",
+      "no_old_harbor_import": "No117 theft,199 balance, stolen launch, rescue reputation or Clifford shot."
+    }
+  },
+  "prepared_E41_20261021": {
+    "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "His Own Two Feet",
+    "status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+    "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+    "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+    "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "GoogleDrive_manuscript_native_index_exact": true,
+      "GoogleDrive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_checkpoint_status": true,
+      "Notion_episode_index_hash_checkpoint_links": true,
+      "Notion_author_page_hash": true
+    },
+    "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+    "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback."
+  },
+  "mana_shoplifting_outline_work": {
+    "change_id": "S7NS_MANA_SHOPLIFTING_SEASON3_OUTLINE_20261021",
+    "owner": "continuity/author/S7NS_Mana_Shoplifting_Season3_Integration_20261021.md",
+    "active_outline": "continuity/SEASON3_ACTIVE_OUTLINE.json",
+    "checkpoint": "continuity/work/S7NS_Mana_Shoplifting_Outline_Resume_20261021.json",
+    "status": "AUTHOR_SELECTED_FUTURE_OUTLINE_INTEGRATED_NO_PLAY",
+    "standalone_preview": "ARCHIVE_ONLY_NOT_SEASON_DELIVERY",
+    "story_days_advanced": 0,
+    "project_ui_installation": "PENDING_READBACK"
+  },
+  "E41_rejected_cut": {
+    "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "His Own Two Feet",
+    "status": "AUTHOR_REJECTED_SUPERSEDED_AFTER_CHAT_DELIVERY",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+    "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+    "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+    "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "GoogleDrive_manuscript_native_index_exact": true,
+      "GoogleDrive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_checkpoint_status": true,
+      "Notion_episode_index_hash_checkpoint_links": true,
+      "Notion_author_page_hash": true
+    },
+    "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+    "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback.",
+    "effective_story": false,
+    "reason": "Author intended three-person Mahnuh shoplifting collaboration in41; directly rejectspriorcut;Danieldeathretained."
+  },
+  "E41_replacement_authority": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+  "prepared_E41_Cluck_R2": {
+    "change_id": "S7NS_E41_CLUCK_REPLACEMENT_R2_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "Cluck Around and Find Out",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "1bb3a0098e8d1467afcac0d132fe08a09092d1f4588b6b2335d7a0c97392d2c0",
+    "manuscript_git_blob_sha1": "022304425e01c359b8a987e912711daafebbc8df",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "b9fbfbdfd611bec050a357c1c71c3241589b82f9",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Prior replacement41PLAY completed; current user authorizes42.",
+    "next_action": "Continue with42.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "Drive": "Complete prose/checkpoint match after native terminal-newline normalization; not byte-identical plain-text export",
+      "Airtable_hash_checkpoint": true,
+      "Notion_hash_scope": true
+    },
+    "supersedes": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "boundary": "Replacement41active provisionally; oldHisOwnTwoFeet rejected.",
+    "delivery_reconciliation": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E42_20261021": {
+    "change_id": "S7NS_E42_A_VERY_IMPORTANT_CALL_20261021",
+    "episode": 42,
+    "episode_span": [
+      42
+    ],
+    "title": "A Very Important Call",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt",
+    "manuscript_sha256": "5ae27d3461cb6ea15e5d0d4d74aab5d420930646ef7b02bd5aae1d85bd7a0971",
+    "manuscript_git_blob_sha1": "69390d296c65530f20448f056660f7141fb7a9ab",
+    "checkpoint": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "8a3e74c2052aa173d63c5101830b770107fbdea8",
+    "drive_manuscript_id": "1KLp3EwdFp5kgywi1MdAB55N30ucqsfXHyN5Yh8wVWk0",
+    "drive_checkpoint_id": "1JZg2I4BrLFVg6FowiDPLUSyiy1wiuNtM3K_9Uzxpk2A",
+    "airtable_episode_record_id": "recqTrPfq1QzGkz5O",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit42 already rendered; latest barePLAY nowauthorizes43–44.",
+    "next_action": "Continue43–44; do not replay42 unless requested.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint": true,
+      "Notion_hash_checkpoint_and41receipt": true
+    },
+    "boundary": "Full visible42provisional; originalprepcheckpointunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "current_actual_after_E41": {
+    "evidence": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "time": "Burial duskdiscoveryday4;originday5;duckday6;basketday7;scraps/discoveryday8;cart/day9. No offscreenTPPactivity invented.",
+      "Sins": "Stream/pear camp. Daniel buried above water. Arthur holds unopened110purse separately; Kaze spear; Chris intactcappedbottle. Kaze revisitscrusher yard withoutculpritID. Dana/Mana loyal,KK livingguest.",
+      "Chris_Billy": "Chris exterior entire41;Billyfullsizeinside seesactualheadlamp and speaksbanjo. No newmaterialtransfer orBillyfoodreceipt;thighowed/unfulfilled.",
+      "Mana": "New foodthefthabit;nonverbalcanine.1roastconsumed,ducksharedChris/Mana;basketreturned,scrapsgifted;finalroastreturned. No transferredBillypowers.",
+      "Dana": "Investigates throughobservation/merchantcontact/wrapping;confrontsChris/Billy;physicallystabilizescart toprotectworker;no newform.",
+      "merchant": "Ninebreedingchickens recovered;closedfoodbox secure. Actualworker departsforport withstorage/securityinquiry,not received/contractedyet.",
+      "TPP": "E40 actual72silver,Tracyalive/Brianconjoined,Dutch/Clifford alive;DrEvil future. Rejected41 not active."
+    },
+    "resources": {
+      "common_silver": 2120,
+      "Kaze_silver": 0,
+      "Daniel_purse": 110,
+      "custodian": "Arthur",
+      "TPP_silver": 72,
+      "shots": 0,
+      "E31_chests": "Both unopened/uncounted",
+      "restitution": "Dana promises tosettlefirstroast;unpriced/unpaid,notcashdeduction.",
+      "food": "Firstroast andpartduckconsumed,giftedscrapsconsumed,unknownremainingducknotclaimedstored;finalroastreturned,ninechickensrecovered."
+    }
+  },
+  "prepared_E43_E44_Audience_Participation_20261021": {
+    "change_id": "S7NS_E43_E44_AUDIENCE_PARTICIPATION_20261021",
+    "episode_span": [
+      43,
+      44
+    ],
+    "title": "Audience Participation",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+    "manuscript_sha256": "b5fcfc4b99bd5218986b05394f21204c3a02a8bab669c2266cfab7b164bcc8a7",
+    "manuscript_git_blob_sha1": "1954a969d2c03cfb56a4916644749602905194cb",
+    "checkpoint": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "d795e0507f8ee79901830ba7280d1eafef78f447",
+    "drive_manuscript_id": "1AhzRbwdoBJ_MEfZirL5oTKOna0S_0GlPjuZp_vg4-LI",
+    "drive_checkpoint_id": "1RZ4vAYzUwu2NSbaV0NpK1EzCnI04fKPzdNaGVjPPAOo",
+    "airtable_episode_record_ids": [
+      "recpONsJbx0skpBsc",
+      "recpaBZMK0hWnRDeS"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Latest and reiterated barePLAY; currentdefaultnext43–44.",
+    "next_action": "Render exact whole savedfeature now; reconcileactualdeliverynextinteraction.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "boundary": "Latest actual42.43–44candidate onlyuntilfullresponse.",
+    "delivery_reconciliation": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "current_actual_after_E42": {
+    "evidence": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Sins frame exactly continues final E41 firewood event on ruptureday9. Explicit five mornings earlier depicts previously unshown TPP day4 room extension and host theft. Nextmorning day5 DrEvil arrival/gift/unmasking/fakecall. Closing explicitly returns fourdayslater to same Sins frame, no world reset/replay or automatic new current day.",
+      "Tracy": "Permanently dead through Brian's knowingly continued host theft; body covered with net-mender awaiting handling, unpriced charge promised but not paid.",
+      "Brian": "Separate miniature adult with organic new legs, weak initial gait, cloth covering. Organism seam independently twitches; not cured, mastered, immortal or telepathic. Dutch/Clifford know his culpability. Current final TPP seen leaving briefing for crew clothing; not received yet.",
+      "TPP": "Dr Evil resource-backed leadership negotiated. Dutch direct right-hand/local liaison. Existing stolen ledger retained by Dutch; crew copies actual port headings and broken-road warning. Clifford retains chair/weapons/agency. They board actual working crewed submarine; ordered quarters/food/wash water and wash water actually provided; no dinner or ownership of Earth arsenal asserted.",
+      "gift": "Real working laser-beam lightsaber actually gifted and accepted by Clifford. Demonstrated activation, safe clearance/control explanation and chair strap consume nearly2minutes before sincere unmask/thanks. No Force powers or automatic cutting of all defenses. Hilt secured to chair.",
+      "mistake": "DrEvil sincerely thought masked/suited Clifford was DarthVader. Only after unmask he discovers cowboy, waits for name, hears Jack/Clifford and unsolicited personal trauma. Hides error with unringing fake important call; no confession/retraction. Clifford keeps weapon.",
+      "last_TPP_position": "DrEvil and Dutch privately in briefing room immediately after other departures, last line Who the fuck was that cowboy? Actual Arthur-to-Dutch game-origin conversation NOT yet established; no RDR game claim or crew research retroactively granted.",
+      "Sins": "Endframe same stream camp as41: Chris exterior returns from washinghands; Billy full-size inside sees headlamp and speaks banjo. Daynuh/Mahnuh/Arthur/Kaze outside, KK remains living guest at last known camp, not newly shown. Daniel buried, gear/purse custody retained.",
+      "food_security": "E41 merchant inquiry traveler remains underway/undelivered. No TPP contract/storage operation or collision before protected two-meeting chain.",
+      "others": "Frylock/KK living; selected future cuts remain pending. No unrelated actor travel/encounter introduced."
+    },
+    "resources": {
+      "common_silver": 2120,
+      "Kaze_silver": 0,
+      "Daniel_purse": 110,
+      "custodian": "Arthur, unopened separate",
+      "TPP_start": 72,
+      "room_extension": 6,
+      "TPP_end": 66,
+      "corpse_handling": "Unpriced unpaid charge promised; no deduction or burial invented.",
+      "shots": 0,
+      "E31_chests": "Both unopened/uncounted",
+      "new_equipment": "Clifford accepted actual dangerous laser-beam lightsaber, strap and case. Source-compatible submarine/crew introduced with finite uncounted stores; no bank connection, named film cast, superweapon inventory or unlimited fuel grant."
+    }
+  },
+  "current_actual_after_E44": {
+    "evidence": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Linear from E42 day9menu/firewood frame through day10Arthur/Dutch meeting, night10port return, day11crew visit, day12research delivery, day13second meeting, day15trial delivery. Prior E42 DrEvil question five days before Arthur meeting; no new reset.",
+      "Sins": "Chris sole exterior at final yard, Billy full-size inside sees headlamp and talks banjo. Kaze,Arthur,loyalDaynuh,Mahnuh atshop/yard. KKlivingguest,lastcamp position uncontradicted,not Sin or newarrival. Other BELLY residents unchanged/unshown. RomanceOFF,Briaroffplot,Teemoexcluded,ZidnotSin.",
+      "Daniel": "Dead/buried above stream. Arthur still carries separate unopened110silverpurse. SpearKaze,bottleChris unchanged. Killer unidentified bySins. Dutch now learns actual discovery/burial and offers tolisten forname; no acquiredanswer.",
+      "Tracy": "Dead. Netmender reports burial completed and Dutch visits actual indicated burialground, pays12silverhandling/burialcharge.",
+      "TPP": "DrEvilshipleader;Dutchright hand. Clifford masked atyard; real workinglaserhilt retained and used once tocut ordinary rusted ironlink afterclearance; noForce/universalpenetration. Brian separated organiclegs retained, tailoredcrewclothes acquired, own notebook, organism notcured/forgotten or grantednewpower. Founder/nameownership dispute unresolved; promised consultation,nofiling/righttransfer. Legitimate five-silver firsttrial delivered withtwo crew; no automatic generalterritorymonopoly. Dutch andDrEvil lastaboard/coast route, not transported withyardparty.",
+      "research": "Two actual unnamed existingcrew receivedBillypermission/intake/admission/release, Chriscontrolled existingRDR2 atrealconsole, filmedscreenonly withpermission; interviewedChris forbounded communitymemerecollections andArthur forRDR1. Carryrecording+notes toship. No globalinternet, duplicatecopy, new gameprogress or fullplaythrough asserted. These two nowknowactualBELLY admissionroute/camp, reporttoDrEvilonlyshownmaterial; noautomaticshareofentireinterior/storagesystems/residents.",
+      "knowledge": "Dutch nowknowssourcegamepremise, orderingandJohn/Jackscope. Notallfuturebetrayals/deaths. DrEvil gamefamiliarity learnedaftercrewstudy, sincereVaderbluffnotconfessed. Dutch/Jack hear sourceArthurTB and crew immediatelyclarifiescuredactualArthur; no disease relapse or futurefatalityassertion. Arthur reply confirmswell;CliffordcarriessealedreplynotyetreadbyDutch. Arthur learnsTracy/BrianculpabilityfromDutch. Chris inferssomethingswrongfromBrianslegs/Arthurwarning,notfulltelepathicaccount.",
+      "food": "Initialduck/roast9silverrestitutionpaid by agreedcommonfunds. Merchanttrial5silverpaid. Storageguardedstockallintact. Brian liftscover/dropsscrap/whistlesattemptingsabotage; Chrissees andshutsgate, Billywitnessesandcomments,Daynuhseesaftermath. Mahnuhnotreformed or humanstrategist. Chrisasksgravy atfinal; noreply/receiptassumed. Complimentarybirdrecoveredcovered,notyetreceivedbyDrEvil."
+    },
+    "resources": {
+      "common_start": 2120,
+      "restitution": 9,
+      "common_end": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_shared_purse_start": 66,
+      "Tracy_handling_burial": 12,
+      "TPP_shared_purse_end": 54,
+      "TPP_new_business_receipt": 5,
+      "receipt_custody": "Clifford,separateforcompany;notpersonalshare/profitdistribution",
+      "DrEvil_crew_stores": "Existing finite uncounted, ordinary recorder/notebooks/workclothes/chain used; no infinitefunding orEarthbank",
+      "shots": 0,
+      "lightsaber_activations": 1,
+      "E31_chests": "Both remainunopened/uncounted"
+    }
+  },
+  "prepared_E45_E46_Please_and_Thank_You_20261021": {
+    "change_id": "S7NS_E45_E46_PLEASE_AND_THANK_YOU_20261021",
+    "episode_span": [
+      45,
+      46
+    ],
+    "title": "Please and Thank You",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_FINAL_20261021.txt",
+    "manuscript_sha256": "283a56b3a270c00bfdfa18b602ef859257d70498e1fb261529187472c76e01c4",
+    "manuscript_git_blob_sha1": "26e3ed6b7e98f449e4889248e183eb60d01dc046",
+    "checkpoint": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "3243b85c1b1d402c444f8d1f12fd3a7ece73a718",
+    "drive_manuscript_id": "1DWSjk6zw_5hujjwwWzSNGBhA3Y9KjxPs2wk5aN48Vbc",
+    "drive_checkpoint_id": "1MP6ArqZaDVjkB5zFizuwJ0GLZxLvwlgFS2y0D6VsGA4",
+    "airtable_episode_record_ids": [
+      "rec1dXpVJRGb4VQWt",
+      "recptj157R49poLo3"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "BarePLAY after completed43–44 authorizes45–46 under current two-consecutive-developed-units default. Repeated PLAY while working means finish this same pair; no47+ authorization.",
+    "next_action": "Render exact entire reviewed saved45–46 manuscript. Reconcile delivery only after full response exists; no47 authorization.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "boundary": "Latestactual44.45–46 remainscandidate until complete chat response exists.",
+    "delivery_reconciliation": "continuity/features/E45_E46/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+    "revision_scope": "TPPpassage45R2prepared; unrelatedeventsremain."
+  },
+  "prepared_E45_Founding_Father_R2_20261022": {
+    "change_id": "S7NS_E45_FOUNDING_FATHER_R2_20261022",
+    "episode_span": [
+      45
+    ],
+    "episode_count": 1,
+    "same_span_revision": true,
+    "title": "Founding Father",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_owner": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt",
+    "manuscript_sha256": "5d70134b9ad35c73fa1b8d4a023c621a77f79c71f0e819727f87f3af5c62d05a",
+    "manuscript_git_blob_sha1": "597d29d99a57bbc2a4be168135729ef91c527847",
+    "checkpoint": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "ecaae9487a08758d366f57c7ca8aae12909e52c7",
+    "drive_manuscript_id": "1CRHPYLQohOI8Og3pFfnnPl9r3n6XsTOo17NjLD55_ic",
+    "drive_checkpoint_id": "1PAwzWcBC0JLnESzw3C7GVIEBjx08kD08ckNYPFEgnH0",
+    "airtable_episode_record_ids": [
+      "rec1dXpVJRGb4VQWt"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_status_checkpoint": true,
+      "Notion_hash_scope": true
+    },
+    "next_action": "Delivered; preservepettierdynamic/slowfuturetrajectory.",
+    "scope": "Explicit PLAYepisode45 overrides2-unitdefault. Focused revision of cartreturn/DrEvil/Brian portion of alreadydelivered45–46, not new47 and not repeated delivery/income. Other45–46 events remain valid.",
+    "delivery_reconciliation": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "current_actual_after_E46": {
+    "evidence": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Explicitopening beforeBrianreturncoast/DrEvilbreakfast orients day15morning→day15night Sins thread. GloballatestTPPday16fromdelivered45R2notrolledback. No secondbirth/death/receipt or newlyadvancedday.",
+      "KK": "Permanently killed by Maul after coercive recruitment/withheld stick and actual fought encounter. Root bracing, ironwood hardening, extra/elongated hands, hollows, splinters/canopy, compression, regeneration/distributed vital tissue materially used. Sustained industrial furnace confinement destroys essential whole organism after repeated escape attempts; not a generic single-blade weak spot/fire-instadeath. No viable seed/clone/core escapes. Cooled remains recovered and buried near own purchased pear; ordinary stick laid across ground.",
+      "Maul": "First actual appearance this branch from pre-Ahsoka-duel CloneWarsS7. Forcesavescart for local map/information, recruits KK for independent return/Sidious agenda, coerces and kills. Takes serious wounds/metalleg damage; waits in road shelter with map, cannot instantrepair leg. Kaze follows actual blood/metalfoot evidence and sees him. Maul attacks with Force/saber; Kaze physically overwhelms and kills immediately, uninjured. Body remains broken upper road marked off by localworkers. No crew, later knowledge, power parity or global tracking.",
+      "Sins": "Chris exterior throughout; Billy full-size inside, headlamp and banjo only. Kaze,Arthur,Daynuh,Mahnuh with him; no new membership. K.K. independent living guest until permanent death, no posthumous admission. RomanceOFF/Briaroffplot/Teemoexcluded/ZidnotSin unchanged.",
+      "equipment": "Arthur recovers and deactivates Maul doubleended red saber, wraps control/protects accidentalactivation and retains. Recovers torn local road survey; map use deferred tomorrow. Kaze declines equipment decision tonight. Clifford retains original gift lightsaber secured to chair, no activation this pair. Kaze no new powers, no Ki/Rinnegan/portal/claws; local senses and physical output only.",
+      "knowledge": "Witness knows Maul name from heard introduction; incomplete fight testimony explicitly limited, Arthur records only seen material. Billy sees aftermath through actual headlamp; no reconstructed full fight. Kaze saw fatal aftermath and personally killed Maul, not first encounter; gang not automatically informed on Maul source/Sidious intentions. TPP not yet informed KK/Maul deaths. Dutch receives Arthur actual letter/cure confirmation from Clifford.",
+      "TPP": "DrEvil leadersubresourceowner, Dutchrighthand. Clifford true report. Brian excluded nextdelivery, assigned review with actual recordedattribution. Three recommendations adopted; repeat inquiry unpriced/uncontracted. Initial trademark quarrel now muchpettier, termsonepage deliveredconsiderationonly, noIPfiling/transfer/settlement. DrEvil rejectsautomaticauthority. Brian resents yetfirstadmiration/caughtpinky/collarexperiment. No haircut/nickname/acceptance.",
+      "Brian_body": "Same organicseparateadulttinybody, newlegs awkwardunderactualjumpawayfromfallingframe,noinjury. Organismseam moves undercloth,not cured/controlled. Tracy stilldead; no absolution/forgottenhosttheft.",
+      "Daniel_Tracy": "Both remain dead. Daniel killer still unidentified by Sins; no attribution to Maul/TaiLung via unrelated encounter. Daniel110purse Arthur unopened; spearKaze,bottleChris. Tracy burial12 already paid previouspair.",
+      "unchanged_TPP_arc": "Retain muchpettierDrEvil and Brianinitialadmiration/caughthalfpinky/collarexperiment. No baldhead/MiniMe/acceptanceyet; conditionalfuturelatestauthorownerretained."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "AlreadydeliveredDutch,notpaidagain",
+      "shots": 0,
+      "Clifford_lightsaber": "Unchangedsecuredchair,nofiring",
+      "Maul_saber": "CombatthenArthurswitchesoff/retrieves samehilt; no duplicateinventory",
+      "E31_chests": "Unopened/uncounted"
+    }
+  },
+  "Brian_DrEvil_slow_burn_author_20261022": {
+    "owner": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "status": "AUTHOR_SELECTED_FUTURE_TRAJECTORY",
+    "petty": true,
+    "Scotty_daddy_dynamic_retained": true,
+    "Brian_identity_must_remain": true,
+    "shaved_head": "ACTUALLY_OCCURRED48",
+    "pinky": "Actual45R2caughtinitialhalfgesture; nofullimitation/acceptanceorhaircut.",
+    "MiniMe": "CONDITIONAL_ON_DR_EVIL_CHOSEN_ACCEPTANCE;NOT_YET",
+    "haircut_evidence": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "latest_relationship_refinement": "continuity/author/S7NS_Restaurant_Consequences_Daynah_Anger_Brian_Reversal_20261022.md"
+  },
+  "latest_chat_delivered_episode": 67,
+  "prepared_E46_The_Upper_Road_R2_20261022": {
+    "change_id": "S7NS_E46_THE_UPPER_ROAD_R2_20261022",
+    "episode_span": [
+      46
+    ],
+    "episode_count": 1,
+    "same_span_revision": true,
+    "title": "The Upper Road",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt",
+    "manuscript_sha256": "0b68dcc3ab7d3b453961fac0852d3e7f24494a8b0a05f0d2ae4c4daab770a516",
+    "manuscript_git_blob_sha1": "7490a7704d9aa4967150f432ea2be452fe711671",
+    "checkpoint": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "bea039f0fc806f71a15a8d23afe71da7c749782c",
+    "drive_manuscript_id": "17EnpdlbeEPyBGjHx5pj28fQxycm5KbYGiFe4P3qkMeI",
+    "drive_checkpoint_id": "1qzyUgiv2oAbz6X79KZg-PE9BNXVlob4yGZhdPOV4BcM",
+    "airtable_episode_record_ids": [
+      "recptj157R49poLo3"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit46only; no47+. Single46 recutofalreadydeliveredKK/Maul/Sinsthread, notnewdeaths.",
+    "next_action": "Actual46R2delivered; continue47authorizedseparately.",
+    "delivery_reconciliation": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "current_actual_after_E45_R2": {
+    "evidence": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json",
+    "state": {
+      "chronology": "Same day15cartreturn→day16coast/briefing as priorpair. Later short meetings/work during same day16; no reset or extra shipment. Sins finalday15camp and KK/Maul aftermath preserved; TPP still ignorant their deaths.",
+      "TPP": "DrEvil leadersubresourceowner, Dutchrighthand. Clifford true report. Brian excluded nextdelivery, assigned review with actual recordedattribution. Three recommendations adopted; repeat inquiry unpriced/uncontracted. Initial trademark quarrel now muchpettier, termsonepage deliveredconsiderationonly, noIPfiling/transfer/settlement. DrEvil rejectsautomaticauthority. Brian resents yetfirstadmiration/caughtpinky/collarexperiment. No haircut/nickname/acceptance.",
+      "Brian_body": "Same organicseparateadulttinybody, newlegs awkwardunderactualjumpawayfromfallingframe,noinjury. Organismseam moves undercloth,not cured/controlled. Tracy stilldead; no absolution/forgottenhosttheft.",
+      "knowledge": "Dutch receives same actualArthurwellnessletter once; no new disease. DrEvil doesn't learnunseenKK/Mauldeaths. Clifford seesBrianattention and suppliesdoublemeaning; noomniscientfutureidentity.",
+      "unrelated": "KKpermanentlydead/buriedbySins;MaulpermanentlydeadbyKaze;Arthur holds recoveredhilt/map. Danielkillerunknown. No resurrected/delayed prior outcomes."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Same previouslyshownClifford→Dutch receipt, not+5again. Old54separate.",
+      "shots": 0,
+      "Clifford_lightsaber": "Retainedchairsecured,notactivated",
+      "raygun": "No newgrant/firing",
+      "torpedo_reference": "Structurementionedinboastonly; no loadedarsenal or weaponfiringestablished"
+    }
+  },
+  "prepared_E47_A_Busta_Rhymes_Situation_20261021": {
+    "change_id": "S7NS_E47_A_BUSTA_RHYMES_SITUATION_20261021",
+    "episode_span": [
+      47
+    ],
+    "episode_count": 1,
+    "title": "A Busta Rhymes Situation",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+    "manuscript": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt",
+    "manuscript_sha256": "ed6438f01b36a6ecfeaad8eb0f7c6e72fb442e96d51822727a5b10c9b1878760",
+    "manuscript_git_blob_sha1": "612e0219bc8017d0f1c11833cb425724af891f03",
+    "checkpoint": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "36793ce907a0358b3229af408b19d86d1b55e612",
+    "drive_manuscript_id": "18NU9NFL7gIYENgvAoUXZQ4ZIx7cPKzYz-pedRRi2F1I",
+    "drive_checkpoint_id": "12LVkF2xaeyy7n1Og_HJ8wqpeQP0xOnvnPjCogz2qDK4",
+    "airtable_episode_record_ids": [
+      "recgvNR03U1v7Y9R6"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "DirectPLAY47 only; no48.",
+    "next_action": "Actualcompletepriorchat observed; frozen47preparationcheckpointunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "Brian_Busta_Rhymes_obsession_author_20261021": {
+    "owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+    "status": "HISTORICAL_HEAVY_REPETITION_SUPERSEDED_BY_LATEST_AUTHOR",
+    "prior_slow_burn_owner": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "scope": "Ongoingabsurdassociativeglazing; noactualBusta/lyrics/newbody. DrEvilpettiness/Scotty/Brianidentity/slowfutureMiniMearc retain.",
+    "current_owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+    "current_scope": "Retain taste, substantially reduce use/rest gag; no automatic Busta interjections."
+  },
+  "current_actual_after_E47": {
+    "evidence": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Sins day16morningafter46burial examineactualMaulmap, choosecoastthroughknownroad; actualonfoottravel tolate17morning. TPPday17morningonehorn thenconvergence. No oldscenereplay/newreset.",
+      "Sins": "Kaze,Arthur,Chris,Daynuh,Mahnuh atcoast. Chrissoleexterior,Billyfullinsideheadlamp/banjo. No gangboatboarding. AtendArthur/Dutchtalkbymooringtimbers, Daynuh/Mahnuh/Chrisinshade furtherquay,Kazemovedwitharrivalsdownquay; no newmembers. KKgrave/pear/stickremainstream.",
+      "first_meeting": "ActualKaze/DrEvilfirstface-to-face onquay. CrewrecognizeArthurfromrealresearchvisit andtellDutch. TPP learnKKdeathandMaulname/weapon; inferMauldeadfromKazedismembermentremark, notfullfightmemory. NoVaderbluffexposed orpriorfandomretracted.",
+      "weapons": "ArthurretainsoneMaulhilt/map, controlprotected. Original42giftcontrolcrewmancomparesouterhiltswithCliffordconsent; saysdifferentdesign andmakerunknown. Neitheropened/activated; noForce/newpower/hyperdrive/superweapon/patterncopy. DrEvil deniesknowingMaul andcurrentlyknowsnoreturnroute; noportalgrant. Cliffordkeepsoriginalgift;Kazeasksnewgiftasprovocation, refused.",
+      "new_direction": "Dutchsuggestsoriginaldriver mayknowMaularrivaldirection. Actualnextinvestigationnotperformed; no manufacturedanswer. Dutchagreeslisten andaskArthur beforepassingonSinslocation,includetoDrEvil; notmagicallybindingsecurity. Twoexistingcrewstillknowoldcampandarenotmindwiped.",
+      "TPP": "DrEvil/Dutchretainleadership; Brianstillbarrednextdelivery. No newjob/price/income/nameownershipdecision. New47BrianobsessivelyreferencesrealBusta butactualBustaabsent. His admirationforDrEvilgrowsthroughwatchingstatusmovesandadmittingprofessionallyadmiremultiplepeople. DrEvilnotacceptMiniMe; haircutpending.",
+      "others": "Daniel/Tracy/KK/Maulremainpermanentlydead; DanielkillerstillunknownSins, Dutchhasnoverifiedlead. RomanceOFF/Briaroffplot/DanaMana loyal/ZidnotSin/Teemoexcluded. No automaticworldwideknowledge."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Samepriorreceiptretainednotpaidagain",
+      "shots": 0,
+      "lightsaber_activations": 0,
+      "new_finite_ordinary_use": "Oneactualshiphornblast throughcrewcontrol; ordinarytoolrollfornoninvasiveinspection,neitherunlimitedfuelnortechnologytransfer",
+      "Maul_hilt": "Arthur,one",
+      "Clifford_gift": "Clifford,one",
+      "E31_chests": "Stillunopened/uncounted"
+    }
+  },
+  "prepared_E48_A_Little_Off_the_Top_20261021": {
+    "change_id": "S7NS_E48_A_LITTLE_OFF_THE_TOP_20261021",
+    "episode_span": [
+      48
+    ],
+    "episode_count": 1,
+    "title": "A Little Off the Top",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+    "continued_character_direction": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "manuscript": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt",
+    "manuscript_sha256": "daeb6fed3d3054576e003e54974126431dda527632e3d2f0221830e677541a6b",
+    "manuscript_git_blob_sha1": "9d01a95e431cb972f1144f9cb66900df1a54ef8b",
+    "checkpoint": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "eae786839dc07c15da35a2b8ab3be572004e4ff3",
+    "drive_manuscript_id": "1lGC0XPw-BclW8WEe_AR0eFnOI3bQ3QOuvtQaJ817e_0",
+    "drive_checkpoint_id": "1vBeD98WphI9wSQznDTOHCUV5-7n4Z7cCnpwJpC1Qhck",
+    "airtable_episode_record_ids": [
+      "recPjHMZ4Kd8m3y8A"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit PLAY48 only. No49.",
+    "next_action": "Completeprior48chatobserved;frozenpreparationCPunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "historical_cast_state_reconciled_E48_prepass": {
+    "source": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+    "status": "ALREADY_ACTUAL_DELIVERED39_40",
+    "Cartman": "PERMANENTLY_DEAD",
+    "Jimmy": "PERMANENTLY_DEAD",
+    "Timmy": "PERMANENTLY_DEAD",
+    "Starkiller": "Actualfirstappearanceandfreightgatekillingalreadyenacted39–40. Tooklocalcoastchartanddeparted;laterpositionunknown.",
+    "rule": "Do not repeatcastcut or firstappearance from olderpendingoutline. This corrects pasthistory pointers, not a new48death."
+  },
+  "current_actual_after_E48": {
+    "evidence": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Same day17 afternoon after47quaymeeting. Coast scenes and courier arrival/investigation at distant Bastion crosscut; Swain order must travel and has not reachedcoast. No dayjump or teleported patrol.",
+      "Sins": "Kaze,Arthur,Chris,Daynuh,Mahnuh see local district request for information naming Kaze andChristopherGraham, published from actual earlier reports. Kaze personally underlines ownname and apparent ruptureclaim and leaves message with adulttallyman. No assault/death/arrest. They refillwaterpublictrough and take surviving inland branch toward upperworks driverlead, notyetarrived. Chrissoleexterior;Billyinsideheadlamp/banjo, independentvoice. No newmembership.",
+      "Noxus": "Districtpacket reachesSwain by survivingcourierroute. Learns two names and bounded witnessclaims, originalsignedbook stilldistrictstation. Darius/Swain approve non-suicidalcaptain and send observer/inquiry/conditionalcontainmentorder using actualofficer. No guarantee of forceparity/instantarrest/globalknowledge. Localharborwatch separatelyhears tallyman and sends one man tolookwhichroadSinsused; no confirmedacquisition/combat yet.",
+      "Bastion": "Orra's surveycord deliberatelycut sinceyesterday; guard admits gapforactualdrylamp/late relief. Unlisted newerironfastening littleplate movedfingerwidth. Structuralwedging and Darius holdingouterbracket permit inspection; oilythumbprint and cordsliver recovered. Contents/actor/factionunknown; noMordekaiser/BlackRose/LeBlanc identification or magicalvoice. Plate restoredasfound, Dariuschangeswatch/ordersseparatetimes and filledsparelamps.",
+      "TPP": "DrEvil,Dutch,Clifford,Brian andactualcrew aboard submarine. Brian borrowscrewscissors/razor/mirror, uneveninitialselfcut followedbyconsentingcrewassist; nowbaldwithsameface/collar/organiclegs/organismseam. Actualresearchrecorder makesinternalcompanyintroduction, failedinterruptionthenusabletake, playbackshowsBrianlookingupbothliterallyandadmiringly. No externalpublication/distribution/rightssettlement/newrevenue. DrEvilhasnotaccepted/namedMiniMe;BrianstillBrian.",
+      "equipment_and_knowledge": "ArthurretainsoneMaulhilt/controlprotectedandmap;Cliffordkeepsoriginalgift. Noactivation/opening/newpower/returnportal. Driverleadpending, notknownroutehome. Dutchprivacycommitmentfrom47notrevoked; no passingnewlocation. DanielkillerstillunknownSins, TaiLungnotautomaticallyblamed. No deathnew48;Daniel/Tracy/KK/Maul and39–40Cartman/Jimmy/Timmy remainpermanentlydead.",
+      "others": "RomanceOFF/Briaroffplot/DanaMana loyal/ZidnotSin/Teemoexcluded. No offscreenFrylockdeath or forcednewStarkillerintro."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Samepriorreceiptretainednotpaidagain",
+      "shots": 0,
+      "lightsaber_activations": 0,
+      "new_finite_ordinary_use": "Existingcrewtools borrowedandreturned, ordinaryrazorshave, publictroughwater; existingresearchrecorder uses finiteexistingstorage forinternalreference. No newmachine/infinitefuel/weapontransfer.",
+      "Maul_hilt": "Arthur,one",
+      "Clifford_gift": "Clifford,one",
+      "E31_chests": "Stillunopened/uncounted",
+      "new_deaths": 0,
+      "new_income": 0,
+      "new_spending": 0
+    }
+  },
+  "prepared_E49_Public_Facing_20261021": {
+    "change_id": "S7NS_E49_PUBLIC_FACING_20261021",
+    "episode_span": [
+      49
+    ],
+    "episode_count": 1,
+    "title": "Public Facing",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+    "manuscript": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+    "manuscript_sha256": "b53561a3ee515efd9476a684db20d58246975e62060230888ec2e3b0495c9e8b",
+    "manuscript_git_blob_sha1": "384cccbedb635d12dfb9f11f09a728b3e35edf27",
+    "checkpoint": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "a2c83e1bd5c74af892d8fdfe8bf7ed9c3232a805",
+    "drive_manuscript_id": "1idR-7om7GCuzN2UoOzRfqvsjmlqpKfp_216f0YKy9-A",
+    "drive_checkpoint_id": "1ZQlbf_pudi_FterChbVnEuYjdRpwbZn9EPt8NnkN300",
+    "airtable_episode_record_ids": [
+      "recGPPRQIBdiSOOEy"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "ExplicitPLAY49only.No50.",
+    "next_action": "Complete previous49chat observed; frozenpreparationCP unchanged.",
+    "delivery_reconciliation": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "latest_direct_author_scope_git_blob_sha1": "471e423023cccd99b41d7d1f7b70f46b7b9f26b5",
+  "latest_E49_character_application": {
+    "owner": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+    "status": "AUTHOR_SELECTED_PORTRAYAL",
+    "Dana": "Fullbaselineconversation/instigationrange,notautomaticthirdpersonorlogisticsminimalism.",
+    "Brian": "Ongoingcross-factionverbalattackswithactualaccess/agency,notpassiveidentityerasure.",
+    "BELLY": "3distinctresidentscanpuncturemenace;Billypermissionphysicalexitrequired.49outingpreparednotyetactual."
+  },
+  "historical_BELLY_roster_E33_reconciliation": {
+    "Shake": "ALREADY_ENTERED33",
+    "Frylock": "ALREADY_ENTERED33",
+    "Charles_Meatwad": "Distinctpreexistingresidents",
+    "evidence": "continuity/episodes/E33/S3_Episode_33_Under_New_Management.txt",
+    "rule": "OlderfutureentriesandCharlesShake-rolecomparisonnotactualabsence/conflation."
+  },
+  "current_actual_after_E49": {
+    "evidence": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "Same day17lateafternoon immediatelyafter48roaddeparture. Stopatfirstculvertaboveharborwithinactualquaysightline; watchscoutactuallyfindsmen,returnsforofficer,walksbackup. Briannotteleported; hearsactualKazenamedreportandseesgiantparty,walksup. No overnight or instantlyreachedoldworks.",
+      "Dana": "Baselineunchanged; normalfirstpersonrange, object-specificcraftjudgment, deliberateChris/Kazeinstigation, independenthumor. No gammaform/newpower. MahnuhoutsidewithDaynuh; borrowedboardonlyturned/replaced,notstolen.",
+      "watch": "Actual48harborofficer/scoutmeetlocally, noarmywaveorfirstSwainorderarrival. Kazeacknowledgesrupture/tollhouse; ChrisconfirmsChristopheridentitythroughbanjo, NOT newexplicitGoldenHeronconfession. OfficerhearsthechallengetoSwain, doesnotreceiveitupchaininstantaneously. Destinationwithheld/mapfolded. Noarrest,combat,injury,officersuperpowerortruepowerparity.",
+      "BELLY": "Charles,Meatwad,MasterShake brieflyoutsidebyBillyactualpermission/physicalmouthrelease, notnewSins/prisonescape. Chrisinitialsoleexterior, thencontinuousinversion→Billysoleexterior/ChrisfullinsidewithFrylock.3voluntarilyreenterbyBillysameactualmouthanddrylivingrouting. Allfourresidentsnowinsideagain. No invulnerabilitynewability/deathornewwardenappointment. Charleslimitedliteracyunchanged; no newinterviews.",
+      "stone": "Meatwadactuallyfindsoneordinarysmallstoneonnativeverge, namesitDeathMountain, resistsShakeownershipclaim; BillyphysicallytakesstoneinwithMeatwad. Ordinarylifelessprop, notsentient/supernaturalcharacter,notSinslootshare orsale.",
+      "Brian": "Baldfrom48, tinyadulthumanorganicseparatebody; founder/DJ/Bustaobsession intact. Accompaniesactualcrewstorespriceinquiry, leavesforownstatusplan, namesTPPinfrontoflocalwatchtoclaimnoninvolvement. Merchants/Sins/BELLY/nativewatch/TPP independentlymockhim. ResistsShakeclaim, standsupforownwork, declinesbackdownnotidentityerased. No signedcontract/payment/recruitment/MiniMeacceptance. ReturnstoactualsubmarinereportsownheardSwaininvitation, twoactualnames/questions;TPPnotautomaticallyknowsprivateBELLY.",
+      "TPP": "CrewmanreturnsandreportsBriandevelopedopportunity; DrEvil/Dutch/CliffordaboardhearBrianactualreport. CompanynameintroducedtocoastalwatchbyBrian;notautomaticallycharged/acquitted/officialwanteddesignation. DrEvilpettyandBrianreluctantrolemodelpinkyretained, no formalmentoracceptance.",
+      "Sins_end": "Kaze,Arthur,Daynuh,Mahnuh,Billyoutsidecontinueinlandtowardoldworksdriver; Chrisinside. Driverstillunreachedandnotguaranteedroutehome. ArthurretainsMaulhilt/mapandDanielpurse; Cliffordgiftunchanged.",
+      "other_threads": "Swain/Darius/Orra48reportandhiddenplatetamperingremainpending, notforgottenorautomaticallysolved. No newnamedfactionteleports. DanielkillerunknownSins; Daniel/Tracy/KK/Maul/Cartman/Jimmy/Timmypermanentdeathsretain. RomanceOFF/Briaroffactive/Teemoexcluded/ZidnotSin."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Sameprior5retainednotnewpayment",
+      "new_income": 0,
+      "new_spending": 0,
+      "shots": 0,
+      "lightsaber_activations": 0,
+      "new_deaths": 0,
+      "Maul_hilt": "Arthur,onecontrolprotected",
+      "Clifford_gift": "Clifford,oneunchanged",
+      "E31_chests": "Unopened/uncounted",
+      "ordinary_change": "MeatwadonevergestoneDeathMountain admitted. Canvaspriceinquiryonly, nopurchase/newjob/payout. No rareworkingjunkinvented."
+    }
+  },
+  "prepared_E50_All_In_20261021": {
+    "change_id": "S7NS_E50_ALL_IN_20261021",
+    "episode_span": [
+      50
+    ],
+    "episode_count": 1,
+    "title": "All In",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "manuscript": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+    "manuscript_sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+    "manuscript_git_blob_sha1": "6775a71254249a00a6f60c250c4f753c2ff93f1a",
+    "checkpoint": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "4f93033f7e3581b0a74615dfe58b19eb63ab92af",
+    "drive_manuscript_id": "1Iw9rR3ke_czzG-DSVDeX3Cd-kyZEtPDTMX4WMZD4m5g",
+    "drive_checkpoint_id": "1PCU5cSwq2VLkScefBkvPkFQBGnt4zWqACxrmcvMz8ZM",
+    "airtable_episode_record_ids": [
+      "recgzJP3OJ6uXFMrQ"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit PLAY50 only; no51.",
+    "next_action": "E50 delivered; new WORK audit only. Episode51 requires separate PLAY authorization.",
+    "delivery_reconciliation": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "latest_E50_character_application": {
+    "owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "status": "AUTHOR_SELECTED_PORTRAYAL_AND_STAGED_GAGS",
+    "Brian_scale": "Varied actualtinyhands/feet/climbing/eyeline/weightcomedy, retain adultidentity/body/rolemodel/Busta rules.",
+    "sleep_stage1": "PREPARED50_NOT_CHAT_PLAYED",
+    "sleep_stage2": "PREPARED50_NOT_CHAT_PLAYED",
+    "sleep_stage3": "AUTHOR_SELECTED_FUTURE_UNENACTED_FULL_CHRIS_SHIRT_LASSO_BUTTOCKS_KICK_QUOTE_WAKE_SHORTS_UP_SEQUENCE",
+    "recurrence": "Occasional, no episode/nightquota; actualChrisovernightproximityneeded forstage3.",
+    "Mahnuh_gambling": "PREPARED50_NOT_CHAT_PLAYED; Kaze→Chris→Mahnuh teaching, Daynuhbeerreveal and allin regardlesscards.",
+    "additional_sleepwalking_anecdote": {
+      "source": "Tristan/Kaze's direct real-life account, not Chris's anecdote or recovered independent transcript",
+      "real_sequence": "Tristan on phone → sleepwalking Brian approaches → removes Tristan's LEFT slipper → examines slipper with EYES CLOSED",
+      "status": "SELECTED_FUTURE_ADAPTATION_NOT_ENACTED",
+      "placement": "Additional occasional sleepwalking behavior alongside existing stage2 repertoire; no compulsory episode order",
+      "fiction_witness": "Kaze is natural self-insert adaptation; no unperformed scene/phone acquisition recorded",
+      "limits": "Preserve left side, phone context and closed eyes; do not diagnose cause or add injury/confrontation to the real account"
+    }
+  },
+  "Mahnuh_theft_origin_actual_reconciliation": {
+    "status": "ALREADY_DELIVERED41",
+    "evidence": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+    "rule": "41replacement origin/repetition/ChrisBillycomplicity/Daynuhdiscoveryactual. Oldfutureoutline isdatedhistoricalsnapshot. BroaderTPPcollisionretainsactual42–49andunperformedconditions; no originreplay.",
+    "new_poker_status": "PREPARED50_ONLY"
+  },
+  "latest_post_E50_audit": "continuity/work/S7NS_Post_E50_Ensemble_Audit_Brainstorm_20261021.md",
+  "current_actual_after_E50": {
+    "evidence": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+    "scene_end": {
+      "chronology": "49 day17 afternoon→50 night17 stage1 aboard. Sins camp17, walk18, camp18, reach old works/settlement day19. Stage2 aboard night18 explicitly a one-night lookback; card scene resumes afternoon19. Actual two overnights/two-day journey, no simultaneous distant bodies.",
+      "driver_lead": "Original driver located by existing foreman near wheelwright shed. Confirms Maul appeared across gap during cart danger and learned Kaze's name from driver's rumor; no witnessed previous path, portal, sender or routehome. Kaze learns Maul wasn't originally seeking him. Asked lead is resolved with bounded dead end, not forgotten. Driver permits Arthur to retain same local torn survey; no new map/weapon.",
+      "Sins_end": "At barn drinking house below works afternoon19. Kaze chooses seek actual road toward Swain's capital after local mason identifies official seat; no appointment/actualcapitalarrival or Swain summons. Arthur has open-road information from foreman, map and Maul hilt/control protected, Daniel110purse unopened. Daynuh baseline and Mahnuh canine base unchanged. Chris sole exterior; Billy full-sized interior seeing actual headlamp, speaking banjo. All BELLY residents still inside including lifeless stoneDeathMountain.",
+      "poker": "Kaze teaches Chris actual-money game; Chris shares finite new roll and teaches Mahnuh nose-push through food. Daynuh wakes, searches actual near-yard route, enters bar for beer and finds all3 allin with3locals. Source41 promise bring wandering dog toDaynuh is directly challenged. Chris firstwins8, Mahnuh nextwins8, mason lastwins18; no coercion/cheat, all dedicatedrollcash0 at end. Internal bankroll/borrowing banter not settled into repayment terms; no external gambling debt/credit or collateral bet. Daynuh frustrated, funny and eventually laughs, not stupid/passive or moral lecture.",
+      "Brian_stage1": "First witnessed by DrEvil/Dutch/Clifford night17: sitting asleep, knees repeatedly open/close, hips thrust, effort grunts, wakes on shoulder touch and denies with adjustedposition. Not new wakinggym/no medical diagnosis or parasite cause. Actual tiny-body cloth/bench/eyeline/feet/rung/table-corner comedy.",
+      "Brian_stage2": "Separate night18 actual sleepwalking galley; handles ordinarycloth/spoon/bread/butter, makes spoon-in-bread arrangement, lifts crewcupwithbothhands and spills coldcoffee onshirt, saysHot. Dutch verifies cupcold and removes utensil before bite; wakes,claims cooled, climbs down. No actualburn/fall or new injury/cure. DrEvil/TPP hostile amused response; identity/founder/DJ/Busta/pinky/conditionalMiniMearc intact.",
+      "Brian_stage3": "AUTHOR_SELECTED_FUTURE_UNENACTED: exact Chris shirtlasso/throw/turn/whitehairedhairybuttocks brightness/kick/exactBRIAN_WHAT_THE_FUCK/wake-shortsup-dismissal sequence retained full in newest owner. Requires actual future sharednight/access. No claim Chris saw stages1/2 remotely. Deferral explicitly disclosed in commentary; no fixedepisode51 commitment.",
+      "others": "Swain/Darius/Orra hidden-plate investigation and actual49local report continue as unresolved actor threads; two elapsed days do not imply confirmed order arrival/outcome or freeze all actors. No cutaway/new champion forced. Daniel killer stillunknownSins. Daniel/Tracy/KK/Maul/Cartman/Jimmy/Timmy remain permanentlydead. RomanceOFF/Briaroffactive/Teemoexcluded/ZidnotSin."
+    },
+    "resources": {
+      "common_silver": 2111,
+      "Kaze_personal_silver": 0,
+      "Daniel_purse_unopened": 110,
+      "Daniel_custodian": "Arthur",
+      "TPP_old_purse": 54,
+      "TPP_business_receipt": 5,
+      "receipt": "Same prior5 retained, not paid again.",
+      "new_salvage_discovery": "Four ordinary working brass hinges physically found in existing mixed ironmongery, not a rare artifact/device or new power. Billy releases same4 then Chris sells them.",
+      "sale": "4hinges→6silver+onebeer, actual accepted barter; hinges now keeper, beer consumedDaynuh. No repair service assumed.",
+      "new_dedicated_personal_gambling_roll": {
+        "source_silver": 6,
+        "first_hand": {
+          "Kaze": 2,
+          "Chris": 2,
+          "cordmaker": 2,
+          "mason": 2,
+          "pot": 8,
+          "winner": "Chris",
+          "Chris_unbet": 2,
+          "roll_total_after": 10
+        },
+        "second_hand": {
+          "Kaze": 2,
+          "Chris": 2,
+          "Mahnuh": 2,
+          "mason": 2,
+          "pot": 8,
+          "winner": "Mahnuh",
+          "Chris_unbet": 4,
+          "roll_total_after": 12
+        },
+        "third_hand": {
+          "Kaze": 2,
+          "Chris": 4,
+          "Mahnuh": 6,
+          "mason": 6,
+          "sidepots": [
+            8,
+            6,
+            4
+          ],
+          "pot": 18,
+          "winner": "mason",
+          "roll_total_after": 0
+        },
+        "net_silver": -6,
+        "external_credit": 0,
+        "internal_loan_terms": "Not fixed; bankroll/borrow banter not automatically forgiven or converted to scheduled debt."
+      },
+      "new_income_silver": 6,
+      "new_gambling_outflow_net_silver": 6,
+      "new_cash_spending_other": 0,
+      "shots": 0,
+      "lightsaber_activations": 0,
+      "new_deaths": 0,
+      "Maul_hilt": "Arthur,one",
+      "Clifford_gift": "Clifford,oneunchanged",
+      "E31_chests": "Unopened/uncounted",
+      "ordinary_use": "Chris finite own food morsels reward dog, no new immunity. Two breadpieces/butter/spoon and oldcoffeecup from crewgalley; coffee spills cold, no loss of money/infinitefood mechanic.",
+      "Death_Mountain": "Same single lifeless ordinary stone inside with Meatwad."
+    }
+  },
+  "KK_regrowth": {
+    "status": "AUTHOR_SELECTED_FUTURE_MECHANIC_NOT_ENACTED",
+    "owner": "continuity/author/S7NS_Post_E50_Ensemble_Comedy_Cast_KK_Revision_20261021.md",
+    "actual": "Dead and buried at E50; no sprout yet",
+    "detailed_construction": "PROPOSED"
+  },
+  "work_receipt": "continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json",
+  "current_prepared_episode_count_note": "66–67 already delivered; replay uses existing saved pair. No new68 prepared by this request.",
+  "latest_relationship_TTS_application": {
+    "change_id": "S7NS_POST_E50_TTS_FACTION_BEEF_BRIAN_REBALANCE_20261021",
+    "owner": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+    "status": "AUTHOR_SELECTED_FUTURE_PORTRAYAL_WORK_ONLY",
+    "tts": {
+      "Dana": "Daynah",
+      "Mana": "Mahnah",
+      "historical_manuscripts": "PRESERVED",
+      "voice_test": "NOT_PERFORMED"
+    },
+    "Brian_Busta": "SUBSTANTIALLY_REDUCE_AND_REST_GAG; occasional earned fresh recurrence only, no automatic insertions",
+    "DrEvil_Brian": {
+      "motive": "SOLE PURPOSE OF GETTING CLOSE IS THE ULTIMATE REVERSAL: calculated manipulation/long con",
+      "supersedes": "Earlier permission for genuine affection or deep attachment on Dr Evil's side as motive",
+      "Brian_experience": "Brian's feeling of acknowledgment, acceptance and belonging may be sincere; actual competence can be recognized as part of bait",
+      "development": "Patient convincing closeness earns trust before major personal reversal; ordinary petty humor persists without discharging payoff",
+      "timing_mechanism": "OPEN_NOT_ENACTED",
+      "preserved": "Scotty/daddy; tiny adult Brian founder/DJ and agency; Mini-Me naming remains Dr Evil choice; Busta rest"
+    },
+    "Arthur_Chris_Clifford": "Genuine personal beef; on-sight hazing/bullying, not softened neutral banter; Clifford retains agency/competence and actual physical consequences",
+    "Dutch_Arthur": "Personal resentment: Chris killed Dutch twinBob and Arthur chooses Sins includingChris overDutch after long history. Controlled civility possible, emotional neutrality not.",
+    "DrEvil_Sins": "No inherent personal beef. Kaze and Sins findDrEvil funny; Kaze/DrEvil can side together aboutBrian. TPP members' grievances/objectives cause conflict without universal hatred or blanketalliance.",
+    "Brian_Dutch": "Desperate appeal for support meets conspicuous deliberately distant gaze/nonresponse; vary related calculated abandonment, not obliviousness.",
+    "story_days_advanced": 0,
+    "new_events": [],
+    "episode51_authorized": false,
+    "prior_DrEvil_Brian_wording_before_20261022": "Closeness retains savage deliberate praise/build-up then precise ego destruction; vary implementation; retain tiny adult founder/DJ, Scotty/daddy and conditional MiniMe",
+    "latest_refinement_owner": "continuity/author/S7NS_Brian_Slipper_Sleepwalk_DrEvil_Long_Con_20261022.md"
+  },
+  "audience_TTS_names": {
+    "Dana": "Daynah",
+    "Mana": "Mahnah"
+  },
+  "prior_direct_author_scope_before_Wade_humor": "continuity/author/S7NS_Post_E50_TTS_Faction_Beef_Brian_Rebalance_20261021.md",
+  "latest_Deadpool_humor_direction": {

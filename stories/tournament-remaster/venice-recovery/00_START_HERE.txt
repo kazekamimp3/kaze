@@ -1,0 +1,14 @@
+S7NS NEXT V4 — VENICE SEQUENTIAL PRODUCTION
+
+PRIMARY WORKFLOW (Venice website, one setup):
+1. Unzip this package once in Files. Open a fresh Venice chat. Select Venice Uncensored 1.2 (or the available equivalent selected by you).
+2. Copy all of 01_SYSTEM_PROMPT.txt into the system prompt field. If the field truncates it, use the short system fallback in FALLBACK/ and attach the full system file as an additional reference. Do not use both old V3 and V4 prompts.
+3. In the same conversation enable document/chat memory if available, then upload the ten files in UPLOAD_ONCE. These are already assembled and numbered; do not upload the ZIP itself, the recovery copies, or archive material to the model. Select all ten together if the file picker permits; otherwise upload them as the interface permits. Keep those documents enabled in the same memory scope.
+4. Copy 02_START_COPY_PASTE.txt into the chat once. Thereafter say NEXT. A PARTIAL checkpoint means NEXT continues the same act. COMPLETE means NEXT accepts it and advances. A HOLD is not a completed act. Do not repeat START.
+5. For audio, copy the story fence only. The short checkpoint below it is for continuity, not speech. Save the accepted output in your normal workflow; if the context is lost, the last checkpoint is the recovery record.
+
+IMPORTANT LIMIT: Venice's public material lists ~250,000 characters per document and 128K context / up to 8,192 output tokens for Uncensored 1.2. Venice document memory is chunk-based. A one-time document upload does not guarantee retrieval of every needed passage on every turn. All ten documents here are under the per-document character limit; they do NOT all fit simultaneously in a 128K window. V4 explicitly retrieves the current act and stops if source access is insufficient. A long act can require several NEXT messages. The normal flow requires no new prompts, but if retrieval fails, attach the indicated one numbered file from RECOVERY_ACT_FILES and say NEXT. No guarantee of perfect browser-side state persistence or model compliance. This archive has not been tested in a signed-in Venice session.
+
+The conditional tournament route is preserved, not certified. Read AUDIT/RELEASE_NOTES.txt for real remaining gates. Do not upload audit documents to the active chat; they are for the author or future research. No old original tournament scripts in the active set.
+
+DOCUMENT ROUTE: 00_SERIES_ROUTER plus 9 act volumes. See AUDIT/FILE_INDEX.csv. All 22 acts are in the package. The separate recovery copies are exact packet text, not competing versions.

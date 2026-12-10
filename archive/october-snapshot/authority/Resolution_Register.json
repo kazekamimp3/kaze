@@ -1,0 +1,946 @@
+{
+  "status": "QAPX_20261019_CURRENT_AUTHORITY_LOCAL_REPLACEMENT_CANDIDATE",
+  "authority_order": [
+    "latest explicit author instruction within its scope",
+    "current full owner for the responsibility, qualified by explicit later activation/removal",
+    "actual delivered matching-branch evidence for occurred events; acceptance separate",
+    "unchanged inherited mechanics within scope",
+    "research and historical evidence within recorded scope"
+  ],
+  "workflow_owner": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+  "state_owner": "state/Post_Chris_Restart.json",
+  "conflict_rule": "Resolve dates, branch, scope and actual authority; filename, file order and historical future headings do not decide. Preserve nonconflicting rules. An old register paraphrase cannot replace its full owner. Missing evidence is not a new restriction.",
+  "information_roles": [
+    "canon_and_author_locks",
+    "delivered_facts",
+    "actor_knowledge",
+    "conditional_future_plan",
+    "optional_techniques_and_research"
+  ],
+  "historical_register": "history/owners/authority/Resolution_Register.json",
+  "full_source_responsibilities": {
+    "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md": [
+      {
+        "prior_rule_id": "STORY-20261013-V2",
+        "responsibility": "Episode record, editorial memory, recovered current state and its limited plan consequences",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "STORY-20261013",
+        "responsibility": "current storytelling workflow, selective technique permission, consequence-adaptive plans and latest played-state evidence boundary",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9RC-20261010-DOCTRINE",
+        "responsibility": "global earned storytelling selection",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt": [
+      {
+        "prior_rule_id": "R9C-20261010-CANDIDATE-C",
+        "responsibility": "future actual full performed lullaby lyrics only",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9-CURRENT-BILLY-HAT-20261009",
+        "responsibility": "Billy current hat material and origin",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "SBU42",
+        "responsibility": "Chris and Billy bond origin",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "SBU41",
+        "responsibility": "Billy prehistoric special, song, mother, 4 cards",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md": [
+      {
+        "prior_rule_id": "R9C-20261010-NAR-FAMILY",
+        "responsibility": "Gnar identity alias and Eulalie family fidelity",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "BILLY-20261009-NEWEST",
+        "responsibility": "New author-selected backstory, historic Jesus scene and relationship status",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "canon/characters/chris_catfish_billy_current.md": [
+      {
+        "prior_rule_id": "R9C-20261010-ASTEROID-TWANG",
+        "responsibility": "first banjo indestructibility discovery and unique Godzilla TWANG origin",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9RC-20261010-BELLY",
+        "responsibility": "BOYS CLUB CLEAR MEAT prisoner firewall",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "state/current_state.yaml": [
+      {
+        "prior_rule_id": "R9C-20261010-SPECIAL-CURSOR",
+        "responsibility": "provisional delivered special episodes and flexible audience numbering",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9-CURRENT-B2-PLAYBACK-20261009",
+        "responsibility": "Next PLAY and held corrected B.1 replay",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "BILLY-B1-STATUS-20261009",
+        "responsibility": "Latest delivered-provisional status after IV.3",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "authority/RUNTIME.md": [
+      {
+        "prior_rule_id": "R9RC-20261010-HANDOFF",
+        "responsibility": "next step handoff for completed project work",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json": [
+      {
+        "prior_rule_id": "R9RC-20261010-FORWARD",
+        "responsibility": "33 future episode optional decisions",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/season3/Van_der_Linde_Dutch_Source.txt": [
+      {
+        "prior_rule_id": "R9RC-20261010-DUTCH",
+        "responsibility": "Bob/Jack delivered continuity",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt": [
+      {
+        "prior_rule_id": "R9RC-20261010-CHARLES",
+        "responsibility": "Charles Warden earned future employment",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt": [
+      {
+        "prior_rule_id": "R9RC-20261010-BRUSTA",
+        "responsibility": "Brusta organic parasite vs retired cybernetics",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt": [
+      {
+        "prior_rule_id": "R9RC-20261010-MEATWAD",
+        "responsibility": "Meatwad V.1 survival/arrival",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Billy_Expanded_Causal_Reblock_20261010.md": [
+      {
+        "prior_rule_id": "R9RC-20261010-BILLY",
+        "responsibility": "Billy expanded special construction",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md": [
+      {
+        "prior_rule_id": "R9-R7-SID-ZION-20261009",
+        "responsibility": "Sid/Zion Ice Age soul fusion and future swallowing",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9-R7-GNAR-FAMILY-20261009",
+        "responsibility": "Gnar relationship and prehistoric communication",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "R9-R7-TWO-BUSTA-VISITS-20261009",
+        "responsibility": "First and second future special campfire encounters, Brian armament and upgrades",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt": [
+      {
+        "prior_rule_id": "BILLY-B2-CHARLES-DREAM-20261009",
+        "responsibility": "B.2 Charles / Chris PS9 nightmare versus actual Venlee Black Flag history",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt": [
+      {
+        "prior_rule_id": "BILLY-JESUS-20261009",
+        "responsibility": "Jesus scene and newest Judas line",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "authority/Season_3_SBU_Commit_20261008.json": [
+      {
+        "prior_rule_id": "SBU46",
+        "responsibility": "Commit versus physical installation",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_Billy_Special_Episode_Cards.json": [
+      {
+        "prior_rule_id": "SBU45",
+        "responsibility": "Original S3 46 cards + additional interlude",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_SBU_Gang_Mobility_and_Fidelity_20261008.txt": [
+      {
+        "prior_rule_id": "SBU44",
+        "responsibility": "Gang mobility, fidelity, in-character world",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt": [
+      {
+        "prior_rule_id": "SBU43",
+        "responsibility": "Busta and Brian fictional current and brainstorm menu",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Current_Continuity_Source.txt": [
+      {
+        "prior_rule_id": "C01",
+        "responsibility": "Current continuity",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C10",
+        "responsibility": "Sisters",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/Kaze_Character_Source.txt": [
+      {
+        "prior_rule_id": "C02",
+        "responsibility": "Kaze power removals and combat",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C03",
+        "responsibility": "Kaze voice",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/Chris_Billy_BELLY_Source.txt": [
+      {
+        "prior_rule_id": "C04",
+        "responsibility": "Chris and Billy body/audio/layout",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/Billy_Character_Source.txt": [
+      {
+        "prior_rule_id": "C05",
+        "responsibility": "Billy music and prehistory",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/Chris_Character_Source.txt": [
+      {
+        "prior_rule_id": "C06",
+        "responsibility": "Chris conversational engine and game",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C14",
+        "responsibility": "Earned progression and current Chris serum status",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_Condensed_Outline.txt": [
+      {
+        "prior_rule_id": "C08",
+        "responsibility": "Future schedule",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "S3_AUDIO_COLLECTION",
+        "responsibility": "Latest S3 authoring directions",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "S3_CHRIS_1V1_EYEHOLE_NIMBUS_20261007",
+        "responsibility": "Current Chris signature 1v1 opponent selection",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "S3_CHRIS_1V1_SOUTH_PARK_REEVE_20261007",
+        "responsibility": "Newest approved Chris signature 1v1 opponent roster and South Park portrayal boundaries",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "S3_CHRIS_TRIPLE_RDR_REPLACEMENT_20261007",
+        "responsibility": "Latest explicit user selected Chris signature opponents; full source snapshot and independent-arrival constraints",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_Continuity_and_Crossover_Source.txt": [
+      {
+        "prior_rule_id": "C09",
+        "responsibility": "Imports/travel",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt": [
+      {
+        "prior_rule_id": "C11",
+        "responsibility": "Death Note / White",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Narration_and_Episode_Presentation_Source.txt": [
+      {
+        "prior_rule_id": "C12",
+        "responsibility": "Narrator/agency/condensation",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "S3_1322_DISH_AUDIO",
+        "responsibility": "Latest dish identity and TTS aliases",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "visuals/visual_manifest.yaml": [
+      {
+        "prior_rule_id": "C13",
+        "responsibility": "Visuals and research",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/Daniel_Character_Source.txt": [
+      {
+        "prior_rule_id": "DANIEL-REWORK-20261018",
+        "responsibility": "Approved new artwork; mythic simian identity and Lin Kuei training; Base plus Beast only; retirement of other forms and exclusive techniques; disguise shape-changing scope review; nonconflicting recovery and full personality retained; Sub-Zero as teacher and current bottle unbreakable by follow-up author correction; later accepted Beast adaptation, Bo' Rai Cho training, five-foundation consolidation and all selected Black Myth adaptations including fighting hair duplicates",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C15",
+        "responsibility": "Daniel unconditional situational humor",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C16",
+        "responsibility": "Daniel core speech fidelity and evidence",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "C17",
+        "responsibility": "Daniel additive Jo Koy comedy influence",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Expanded_Cast_Fidelity_Source.txt": [
+      {
+        "prior_rule_id": "C18",
+        "responsibility": "Expanded cast fidelity, coupled duels and source evidence",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt": [
+      {
+        "prior_rule_id": "S3_CHRIS_MICAH_BOBROSS_COLM_HAWKING_20261007",
+        "responsibility": "Newest explicit user-corrected identities and future outcome for Chris duel slots 1 and 4",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "CHRIS_BOB_ROSS_LAST_WORDS_AND_HAWKING_WHEELCHAIR_20261007",
+        "responsibility": "Resolve newest user-authored terminal duel behaviors and older Hawking post-death ordering conflict",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Darkin_Continuity_and_Deployment_Source.txt": [
+      {
+        "prior_rule_id": "DARKIN_WEAPON_CONTACT_NOT_FREE_FUSION_20261007",
+        "responsibility": "Cross-darkin artifact interaction and author fusion question",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": [
+      {
+        "prior_rule_id": "CHRIS_5_DUEL_COMEDOWN_CHARLES_MORPH_BILLY_HAWKING_20261007",
+        "responsibility": "Resolve newest author-selected post-five-duels coda, sign identity, co-body transition, Hawking remains/digestion and fictional celebrity satire without story advance",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "topic_sources/Season_3_Full_46_Card_Master_Plan.txt": [
+      {
+        "prior_rule_id": "AUTHOR_S3_REBLOCK_21_CARDS_FINALE_FRANK_BUSTA_BRIAN_20261007",
+        "responsibility": "Newer explicit Season3 restructure, first four cards immovable, five earned Chris bouts, fictional Hawking expulsion, receipt/PETA gag, Brian Drive fidelity, Briar and final Frank exit; supersedes 15-card plan and III.2 separation",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "AUTHOR_S3_CHRIS_OPENING_EYEHOLES_NIMBUS_BRIAN_EXIT_REORDER_20261007",
+        "responsibility": "Current reviewed 46-card order, linked Eyehole/Nimbus near-death sequence, miniature Brian/full-sized Busta, prior-death return exception, roast/favor/departure and earlier final Frank exit",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      },
+      {
+        "prior_rule_id": "FULL_PLOT_AND_LATEST_FIGHT_CORRECTIONS",
+        "responsibility": "Current prospective plot, separate full retrieval and latest fight outcomes",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "authority/Season_3_ESKETIT_Commit_20261008.json": [
+      {
+        "prior_rule_id": "KAZE-S3-ESKETIT-QAPX-20261008",
+        "responsibility": "Author approval and configuration commitment of this Season 3 release only",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "canon/characters/daniel.md": [
+      {
+        "prior_rule_id": "DANIEL-REWORK-20261018",
+        "responsibility": "Approved new artwork; mythic simian identity and Lin Kuei training; Base plus Beast only; retirement of other forms and exclusive techniques; disguise shape-changing scope review; nonconflicting recovery and full personality retained; Sub-Zero as teacher and current bottle unbreakable by follow-up author correction; later accepted Beast adaptation, Bo' Rai Cho training, five-foundation consolidation and all selected Black Myth adaptations including fighting hair duplicates",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ],
+    "canon/characters/daniel_repertoire.yaml": [
+      {
+        "prior_rule_id": "DANIEL-REWORK-20261018",
+        "responsibility": "Approved new artwork; mythic simian identity and Lin Kuei training; Base plus Beast only; retirement of other forms and exclusive techniques; disguise shape-changing scope review; nonconflicting recovery and full personality retained; Sub-Zero as teacher and current bottle unbreakable by follow-up author correction; later accepted Beast adaptation, Bo' Rai Cho training, five-foundation consolidation and all selected Black Myth adaptations including fighting hair duplicates",
+        "registration_scope": "Historical rule registration; actual current responsibility and availability resolve through current full owner and latest scoped instruction. No event/cursor grant."
+      }
+    ]
+  },
+  "scope_exclusions": {
+    "authority/ENGINE.md": "Full surviving mechanics; older workflow/cursors/survival scheduling are not active procedure. Read relevant full mechanic sections and owning corrections.",
+    "canon/presentation/PRESENTATION.md": "Full surviving presentation detail and optional techniques; doctrine controls current process, duration and permissions.",
+    "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json": "New reset selected plan. Prospective statuses and retelling roles control; no old S3 completion or plan grants current state.",
+    "event/roster.yaml": "Full identity/source snapshot catalog, not current membership or physical attendance. Reset roster/checkpoint controls temporal state.",
+    "state/accepted_events.jsonl": "Preserved historical transaction/evidence journal; old branch events do not automatically apply to reset branch.",
+    "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": "Full ordered beats/mechanics/quotes retained. Old post-Chris-no-retelling scheduling superseded by latest explicit retelling request; old no-return ban superseded by approved later Frank return.",
+    "character_sources/season3/Van_der_Linde_Dutch_Source.txt": "Full twin/Bob/mangoes/unfinished Tahiti painting/Clifford truth and character depth retained; earlier/later scene knowledge distinguished. Old current imprisonment/cash/TPP events reset.",
+    "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt": "Latest explicit Charles-then-Meatwad retelling order overrides old no-replay scheduling. Permanent survival/household correction and exact entrance details remain; old mandatory fatal duel stays retired."
+  },
+  "resolved_availability": [
+    {
+      "id": "KAZE_EARNED_AND_REMOVED",
+      "owners": [
+        "character_sources/Kaze_Character_Source.txt",
+        "canon/characters/kaze_current.md",
+        "canon/characters/kaze_future_progression.md",
+        "topic_sources/Capability_and_Speech_Overrides.txt"
+      ],
+      "decision": "Full psychology/voice retained. Darkin, CASA, BLACKLIGHT/Black Marrow, Warwick-derived senses/recovery, complete Sukuna/Shrine, independent Soul Architecture, right Sharingan/Black Fire, Nightmare and nonconflicting earned physical/energy/adaptation functions remain under full owners. Saiyan/Majin ancestry, Buu package, BLACKCURRENT/all electrical derivatives, Rinnegan/all dependent functions including Swap, and Kaze League demon packages except Nightmare are removed. Earlier Soul Harvest, portals, generic Ki projectiles and extra BLACKLIGHT weapon/elastic combat removals remain. Blood is thick, black and oozing. Matching left Eternal Mangekyo remains proposed; no Susanoo or replacement birth race granted. No story event or clock changed.",
+      "scope_limit": "Availability reconciliation only. Read both full mechanics owners; historical acquisition/use records are not current grants. Do not invent left-eye replacement, Susanoo, Nightmare expansions, loss events or removed-system aliases.",
+      "status": "SOURCE_BACKED_CONFIGURATION_NOT_NEW_STORY"
+    },
+    {
+      "id": "INJURY_AND_PROTECTION",
+      "owners": [
+        "character_sources/Kaze_Character_Source.txt",
+        "character_sources/Chris_Billy_BELLY_Source.txt",
+        "topic_sources/Shared_Combat_and_Power_Rules_Source.txt"
+      ],
+      "decision": "Chosen survivable injury does not lower passive durability or force automatic expanded armor. Kaze regeneration repairs flesh, not equipment. Chris has serum-enhanced healing and heals inside BELLY, slower than Kaze; switching does not itself cure or transfer injury. Explicit immortality/protections and the Frank nonretaliation/protection boundary remain.",
+      "scope_limit": "Do not invent exact Chris rates, grants or persistent impairments after valid healing. No blanket cast survival derived from future appearances.",
+      "status": "SOURCE_BACKED_CONFIGURATION_NOT_NEW_STORY"
+    },
+    {
+      "id": "BILLY_EARNED_BODY_AND_SECURITY",
+      "owners": [
+        "character_sources/Chris_Billy_BELLY_Source.txt",
+        "canon/characters/chris_catfish_billy_current.md"
+      ],
+      "decision": "Current reset-branch body is the 10 ft 6 in / approximately 1700 lb serum baseline; the separate Rick evolution is not yet earned here. One exterior, inactive full-size co-body inside persistent BELLY. CLEAR MEAT passes sight/sound, not air/smell/matter. BOYS CLUB prisoner-origin effects cannot escape indirectly. Storage protection, real intake/custody and Billy-controlled egress remain under full owners.",
+      "scope_limit": "Full owner governs capabilities and resident access; no invented remote swallow, second exterior, extra senses from decorative eyes or unapproved stat upgrade. Latest current status/author correction outranks an obsolete appointment gate. No new appointment or story event created here.",
+      "status": "SOURCE_BACKED_CONFIGURATION_NOT_NEW_STORY"
+    }
+  ],
+  "reset_scope": {
+    "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+    "state_owner": "state/Post_Chris_Restart.json",
+    "plan_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "latest_sequence": [
+      "Eyehole Man",
+      "Mr. Nimbus",
+      "Micah Bell / Bob Ross",
+      "adult Jack / Clifford Marston",
+      "apparent Colm / Stephen Hawking",
+      "Charles Manson transformation and ensuing household fallout",
+      "Meatwad arrival",
+      "T.P.P. formation shortly afterward"
+    ],
+    "opening_detail_owner": "state/Post_Chris_Restart.json#/opening_detail_register",
+    "rules": [
+      "Latest explicit author sequence and detail corrections control. Campfire canon is retained; early Chris/Charles/Meatwad telling is revisited without duplicate effects.",
+      "Every full owner retains permanent character/source scope, while late S3 event descriptions are temporally qualified by the reset checkpoint.",
+      "All old S3 completion, possessions, relationships, body upgrades, injuries, knowledge and dated cursors are inactive unless expressly retained.",
+      "Actual S1–2 and confirmed Specials remain established; old nonretained main events do not revive because they predate the campfire in an abandoned chronology.",
+      "Current outline fully retains selected developments and exact locks; each new event needs actual causation.",
+      "The complete opening owners, not the concise outline alone, govern delivery details."
+    ],
+    "inactive_evidence": {
+      "filename": "THE_SINS_S3_FULL_RESET_WORK_CHECKPOINT_20261017.zip",
+      "library_file_id": "libfile_ec3a97f73924819192192e004e51e39e",
+      "sha256": "2f9e7084a3833b8c419fd0223d53a675b1631bf99d973361d0250b162e17e3db",
+      "scope": "Inactive old Season 3 and exact pre-reset source/rollback snapshot. Not current continuity.",
+      "source_snapshot_directory": "preserved/source_snapshot/",
+      "old_manuscript_directory": "preserved/inactive_old_S3/",
+      "confirmed_specials_directory": "preserved/confirmed_specials/",
+      "index": "PRESERVATION_MANIFEST.json",
+      "readback": "ZIP CRC and exact checkpoint/source hashes verified before saving; Library create succeeded.",
+      "limits": "Recovered standalone E18–45 and versions are preserved. Missing standalone E1–17 are not reconstructed; supplied original history bundles remain intact."
+    }
+  },
+  "kit_choreography_author_correction_20261017": {
+    "authority": "Explicit user approval and sword-only instruction",
+    "mechanic_owner": "canon/characters/kaze_future_progression.md",
+    "retrieval": "canon/characters/s37_kit_application.md#current-capability-retrieval",
+    "workflow": "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+    "story_delta": false,
+    "scope": "Prospective configuration; no episode rewrite; preserve prior author overlays and romance ON",
+    "unresolved_evidence": [
+      "Tahm Kench complete retained reward",
+      "Viego complete retained reward"
+    ]
+  },
+  "outline_reconciliation_20261018": {
+    "scope": "E17 delivered evidence plus later author approvals; supersedes stale opening/current markers, not manuscripts",
+    "state": "state/Post_Chris_Restart.json",
+    "research": "research/GOW_Baldur_Kratos_Fidelity_20261018.md",
+    "installation": "CANDIDATE_NOT_PROJECT_INSTALLED"
+  },
+  "approved_portrayal_patch_20261018": {
+    "authority": "Explicit author proposals and approvals in current conversation",
+    "owner": "canon/presentation/Season3_Approved_Portrayal_Patch_20261018.md",
+    "scope": "Prospective configuration only; no invented facts or completed events",
+    "included": [
+      "accelerated Chris healing",
+      "accelerated Daniel recovery",
+      "quick Chris familiar repairs",
+      "Chris/Kaze craft dynamic",
+      "Manson and Meatwad Inside Job",
+      "TPP distinct comic engines"
+    ],
+    "limits": [
+      "No numerical healing rates or unapproved regrowth",
+      "No camera discovery or gear repair enacted by WORK",
+      "No all-dialogue/performance research certification"
+    ]
+  },
+  "character_removal_20261018": "SUPERSEDED_AS_OF_LATEST_DANA_MANA_REINSTATEMENT",
+  "current_source_exclusion_rule": {
+    "Teemo": "authority/Character_Removal_Teemo_20261019.json",
+    "Dana_Mana": "authority/Dana_Mana_Reinstated_20261019.json",
+    "old_E20_state": "HISTORICAL_CANNOT_OVERRIDE_E32",
+    "no_restore_erased_identity": true
+  },
+  "daniel_rework_20261018": {
+    "authority": "Latest explicit author instructions and prior exact artwork approval",
+    "instruction": "rework daniels visual appearance to that new artwork. and i wanna rework his kit too, beast is his only transformation now. he’s a simian that has trained under lin kuei",
+    "mechanic_owner": "canon/characters/daniel.md",
+    "repertoire_owner": "canon/characters/daniel_repertoire.yaml",
+    "portrayal_owner": "character_sources/Daniel_Character_Source.txt",
+    "visual_owner": "visuals/visual_manifest.yaml",
+    "story_delta": false,
+    "source_revision_status": "APPROVED_WORKING_REVISION_VERIFIED_NOT_PROJECT_INSTALLED",
+    "unsettled": [
+      "Earlier disguise/mobility shapeshifting scope remains held for author decision",
+      "Sub-Zero/Bo' Rai Cho incarnations, timeline and training incidents/order/duration",
+      "Unchosen quantitative ability limits and exact Beast trigger/cost/duration",
+      "Optional ranged spear discharge",
+      "Further author ideas and a dedicated Beast sheet"
+    ],
+    "followup_author_instructions": [
+      "daniels bottle is unbreakable now btw",
+      "he was trained under sub zero",
+      "research what beast gohan does. and think what should daniel should inherit from that."
+    ],
+    "current_bottle_unbreakable": true,
+    "beast_research": "Proposed core adaptation subsequently accepted by the author; optional ranged spear discharge remains unselected.",
+    "later_author_approvals": [
+      "okay i agree with what you said. ... trained under bo rai cho as well",
+      "okay cool. any black myth wukong abilities he should have?",
+      "add all that"
+    ],
+    "confirmed_teachers": [
+      "Sub-Zero of the Lin Kuei",
+      "Bo' Rai Cho"
+    ],
+    "accepted_adaptations": [
+      "qualitative Beast physical/cold amplification",
+      "controlled Beast output",
+      "explosive physical acceleration",
+      "focused physical Beast spear thrust",
+      "Cloud Step concealment and ice decoy",
+      "Rock Solid ice-forearm deflection",
+      "Counterflow integrated interception",
+      "refined existing Immobilize",
+      "A Pluck of Many limited fighting hair duplicates"
+    ],
+    "design_status": "OPEN: author still developing ideas; approved additions are retained without finalizing the full kit."
+  },
+  "sins_kit_revision_20261018": {
+    "status": "AUTHOR_DIRECTED_WORKING_CONFIGURATION_NOT_NEW_STORY",
+    "owner": "canon/characters/s37_kit_application.md",
+    "kaze_removal_owners": [
+      "canon/characters/kaze_current.md",
+      "canon/characters/kaze_future_progression.md"
+    ],
+    "relationship_owner": "topic_sources/Group_Relationships.txt",
+    "weapon_owner": "character_sources/Arthur_Character_Source.txt",
+    "implemented": [
+      "explicit Kaze removals and thick oozing black blood",
+      "reciprocal Daniel/Kaze application",
+      "all-active-Sins retrieval consolidation",
+      "direct Arthur gun/charge/Hypercharge and Chris Critic retrieval",
+      "Saiyan/Majin ancestry and Buu package removed; Darkin, Sukuna/Shrine, Warwick senses and BLACKLIGHT retained; independent baseline preserved",
+      "Arthur complete current mechanics moved into his own source",
+      "wrong-branch E27 current availability removed from all three active Chris/Billy owners"
+    ],
+    "proposed_only": [
+      "matching left Sasuke Eternal Mangekyo Sharingan",
+      "broader organization retaining Darkin, Shrine, Warwick senses and BLACKLIGHT; no further system deletion authorized"
+    ],
+    "history_policy": "No manuscript, episode result, firing tally, acquisition event or clock rewritten. Current availability supersedes historical powers.",
+    "Chris_weapon_owner": "canon/characters/chris_catfish_billy_future.md"
+  },
+  "projectwide_retrieval_revision_20261018": {
+    "scope": "Project-wide structural coverage and source-ownership repair, with targeted semantic reconciliation of verified conflicts",
+    "index_owner": "routing/MASTER_SOURCE_INDEX.json",
+    "existing_workflow_unchanged": true,
+    "single_rule_ownership": "Fold new author changes into current responsible full owners. Update normal routes in the same revision; do not make amendment archaeology the normal path. Historical evidence stays available within its role.",
+    "complete_coverage": 443,
+    "known_repairs": {
+      "scope": "All manifest modules structurally audited; current-rule semantics manually reconciled for the identified conflicts, not a claim of exhaustive line-by-line canon adjudication.",
+      "module_count": 443,
+      "missing_index_before": [
+        "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+        "state/evidence/S3_Reset_Episode_19_20261018.txt"
+      ],
+      "invalid_destination_entries_removed": 33,
+      "stale_current_paragraphs_removed": {
+        "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt": 1,
+        "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt": 1,
+        "character_sources/season3/Van_der_Linde_Dutch_Source.txt": 1,
+        "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt": 1,
+        "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt": 1,
+        "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt": 1,
+        "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt": 1,
+        "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt": 1,
+        "canon/presentation/PRESENTATION.md": 1,
+        "topic_sources/Expanded_Cast_Fidelity_Source.txt": 1,
+        "topic_sources/Factions_and_Retaliation_Source.txt": 1,
+        "topic_sources/Group_Relationships.txt": 1,
+        "topic_sources/Runeterra_World_and_Travel_Source.txt": 1,
+        "character_sources/Sins_Group_and_Reputation_Source.txt": 1,
+        "character_sources/Billy_Character_Source.txt": 1,
+        "character_sources/Chris_Billy_BELLY_Source.txt": 1,
+        "character_sources/Chris_Character_Source.txt": 1,
+        "topic_sources/Chris_Post_Five_Duels_Charles_Hawking_Arc.txt": 1,
+        "character_sources/Daniel_Character_Source.txt": 1,
+        "topic_sources/Narration_and_Episode_Presentation_Source.txt": 2,
+        "topic_sources/Season_3_Construction_Repertoire.txt": 1,
+        "topic_sources/Season_3_Continuity_and_Crossover_Source.txt": 1
+      },
+      "old_branch_E27_headers_removed": [
+        "character_sources/Billy_Character_Source.txt",
+        "character_sources/Chris_Character_Source.txt"
+      ],
+      "new_declared_reference_edges": 192,
+      "Frank_wrong_branch_front_removed": true,
+      "indexed_modules": 443,
+      "complete_entries_verified": 152,
+      "sectioned_modules": 443,
+      "section_entries": 12365,
+      "final_missing_index": [],
+      "final_missing_dependency_targets": 0
+    },
+    "limits": "Structural reachability is verified for every module. This is not certification that every inherited prose clause has undergone exhaustive semantic adjudication; further concrete contradictions must be corrected in the responsible owner, not hidden by another override."
+  },
+  "current_responsibility_routes": {
+    "current events, roster, resources and branch": [
+      "state/Post_Chris_Restart.json",
+      "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+      "state/evidence/S3_Reset_Episode_19_20261018.txt"
+    ],
+    "authority and exclusions": [
+      "authority/Resolution_Register.json",
+      "authority/Character_Removal_20261018.json"
+    ],
+    "storytelling procedure and narration": [
+      "canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md",
+      "canon/presentation/PRESENTATION.md",
+      "topic_sources/Narration_and_Episode_Presentation_Source.txt"
+    ],
+    "all character and topic complete-owner lookup": [
+      "complete_sources/ACCESS_INDEX.json",
+      "routing/MASTER_SOURCE_INDEX.json",
+      "derived/OWNER_SECTIONS.yaml"
+    ],
+    "active Sins kits and available choices": [
+      "canon/characters/s37_kit_application.md"
+    ],
+    "Arthur guns, shotgun, artillery, full charge and Hypercharge": [
+      "character_sources/Arthur_Character_Source.txt"
+    ],
+    "Chris rifle, Critic, revolvers and ammunition": [
+      "canon/characters/chris_catfish_billy_future.md",
+      "character_sources/Chris_Character_Source.txt"
+    ],
+    "Billy, shared body, BELLY and custody": [
+      "character_sources/Chris_Billy_BELLY_Source.txt",
+      "canon/characters/chris_catfish_billy_current.md",
+      "character_sources/Billy_Character_Source.txt"
+    ],
+    "Daniel full kit and approved artwork": [
+      "canon/characters/daniel.md",
+      "canon/characters/daniel_repertoire.yaml",
+      "visuals/visual_manifest.yaml"
+    ],
+    "Kaze current body, eyes, powers and psychology": [
+      "canon/characters/kaze_current.md",
+      "canon/characters/kaze_future_progression.md",
+      "canon/characters/kaze_psychology.md"
+    ],
+    "relationships, ensemble and agency": [
+      "topic_sources/Group_Relationships.txt",
+      "canon/characters/global_originals.md",
+      "topic_sources/Ensemble_Scene_Application.txt"
+    ],
+    "combat, power interactions and fatal outcomes": [
+      "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+      "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt"
+    ],
+    "world, travel and information propagation": [
+      "topic_sources/Runeterra_World_and_Travel_Source.txt",
+      "topic_sources/Reputation_Propagation.txt",
+      "topic_sources/Season_3_Travel_and_Information_Ledger.json"
+    ],
+    "factions, retaliation and street politics": [
+      "topic_sources/Factions_and_Retaliation_Source.txt",
+      "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt"
+    ],
+    "Darkin continuity and deployment": [
+      "topic_sources/Darkin_Continuity_and_Deployment_Source.txt"
+    ],
+    "crossover snapshot and world fidelity": [
+      "topic_sources/Crossover_Entry_and_Snapshot_Source.txt",
+      "reference/imported_snapshot_fidelity.md",
+      "topic_sources/Expanded_Cast_Fidelity_Source.txt"
+    ],
+    "conditional future outline and selected developments": [
+      "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "event/objectives.yaml"
+    ],
+    "vehicles, Subaru, X-wing and R2": [
+      "topic_sources/Chris_Subaru_XWing_R2_and_Parallel_Stories_20261009.txt"
+    ],
+    "Kaze adult romance and solo scheduling": [
+      "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "state/work/Kaze_Solo_Romance_20261018.json",
+      "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+      "state/episodes/Season_3_Episode_20_Checkpoint_Current.json"
+    ],
+    "Female roster life, adult identity, romance retrieval": [
+      "state/work/Female_Roster_Restoration_20261018.json",
+      "reference/Female_Roster_Audit_20261018.json",
+      "canon/relationships/Kaze_Adult_Romance_20261018.md",
+      "research/Female_Roster_Romance_Review_20261018.md"
+    ],
+    "QAPX latest current author instructions": [
+      "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "authority/Character_Removal_Teemo_20261019.json",
+      "authority/Dana_Mana_Reinstated_20261019.json",
+      "state/E32_Current_QAPX_20261019.json"
+    ]
+  },
+  "solo_romance_revision_20261018": {
+    "status": "AUTHOR_CONFIGURATION_APPLIED_TO_SAVED_REPLACEMENT_SET_NOT_PROJECT_INSTALLED",
+    "date_honolulu": "2026-10-18",
+    "mode": "WORK_NO_PLAY",
+    "story_days_advanced": 0,
+    "new_story_events": [],
+    "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+    "latest_delivered_episode": 20,
+    "next_episode": 21,
+    "episode20": {
+      "owner": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+      "evidence": "state/evidence/S3_Reset_Episode_20_20261018.txt",
+      "sha256": "12c91032405edf9c8aae912d55f52d66481d6e4ecdf151e02f8727ce27905d58",
+      "archive_library_id": "libfile_a4939b5aa8d081918d5299f5a794e769"
+    },
+    "focus": "Kaze solo adventures with Briar; ensemble narrative hold",
+    "KAZE_ROMANCE_ENABLED": true,
+    "romance_owner": "canon/relationships/Kaze_Adult_Romance_20261018.md",
+    "Briar_history": {
+      "hookups_completed": 1,
+      "source": "E16 Revised / E19 matching checkpoint relationship_history_E16",
+      "exclusive_or_committed": false,
+      "membership": "independent companion"
+    },
+    "pending_author_choice": {
+      "question": "Restore the old automatic-attraction/perfect-recognition/guaranteed-success package too, or keep character-led responses while restoring the fuller relationship mechanic?",
+      "current_default": "Character-led responses; romance ON and persistent relationship continuity already restored."
+    },
+    "historical_recovery": {
+      "file": "01_MAIN_SEVEN_CURRENT_CANON_v2.11.1.txt",
+      "library_id": "libfile_f9e48f0a231c8191b75182b9f66696e2",
+      "read_lines": [
+        704,
+        808
+      ],
+      "section": "KAZE ROMANCE MECHANIC — COMMITTED SIDE-SYSTEM",
+      "first_commit_file": "KAZE_ANIME_MAIN_SEVEN_CANON_v2.8.0(1).txt",
+      "first_commit_library_id": "libfile_f33c6f946100819187b2e63f271ad50d"
+    },
+    "not_restored": [
+      "Old branch partner ledger, relationships and pregnancies",
+      "Removed Kaze powers and anatomy",
+      "Automatic attraction/success and perfect attraction sensing pending choice",
+      "Isolde’s erased romance/pregnancy and superseded partner histories; her living return is now authorized separately"
+    ],
+    "preservation": "Original attached physical sources and manifest in rollback. Exact E20 manuscript/checkpoint unchanged. Existing complete character owners remain except scoped current behavior/routing edits.",
+    "installation": "No live Project source/instruction mutation performed by this task.",
+    "latest_roster_romance_update": "state/work/Female_Roster_Restoration_20261018.json",
+    "female_roster_audit": "reference/Female_Roster_Audit_20261018.json",
+    "review_owner": "research/Female_Roster_Romance_Review_20261018.md",
+    "latest_author_instruction": "NO PLAY. Research Gwen/Tristana/Camille; strengthen sustained reciprocal adult chemistry; audit female roster; restore deceased female roster life status.",
+    "permanent_character_pins": {
+      "Tristana": "18, explicit author setting recovered Sep10; no prior romance/death imported",
+      "Gwen": "Previously selected adult romantic portrayal; no invented numerical age or old partner event"
+    }
+  },
+  "female_life_revision_20261018": {
+    "status": "AUTHOR_APPROVED_CURRENT_LIFE_OVERRIDE_SAVED_NOT_PROJECT_INSTALLED",
+    "mode": "WORK_NO_PLAY",
+    "effective_boundary": "After delivered S3 E20; no elapsed story time or new scene",
+    "instruction": "Restore deceased female roster characters except Grayson, Sky Young and Cassandra Kiramman, who remain dead by latest explicit author instruction.",
+    "scope": "Named/individually identified women in the retained project rosters and living-world reference catalog. Broad rule also covers a later-verified female roster death; it does not invent missing people, unrecorded deaths, unnamed family membership, extra imports or an inactive actor’s S3 selection.",
+    "confirmed_current_branch_dead_now_living": [
+      "Samira",
+      "Vi",
+      "Jinx",
+      "Caitlyn Kiramman",
+      "Ambessa Medarda"
+    ],
+    "additional_explicit_living_pins": [
+      "Isolde",
+      "Norra",
+      "Tristana"
+    ],
+    "additional_pin_explanation": "Isolde’s standing dead lock is superseded. Norra/Tristana have conflicting historical-branch death material: set living now without asserting those obsolete deaths occurred in this reset. Tristana’s age18 is retained separately.",
+    "source_historical_or_phase_dependent_returns": [
+      "Felicia",
+      "Quilletta Varn",
+      "Catherine",
+      "Grena",
+      "Kalkia",
+      "Avarosa",
+      "Serylda",
+      "Setaka",
+      "Shadya",
+      "Kassadin’s wife",
+      "Renni",
+      "Maddie Nolen",
+      "Amara",
+      "Elora"
+    ],
+    "conditional_rule": "These source-history/phase-dependent women are available living under the author override if a death would otherwise remove them. This does not falsely certify every source death as a played event in the branch. Disappearance/uncertain fate is not rewritten into a confirmed death.",
+    "mechanism": "Author-level continuity amendment, not a power performed by Kaze or another actor. No resurrection scene, ritual, new ability, source-world history rewrite or secret mastermind is established.",
+    "presentation": "Living return approved, offstage placement unassigned. PLAY remains forbidden until requested. Before staging any return, use the individual source and select a physically coherent point of entry; do not materialize a crowd in BELLY.",
+    "memory": "Returnees retain memories actually acquired before their last confirmed consciousness in this branch. No old S3 outcomes, superseded romances, death-gap surveillance or E20 knowledge granted.",
+    "relationships": "Preserve confirmed retained S1-S2 and current S3 relationships. Do not restore an erased partner ledger or pregnancy. No default forgiveness, attraction, allegiance, membership or consensual intimacy is granted by revival.",
+    "property": "Keep actual custody and consequences. In particular Samira returns without duplicating guns or sword held as Sins loot. No second copy of any unique item, new money, healing technique or earned upgrade.",
+    "body": "A return removes fatal incapacitation sufficiently to be alive, not all lasting scars, disabilities or source body traits. Already-active undead/spirits/Darkin are not automatically humanized, unbound or replaced.",
+    "world": "Past deaths and surviving witnesses’ grief, fear, anger, institutions and crimes remain historical. Knowledge of return requires actual contact or credible transmission; no automatic office restoration. No source mother’s return erases her child’s upbringing.",
+    "pregnancy": "Isolde’s erased pregnancy and old Kaze relationship remain absent. No restoration creates pregnancy.",
+    "male_and_erased_characters": "No male death/identity removal superseded; latest character-removal owner remains controlling outside this female-life override.",
+    "future": "One current restoration instruction, not permanent immortality or an automatic future respawn rule.",
+    "evidence": {
+      "Vi_Jinx_Caitlyn_Ambessa": "state/Post_Chris_Restart.json retained_world.deaths; topic_sources/Season_3_Continuity_and_Crossover_Source.txt retained XV.3 accounting",
+      "Samira": "E14 death; E19 matching clerk report body moved, destination unknown",
+      "Grayson_Sky_Cassandra": "state/evidence/pre_update_selected_state.yaml native_actors records; state/evidence/s37_delivered_continuation.md; retained II.1/II.2 and repaired VII.2 / later Council amendment",
+      "Isolde": "reference/runeterra/core.md explicit dead lock; champion_appendix isolde record",
+      "Norra_Tristana": "Older archive deaths are provenance; no forced import of obsolete branch killings"
+    },
+    "explicit_exceptions_remain_dead": [
+      "Grayson",
+      "Sky Young",
+      "Cassandra Kiramman"
+    ],
+    "exception_precedence": "The three named exceptions override the earlier blanket restoration everywhere. They are not candidates for a living return, clone or replacement body."
+  },
+  "noxus_solo_latest_author_20261018": {
+    "owner": "state/work/Kaze_Solo_Romance_20261018.json",
+    "opening": {
+      "planned_region": "Noxus",
+      "episode": 21,
+      "opening_status": "PLANNED_NOT_PLAYED",
+      "exact_E20_endpoint": "Kaze/Briar inside BELLY; Billy on Zaun service road after Rivermark. E20 remains unchanged.",
+      "transition": "Open the solo in Noxus, establishing briefly how Kaze and Briar left the E20 position and traveled there. Account for egress, actual transport, elapsed time and carried gear/portrait custody. No unexplained teleport or retroactive E20 relocation.",
+      "locale": "Choose a causally supported Noxian locale at PLAY; region choice does not establish capital, lodging, invitation or encounter.",
+      "route": "Other regions remain available through geography, choices and consequences; no compulsory regional tour."
+    },
+    "world_clock": {
+      "checkpoint": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+      "mode": "Narrative focus pause only; world time and consequences continue.",
+      "rules": [
+        "Follow Kaze and Briar without routine ensemble/TPP cutaways. Do not fabricate convenient offscreen Sins missions, sales, upgrades, romances or resolved debts.",
+        "Track elapsed time for the whole world. Witnesses, travel, reports, contracts, enemies and institutions can continue acting causally; Kaze can face consequences of his own and the other Sins actions.",
+        "Keep last witnessed party positions/resources as last-confirmed evidence, not a time-stopped world. When offscreen developments become relevant, establish actual cause, timing, knowledge and means; no retrospective invented proof.",
+        "Do not freeze or rewind deadlines to protect the gang. TPP rent and other obligations remain live clocks; no default payment, eviction or rescue is established by this WORK update.",
+        "Recognizable association can attract scrutiny or mistaken accusations, with a credible evidence chain. No universal omniscience, obligatory revenge parade or automatic collective guilt.",
+        "On reunion reconcile the single elapsed timeline and unresolved property/debts. Other Sins keep their own selected confrontations and agency."
+      ]
+    },
+    "region_owner": "reference/Female_Champion_Regions_20261018.json",
+    "life_exceptions": [
+      "Grayson",
+      "Sky Young",
+      "Cassandra Kiramman"
+    ],
+    "no_play": true
+  },
+  "briar_first_meeting_latest_author_20261018": {
+    "status": "LATEST_AUTHOR_CORRECTION_SAVED_NOT_LIVE_INSTALLED",
+    "mode": "WORK_NO_PLAY",
+    "author_instruction": "Kaze and Briar never met. Briar is the first female he meets in the solo and they hook up soon.",
+    "scope": "Prospective solo continuity override. The correction supersedes Kaze/Briar shared history without restarting the season or erasing unrelated world consequences.",
+    "current_relationship": {
+      "met": false,
+      "hookups_completed": 0,
+      "shared_memories": [],
+      "exclusive": false,
+      "companion_already_joined": false
+    },
+    "opening": "Kaze begins the solo in Noxus. Account briefly for his travel from E20 Zaun/BELLY. Briar is the first woman he encounters in the new solo; she is not already traveling with him at its opening.",
+    "briar_placement": "Noxian source affiliation retained; exact first-meeting location established during PLAY. No prior shared BELLY residence, joint travel, introduction, private joke, portrait gift, carrying familiarity or actor knowledge carried forward.",
+    "selected_development": "First meeting, reciprocal flirting and growing chemistry, then a mutually chosen hookup early in their developing connection; do not indefinitely postpone. Follow with Briar accompanying Kaze and remembered relationship development. No scene, consent or elapsed time has yet occurred.",
+    "presentation": "Adult characters; suggestive dialogue, voluntary intimacy confirmed non-graphically or off-page, distinctive aftermath. Do not narrate explicit sexual acts or erotic act-by-act dialogue.",
+    "permanent_character_sources": "Keep Briar adult character portrayal, blood-magic identity, psychology, kit and autonomy. Preserve author selection that she stays after any eventual voluntary gang admission; no membership already earned.",
+    "historical_text": "Preserve delivered E16 Revised through E20 and matching checkpoints unchanged as exact evidence. Their Kaze/Briar contact, intimacy, companionship and dependent possessions/knowledge are superseded in the active prospective continuity. An unchanged historical file is not authority to reimport that shared past.",
+    "world_consequences": "All independent Sins crimes, killings, thefts, debts, witnesses and faction consequences remain. Do not erase the world to reset a relationship. A Briar-specific motive or private exchange from a superseded scene cannot be reused as actor knowledge.",
+    "property_reconciliation": {
+      "Briar_cash": "Do not grant the old personal34-silver balance. Of E20 stolen270 silver, the20 formerly assigned to Briar is now unassigned common cash retained in BELLY; no transfer or extra cash is created. Her older independent14-silver source is not imported without independent support. Other E20 shares remain.",
+      "portrait": "No Kaze/Briar portrait gift or custody is established under this correction. Preserve the historical record; do not grant or duplicate it. Unrelated paintings, including unfinished Tahiti, remain.",
+      "Briar_equipment": "Only source/permanent-author equipment valid before first contact; no old relationship-earned gifts or travel gains."
+    },
+    "evidence_precedence": "Read this owner before E16–E20 checkpoint relationship/location claims for Briar. Apply the limited override to the immutable evidence; leave unrelated facts intact.",
+    "story_days_advanced": 0,
+    "new_episode_generated": false
+  },
+  "current_author_scoped_overrides_20261019": {
+    "author_cutover": "authority/QAPX_After_E32_Author_Override_20261019.md",
+    "state_overlay": "state/E32_Current_QAPX_20261019.json",
+    "deleted_identity": "authority/Character_Removal_Teemo_20261019.json",
+    "restored_members": "authority/Dana_Mana_Reinstated_20261019.json",
+    "post_E32_story_cursor": "E32 DELIVERED_PROVISIONAL; E33 NEXT UNWRITTEN",
+    "full_github_owners": "Read latest already-saved GitHub direct owner content when local original bundle differs; no lower-priority old snapshot grant",
+    "installation": "LOCAL_PREP_ONLY_AWAITING_PROJECT_ATTACHMENT_READBACK",
+    "work_time_delta": 0
+  }
+}

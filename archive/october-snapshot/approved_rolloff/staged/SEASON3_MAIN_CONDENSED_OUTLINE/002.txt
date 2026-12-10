@@ -1,0 +1,354 @@
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#X.5",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Vecna operation payoff",
+          "proposed_action": "Finish the confrontation over the connected footholds. Destroy the demonstrated connecting mechanism, preserve the return route long enough for the actual rescue party, and show the concrete contraction of his reach in the living world. Vecna loses this established operation; his personal fate is reserved for source-supported encounter drafting.",
+          "continuity_and_exit": "The existing coercive operation receives its own resolution. Fiddlesticks is not a Vecna disguise or replacement boss, and its identity gate remains independent. Do not conflate the two operations for convenience.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "X.5",
+          "exact_source_exit": "The present coercive operation is resolved. Fiddlesticks remains explicitly unfulfilled unless its independent identity gate has genuinely been resolved; no cosmetic stand-in counts."
+        }
+      ],
+      "protected_gates": [
+        {
+          "source_card": "X.5",
+          "gate": "Recorded total assimilation conflicts with an independent current actor. Explicit branch identity resolution is required, not invented by this plotting pass."
+        }
+      ]
+    },
+    {
+      "proposed_public_episode": 32,
+      "title": "Pick the Job, Then Do It",
+      "source_cards": [
+        "XI.1",
+        "XI.2"
+      ],
+      "story": "The Noxian breach carries straight into the struggle over the facility’s control capability. Finite gains, injuries and the bearers’ independent choices expose incompatible patron interests.",
+      "compression": "Start the operation without a whole episode of preparation. One breach, one developing facility crisis, no return to base for another explanation.",
+      "vecna_integration": "Carry material consequences of the Vecna campaign without reopening it or making him the hidden owner of Noxian motives.",
+      "preserved_source_cards": [
+        {
+          "number": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "title": "PICK THE JOB, THEN DO IT",
+          "cast": [
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Swain",
+            "LeBlanc",
+            "Magneto",
+            "Maul",
+            "Riddick",
+            "Riven",
+            "Lord Starkiller",
+            "Deadpool",
+            "Dutch"
+          ],
+          "duels": [],
+          "causal_input": "The Sins return with personally gathered evidence, stolen supplier assets and a disrupted network. Noxus has not paused; the private patron has moved its facility, hired replacements and lost contracts during their voyage.",
+          "main_beats": [
+            "The return journey occupies real days. Existing Noxian actors have bounded continuing tracks: Magneto protects a chosen community, Riddick pursues freedom of movement, Riven opposes coercion, Maul seeks leverage, Starkiller refuses a new master, and Deadpool demands a genuinely owed fee.",
+            "The gang picks a specific facility and material capability to destroy, not a vow to liberate all Noxus. Negotiated access with independent allies includes refusal and real compensation or shared interest.",
+            "Kaze tries theatrical unpredictability to destabilize a negotiator, then genuinely becomes offended and destroys something they wanted intact. He knows the cost and does it anyway. His family changes the approach instead of excusing it as perfect hidden strategy.",
+            "The assault begins in this episode. Use the evidence-backed doors, routes, guards and holdings identified through actual reconnaissance, with any new layout established on arrival rather than retrospective omniscience.",
+            "LeBlanc chooses which operation to abandon and which to defend. A real abandoned laboratory is a loss, not an after-the-fact claim that the gang carried out her intended plan."
+          ],
+          "planned_exit": "The main Noxian climax begins with an actual breach and finite gains/losses. No pre-fight meeting occupies the whole episode.",
+          "consequential_secondary": "Thor and Yormungander continue at their own coast; a true route closure affects military resupply through ordinary news.",
+          "new_viewer_orientation": "The Black Rose is a secret power network within and beyond Noxus, not the same thing as every Noxian soldier.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "terrain_carryover": "Western return travel and final reconnaissance receive actual reports of the valley/road changes; no global instant witness knowledge.",
+          "cast_scope": {},
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#XI.1",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "title": "THE BLOOD THAT REFUSES",
+          "cast": [
+            "Briar",
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Xolaani",
+            "Rhaast",
+            "Naafiri",
+            "Naganeka of Zuretta",
+            "Vladimir",
+            "Elise",
+            "Shang Tsung",
+            "LeBlanc"
+          ],
+          "duels": [],
+          "causal_input": "The facility's buyers try to recover from earlier failed weapon transfers by exploiting the actual local blood/containment infrastructure. Only Darkin and weapons physically brought here by prior custody events can act here.",
+          "main_beats": [
+            "Xolaani's earlier influence returns through an actually surviving channel, not teleportation of her prison. Her goal is compulsory obedience; Vladimir wants his independent bloodcraft interests preserved and resists being made a subordinate.",
+            "Briar confronts a real handler offering safety in exchange for control. Her refusal, chosen restraint and relationships are the payoff to her admission, not proof she can no longer hunger or make mistakes.",
+            "Naganeka's ballista custody becomes a local military pressure. Rhaast and Naafiri are only physically present if their recorded travel/custody brought them; otherwise their earlier choices affect the situation through missing weapons, refused alliances or a real carrier. Do not gather everyone for a roster photograph.",
+            "Chris and Billy must choose between a precision shot at the control hardware and swallowing an actually accessible valuable load. Their single body and competing wants force a loss of one desired secondary asset, not a manufactured ability failure.",
+            "The group breaks the specific coercive apparatus and secures or denies the real surviving weapons. No universal cure, Darkin-fusion power, involuntary assimilation or all-follower kill switch follows."
+          ],
+          "planned_exit": "The facility loses the intended control capability, surviving bearers keep their actual injuries and wills, and the patrons' incompatible interests become open conflict.",
+          "consequential_secondary": "Elise abandons an asset to preserve her predatory access; Shang demands payment before risking himself. Vladimir loses something he cannot claim was expendable.",
+          "new_viewer_orientation": "Blood magic can manipulate bodies and impose control in specific ways; it is not automatically the same as Briar's identity, PURPLE PAIN or a Darkin hive mind.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "integration_links": [
+            "The receiving keeper’s record puts the Bloodletters physically here after its R321–355 passage/local road leg. Default Rhaast stays with IX.5’s actual holder and Naafiri with the surviving pack in Ionia; absence of promised cooperation changes defense without transporting them to Noxus."
+          ],
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#XI.2",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Noxian climax protected",
+          "proposed_action": "Carry forward any recorded equipment loss or rescued-person obligation, while the Noxian breach and finite gains receive the main action.",
+          "continuity_and_exit": "No new emergency reopens the resolved Vecna operation to steal the climax.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Noxian climax protected",
+          "proposed_action": "Resolve the facility’s control capability and the surviving bearers’ independent wills.",
+          "continuity_and_exit": "Vecna neither caused all Noxian research nor controls all surviving bearers.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "XI.1",
+          "exact_source_exit": "The main Noxian climax begins with an actual breach and finite gains/losses. No pre-fight meeting occupies the whole episode."
+        },
+        {
+          "source_card": "XI.2",
+          "exact_source_exit": "The facility loses the intended control capability, surviving bearers keep their actual injuries and wills, and the patrons' incompatible interests become open conflict."
+        }
+      ],
+      "protected_gates": []
+    },
+    {
+      "proposed_public_episode": 33,
+      "title": "Keep Your Name",
+      "source_cards": [
+        "XI.3",
+        "XI.4"
+      ],
+      "story": "Break the bounded Noxian operation and show the consequences through the people, places and custody states that actually changed. Mordekaiser’s duel only counts if its independent access condition is met.",
+      "compression": "Put aftermath beside the action it answers. No farewell tour, repeated victory summary, automatic conquest or mandatory sequel tease.",
+      "vecna_integration": "One earned report or visit confirms the rescued community’s regained usable ground and the actual loss of the local incursion operation. Record Vecna’s known condition; do not reset his defeat or declare all gates/the Abyss destroyed. No new subplot steals the Noxian closure.",
+      "preserved_source_cards": [
+        {
+          "number": 45,
+          "episode": "XI.3",
+          "r": [
+            454,
+            457
+          ],
+          "d": [
+            602,
+            605
+          ],
+          "location": "Immortal Bastion outer works, breached facility; independent coast",
+          "title": "BREAK THE HAND THAT CLAIMS YOU",
+          "cast": [
+            "Kaze",
+            "Mordekaiser",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "LeBlanc",
+            "Vladimir",
+            "Elise",
+            "Shang Tsung",
+            "Thor",
+            "Jörmungandr",
+            "Swain"
+          ],
+          "duels": [],
+          "causal_input": "The patrons attempt a final recovery through a death-realm-related apparatus whose actual origin and access must be established in earlier facility reconnaissance. The gang is already attacking the shared material operation.",
+          "main_beats": [
+            "The main physical assault finishes specific workshops, stores and coercive capacities. Vladimir, Elise and Shang choose different things to save; betrayal is a response to real stakes, not proof of one omniscient commander.",
+            "GATED MORDEKAISER DUEL CONSTRUCTION: a genuinely established enemy-operated passage or summoning condition allows Kaze to confront Mordekaiser without granting Kaze a new portal ability or declaring the revenant already free across Runeterra. Before using this route, the controlling source must approve its exact subject, duration, closure/return and resistance rules. A new unexplained rift is not enough.",
+            "When access is valid, the duel centers on soul servitude and refusal: necromantic pressure, the revenant's mace and actual realm rules versus Kaze's complete surviving spiritual/physical kit. No forced equal power, newly removed Soul Harvest or universal Black Marrow omniscience. The intended immediate outcome is destruction/denial of the usable return anchor, with Kaze's withdrawal only through the pre-established return condition, not a rescue invented afterward.",
+            "If no valid access has been established, the Sins destroy the material attempted summoning and finish the actual Noxian operation. This does not count as defeating Mordekaiser. He remains sealed and the duel remains unfulfilled.",
+            "At the independent coast, Thor gains or rejects a real route lead and Yormungander chooses his own position. Their choices change resupply and civilians' travel without teleporting either into the Bastion fight."
+          ],
+          "planned_exit": "The bounded Noxian operation is decisively broken; the Mordekaiser duel is only counted under a valid previously established access construction. The empire itself is not automatically conquered.",
+          "consequential_secondary": "Swain receives identifiable evidence of private losses and imperial costs, requiring an actual political answer next.",
+          "new_viewer_orientation": "Mordekaiser is an undead conqueror of souls, not a Darkin. The Immortal Bastion carries his historical legacy; history is not proof he is currently standing inside it.",
+          "gate": "Exact death-realm access/return mechanism remains an explicit open construction gate. No automatic unsealing or Kaze non-ocular portal restoration.",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "geographic_set_piece": "Only under approved Mordekaiser access/return conditions, stage a vast fortress plateau or realm structure with genuine established material/realm interaction. The mace/Black Marrow collision and Kaze’s finishing action shatter that terrain and deny the actual usable return anchor at landscape scale. Show what can physically break and what the realm’s rules allow; scale does not automatically unseal Mordekaiser or grant a return portal. Without valid access, destruction of the real attempted-summoning operation stays a fallback, not an imaginary won fight.",
+          "damage_aftermath": "Track the changed landform, blocked routes, flood/rockfall where actually caused, destroyed resources, witnesses and delayed reports on subsequent cards. No scenery reset, no pristine gear after healing, no obligatory census or long cleanup episode. Carry only consequential aftermath into action.",
+          "cast_scope": {
+            "Mordekaiser": "ACCESS/RETURN GATED"
+          },
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#XI.3",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        },
+        {
+          "number": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "title": "KEEP YOUR NAME",
+          "cast": [
+            "Kaze",
+            "Chris",
+            "Billy",
+            "Daniel",
+            "Arthur",
+            "Briar",
+            "Swain",
+            "LeBlanc",
+            "Dutch",
+            "Magneto",
+            "Maul",
+            "Riddick",
+            "Riven",
+            "Lord Starkiller",
+            "Deadpool",
+            "Heisenberg",
+            "Jesse Pinkman",
+            "Agent 47",
+            "Ryuk",
+            "Thor",
+            "Jörmungandr",
+            "Charles Manson (fictional transformed Charles the Fish)",
+            "Teemo"
+          ],
+          "duels": [],
+          "causal_input": "The gang's actual campaign has destroyed a private coercive operation, made enemies and acquired finite wealth. Swain and independent survivors answer those facts, not a prophecy of the season's success.",
+          "main_beats": [
+            "Settle only real accounts: Hessa's remaining eighteen gold, sale proceeds, destroyed machinery, captives, individual injuries, land access and recorded witnesses. Nobody magically restores the original holding or reopens closed evidence channels.",
+            "Swain offers bounded terms and the Sins choose the cost of independence. Kaze cannot sign away everybody's autonomy; Briar's enacted membership matters without making her a replacement Frank.",
+            "Heisenberg remains an established criminal power with concrete losses and resistance from the counterfeit affair. 47's contract and Ryuk's independence persist; Jesse is not forced back into service. Native surviving people choose lives that do not orbit the gang.",
+            "The Darkin ledger closes every planned local custody/history thread: released, still bound, prevented transfer, historical dead or explicit identity hold. No unperformed duel is declared won and no unfinished access gate is disguised as a sequel promise.",
+            "Chris can return to RDR2 with his friends, still affected by Jack. Charles remains an aggravating resident; one real Pepsi shortage is enough without replaying the morph. Arthur has his own quiet relationship to Jack's memory. Billy can play without a required grief punchline.",
+            "Frank never returns on page. Busta's favor remains uncalled unless actually used in later accepted story; Brian's training remains unproven. End on chosen family, lasting consequences and a concrete earned freedom rather than the arrival of another boss."
+          ],
+          "planned_exit": "Season closes on actual enacted outcomes and clearly marked unresolved identity/access matters. The full plan is not a claim that any of these events have happened now.",
+          "consequential_secondary": "Contradictory reputations persist among separate merchants, officials, survivors and communities, each through known information routes.",
+          "new_viewer_orientation": "Reorient only the people and losses relevant to the final choice. Do not recite forty fights as a roll call.",
+          "gate": "",
+          "status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+          "terrain_carryover": "The final geography ledger keeps every enacted ravine, leveled summit, crater, ruined bridge and changed shore. Prospective damage is not already present at D173.",
+          "integration_links": [
+            "Settle the quartermaster’s verified bargain and actual authorized release; prisoners retain individual grievances. Manson remains outside restricted prison. A dated report on Matt’s separate case arrives only through an actual carrier, without Frank returning."
+          ],
+          "cast_scope": {
+            "Heisenberg": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location",
+            "Agent 47": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location",
+            "Ryuk": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+          },
+          "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+          "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#XI.4",
+          "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+          "r9_status": "PROSPECTIVE_UNWRITTEN"
+        }
+      ],
+      "prior_vecna_overlay": [
+        {
+          "role": "Noxian climax protected",
+          "proposed_action": "Break the bounded Noxian operation and honor the separate Mordekaiser access condition.",
+          "continuity_and_exit": "No shortcut from Runeterra’s Upside Down into Mordekaiser’s domain; no automatic empire conquest.",
+          "status": "STAGED_NOT_PLAYED"
+        },
+        {
+          "role": "Visible aftermath",
+          "proposed_action": "Include a brief, earned confirmation from an established witness or return visit that the rescued community has regained usable ground. Record unresolved affected people and Vecna’s actual known status. The realm itself persists.",
+          "continuity_and_exit": "No resurrection, reset or meaningless final reveal that his lost operation was never damaged.",
+          "status": "STAGED_NOT_PLAYED"
+        }
+      ],
+      "status": "STAGED_NOT_PLAYED_NOT_INSTALLED",
+      "prior_overlay_status": "SUPERSEDED_DESIGN_HISTORY; verified lore profile and finalized assembly control. Do not execute older anchors/closure or duplicate placement.",
+      "required_duels": [],
+      "preserved_consequential_exits": [
+        {
+          "source_card": "XI.3",
+          "exact_source_exit": "The bounded Noxian operation is decisively broken; the Mordekaiser duel is only counted under a valid previously established access construction. The empire itself is not automatically conquered."
+        },
+        {
+          "source_card": "XI.4",
+          "exact_source_exit": "Season closes on actual enacted outcomes and clearly marked unresolved identity/access matters. The full plan is not a claim that any of these events have happened now."
+        }
+      ],
+      "protected_gates": [
+        {
+          "source_card": "XI.3",
+          "gate": "Exact death-realm access/return mechanism remains an explicit open construction gate. No automatic unsealing or Kaze non-ocular portal restoration."
+        }
+      ]
+    }
+  ],
+  "continuity": "Preserve locked dialogue, independent agency, ability limits, selected deaths and conditional gates. No completed main rewrite. Zid is the same original Zion fused with Sid, reinstated in the staged special; bridge his later physical whereabouts without inventing appearances in completed main episodes. Brusta remains gated; his Brian/Zid jealousy insert is not an extra episode. Latest-character handoff is prospective: Zid is the SAME original Zion from Season 1 and part of 2, now integrated with Sid and reinstated by the author-selected campfire amendment. Do not rerun that reunion in the future main opener, expel him for headcount, explain his missing arrival route, or invent an offscreen absence to match completed episodes. Record his first prospective physical location when constructing the bridge; existing main Episodes 1–17 retain their delivered text. Brian’s exclusion and personal resentment at the deferred Brusta return remain; no Vecna-made jealousy or involuntary Busta membership.",
+  "limitations": [
+    "Scene-level gates remain for the actual Brusta return and independently available Zaahen, Fiddlesticks and Mordekaiser. No unsupported realm-anchor power remains selected.",
+    "Future manuscripts are not generated or played; exact matchup results and local creature/access facts must be established when scenes are drafted."
+  ],
+  "review": "QA/MAIN_OUTLINE_REVIEW_QAPX.json",
+  "domestic_development_lock": "staged/CHRIS_CHARLES_MEATWAD_ROOMMATE_LOCK.md",
+  "domestic_pacing": "Use one consequential home beat only when current activity earns it; no additional episode count or mandatory joke slots. Actual warden choice draws the author-locked gang reaction except Kaze.",
+  "boys_club_access_correction": "staged/BOYS_CLUB_ACCESS_AND_CHARLES_MONITOR.md",
+  "vecna_lore_authority": "staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md",
+  "final_handoff": "FINAL_CONSOLIDATED_HANDOFF.md",
+  "current_outline": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+  "restart_authority": "state/Post_Chris_Restart.json"
+}

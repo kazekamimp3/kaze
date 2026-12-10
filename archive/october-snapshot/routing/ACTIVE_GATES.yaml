@@ -1,0 +1,22 @@
+status: ACTIVE_INSTALLED_RESET_NO_PLAY
+procedure_owner: canon/presentation/Season3_Scene_Decision_Doctrine_20261010.md
+state_owner: state/Post_Chris_Restart.json
+plan_owner: topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json
+current_endpoint_policy: Use explicit dual-position reset checkpoint, never latest old-branch manuscript.
+identity_access_gates:
+- 'Zaahen: verify exact owner/body/host/access'
+- 'Fiddlesticks: actual access, no unsupported restoration'
+- 'Mordekaiser: actual realm/history/access'
+evidence_policy: Source- and branch-specific gates apply only when material. Retrieve relevant full owner and
+  latest evidence; old pending appointments/duels/cursors are not current facts.
+historical_gate_record: history/owners/routing/ACTIVE_GATES.yaml
+story_days_advanced: 0
+explicit_play_required: true
+branch_id: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+author_choices: []
+installation_verified: true
+opening_details: state/Post_Chris_Restart.json#/opening_detail_register
+qapx_latest_author_owner: authority/QAPX_After_E32_Author_Override_20261019.md
+qapx_current_state: state/E32_Current_QAPX_20261019.json
+next_episode: 33
+

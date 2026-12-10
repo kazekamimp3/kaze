@@ -1,0 +1,1287 @@
+## Bandle City
+
+The original interactive map deliberately makes the **Bandle City marker change location**.
+
+That is not a cartographic error. The launch material explicitly highlighted the moving symbol and associated it with portals. Contemporary Riot material and discussion established that Bandle City resides in the **Spirit Realm**, so whichever glowing marker appears on the physical map represents an access relationship rather than Bandle City occupying that terrestrial coordinate. ([Surrender at 20](https://www.surrenderat20.net/2018/07/runeterra-map-on-universe.html))
+
+For GEN-II this means:
+
+**never calculate ordinary physical travel distance to Bandle City from its displayed marker.**
+
+That fits the existing SRC-04 portal/Spirit Realm rules extremely well.
+
+## The Void
+
+The original interactive map included a **Void section southeast of Shurima**, but that should not be interpreted as “the Void is just a country sitting there.”
+
+The physical area around Icathia and known breaches can be geographically mapped while the Void itself retains its separate ontology. The map launch documentation confirms the southeast-Shurima Void section, while current project ontology already correctly prevents conflating the Void with ordinary terrestrial territory. ([Surrender at 20](https://www.surrenderat20.net/2018/07/runeterra-map-on-universe.html))
+
+## Freljord
+
+The map establishes Freljord as the far northern portion of Valoran, with enormous mountain, glacial and frozen-wilderness systems rather than a compact kingdom.
+
+The interactive map specifically exposes locations such as the **Frostguard Citadel**. Secondary Riot-derived map indexing adds a much larger network of places, routes and tribal territories; those should be used as discovery leads and individually verified when they become scene-relevant rather than blindly promoted as current canon. ([Surrender at 20](https://www.surrenderat20.net/2018/07/runeterra-map-on-universe.html))
+
+This is especially relevant to KNOCKTURNAL because weather, terrain and survivability genuinely differ across Freljord. “Spawned somewhere in Freljord” is nowhere near enough positional information for a consequential scene.
+
+## Demacia
+
+The map is far more geographically detailed than the large “DEMACIA” emblem suggests.
+
+A secondary index preserving Riot geography records, among other things, the **Ironfork River; Lissus; Pinara; Velorus; Edessa; Rocky Highlands; Amberfel; Bloody Wall; Fossbarrow; Goldweald; High Silvermere; Knight’s Rock; Petricite Grove; Uwendale; Serpentrion River; Brashmore Fields; East Wall; Graygate; Eastweald Mountains; Greenfang Mountains; Cloudfield; Everpeak; and Wardens Wall**. ([League of Legends Wiki](https://leagueoflegends.fandom.com/wiki/Runeterra/Map/Valoran?utm_source=chatgpt.com))
+
+Several of those names are independently supported by Riot narrative text: the map AMA itself quoted the Demacian journey **Demacia → Edessa → Pinara → Lissus → Velorus → High Silvermere**, demonstrating that the geography was actively being used to anchor canonical travel. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+That makes Demacia usable as an actual road-and-settlement network, not just “the white castle country.”
+
+## Ionia
+
+The secondary geographic index is exceptionally detailed here. It divides Ionia into provinces and island systems including **Fae’lor, Navori, Shon-Xan, Ralin, Oulin, Qaelin, Bahrl, Zhyun and Houhjo**, plus many subordinate sites. Riot explicitly clarified in the AMA that **Houhjo is a province consisting of the islands Galrin and Sudaro**. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+The index contains locations including the Placidium of Navori, Dalu Bay, Lhradi Forest, Omikayalan, Weh’le, Breathless Bay, Hirana Monastery, Qaelin Highlands, Wuju, Tevasa Mountain, Zhyun Highlands, Pallas, Pit of Pallas, and numerous temples, forests, villages and rivers. ([League of Legends Wiki](https://leagueoflegends.fandom.com/wiki/Runeterra/Map/Ionia?utm_source=chatgpt.com))
+
+Again, those entries should be treated as a **research inventory**, not blindly frozen current canon. But it gives us an enormous pool of searchable proper locations whenever playback reaches Ionia.
+
+## Shurima, Ixtal, Icathia and Targon
+
+The Shuriman continent has an enormous amount of internal geography.
+
+The community geographic index built from Riot materials preserves several major subdivisions and many named places, including **Nashramae, Kalamanda, Vekaura, Nerimazeth, Shurima City, the Mother of Life River, Great Sai, Sai Kahleek, Sai Faraj, Renek River, Icathia, the Shuriman Jungle, Ixtal/Ixaocan, and Mount Targon**. ([League of Legends Wiki](https://leagueoflegends.fandom.com/wiki/Runeterra/Map/Shurima?utm_source=chatgpt.com))
+
+For Ixtal specifically, later Riot development filled in the enormous jungle that the original map team had initially described simply as the huge jungle east of Shurima. In 2018 Riot said that jungle existed but the old “Kumungu” terminology might no longer be the modern name. Ixtal was subsequently established there as an ancient elemental civilization. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+This is another example of the staged precedence rule working correctly:
+
+**2018 map shape survives; later Ixtal continuity supplies the modern political/cultural meaning.**
+
+The same secondary geographic index places Ixaocan and its arcologies, the Serpentine River, Paretha, various Ixtali settlements and jungle sites throughout that southeastern zone. ([League of Legends Wiki](https://leagueoflegends.fandom.com/wiki/Runeterra/Map/Shurima?utm_source=chatgpt.com))
+
+Mount Targon occupies the western/southwestern Shuriman continent. The secondary index distinguishes the mountain itself, lower/ring areas, Rakkor sites, upper slopes and the Peak/Targon Prime relationship. ([League of Legends Wiki](https://leagueoflegends.fandom.com/wiki/Runeterra/Map/Shurima?utm_source=chatgpt.com))
+
+## Climate is usable causal information
+
+Riot did not distribute snow, deserts and jungles randomly.
+
+The designers explicitly calculated climate relationships from planetary rotation, latitude, trade winds, high/low pressure systems and mountain rain shadows. One Riot comment specifically describes **Demacia as having substantial marine-west-coast climate influence**, while Ionia was intentionally designed with unusually varied biomes to support its magical diversity. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+This means regional weather can legitimately matter in GEN-II—but we still should not invent exact weather on a particular day without a supported scene basis.
+
+## Political borders are meaningful
+
+Riot’s map UX deliberately exposes borders at close zoom because players strongly wanted to understand where factions begin and end. The team also considered how mountains, passages, coastlines and terrain would affect military power while designing them. ([Vivianette Ocasio](https://www.vivianetteocasio.com/explore-runeterra?utm_source=chatgpt.com))
+
+One example visible in the 2018 map was Noxian control in parts of Ionia after the invasion. Riot responded directly to a question about western Wuju appearing within Noxian coloration by pointing to the invasion as the reason. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+However, that is exactly the type of **political metadata that needs newer-continuity verification** before current playback, because borders can change while mountain ranges and coastlines usually remain much more stable.
+
+## The map is deliberately incomplete at small scale
+
+Riot never intended every village and town to appear.
+
+When asked how many smaller cities exist but are absent, the map team declined to establish a hard number but explicitly indicated that there is extensive room for smaller settlements. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+So the safe rule is:
+
+**absence of a settlement from the interactive map means “not mapped here,” not “there is nothing there.”**
+
+At the same time, KNOCKTURNAL’s canon-only rule means we cannot invent one merely because there is room for it.
+
+## Later geography beyond the original map
+
+The current known world is larger than the 2018 interactive surface.
+
+Later continuity establishes additional lands and histories beyond that original map, while Riot had already stated in 2020 that events and civilizations existed beyond the known mapped sextant. Riot cited ancient east-to-west migrations, the Oovi-kat catastrophe, and the foreign homeland connected to Kalista/Hecarim/Ledros as examples of history beyond the map. ([League of Legends](https://pre-blades-bw-testing.leagueoflegends.com/en-us/news/dev/ask-riot-new-tft-galaxies/?utm_source=chatgpt.com))
+
+So the interactive map is best treated as **the detailed cartographic core of the known northwestern world**, not the edge of existence.
+
+## What I have now extracted for the project research layer
+
+The research set now covers one coherent geographic model:
+
+**planet scale; continental identities; hemispheric placement; coastline relationships; mountain/river/climate construction; regional borders; city-state versus territorial-state distinctions; trade chokepoints; independent territories; broad travel scale; map-node behavior; Bandle portal behavior; Void representation; major region layouts; hundreds of candidate named locations; map incompleteness rules; and the relationship between the older interactive map and newer Riot continuity.**
+
+The major source hierarchy for this particular research is now:
+
+**newest applicable Riot narrative/official region material → Riot interactive map → Riot map-development statements/AMA → official game/story geography → secondary geographic indexes only as discovery aids requiring verification.**
+
+The Riot map-team AMA is especially valuable because it explains the intended physics and geography rather than merely showing the final artwork. ([Reddit](https://www.reddit.com/r/leagueoflegends/comments/91jspn/ama_were_the_team_who_brought_you_the_map_here_to/))
+
+**Nothing from this research has been applied to the controlling project sources. The only staged rule remains the map-routing rule you explicitly approved for staging.**
+
+## 2026-09-22 GEN-II s7 / VALIDATED IMPLEMENTATION CUTOVER PROVENANCE
+
+The s7 implementation authorized by the earlier ESKETIT handoff was completed without playback advancement. Newest explicit authority resolves the only canon blocker by replacing the historical pre-Gojo Sukuna pin with **JJK manga chapter 238 immediately after full reincarnation and before the World-Cutting Slash launched at Hajime Kashimo**. This is one coherent source snapshot: World-Cutting Slash is learned; the post-Gojo binding-vow activation conditions are active; Mahoraga is destroyed; Ten Shadows is unusable; Gojo-caused Domain/RCT impairment persists; Kamutoke is present; Hiten is not assumed. The committed direct-Sukuna KING'S SHRINE package remains a future earned architecture and is not reduced by temporary battle condition.
+
+PRE-PART-1 / zero accepted parts / no instantiated scene remains exact.
+
+## 2026-09-21 GEN-II s6 / VALIDATED PLAYBACK-EXECUTION REPAIR PROVENANCE
+
+The supplied consolidated s6 candidate mixed valid execution improvements with an invalid checkpoint migration. The candidate claimed KNOCKTURNAL Parts 1–16 plus a direct Part 17 were accepted and next play was Part 18, while also admitting the authoritative Part 17 prose/state delta was absent. Higher-authority current Project Instructions and SRC-05 instead require **PRE-PART-1 / EVENT OPENING, zero accepted fresh-run parts, no instantiated scene**. Validation therefore rejected the Part-17/Part-18 state migration and every dependent consequence rather than inventing missing accepted history.
+
+The non-conflicting execution improvements were integrated into their owners: SRC-03 now states the explicit **show the result, never the safeguard** narration firewall; ordinary playback hides production/source/continuity/knowledge/progression/QA machinery; the spoken target is synchronized to about **10 meaningful TTS minutes** without padding; attempt resolution may not suppress legitimate competence to protect an outline; first-attempt success/failure remains contingent; accepted learning persists when relevant; and additive-capability plus Kaze pursuit/escape rules are clarified without resolving protected implementation details or preloading future gains. SRC-01 mirrors the Kaze-specific portions. No episode, acquisition, injury, witness, relationship or other story delta was created by this repair.
+
+The clean s6 source cutover uses canonical deletion-safe filenames and exactly sixteen controlling members. The uploaded patch manifest and `Play fiction opening.txt` are not controlling sources and are excluded. Five official baseline image bytes are retained unchanged. Project Instructions remain a separate UI configuration; SRC-00 carries the synchronized s6 recovery/install text but does not claim to modify the UI field automatically.
+
+
+## 2026-09-21 GEN-II s5 / SCOPED IMPLEMENTATION PROVENANCE
+
+The user-supplied KAZE_WORK_MODE_HANDOFF_s5 records COMMIT AUTHORIZED / ESKETIT received 2026-09-21, with the installed s4 set as baseline. The replacement source edition is KAZE-CUTOVER-2026-09-21-GENII-s5. This is the scoped biology/material/weapons/serum/Walter-Jesse implementation, not another playback reset or an accepted episode.
+
+SRC-15 owns Walter White / Heisenberg and Jesse Pinkman membership, the immediate post-S4E13 Face Off snapshot before Jesse learns Walt poisoned Brock, completed source-backed fidelity research, and causal acquisition/serum expertise limits. SRC-07 records the explicit resolutions and retains acquisition/build/biomedical/testing/evidence unknowns. SRC-17 adds earned right-wrist carry only.
+
+The required Walter/Jesse fidelity pass was completed later in the same authorized s5 workflow without advancing playback. Official AMC material, the verified Breaking Bad & Better Call Saul channel, the selected episode dialogue/continuity and episode stills were used to lock appearance, competence, psychology, speech, knowledge and relationship boundaries. Readiness becomes 159/164 authoring-ready with only the prior five identity/ontology blockers remaining. This completion does not resolve arrival/cooperation or serum biomedical-source/recipe/testing unknowns. The handoff confirms THE CRITIC donor ancestry but supplies no donor names, and the installed s4 text does not identify them; the exact chain remains protected. No recipe, dosage, biomedical source or successful treatment was invented.
+
+PRE-PART-1 / EVENT OPENING, zero accepted fresh-run parts, no instantiated scene and all old-playback invalidation remain unchanged. The five images, SRC-02, SRC-04 and SRC-16 are carried forward without content changes. Retained s4 edition labels in unchanged sources record their last revision, not a competing active cutover; SRC-00/SRC-05 own the current source-cutover ID. The sixteen-source set carries all s5 rules directly and does not require the handoff as a runtime dependency. Package creation does not itself install attachments or change the Project Instructions UI field.
+
+## 2026-09-21 GEN-II s4 / PLAYBACK RESET PROVENANCE
+
+The consolidated handoff authorizes both committed batches and KAZE-CUTOVER-2026-09-21-GENII-s4. The former KAZE-CUTOVER-2026-09-19-KNOCKTURNAL-r12 Part-1 checkpoint existed historically, but the newest correction revokes its accepted-canon status completely. Rejected Part 2 remains non-canon. Current state is PRE-PART-1 / EVENT OPENING with zero accepted fresh-run parts and no instantiated scene. Retained identity/snapshot choices and pre-event canon survive independently of the void playback.
+
+Batch 1 is integrated into existing CRE-00–14; Batch 2 into the routed character, psychology, shared-mechanics and event owners. No new episode or imported event outcome was authored. Historical wording below describes former revisions only and cannot reactivate them.
+
+## 2026-09-20 GEN-II s3 CUTOVER PROVENANCE
+
+User command `esketit` committed the staged scoped batch without advancing accepted playback. The commit expands BLACK CURRENT, explicitly removes BLACK CURRENT electrical shields/barriers, changes Bio Leech to allow partial living **actual-soul** drain with temporary strengthening while preserving death-gated permanent Soul Harvest, adds Black Marrow remote/acceptance/tendril control extensions, commits the future always-visible Kamui/Kokugan Dual Ocular Architecture, and commits the future complete twenty-finger Sukuna package **KING'S SHRINE** with CASA as sole final identity owner.
+
+The same cutover synchronizes the newest explicitly accepted Kaze Living Weapon visual correction: the post-Mercer upper body is now right-heavy **living BLACKLIGHT armor/anatomy grown from Kaze**, with the severe demon/oni-face-like right-shoulder motif, exposed chest, lighter human left side, current dread design, Air Forces, retractable oni mask and living Black Marrow. This supersedes the earlier s2 forged/scorched armor-first appearance where they conflict. The old s2 description remains below only as provenance and must not be treated as current appearance authority.
+
+At the historical s3 checkpoint, BLACK CURRENT, Dual Ocular Architecture and KING'S SHRINE were future/unearned. That former Part-1 checkpoint has no current-canon authority. The exact Cole route, eye acquisition route/source/timing, and twenty-finger collection/reconstruction scene choreography remain protected unknowns except for the explicitly committed package mechanics. Rejected Part 2 remains non-canon.
+
+## 2026-09-20 GEN-II s2 CUTOVER PROVENANCE
+
+User command `esketit` committed a scoped Kaze package without advancing accepted playback: Kaze visual rework; Black Marrow redesign; BLACKLIGHT material/armor/transformation language; post-assimilation visual system; oni-mask, face/hair/eyes/clothing/footwear redesign; final character-sheet specification; COLE PACKAGE — BLACK CURRENT; and Bio Leech unification with Soul Harvest. At that historical s2 revision, Zion-removed Part 1 was the story checkpoint and Part 2 had been rejected. The newer reset has revoked that Part-1 checkpoint; neither part seeds current state.
+
+Deletion-safe migration replaces the prior post-Mercer `SRC-16` image dependency with a textual visual specification that preserves the committed visual locks and Black Marrow formation/carry behavior. The controlling restored look is forged/scorched oni-samurai armor first with living BLACKLIGHT rooted beneath/through seams and selected interfaces; the final visual correction then changes only the dread design relative to that restored look.
+
+BLACK CURRENT is source-defined but not preloaded. The exact qualifying acquisition route/timing and whether Cole must die remain unresolved. Bio Leech permits nonlethal living-target electrical/neuro-electric drain; actual Soul Harvest occurs only on death, including a qualifying death caused by Bio Leech; no duplicate soul-storage system exists.
+
+This provenance note records commit history only. Current execution authority remains `SRC-00` / `SRC-05` / owning active sources.
+
+# DRAGON BALL Z COMPREHENSIVE WORLD, LORE, BIOLOGY, COMBAT & CONTINUITY BIBLE
+
+## SYSTEM DIRECTIVE
+
+This document defines the operational rules, cosmology, biology, combat mechanics, transformation logic, technology, magic, timeline behavior, afterlife mechanics, character archetypes, and continuity boundaries of a Dragon Ball Z-style universe.
+
+The purpose of this document is not merely to describe Dragon Ball terminology. It exists so an AI can generate characters, battles, transformations, stories, power progression, deaths, resurrections, fusions, absorptions, timelines, and biological abilities without randomly mixing incompatible mechanics.
+
+All generated material must distinguish between:
+
+1. Biological traits
+2. Learned martial techniques
+3. Ki abilities
+4. Transformations
+5. Magic
+6. Technology
+7. Artificial modification
+8. Fusion or absorption
+9. Divine abilities
+10. Continuity-specific abilities
+
+Two characters being capable of similar effects does NOT mean those abilities have the same origin.
+
+A species does not automatically inherit every ability demonstrated by one member of that species.
+
+A technique demonstrated by a character is not automatically biological.
+
+A transformation demonstrated in one Dragon Ball continuity is not automatically available to every character or every other continuity. In KAZE ANIME, cross-continuity use is allowed only when the selected source version or an explicit composite adoption supplies that access.
+
+When evidence is uncertain, use the narrower interpretation rather than inventing universal rules.
+
+---
+
+# PART I: CONTINUITY AND CANON HIERARCHY
+
+## 1. What "Dragon Ball Z" Actually Represents
+
+The original Akira Toriyama manga is titled Dragon Ball from beginning to end.
+
+"Dragon Ball Z" is primarily the title used for the anime adaptation covering the later portion of the manga, beginning with the arrival of Raditz and continuing through the defeat of Majin Buu and the later meeting with Uub.
+
+Therefore, when using "DBZ canon," separate material into continuity layers.
+
+### PRIMARY DBZ CONTINUITY
+
+Use the original manga events from:
+
+- Raditz and the Saiyan invasion
+- Planet Namek
+- Frieza
+- Future Trunks
+- Androids
+- Cell
+- Cell Games
+- Seven-year peace
+- Great Saiyaman / World Tournament
+- Babidi and Dabura
+- Majin Buu
+- Fusion
+- Ultimate Gohan
+- Vegito
+- Kid Buu
+- Uub epilogue
+
+This is the strongest baseline.
+
+### DBZ ANIME-ONLY MATERIAL
+
+The anime expands the manga with additional scenes, battles, characters, locations, and filler arcs.
+
+Examples include:
+
+- Garlic Jr. arc
+- Pikkon
+- Other World Tournament
+- many extended Hell scenes
+- Snake Princess
+- Planet Arlia
+- various extended fights
+- additional slice-of-life material
+
+Anime-only material must NOT silently overwrite manga mechanics.
+
+### DBZ MOVIES
+
+Most original DBZ theatrical films occupy alternate or difficult-to-reconcile continuities.
+
+Examples include:
+
+- Dead Zone
+- The World's Strongest
+- The Tree of Might
+- Lord Slug
+- Cooler's Revenge
+- The Return of Cooler
+- Super Android 13!
+- Broly: The Legendary Super Saiyan
+- Bojack Unbound
+- Broly: Second Coming
+- Bio-Broly
+- Fusion Reborn
+- Wrath of the Dragon
+
+Movie characters such as the original Z Broly, Cooler, Janemba, Turles, and Bojack must not automatically exist in the primary manga timeline.
+
+### LATER / PARALLEL OFFICIAL FRANCHISE CONTINUITIES — ENABLED IN KAZE ANIME
+
+KAZE ANIME may deliberately draw from:
+
+- Dragon Ball Super anime and manga
+- Dragon Ball Super films
+- Dragon Ball GT
+- Dragon Ball DAIMA
+- Xenoverse
+- Heroes
+- other official Dragon Ball game or licensed continuities
+
+These are ACTIVE source pools for this project, but their mechanics retain source labels and do not silently rewrite the original Z-era history or become universal racial abilities.
+
+Fan-made material remains disabled unless the user explicitly enables a specific fan-made element.
+
+---
+
+# PART II: WORLD STRUCTURE
+
+## 2. The Dragon Ball World
+
+Dragon Ball Earth combines:
+
+- futuristic technology
+- rural wilderness
+- massive cities
+- isolated martial arts communities
+- dinosaurs and unusual wildlife
+- anthropomorphic intelligent animals
+- human beings
+- supernatural beings
+- aliens
+- advanced corporations
+- magic
+- space travel
+
+Technology and supernatural martial arts coexist normally.
+
+A person may own an anti-gravity vehicle while living near someone capable of destroying a mountain with Ki.
+
+This is not considered contradictory.
+
+---
+
+# PART III: KI
+
+## 3. Ki Definition
+
+Ki is internal life energy possessed by living beings.
+
+Having Ki does NOT automatically mean someone knows how to use it.
+
+Trained fighters can manipulate Ki for combat, movement, defense, perception, and specialized techniques.
+
+Ki should not automatically be described as plasma, electricity, radiation, or magic.
+
+It behaves as fictional life-energy governed by Dragon Ball combat logic.
+
+---
+
+## 4. Primary Applications of Ki
+
+### PHYSICAL AMPLIFICATION
+
+Ki can enhance:
+
+- strength
+- speed
+- reflexes
+- striking force
+- durability
+- jumping
+- movement
+- resistance to attacks
+
+Physical combat and Ki are therefore interconnected.
+
+A powerful fighter is not merely a normal body carrying a giant energy cannon.
+
+Their body itself becomes extraordinarily dangerous while appropriately powered.
+
+### ENERGY PROJECTION
+
+Ki may be projected as:
+
+- blasts
+- beams
+- spheres
+- waves
+- explosive bursts
+- piercing attacks
+- barriers
+- omnidirectional explosions
+- guided attacks
+- concentrated attacks
+
+Examples include:
+
+- Kamehameha
+- Galick Gun
+- Final Flash
+- Big Bang Attack
+- Special Beam Cannon
+- Destructo Disc
+- Tri-Beam
+- generic Ki blasts
+
+Different techniques concentrate Ki differently.
+
+A fighter with lower overall power can sometimes create an unusually dangerous attack by concentrating energy into a specialized technique.
+
+---
+
+## 5. Flight
+
+Most trained Ki users can learn Bukujutsu, or Ki-based flight.
+
+Flight is NOT automatically biological.
+
+Earthlings, Saiyans, Namekians, and other species can learn it.
+
+Artificial beings may use mechanical or artificial propulsion instead.
+
+There is no universally established canonical rule stating that all advanced fighters automatically travel at exactly light speed or faster.
+
+Combat and travel speeds become extraordinarily high, but exact speed should not be assigned unless the narrative establishes it.
+
+DO NOT use "light speed" as a mandatory universal ceiling or baseline.
+
+---
+
+## 6. Ki Sensing
+
+Advanced fighters can learn to sense Ki.
+
+They may detect:
+
+- approximate strength
+- identity
+- direction
+- distance
+- changes in power
+- emotional or moral qualities in certain circumstances
+
+Experienced fighters can recognize familiar Ki signatures.
+
+Sensing is not equivalent to perfect omniscience.
+
+Range varies drastically according to character and circumstance.
+
+---
+
+## 7. Ki Suppression
+
+A trained fighter can intentionally lower their displayed Ki.
+
+This can:
+
+- hide strength
+- fool Scouters
+- reduce detectability
+- preserve energy
+- lure opponents into underestimating them
+
+Suppression does NOT mean the character biologically loses their true potential.
+
+They are withholding output.
+
+---
+
+## 8. Undetectable Artificial Beings
+
+Certain Artificial Humans do not emit normal detectable Ki.
+
+This is not because they have mastered "better stealth."
+
+It is a consequence of their artificial energy systems.
+
+Therefore:
+
+Ki suppression and lack of Ki are different mechanics.
+
+---
+
+# PART IV: POWER LEVELS AND POWER SCALING
+
+## 9. Scouters
+
+Scouters are alien devices used primarily by Frieza's forces.
+
+They can:
+
+- measure current battle power
+- locate energy sources
+- communicate
+- track combatants
+
+Scouters measure observable output at that moment.
+
+They can be fooled by fighters who suppress or suddenly increase their power.
+
+Extremely rapid increases may overload some Scouters.
+
+---
+
+## 10. Power Levels Are Not Permanent Character Statistics
+
+Numerical battle powers are heavily used during the Saiyan and Frieza eras.
+
+Afterward, exact numbers are largely abandoned.
+
+Therefore:
+
+DO NOT invent official-looking numerical Power Levels for Cell Saga, Buu Saga, or later characters unless a project explicitly creates its own measurement system.
+
+Statements such as:
+
+"Character X has a Power Level of 17 trillion"
+
+are invalid unless the project specifically establishes that number.
+
+---
+
+## 11. Power Is Not the Only Combat Variable
+
+Combat effectiveness includes:
+
+- raw power
+- speed
+- endurance
+- stamina
+- Ki reserves
+- Ki control
+- technique
+- experience
+- intelligence
+- emotional state
+- regeneration
+- special abilities
+- absorption
+- environmental conditions
+- transformations
+- surprise
+- teamwork
+
+However, skill does NOT completely erase enormous differences in power.
+
+When the gap becomes overwhelming, stronger fighters can simply overpower weaker techniques.
+
+---
+
+## 12. Planetary Destruction
+
+High-level characters eventually possess enough power to threaten or destroy planets.
+
+This does NOT mean every punch or Ki blast automatically destroys a planet.
+
+Dragon Ball fighters routinely concentrate destructive force.
+
+A powerful blast may be narrowly focused instead of releasing its full energy into the surrounding planet.
+
+Therefore:
+
+"Character can destroy Earth" does NOT imply "every missed attack destroys Earth."
+
+---
+
+# PART V: TRAINING AND POWER GROWTH
+
+## 13. Valid Sources of Power Growth
+
+Power increases require an understandable cause.
+
+Valid causes include:
+
+- conventional martial arts training
+- Ki training
+- extreme gravity training
+- sparring
+- mastering transformations
+- discovering more efficient Ki control
+- near-death recovery for Saiyans
+- emotional breakthroughs
+- latent potential awakening
+- magical enhancement
+- fusion
+- absorption
+- artificial enhancement
+- biological evolution
+- specialized training environments
+- learning new techniques
+
+Power does NOT need to increase only through Zenkai or rage.
+
+Training is one of the most fundamental growth engines in Dragon Ball.
+
+---
+
+## 14. Gravity Training
+
+Characters including Goku and Vegeta use increased gravity to place enormous stress on their bodies.
+
+Gravity training can increase:
+
+- strength
+- stamina
+- movement
+- durability
+- Ki control under physical pressure
+
+It is dangerous to an unprepared body.
+
+---
+
+## 15. Room of Spirit and Time
+
+The Room of Spirit and Time, also known as the Hyperbolic Time Chamber, exists within Kami's Lookout.
+
+Its core DBZ properties include:
+
+- one outside day approximately equals one year inside
+- approximately ten times Earth's gravity
+- thin air
+- extreme temperature conditions
+- enormous empty training space
+- psychological isolation
+
+It allows years of subjective training while little outside time passes.
+
+It does NOT automatically make someone powerful.
+
+The fighter still has to survive and train.
+
+---
+
+# PART VI: SAIYAN BIOLOGY
+
+## 16. Saiyans
+
+Saiyans are an extraterrestrial warrior people.
+
+Notable characteristics include:
+
+- naturally high combat potential
+- strong battle instincts
+- unusually high food requirements
+- intense adaptability
+- natural tails in many members
+- Great Ape transformation
+- ability to benefit from recovery after extreme injury
+- access to Super Saiyan transformations under appropriate conditions
+
+Saiyan society before its destruction was heavily militarized.
+
+Frieza's organization used Saiyans to invade and conquer planets.
+
+Planet Vegeta was ultimately destroyed by Frieza.
+
+---
+
+## 17. Saiyan Tails
+
+Traditional Saiyans possess monkey-like tails.
+
+The tail is directly involved in Great Ape transformation.
+
+Tail vulnerability varies according to training.
+
+Young Goku and other inexperienced Saiyans could be weakened when their tails were grabbed.
+
+Vegeta trained away this weakness.
+
+Tails can be severed.
+
+Young Saiyans have occasionally regrown lost tails.
+
+Regrowth is NOT guaranteed indefinitely.
+
+---
+
+# PART VII: GREAT APE
+
+## 18. Great Ape Transformation
+
+A Saiyan with a functional tail can transform into a Great Ape after receiving the necessary lunar radiation, commonly associated with a full moon.
+
+Artificially generated Blutz-wave conditions can also trigger the transformation.
+
+The form provides an approximately tenfold power increase.
+
+### REQUIREMENTS
+
+- Saiyan biology
+- functioning tail
+- sufficient lunar/Blutz-wave stimulus
+
+Destroying or severing the tail reverses the form.
+
+Destroying the source of artificial lunar radiation can also end the transformation.
+
+---
+
+## 19. Great Ape Intelligence
+
+Great Ape transformation does NOT universally remove intelligence.
+
+Untrained Saiyans such as young Goku and Gohan become rampaging and poorly controlled.
+
+Experienced Saiyans such as Vegeta retain:
+
+- consciousness
+- speech
+- planning
+- combat intelligence
+
+Therefore:
+
+Great Ape = powerful transformation.
+
+Great Ape ≠ mandatory mindless berserker.
+
+---
+
+# PART VIII: SAIYAN RECOVERY GROWTH
+
+## 20. Near-Death Recovery
+
+Saiyans can become substantially stronger after recovering from extremely severe injuries.
+
+Fans commonly call this a Zenkai boost.
+
+The important mechanic is:
+
+near-death injury → survival → complete recovery → increased battle power
+
+This is not ordinary damage scaling.
+
+A bruise does not create a Zenkai.
+
+Intentionally injuring oneself repeatedly is not guaranteed to generate unlimited infinite growth.
+
+The mechanic is most prominent during the Saiyan and Namek eras.
+
+Cell can also benefit from this phenomenon because Saiyan cellular material is part of his genetic composition.
+
+---
+
+# PART IX: SUPER SAIYAN
+
+## 21. Super Saiyan
+
+Super Saiyan is a Saiyan transformation producing a massive increase in combat ability.
+
+Visual characteristics typically include:
+
+- golden hair
+- upright or altered hairstyle
+- lighter eyes
+- powerful aura
+
+Goku first achieves the form during his battle with Frieza after extreme emotional trauma.
+
+Once unlocked, Super Saiyan does NOT require fresh trauma every time.
+
+The transformation can later be activated deliberately.
+
+---
+
+## 22. Do Not Hard-Code Unsupported Multipliers
+
+The manga itself does not turn every Super Saiyan form into a repeatedly stated mathematical equation.
+
+Guidebooks have supplied commonly used numerical multipliers, but those numbers should not be treated as mandatory primary-manga dialogue.
+
+For strict narrative generation:
+
+- Great Ape's tenfold increase may be treated as explicit.
+- Kaio-ken multipliers may be treated as explicit when named.
+- Super Saiyan forms should generally be described relationally unless guidebook scaling is deliberately enabled.
+
+---
+
+# PART X: SUPER SAIYAN GRADES
+
+## 23. Ascended Super Saiyan Forms
+
+During preparations for Cell, fighters experiment with pushing Super Saiyan further.
+
+### SUPER SAIYAN GRADE 2
+
+Used prominently by Vegeta.
+
+Provides greater strength and power but is less efficient than the eventual mastered form.
+
+### SUPER SAIYAN GRADE 3
+
+Used dramatically by Future Trunks.
+
+Produces enormous musculature and striking power.
+
+Major flaw:
+
+The increased muscle mass and energy requirements reduce useful combat speed and efficiency.
+
+Cell recognizes and exploits this weakness.
+
+### MASTERED / FULL-POWER SUPER SAIYAN
+
+Goku and Gohan instead train themselves to remain Super Saiyans calmly for extended periods.
+
+The goal is to eliminate unnecessary strain and emotional agitation.
+
+This allows the transformation to function much more efficiently.
+
+This is one of the clearest examples that mastering an existing form can be better than simply forcing out more raw power.
+
+---
+
+# PART XI: SUPER SAIYAN 2
+
+## 24. Super Saiyan 2
+
+Super Saiyan 2 surpasses ordinary Super Saiyan.
+
+Common visual indicators include:
+
+- sharper hair
+- intensified aura
+- electrical discharges around the body
+
+Gohan first reaches this state after overwhelming rage during the Cell Games.
+
+The transformation is not exclusively a "rage form" after being unlocked.
+
+Other Saiyans later reach it through training.
+
+---
+
+# PART XII: SUPER SAIYAN 3
+
+## 25. Super Saiyan 3
+
+Super Saiyan 3 is an extreme advancement.
+
+Visual characteristics include:
+
+- extremely long golden hair
+- disappearance of the eyebrows
+- dramatically altered facial appearance
+- immense aura
+
+It provides extraordinary power but consumes enormous amounts of energy.
+
+Goku initially develops it while dead.
+
+Maintaining the form while alive is significantly taxing.
+
+Gotenks can also use Super Saiyan 3.
+
+### IMPORTANT
+
+Super Saiyan 3 is one of the clearest DBZ examples where:
+
+more power does not equal better efficiency.
+
+---
+
+# PART XIII: HUMAN-SAIYAN HYBRIDS
+
+## 26. Hybrid Saiyans
+
+Human-Saiyan hybrids include:
+
+- Gohan
+- Trunks
+- Goten
+
+They can possess extraordinary latent potential.
+
+They may combine:
+
+- Saiyan combat potential
+- human emotional range
+- rapid developmental breakthroughs
+
+Gohan demonstrates especially extreme rage-based power surges.
+
+Hybrid characters do NOT automatically behave like pure Saiyans.
+
+Gohan has enormous potential but naturally prefers scholarship and peaceful life.
+
+Future Trunks has a radically different temperament shaped by living through an apocalypse.
+
+Goten grows up during relative peace.
+
+Genetics do not erase upbringing.
+
+---
+
+# PART XIV: EARTHLINGS
+
+## 27. Earthling Fighters
+
+Humans initially possess much lower average combat power than Saiyans.
+
+However, trained human martial artists can achieve extraordinary abilities through Ki mastery.
+
+Examples include:
+
+- Krillin
+- Yamcha
+- Tenshinhan
+- Chiaotzu
+- Master Roshi
+
+Human fighters can learn:
+
+- flight
+- Ki sensing
+- Ki suppression
+- energy projection
+- specialized martial techniques
+
+These are TRAINED ABILITIES.
+
+They are not generic racial powers.
+
+---
+
+## 28. Human Tactical Specialization
+
+Human fighters frequently remain relevant through specialized techniques.
+
+Examples:
+
+### DESTRUCTO DISC
+
+Creates an extremely sharp disc of concentrated Ki.
+
+It can threaten fighters much stronger than its user.
+
+### SOLAR FLARE
+
+Creates an overwhelming burst of light that temporarily blinds opponents with functioning vision.
+
+It is a technique, not an Earthling biological trait.
+
+### TRI-BEAM
+
+Tenshinhan converts enormous energy and life force into a devastating attack.
+
+It can restrain opponents far beyond his ordinary combat class but places extreme strain on him.
+
+---
+
+# PART XV: NAMEKIANS
+
+## 29. Namekian Biology
+
+Namekians are extraterrestrial beings originating from Planet Namek.
+
+Common characteristics include:
+
+- green skin
+- antennae
+- heightened hearing
+- unusual longevity
+- asexual reproduction
+- limb regeneration
+- elastic limbs
+- unusual magical potential
+- Ki abilities
+
+They are not ordinary plant organisms and should not be reduced to "green humans."
+
+---
+
+## 30. Namekian Types
+
+Namekian society includes specialized lineages.
+
+Two especially important categories are:
+
+### WARRIOR-TYPE
+
+Specialized toward combat.
+
+Examples include Nail and Piccolo.
+
+### DRAGON CLAN
+
+Associated with spiritual abilities, leadership, healing, and Dragon Ball creation.
+
+Not every Namekian automatically creates Dragon Balls.
+
+Not every Namekian automatically possesses Dende's healing ability.
+
+---
+
+## 31. Namekian Regeneration
+
+Namekians can regenerate lost body parts.
+
+This requires energy.
+
+Regeneration is NOT infinite immortality.
+
+A sufficiently lethal attack can kill a Namekian.
+
+Severe Ki depletion can restrict regenerative ability.
+
+Do NOT use a rule saying "any Namekian regenerates from any surviving atom."
+
+That belongs neither to their demonstrated biology nor to DBZ logic.
+
+---
+
+## 32. Namekian Assimilation
+
+Namekians can permanently merge through assimilation.
+
+Examples include:
+
+- Piccolo + Nail
+- Piccolo + Kami
+
+The absorbed Namekian relinquishes their separate physical body.
+
+The host remains the dominant physical identity while gaining:
+
+- power
+- knowledge
+- memories or spiritual influence
+
+Assimilation is permanent under normal DBZ conditions.
+
+It differs fundamentally from Fusion Dance and Potara.
+
+---
+
+## 33. Namekian Body Manipulation
+
+Some Namekians demonstrate:
+
+- limb extension
+- body expansion
+- gigantification
+- regeneration
+
+These are biological abilities rather than ordinary human Ki techniques.
+
+---
+
+# PART XVI: FRIEZA AND HIS LINEAGE
+
+## 34. No Official Species Name
+
+DBZ never supplies a canonical species name for Frieza and King Cold.
+
+Therefore use:
+
+- Frieza's species
+- Frieza's race
+- Frieza/Cold lineage
+
+as descriptive terms only.
+
+Do NOT declare "Frost Demon," "Arcosian," or another game/fan label as primary DBZ canon unless deliberately added.
+
+---
+
+## 35. Frieza's Transformations
+
+Frieza's early transformations are primarily used to suppress his enormous natural power.
+
+His fourth form represents his natural or true combat form.
+
+His earlier forms are containment states.
+
+### FIRST FORM
+Heavily suppressed.
+
+### SECOND FORM
+Larger and substantially stronger.
+
+### THIRD FORM
+Elongated alien appearance.
+
+### FINAL / TRUE FORM
+Frieza's natural maximum form before deliberately increasing output further.
+
+### 100% FULL POWER
+Not a separate biological transformation.
+
+It is Frieza forcing his true body to use maximum available output.
+
+This produces:
+
+- increased musculature
+- higher immediate power
+- worsening stamina efficiency
+
+---
+
+## 36. Frieza's Survival
+
+Frieza demonstrates extreme survivability.
+
+He survives:
+
+- catastrophic injuries
+- bisection
+- planetary destruction
+- exposure to space
+
+However, these feats belong directly to Frieza.
+
+Do not automatically assume every hypothetical member of his species possesses identical survivability unless the project establishes it.
+
+---
+
+## 37. Golden Frieza Is Later-Continuity, Not Original DBZ Core
+
+Golden Frieza belongs to later Dragon Ball continuity.
+
+It must not be presented as a natural Z-era transformation or retroactively granted to Z-era Frieza.
+
+Dragon Ball Super material is enabled in KAZE ANIME, so Golden Frieza may appear when the selected Frieza version or story state supports it.
+
+---
+
+# PART XVII: ARTIFICIAL HUMANS / ANDROIDS
+
+## 38. "Android" Is a Broad English Label
+
+The Japanese term Jinzoningen covers multiple types of artificial humans.
+
+Therefore Androids do NOT share one single biological design.
+
+---
+
+## 39. Android 16
+
+Android 16 is fully artificial.
+
+Features include:
+
+- mechanical body
+- enormous power
+- artificial energy
+- internal weapons
+- no ordinary living Ki signature
+
+He is not a modified human.
+
+---
+
+## 40. Androids 17 and 18
+
+17 and 18 were originally human beings who were extensively modified.
+
+They retain fundamentally human bodies while possessing artificial enhancements.
+
+They have:
+
+- perpetual-energy systems
+- enormous stamina
+- no normal detectable Ki
+- enhanced durability
+- enhanced strength
+- flight
+- barriers and energy projection
+
+Their reactors mean they do not suffer normal Ki depletion in the same way biological fighters do.
+
+Android 18 later has a child, demonstrating that her human reproductive biology was retained.
+
+---
+
+## 41. Androids 19 and 20
+
+Android 19 and Android 20 use energy-absorption systems.
+
+They possess devices in their palms capable of:
+
+- absorbing Ki attacks
+- draining opponents through physical contact
+- converting stolen energy into usable power
+
+Android 20 is Dr. Gero after transferring himself into an artificial body.
+
+### CRITICAL RULE
+
+Energy absorption via palm devices belongs specifically to the relevant Android models.
+
+It is NOT a universal Android ability.
+
+---
+
+# PART XVIII: CELL
+
+## 42. Cell Is a Bio-Android
+
+Cell is not a normal mechanical Android.
+
+He is a genetically engineered artificial organism created through Dr. Gero's research and automated computer systems.
+
+His genetic material incorporates data from major fighters including:
+
+- Goku
+- Vegeta
+- Piccolo
+- Frieza
+- King Cold
+
+Consequently, Cell can reproduce techniques and biological properties originating from multiple contributors.
+
+This is why Cell is exempt from normal single-species restrictions.
+
+He is explicitly bioengineered.
+
+---
+
+## 43. Cell's Absorption
+
+Imperfect Cell uses his tail to absorb biological energy from living beings.
+
+This increases his power.
+
+He can also engulf Android 17 and Android 18 completely.
+
+These two specific absorptions trigger his designed evolutionary stages.
+
+---
+
+## 44. Cell's Forms
+
+### IMPERFECT CELL
+
+Initial combat form.
+
+Uses tail absorption to consume biological energy.
+
+### SEMI-PERFECT CELL
+
+Achieved after absorbing Android 17.
+
+### PERFECT CELL
+
+Achieved after absorbing Android 18 as well.
+
+### SUPER PERFECT CELL
+
+After self-destructing, Cell's surviving nucleus regenerates.
+
+His Saiyan-derived biology grants a near-death recovery increase, allowing him to return significantly stronger.
+
+"Super Perfect Cell" is a descriptive fandom/secondary label for this powered-up state rather than a formally announced transformation name in the original manga.
+
+---
+
+## 45. Cell's Regeneration
+
+Cell inherited regenerative properties from Piccolo's cellular material.
+
+His regenerative ability is extreme.
+
+However, complete destruction prevents regeneration.
+
+Do NOT treat Cell as absolutely immortal.
+
+---
+
+## 46. Cell's Technique Mimicry
+
+Because he was engineered using cells and combat data from numerous fighters, Cell possesses techniques including:
+
+- Kamehameha
+- Solar Flare
+- regeneration
+- other familiar combat techniques
+
+This ability results from his construction.
+
+It is not a generic Android trait.
+
+---
+
+# PART XIX: MAJIN BUU
+
+## 47. Majin Buu Is Not a Generic DBZ Species
+
+In strict DBZ continuity, Majin Buu should primarily be treated as a unique magical lifeform.
+
+Do not automatically create an entire biological "Majin race" because later games permit Majin player characters.
+
+---
+
+## 48. Buu's Body
+
+Majin Buu possesses an extremely unusual malleable body.
+
+Abilities include:
+
+- stretching
+- reshaping
+- liquefying
+- reforming
+- surviving extreme dismemberment
+- regenerating from tiny surviving portions
+- altering body structure freely
+
+Buu's regeneration exceeds Namekian regeneration enormously.
+
+However, "regenerates from one atom" is not a confirmed numerical biological rule.
+
+Complete annihilation can kill him.
+
+---
+
+# PART XX: BUU ABSORPTION
+

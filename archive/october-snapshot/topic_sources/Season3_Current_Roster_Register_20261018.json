@@ -1,0 +1,198 @@
+{
+  "scope": "Deployment retrieval, not actor omniscience or proof of location. Unintroduced means no verified introduction in reviewed current-branch evidence; whole-word manuscript search is not exhaustive semantic review.",
+  "crossover_deployment": [
+    {
+      "identity": "Thor",
+      "snapshot": "GOW Ragnarok battle, before final refusal",
+      "desire": "Home/family; coerced bargains have limits",
+      "arc": "SEA",
+      "next_action": "Pursue a credible route-home lead from the retained D120 arrival, gain or disprove specific usable evidence, then make his own next choice.",
+      "boundary": "No E31/E36 letter/map, bargain or north-shelf position imported. No free portal or later memories.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/Thor_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Yormungander",
+      "snapshot": "Same battle serpent, one closed shared arrival",
+      "desire": "Survival, hostility to Thor, independent passage choices",
+      "arc": "SEA",
+      "next_action": "Make source-valid independent sea choices that materially change a route or reachable vessel contest.",
+      "boundary": "Retained D120 shared arrival, no duplicate; no E36 north-shelf location or new wounds imported. Not Ibaaros’s automatic host.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/Jormungandr_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Heimdall",
+      "snapshot": "GOW pre-Vanaheim Kratos fight, intact baseline",
+      "desire": "Reach Odin; enforce status and expose perceived inferiority",
+      "arc": "A42",
+      "next_action": "None as living actor. Kaze holds Hofud/Gjallarhorn without established functions or assimilation.",
+      "boundary": "No replay, resurrection or imported knowledge of his fate for absent actors.",
+      "status": "COMPLETED_DEAD_E15",
+      "source_routes": [
+        "character_sources/Heimdall_GOW_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Deadpool",
+      "snapshot": "Post Deadpool & Wolverine reunion",
+      "desire": "Payment, belonging, attachment behind self-selling jokes",
+      "arc": "A41",
+      "next_action": "Explicit outstanding paid-job introduction in NOXUS_CONTEST/A41; establish employer, pay, actual access and his independent stake. Do not drop this role because other duels completed.",
+      "boundary": "No old introduction presumed. No TemPad, secret-file knowledge or immunity to restraint.",
+      "status": "SELECTED_NOT_YET_INTRODUCED",
+      "source_routes": [
+        "character_sources/season3/Deadpool_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Tai Lung",
+      "snapshot": "KFP2008 after prison escape, before Valley confrontation",
+      "desire": "Recognition and promised greatness",
+      "arc": "A41",
+      "next_action": "Last evidenced injured and awake at exercise yard; subsequent actions require his actual recovery and location.",
+      "boundary": "No automatic redemption, death, teleportation or mandatory rematch.",
+      "status": "DEFEATED_ALIVE_E13",
+      "source_routes": [
+        "character_sources/season3/Tai_Lung_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Maul",
+      "snapshot": "Clone WarsS7 before Ahsoka duel",
+      "desire": "Leverage and escape from another master; urgent home-world stakes",
+      "arc": "IONIA",
+      "next_action": "Enter a specific contest over information/access with his own actual resources; try persuasion and coercion, then live with the result. His offer to Starkiller can fail for their distinct reasons.",
+      "boundary": "No Shadow Collective imported army, Rebels memories or automatic Sith alliance.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/season3/Maul_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Shang Tsung",
+      "snapshot": "MK1NewEra own ending, Well discovery before mastery",
+      "desire": "Useful service sold for knowledge, power and advantage",
+      "arc": "A42",
+      "next_action": "Sell a source-supported limited service to a particular interested buyer; a Darkin will or incompatible demand exposes the limit. His ensuing betrayal, refusal or altered price changes the operation.",
+      "boundary": "No transported Well, Titan powers, universal soul/host expertise or automatic White/BlackRose partnership.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/season3/Shang_Tsung_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Riddick",
+      "snapshot": "2013 recovered after betrayal, before final return choice",
+      "desire": "Practical freedom and selective attachment",
+      "arc": "SEA",
+      "next_action": "Pursue practical freedom and selective attachment. Actual routes may bring him into a shared contest; he may refuse the Sins.",
+      "boundary": "No old S3 departure/whereabouts imported, no bodyguard obligation, roster recall or army.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/season3/Riddick_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Magneto",
+      "snapshot": "Earth616 X-MenRed2022#1 unamped",
+      "desire": "Retained resolve after disappointment; autonomy and a meaningful community choice",
+      "arc": "A42",
+      "next_action": "Give him an independently chosen community/resource stake in the Noxian operation. His metal/field action and political refusal materially alter who can exploit it; he may oppose the Sins.",
+      "boundary": "No automatic equation of mages with mutants, mind control of cyborgs, later resurrection feats or safe weapon extraction by magnetism.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/season3/Magneto_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Lord Starkiller",
+      "snapshot": "TFU dark ending immediately after reconstruction",
+      "desire": "Agency after coercive reconstruction",
+      "arc": "IONIA",
+      "next_action": "A promised route to power/autonomy attracts him into a particular access bargain. His independent decision changes a contest involving Maul or a native patron; violence is source-bounded and need not redeem him.",
+      "boundary": "Custom unstable black sabers retained; not Darksaber, TFU2clone, heroic ending, or postDLC memories.",
+      "status": "SELECTED_PROSPECTIVE_ROLE_WITH_RETAINED_SOURCE_SNAPSHOT",
+      "source_routes": [
+        "character_sources/season3/Lord_Starkiller_Character_Source.txt"
+      ]
+    },
+    {
+      "identity": "Dutch",
+      "snapshot": "RDR2lateChapter3 only",
+      "desire": "Sell a future, money/base, loyalty, genuine Bob grief",
+      "arc": "A41",
+      "next_action": "On long route toward rented HQ after tattoo artist killing; rent pressure remains.",
+      "boundary": "Bob Ross is his twin, buried E12 with Micah. Unfinished Tahiti painting and four mangoes at HQ. TPP tattoo acquired E17; no extra tattoo or return to HQ yet.",
+      "status": "ACTIVE_TPP_E17",
+      "source_routes": [
+        "character_sources/season3/Van_der_Linde_Dutch_Source.txt"
+      ]
+    },
+    {
+      "identity": "Baldur",
+      "snapshot": "God of War 2018, curse intact; pre-Stranger knowledge is a preparation convention, not an author-selected exact extraction instant",
+      "status": "AUTHOR_SELECTED_PROSPECTIVE_NOT_OCCURRED",
+      "arc": "CAUSAL_PLACEMENT_PENDING",
+      "next_action": "Retain cursed-2018 Baldur as a selected encounter opportunity with independent arrival, whereabouts and motive. No mandatory first fight, region or order relative to Kratos. Kaze and Briar choose their responses; neither side has automatic knowledge. Briar is not a hostage prop.",
+      "boundary": "No outcome, power gain, arrival, ally import or fixed episode awarded. Read version-specific fidelity owner and unresolved interaction gates.",
+      "source_routes": [
+        "research/GOW_Baldur_Kratos_Fidelity_20261018.md"
+      ]
+    },
+    {
+      "identity": "Kratos",
+      "snapshot": "Ragnarok/Valhalla-era; post-Valhalla preparation baseline",
+      "status": "AUTHOR_SELECTED_PROSPECTIVE_NOT_OCCURRED",
+      "arc": "CAUSAL_PLACEMENT_PENDING",
+      "next_action": "Retain the separately selected Ragnarok/Valhalla-era Kratos opportunity and researched preparation baseline. Establish his own arrival, loadout and motive. No fixed order relative to Baldur, automatic pairing, on-sight attack or imported companions.",
+      "boundary": "No outcome, power gain, arrival, ally import or fixed episode awarded. Read version-specific fidelity owner and unresolved interaction gates.",
+      "source_routes": [
+        "research/GOW_Baldur_Kratos_Fidelity_20261018.md"
+      ]
+    }
+  ],
+  "native_agendas": {
+    "Darius": "Family/brotherhood and imperial cohesion; military judgment and actual evidence drive his own response. Draven is not pre-killed. Grief is conditional on a new actual loss.",
+    "Swain": "Evaluate strategic utility, public cost and imperial power through sourced intelligence; Darius is not a remote-controlled pawn. A failed plan can really fail.",
+    "LeBlanc": "Pursue influence and secrets through located intermediaries/deception; genuine Naganeka/Xolaani interest must compete with their agency. No universal conspiracy behind White,Thor or all merchandise.",
+    "Vladimir": "Ancient blood craft, appetite, memory and political access create a personal interest in Darkin contact; he does not automatically control imported biology or agree with LeBlanc.",
+    "Elise": "Predation and elite social access remain her own interests; shipping can connect to Darkin pursuit without making her every plot mastermind.",
+    "Katarina": "Noxian duty, professional judgment and family conflict; use a particular sourced target/access decision in A41/A42 or finalNoxus, not automatic Swain obedience or unselected later comic abilities.",
+    "Talon": "Actual employer/allegiance must be pinned; one assassination or observation objective can collide with Katarina or Sins, no automatic shared DuCouteau agenda.",
+    "Riven": "Independent responsibility and disillusionment, exact exile/capture chronology preserved; Ionia/Noxus involvement follows her choice and actual route, not compulsory rescue.",
+    "Samira": "Alive by latest post-E20 female-life author override. E14 killing and weapons theft remain history; no replay or duplicate gear. Actual new placement/encounter not staged.",
+    "Briar": "Independent companion at E17, not yet a Sin. Later admission requires her choice and unanimous agreement; author supersedes departure: she stays after joining. Kaze romance ON, mutual adult agency retained.",
+    "Sion": "No current-branch completed encounter established. Do not import superseded S3 reanimation/death or assign another fighter automatically.",
+    "Draven": "Living Noxian figure with his own performance, status and violence motives. Old arena outcome and weapon custody reset; no guaranteed repeated death."
+  },
+  "rules": [
+    "Check this register against the matching checkpoint before choosing the next operation. Do not advance every actor per episode or force cameos.",
+    "Deadpool paid job is outstanding, not cut. Noxus is an active network of competing interests, not a backdrop or unified villain committee.",
+    "Retained Thor/serpent shared S2 arrival is not a new arrival. Old S3 Riddick departure or Wishbone/Porkchop deaths are not current facts."
+  ],
+  "female_life_owner": "state/work/Female_Roster_Restoration_20261018.json",
+  "female_audit": "reference/Female_Roster_Audit_20261018.json",
+  "champion_region_owner": "reference/Female_Champion_Regions_20261018.json",
+  "noxus_research_owner": "research/Noxus_Women_20261018.md",
+  "explicit_female_dead_exceptions": [
+    "Grayson",
+    "Sky Young",
+    "Cassandra Kiramman"
+  ],
+  "QAPX_current_after_E32": {
+    "state_owner": "state/E32_Current_QAPX_20261019.json",
+    "full_roster_priority": "latest current GitHub direct roster source and current GITHUB owner overrides",
+    "Dana_Mana": "RESTORED existing loyal Sins",
+    "Zid": "Sin until future betrayal",
+    "Teemo": "ERASED",
+    "Deadpool": "narrator-only (past E19 physical preserved)",
+    "Tracy": "large conjoined person actually Tracy Morgan mistaken Busta",
+    "future_arrivals": "not current by selection",
+    "world_serpent": "ONE OLDER_GOW2018"
+  }
+}

@@ -1,0 +1,1488 @@
+[
+  {
+    "number": 1,
+    "episode": "I.1",
+    "location": "Noxian capital freight district",
+    "title": "THE CLAIM",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Dutch",
+      "Jesse Pinkman",
+      "Teemo"
+    ],
+    "duels": [],
+    "causal_input": "Previously delivered arrival after the established voyage.",
+    "main_beats": [
+      "Preserve the complete delivered episode and corrected replay separately.",
+      "The blue lightsaber is genuinely acquired; Dutch meets Arthur; the yard remains stolen and damaged."
+    ],
+    "planned_exit": "No rewrite or replay caused by this planning task.",
+    "consequential_secondary": "",
+    "new_viewer_orientation": "",
+    "gate": "",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PRESERVE",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        0,
+        4
+      ],
+      "d": [
+        148,
+        152
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 2,
+    "episode": "I.2",
+    "location": "Noxian capital arena and yard",
+    "title": "WHO GETS THE APPLAUSE",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Samira",
+      "Tai Lung",
+      "Teemo"
+    ],
+    "duels": [],
+    "causal_input": "Previously delivered.",
+    "main_beats": [
+      "Preserve Daniel and Tai Lung's actual confrontation, Samira's spent casing and the surviving company witness."
+    ],
+    "planned_exit": "No new encounter is retroactively inserted.",
+    "consequential_secondary": "",
+    "new_viewer_orientation": "",
+    "gate": "",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PRESERVE",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        5,
+        6
+      ],
+      "d": [
+        153,
+        154
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true,
+    "non_chris_duel_reset": "Daniel / Tai Lung restarts in rebuilt Episode 4; retain only non-duel prerequisites here."
+  },
+  {
+    "number": 3,
+    "episode": "I.3",
+    "location": "Noxian capital company court and yard",
+    "title": "THE FIRST COLLECTION",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Dutch",
+      "Jesse Pinkman",
+      "Matt Murdock",
+      "Teemo"
+    ],
+    "duels": [],
+    "causal_input": "Previously delivered.",
+    "main_beats": [
+      "Preserve the guard's death, seized weapons, money, Chris's injury and the actual witness route.",
+      "Corrected replay has legitimate Billy release of the inspection lot, not unexplained exterior cargo."
+    ],
+    "planned_exit": "No additional retrospective seizure, captive or Darkin relic.",
+    "consequential_secondary": "",
+    "new_viewer_orientation": "",
+    "gate": "",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PRESERVE",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        11,
+        12
+      ],
+      "d": [
+        159,
+        160
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 4,
+    "episode": "II.1",
+    "location": "Noxian capital; separate coastal convoy",
+    "title": "WHAT HOME IS WORTH",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Thor",
+      "Jörmungandr",
+      "Jesse Pinkman",
+      "Teemo"
+    ],
+    "duels": [],
+    "causal_input": "Previously delivered.",
+    "main_beats": [
+      "Preserve Hessa's sixty-gold order and partial repayment: eighteen remains owed.",
+      "Preserve the failed convoy, Thor's tablet pieces and lead, the serpent's choices, Matt's voyage and the family meal."
+    ],
+    "planned_exit": "D173/R25: Chris exterior; Billy inside; Frank a Sin; Briar independent; Charles still mechanical.",
+    "consequential_secondary": "",
+    "new_viewer_orientation": "",
+    "gate": "",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PRESERVE",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        15,
+        25
+      ],
+      "d": [
+        163,
+        173
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 5,
+    "episode": "II.2",
+    "location": "Capital departure, ordinary inland road, coastal salvage landing",
+    "title": "WHO OWNS THE EYEHOLES?",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Eyehole Man",
+      "Mr. Nimbus",
+      "Teemo"
+    ],
+    "duels": [
+      "Chris / Eyehole Man"
+    ],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "II.2 corrected replay is a direct Chris versus Eyehole Man fight; the helicopter machinery hit was superseded, not an active finishing beat. The recorded serious injuries and subsequent follow-up need actual delivered evidence.",
+      "The direct Eyehole Man encounter is delivered provisionally. Do not re-enact the discarded helicopter hit, presume health resets, or give the mascot a second automatic fight.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "The direct Eyehole Man encounter is delivered provisionally. Do not re-enact the discarded helicopter hit, presume health resets, or give the mascot a second automatic fight.",
+    "consequential_secondary": "Witnesses report violence and interrupted trade through ordinary carriers; no hidden worldwide cereal alarm.",
+    "new_viewer_orientation": "Chris is the gang's chef and marksman. Eyeholes is alien cereal; its mascot attacks people for possessing it.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Eyehole Man actual direct violent 1v1 as corrected replay; helicopter machinery hit in superseded original no longer active",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "Hessa identifies a reachable coastal salvage lot where the Sins can inspect goods owed and foreign salvage; they choose their own profitable trip rather than accepting another employer.",
+      "main_beats": [
+        "The road journey occupies real days. At the landing, exterior Chris explores a mixed salvage shed while the others handle actual separate tasks nearby. An already local helicopter and Eyehole Man have crossed together through a closed displacement; a landing witness establishes that recent arrival without exposing future lore.",
+        "Chris opens a physical Eyeholes cereal box, samples one, then hears rotor blades. Eyehole Man descends and screams through his megaphone. His proprietary obsession, blue alien body, tight costume and frantic assault are apparent before a lecture is needed.",
+        "Chris draws, shoots and uses actual cover and Teemo warnings. A violent close landing disrupts his line of fire; the mascot stays inside useful rifle distance. The selected near-fatal result is a narrow custom matchup outcome, NOT evidence of a new universal Eyehole strength tier. Contact and damage must satisfy the full Chris durability/serum rules; no forgotten Dead Eye, disabled mask, frozen allies or unexplained one-hit bypass.",
+        "Chris buys the real opening for rescue by injuring/dislodging the attacker and getting a warning out. The first family member with actual access ends the assault rather than observing duel etiquette. Eyehole Man's withdrawal, incapacitation or death follows the actual injuries; the default construction expels him from Chris and removes immediate attack access, not a reusable comic rival. Begin real stabilization at the landing. Nimbus arrives in the immediate R32 aftermath before a later healing interval; authorized BELLY recovery follows, not an invisible reset.",
+        "Nimbus is physically present at the waterline in that immediate aftermath. He has been protesting the salvage crew's enclosure of sea creatures, not waiting offscreen for Chris's episode to finish."
+      ],
+      "planned_exit": "Chris survives gravely injured; damaged equipment stays damaged. Nimbus's claim on the seized marine stock makes the same salvage dispute continue. No Eyehole repeat fight is reserved.",
+      "gate": "Near-fatal physical exchange needs scene-level force validation; if an established defense makes a proposed hit impossible, change the choreography, not the defense. This is an unresolved contact/force choreography gate against Chris’s serum and gear, not permission to give the mascot unsupported armor penetration.",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        26,
+        32
+      ],
+      "d": [
+        174,
+        180
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 6,
+    "episode": "II.3",
+    "location": "The same coastal landing, quay and tide channel",
+    "title": "THE NEXT PROBLEM IS MR. NIMBUS",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Mr. Nimbus",
+      "Teemo"
+    ],
+    "duels": [
+      "Chris / Mr. Nimbus"
+    ],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "Mr. Nimbus was present in the aftermath and genuinely died from the Moose Knuckle Menace Man encounter in delivered continuity.",
+      "Nimbus is DEAD in the delivered-provisional branch. The older release-and-negotiation ending is a superseded pre-play plan, not a survival option.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "Nimbus is DEAD in the delivered-provisional branch. The older release-and-negotiation ending is a superseded pre-play plan, not a survival option.",
+    "consequential_secondary": "Constables and merchants remember being compelled. A military officer receiving their report has a different institutional role, not automatic Nimbus immunity or obedience.",
+    "new_viewer_orientation": "Nimbus is a displaced ocean ruler whose vanity and genuine powers coexist; police here are the harbor's actual law officers.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Nimbus subsequently genuinely dies from actual Moose Knuckle Menace Man result in current replay",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The salvage crew calls the local harbor police against the arriving ocean ruler while the injured Chris refuses to relinquish the entire mixed cargo.",
+      "main_beats": [
+        "Nimbus presents himself with conspicuous pelvic thrusts, hip-led poses and shameless physical display while insisting on royal dignity. His body language interacts with listeners' recoil and irritation; it is not one decorative sentence followed by a generic king.",
+        "The harbor constables arrive to detain him. Nimbus commands them to fight; they immediately turn on one another. He then orders them to seize the salvage foreman and later flee. This is literal supernatural police control, visibly effective against these established civilian law-enforcement officers, not political influence. Their Noxian harbor-police compatibility is an explicit local crossover construction; it does not silently command armies or everybody wearing armor.",
+        "Chris is still injured. When he is exterior again through actual recovery/choice, the encounter centers on marksmanship, a protected firing position, water surges and the police-controlled access route, not a healthy rematch. Interior periods allow real observation and argument without a second shooting body. Teemo tracks actual threats. His first wounded response begins in the same R32 aftermath. R33–35 can supply actual subsequent care and healing before any further exterior exchange, without moving the initial Nimbus confrontation off-page.",
+        "Chris realizes Nimbus values the captive marine animals and an acknowledgment of sovereignty more than the machine parts. He deliberately separates the live cargo from the dry salvage, using a physical release gate rather than a new power. Nimbus can accept that concrete concession without accepting Chris's insults.",
+        "Nimbus stops the flood and releases the police from this encounter when his immediate claim is satisfied. Chris keeps the unrelated recoverable stock, pays in lost access and humiliation, and has learned that absurd presentation is not weakness. No sexual coercion scene or romance subplot is needed to demonstrate the power."
+      ],
+      "planned_exit": "The confrontation is resolved through a costly concession after real violence; Nimbus stays independent and alive, not a gang employee. The seized company records lead back inland to foreign gunslingers paid at an exchange.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        32,
+        35
+      ],
+      "d": [
+        180,
+        183
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 7,
+    "episode": "III.1",
+    "location": "Return road and an inland exchange court",
+    "title": "TWO GHOSTS IN ONE GUNSLINGER",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Dutch",
+      "Micah Bell",
+      "Bob Ross",
+      "Teemo"
+    ],
+    "duels": [
+      "Chris / Micah Bell"
+    ],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "Micah and Bob Ross co-occupied one host body; both died in the enacted encounter. Bob had an actual separate consciousness and delivered his author-locked final words.",
+      "Micah/Bob remain one DEAD shared body. Dutch is Bob’s twin and grieves the loss; his unfinished Tahiti painting and mangoes remain relevant. No free resurrection.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "Micah/Bob remain one DEAD shared body. Dutch is Bob’s twin and grieves the loss; his unfinished Tahiti painting and mangoes remain relevant. No free resurrection.",
+    "consequential_secondary": "A cut within R43 later will find Matt arriving in Zaun; no early report reaches the gang.",
+    "new_viewer_orientation": "Micah is the ruthless outlaw from the cowboy game; Bob is the gentle painter sharing this fictional branch's body. This is parody, not either real creator's history.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Micah and literal separate Bob Ross consciousness killed; Bob fatal last line, loss persists",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The recovered exchange route identifies a living gunman with Micah's name. Dutch and Arthur independently verify a real sighting; Micah is working for his own pay, not secretly teamed with Jack or apparent Colm.",
+      "main_beats": [
+        "An exchange clerk and Micah's own limited account establish his independent displacement. He recognizes the Dutch/Arthur appropriate to his selected source snapshot but does not know Chris. Bob is literally another consciousness in his body, not a diagnosis that supposedly makes people violent.",
+        "Micah tries to exploit Chris's fan knowledge and Arthur's hesitation to escape with the exchange's money. His gun skill, deceit and selfish survival make the confrontation dangerous without granting superhuman parity.",
+        "Bob becomes directly audible when Micah's cruelty conflicts with his wishes. Chris has evidence of the second person but not a convenient nonlethal extraction method. Micah commits to armed action and Chris chooses the fatal shot. Preserve any genuinely available alternative instead of claiming automatic lethal necessity; no established safe Bob extraction is a separate question.",
+        "In the dying interval Chris recognizes Bob, and Bob feels personally betrayed. Preserve the exact selected final words: “aint no fucken happy accident, it was never a fucken happy accident, i was wrong”. Micah's agency and Bob's reaction remain separate until both lives end.",
+        "Chris cannot turn this into a collectible victory. Arthur independently decides how to handle the Micah-related papers; Dutch tries to frame the death as closure and encounters actual refusal."
+      ],
+      "planned_exit": "Micah/Bob are dead after the enacted outcome; no ghost recreation. Their payment trail reveals a wage convoy protected by another displaced gunman, Jack.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        36,
+        41
+      ],
+      "d": [
+        184,
+        189
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 8,
+    "episode": "III.2",
+    "location": "Inland river crossing and wage convoy",
+    "title": "WHAT JACK KNOWS",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Dutch",
+      "Jack Marston (adult 1914, RDR1)",
+      "Teemo",
+      "Matt Murdock",
+      "Jesse Pinkman"
+    ],
+    "duels": [
+      "Chris / Jack Marston (adult 1914, RDR1)"
+    ],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "Jack Marston and the disliked Clifford identity are ONE 19-year-old actor. Chris intentionally pushed him from the loading-room cliff and caused his death, then preserved the single corpse in a vat; effects on Dutch and Arthur persist.",
+      "Chris has NO remorse over Clifford. No fatal Chris gunshot, rushed medical aid, duplicate corpse, new Jack, or posthumous game resurrection from the abandoned plan.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "Chris has NO remorse over Clifford. No fatal Chris gunshot, rushed medical aid, duplicate corpse, new Jack, or posthumous game resurrection from the abandoned plan.",
+    "consequential_secondary": "Matt reaches Zaun at R43 as already scheduled. He meets the living witness and distinguishes counterfeit purple stock from verified PURPLE PAIN; this is not a miraculous report to the grieving gang.",
+    "new_viewer_orientation": "Jack is John Marston's grown son, nineteen in his own 1914. Chris remembers the child from RDR2, while this adult has his own life and will.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "cast_scope": {
+      "Matt Murdock": "REMOTE Zaun arrival R43, no Noxian convoy appearance"
+    },
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Chris kills adult Jack from genuine Horseshoe Overlook/Clifford history; grief and Dutch/Bob impacts",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The gang wants the exchange's reserve shipment; Jack has accepted protection work for displaced workers who are owed wages. The chest contains both the hostile company's reserve and earned pay, creating a real disagreement rather than a forged identity trick.",
+      "main_beats": [
+        "Jack's independent arrival and paid role are verified at the crossing. He identifies himself and tells Arthur only what he actually chooses about John, Abigail and Ross. Arthur and Dutch receive different, painful information; Chris cannot read a profile to know it.",
+        "Chris initially proposes taking the hostile share. The clerk cannot cleanly separate the accounts at the roadside; Chris's impatient attempt to take the whole chest on a promise to sort it later becomes the choice Jack will not accept. Jack recognizes a powerful gang asking vulnerable people to trust another promise, and refuses knowingly.",
+        "Chris retains real options: withdraw, yield the disputed chest, lose profit, use a supported nonlethal restraint or request a legitimate Billy switch. He instead keeps the seizure going. Jack knowingly resists the armed seizure with actual period skill. Chris chooses a lethal torso shot rather than claiming serum, Dead Eye, equipment or family stopped working. Do not manufacture equal reactions or lethal necessity. Jack is not made a villain to excuse this. Arthur and aware family act when they actually perceive the commitment; no duel label freezes them. Chris's earlier refusal and final choice cause the selected death, and his later grief cannot rewrite responsibility.",
+        "Jack dies from Chris's shot. This is the newest selected tragic outcome, superseding the old open-ended duel. Chris immediately tries real aid rather than looting him, then has to recognize that no healing route has saved Jack. The game cannot reset him. Arthur's grief is for an actual person, not an obligation to console a fan.",
+        "Chris says “ive seen that kid grow up through my fucken monitor..”. His absurdity targets his own helpless frame: having kept a game save safe did not protect a living man. He cannot make Jack a bad person to feel better. The workers retain the identified wages; the hostile reserve becomes contested instead of an uncomplicated win."
+      ],
+      "planned_exit": "Jack is dead only after actual PLAY enacts it. Chris leaves without a Jack trophy; a grave and notification responsibility stay with the people actually present. The loss changes his behavior in the apparent-Colm encounter and later gaming.",
+      "gate": "Selected death with intact options; actual shot/contact/intervention still needs scene-level authoring validation, not a claim of a verified fight.",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        42,
+        46
+      ],
+      "d": [
+        190,
+        194
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 9,
+    "episode": "III.3",
+    "location": "The exchange's remaining inland contact and courtyard",
+    "title": "THE MAN WHO WASN’T COLM",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Dutch",
+      "Colm O'Driscoll",
+      "Stephen Hawking",
+      "Busta Rhymes (fictional, conjoined with Brian)",
+      "Brian (fictional, conjoined on Busta Rhymes shoulder)",
+      "Teemo"
+    ],
+    "duels": [
+      "Chris / Colm O'Driscoll"
+    ],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "The apparent Colm was revealed as fictional Stephen Hawking and died. Busta and tiny adult shoulder-conjoined Brian made their actual appearance, exchange/roast and voluntary departure; Busta’s offered favor is uncalled.",
+      "No independent Rockstar Colm import, Busta/Brian new arrival, or automatic second body. Hawking’s death and Billy’s relationship survive in the continuity record.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "No independent Rockstar Colm import, Busta/Brian new arrival, or automatic second body. Hawking’s death and Billy’s relationship survive in the continuity record.",
+    "consequential_secondary": "Kaze's laughter cannot erase Chris's preceding losses. Arthur may refuse a joke; the group does not owe a uniform comic reaction.",
+    "new_viewer_orientation": "Identify the fictional disguise, Busta's independent voice and Brian's tiny conjoined body once, before their argument.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Hawking/false Colm dies, Busta and Brian actually joined, roast, exit, Busta uncalled favor",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The last exchange counterparty is the man calling himself Colm. Chris's grief makes him insist on a direct answer and hesitate before violence; the contact chooses a genuine armed betrayal to retain money, not an accidental familiar face.",
+      "main_beats": [
+        "Keep the actual apparent-Colm identity separate from the authentic source Colm. Chris does not know Hawking is beneath the disguise. The confrontation produces Chris's selected fatal attack, followed by disguise failure while Hawking is briefly still alive.",
+        "The fictional scientist is in his wheelchair and speaks through synthesis. His astronomical self-destruct boast promises a black hole; the device instead produces the user-selected bowel catastrophe, expelling full-sized Busta with a miniature adult Brian physically joined at the shoulder. No true blast destroys the chair, no medical reality is asserted, and Hawking dies from the earlier wound.",
+        "Busta thanks Chris for freeing him and offers a solid. Brian hijacks the moment with pride about being attached to Busta, returning after Kaze's offscreen killing, and future DJ/training threats. This return is the narrow fictional exception; no completed training, new power or omniscient plot access.",
+        "The then-current Sins roast Brian through their actual personalities and perception channels. Chris/Billy switch if Billy's exterior contribution requires it; Chris speaks through the real banjo route. Brian responds to the interruptions rather than reciting a source-engine checklist.",
+        "Brian says exactly “alrightt babe lets get outta here. time to spin some fucken drum and bass.” Busta chooses to leave with Brian still conjoined. The family secures Hawking's actual corpse and the same wheelchair. Billy's recognition starts when he can perceive the revealed person, not after an artificial weeks-long secret."
+      ],
+      "planned_exit": "Busta and Brian leave; gratitude is an uncalled favor, boasts are unfulfilled. Hawking is dead; corpse and chair remain for the memorial. All five Chris encounters now have actual resolutions in the future sequence.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        47,
+        49
+      ],
+      "d": [
+        195,
+        197
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 10,
+    "episode": "III.4",
+    "location": "BELLY living area and real exterior resting place",
+    "title": "ONE QUIET NIGHT, APPARENTLY",
+    "cast": [
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Frank Castle",
+      "Charles Manson (fictional transformed Charles the Fish)",
+      "Teemo"
+    ],
+    "duels": [],
+    "causal_input": "DELIVERED PROVISIONAL continuity is authoritative; pre-delivery causal mechanism is preserved only in historical_pre_delivery_plan_DO_NOT_ENACT. Check actual scene evidence before asserting unsummarized causes.",
+    "main_beats": [
+      "Charles transformed from the mechanical fish sign and remained a BELLY outsider; BONELESS LASAGNA is the corrected meal. Hawking’s memorial/digestion and Frank’s final spoken farewell/permanent departure were delivered.",
+      "Frank is gone after III.4; Charles remains a nonmember resident. Do not backdate a warden appointment, interview suite or free supernatural prison access.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "planned_exit": "Frank is gone after III.4; Charles remains a nonmember resident. Do not backdate a warden appointment, interview suite or free supernatural prison access.",
+    "consequential_secondary": "No Briar at the farewell: her first meaningful gang contact is later. Kaze respects Frank's departure and absolute nonretaliation.",
+    "new_viewer_orientation": "BELLY is the persistent living interior; the two monitors do different jobs. A game portrayal is not a living replacement for Jack.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "PRESERVED_CHRIS_ARC_AND_NONDUEL_PREREQUISITES",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Charles physically morphs and remains outsider in BELLY; BONELESS LASAGNA corrected replay; Hawking memorial and digestion; Frank final line and permanent exit",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "After all five encounters, Chris chooses a quiet RDR2 session. The recovered corpse and chair are physically available outside Billy.",
+      "main_beats": [
+        "Preserve the full Charles-fish morph and exact prior welcome line in its owning source. An actually produced fishmonger receipt has the absurd small print; Charles argues ownership, responsibility and PETA. These are self-serving claims, not new law or a prison that overrides Billy's sovereign release control.",
+        "Chris is too exhausted to debate. The new resident drinks finite Pepsi, eats peanut butter, lies about jobs, and uses reachable acid rather than the bathroom. The fish no longer exists as a duplicate object. Charles is not a Sin.",
+        "Billy sincerely mourns his prehistoric classmate Hawking, remembers the wheelchair whip, sweet jumps and exactly three feet of air, then physically swallows and digests the corpse and chair. Metal residue/time and actual routing remain. Chris doubts Billy's sincerity while the audience can see genuine grief. Kaze laughs; the others retain separate responses.",
+        "Frank is exterior before the farewell, so leaving does not require an invented exit from BELLY. His only spoken farewell line is exactly “jesus christ, this gang is fucked, i got ptsd but this shit is where i draw the line”. Next morning before anyone else wakes, he is already gone. No extra exit POV, letter dialogue, cameo, rescue or later duel.",
+        "In a later quiet beat Chris reaches a child-Jack game scene, stops, and closes the game without deleting his save. Someone can sit with him without a punchline. The roommate joke and sincere loss coexist, not one cancelling the other."
+      ],
+      "planned_exit": "Frank is permanently off-page after enactment. Charles remains a nuisance resident. Chris's first arc closes with losses and changed family life, not a clean reset.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        49,
+        50
+      ],
+      "d": [
+        197,
+        198
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "other_individual_fights_reset": true
+  },
+  {
+    "number": 11,
+    "episode": "IV.1",
+    "location": "Capital approach, private transit office and bridge",
+    "title": "HE SAW YOU COMING",
+    "cast": [
+      "Kaze",
+      "Heimdall",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Dutch"
+    ],
+    "duels": [],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Dutch sees independent members refuse Kaze's next suggestion. This is not an election of a reluctant boss.",
+    "new_viewer_orientation": "Heimdall is a displaced guardian who can read intentions and react early; he does not know every truth in the world.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "geographic_set_piece": "Kaze’s collision with Heimdall destroys the actual bridge span and tears a riverbank/escarpment into the water, leaving a new rockfall dam and a cut road. Build visible geography before impact: river, far bank, height and route. Anticipation remains intact. Kaze chooses destructive output with a retained physical/Black Marrow or other legitimately available attack; do not manufacture a new beam or claim damage from an ineffective hit. Their fight can end quickly under actual mechanics while the land continues falling.",
+    "damage_aftermath": "Track the changed landform, blocked routes, flood/rockfall where actually caused, destroyed resources, witnesses and delayed reports on subsequent cards. No scenery reset, no pristine gear after healing, no obligatory census or long cleanup episode. Carry only consequential aftermath into action.",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Heimdall survives after real Kaze fight; stone bridge/eastern ridge destroyed with road/river aftermath",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The damaged exchange retains a route-token connected to Heimdall's search for Odin. He has pursued its broker during the Chris arc, not waited frozen.",
+      "main_beats": [
+        "Heimdall wants the broker's promised way home; Kaze wants the compensation and access the broker withheld. The broker sincerely believes a salvaged inscription proves a route, so accurate intent-reading does not prove the map true.",
+        "Kaze deliberately tests the condescending guardian. Heimdall anticipates, moves, intercepts and counters using his full sword, Bifröst and time-distortion repertoire. No hip joke, animal instinct, randomness or blindfold is a magic answer.",
+        "Kaze reads the broker's incentives through actual evidence while being excited enough to prolong his own provocation. He breaks the claimed route apparatus to expose its mundane mechanism, sacrificing a profitable return rather than magically fooling foresight.",
+        "Their immediate objectives separate when the lie is materially exposed. Heimdall takes the real surviving lead by his own decision; Kaze keeps the recoverable payment. If Kaze commits to a decisive lethal finish, the full matchup must resolve it instead of the outline forcing a spared rival."
+      ],
+      "planned_exit": "A real fight and a ruined deal end the collision. The broker's patron loses money and seeks the Sins' freight route.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        51,
+        55
+      ],
+      "d": [
+        199,
+        203
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED_PRESERVE",
+    "rebuilt_episode": 1,
+    "historical_main_beats": [
+      "Kaze fought Heimdall; Heimdall survived. Actual stone bridge/eastern ridge damage persists through river, road and terrain consequences.",
+      "Heimdall survived the actual battle. Do not use the original planned fight phases as a transcript or undo landscape damage.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "main_beats": [
+      "Source links: IV.1\nIndividual fights: Kaze / Heimdall\nOpen after confirmed Billy Special 5, at the existing Noxian campfire. Give the Godzilla-spike interruption only the brief resolution it earns; invent no new weapon capability from it. Black Mimir resumes main narration. The family resumes its own property/profit dispute through the capital approach. Heimdall’s independently motivated confrontation with Kaze is now fresh. Keep the actual motives and source limits; immense supported terrain damage must come from this new fight, not the discarded version.\nZid is already present and reinstated; no second arrival or repeated forgotten-route answer. Charles is already Manson and speaks outward only through his real channel. Chris participates normally without replaying a portfolio opponent. The chosen business stakes, witnesses and new landscape damage set the next episode’s route."
+    ]
+  },
+  {
+    "number": 12,
+    "episode": "IV.2",
+    "location": "Capital freight road, reclaimed yard and wagon court",
+    "title": "THE ROAD BREAKS",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Maul",
+      "Riddick",
+      "Riven",
+      "Wishbone (PBS Wishbone)",
+      "Porkchop (Doug)",
+      "Teemo"
+    ],
+    "duels": [
+      "Wishbone (PBS Wishbone)",
+      "Porkchop (Doug)"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Conflicting witnesses start the inaccurate field guide: swallowing is wrongly called destruction; observed ranges are overgeneralized.",
+    "new_viewer_orientation": "Wishbone is a real little dog whose imagined adventures are not combat powers. Porkchop communicates without human speech.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "physical corpses, actual bereaved caretakers and two escorted prisoners; freight secured",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The patron finances an armed retrieval of the surviving reserve and steals the gang's cargo access. The Sins choose the contractor's payroll and transport equipment as their retaliatory target.",
+      "main_beats": [
+        "Riddick has tracked the same convoy for a means of leaving a paid captor; Riven refuses service to its recruiter; Maul bargains for a route contact. None becomes a loyal henchman because the gang attacks the convoy.",
+        "Wishbone, the independently displaced little PBS dog, defends a found morsel through actual evasion and canine behavior. Preserve the brutal size difference rather than fake a long even contest. Literary imagination is not a shield or combat magic. This is a real selected death, not a harmless food dispute; the caretaker witnesses the corpse and refuses the family's soothing story. No dog thought is translated into spoken dialogue.",
+        "Later Porkchop tries to recover his physical bundle. Do not let the old narrow-gap withdrawal survive as the ending. The second death is distinct, witnessed and consequential; no moral misunderstanding makes it necessary, no comic resurrection or duplicate Porkchop.",
+        "The armed convoy action carries the main conflict: the gang takes accessible critical cargo intact into Billy, destroys the retrieval capability and leaves wages/records with actual custody. Opponents can attack during it; Frank is not secretly a reserve shooter.",
+        "Caretakers retain custody of the two genuinely dead dogs after the gang takes its chosen convoy assets. Witnesses carry separate reports of Wishbone and Porkchop deaths. The contractor loses its pursuit capacity; the families’ grief and anger persist without making every witness share one reputation."
+      ],
+      "planned_exit": "The convoy is crippled Corpse custody, bereaved caretakers and conflicting violence reports persist. The cage consignment supplies the next concrete route.",
+      "gate": "",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        56,
+        60
+      ],
+      "d": [
+        204,
+        208
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED_PRESERVE",
+    "rebuilt_episode": 2,
+    "historical_main_beats": [
+      "Their bodies, bereaved caretakers, two escorted prisoners and recovered freight remain subject to actual custody.",
+      "Both fatalities and their aftermath are DELIVERED PROVISIONAL; no renewed duel, disappearance of material consequences, or invented prisoner releases.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "main_beats": [
+      "Source links: IV.2\nIndividual fights: Wishbone (PBS Wishbone); Porkchop (Doug)\nWishbone and Porkchop start alive in this revised continuity; their previous Season 3 deaths and dependent corpse/caretaker aftermath are reset. Retain the selected fatal outcomes as future intentions, with actual physical causes and the innocent victims’ character fidelity. Do not turn them secretly evil to excuse the gang.\nRiven, Maul and Riddick retain their independent reasons to cross the transport route. Use those roles only where the existing source provides actual location/access. Zid’s familiarity with the family affects choices in the operation, not merely reaction jokes. New bodies, witnesses and seized goods persist only after this version is played."
+    ]
+  },
+  {
+    "number": 13,
+    "episode": "IV.3",
+    "location": "Noxian outskirts, transport enclosure and drained marsh",
+    "title": "PEOPLE WHO DO NOT FIT THE STORY",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Lord Starkiller",
+      "Shang Tsung",
+      "Early Cuyler (Squidbillies; provisional)"
+    ],
+    "duels": [
+      "Early Cuyler (Squidbillies; provisional)"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "A Black Rose observer learns specific losses and reports them, not the gang's entire private interior.",
+    "new_viewer_orientation": "Briar is a blood-magic-made adult learning freedom, not a Darkin. Early is the provisional individual proposed for the user's Squidbillies slot.",
+    "gate": "READ DELIVERED TRUTH / no new PLAY, acceptance or causal gaps filled by retrospective planning",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED; future-plan text demoted to historical_pre_delivery_plan_DO_NOT_ENACT",
+    "prior_prospective_beats_preserved_as_plan_archive": true,
+    "verified_delivery_note": "Briar killed Overseer Veyr, remains free nonmember; group road toward Noxus",
+    "verified_playback_index": "https://docs.google.com/document/d/1-JQaP61ry2hwEuuRO0p8owL8CiJa3YNID0zJ7WfHkPU/edit",
+    "r9_provisional_delivered": "DELIVERED_PROVISIONAL_EVIDENCE_NOT_ACCEPTED; no retroactive rewrite, no story time advance",
+    "pre_reconciliation_status_snapshot": "PLAYED_PROVISIONAL_PRESERVE_ORIGINAL_AND_ANY_CORRECTED_REPLAY",
+    "historical_pre_delivery_plan_DO_NOT_ENACT": {
+      "causal_input": "The stolen cage consignment identifies a coercive transport operation. Briar is independently confronting a former Black Rose handler there, while the gang wants the handler's valuable stock and debt.",
+      "main_beats": [
+        "Briar refuses recapture and resents being spoken for. Her restraint, adult curiosity and blood hunger all change the fight. She can oppose a Sin's useful plan rather than arrive grateful and obedient.",
+        "Starkiller is being offered a new chain of service for repairs and information; Shang Tsung sells an actual useful treatment while hiding its cost. Each reacts differently to the transport operation failing.",
+        "He boasts, uses his actual weapon/equipment and lunges into a conflict he misjudges. aware family members intervene promptly. No one waits for a fair duel.",
+        "The gang and Briar leave the operation broken but do not hold an admission vote. Briar chooses to remain nearby for a meal and an answer about where she can go, with freedom to leave."
+      ],
+      "planned_exit": "First meaningful Briar relationship and a ruined confinement contract. Starkiller rejects replacement ownership; Shang preserves a separate profitable interest.",
+      "gate": "Early Cuyler remains the only unconfirmed individual selection. The detailed scene is staged for him; do not claim the user explicitly named him.",
+      "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED"
+    },
+    "delivered_reconciliation_scope": "Only explicit latest state and verified_delivery_note; other unconfirmed choreography or cast participation remains evidence-bounded.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        61,
+        67
+      ],
+      "d": [
+        209,
+        215
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "DELIVERED_PROVISIONAL_NOT_ACCEPTED_PRESERVE",
+    "rebuilt_episode": 3,
+    "historical_main_beats": [
+      "Briar killed Overseer Veyr and remains independent/nonmember. The Sins continue toward Noxus.",
+      "Actual Early Cuyler identity controls over the old provisional identity label. Briar does not join the gang at IV.3 or receive automatic future admission.",
+      "Keep full original/replay transcript separate. This summary is not permission to invent or re-stage any event."
+    ],
+    "main_beats": [
+      "Source links: IV.3\nIndividual fights: Early Cuyler (Squidbillies; provisional)\nThe transport-enclosure dispute reaches the drained marsh. the old provisional species label is not authority to substitute another animal. Briar’s FIRST meaningful meeting with this branch’s Sins happens here through her own conflict with a reclaiming handler. Her canonical origin/escape remains intact. Do not treat her as already their friend or member.\nBriar keeps independent agency, curiosity, hunger and restraint. Shang Tsung and Lord Starkiller remain independent actors in the existing operation. A short, separate Brusta Thymes beat may establish the actual distinct-organism exposure to BOTH hosts, with their resistance; this is proposed placement, not an already completed infection. The parasite is not the Mind Flayer and grants no control over Billy."
+    ]
+  },
+  {
+    "number": 14,
+    "episode": "IV.4",
+    "location": "Noxian capital paid spectacle and public market",
+    "title": "WHAT DUTCH CANNOT PROMISE",
+    "cast": [
+      "Arthur",
+      "Samira",
+      "Draven",
+      "Tai Lung",
+      "Dutch",
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Briar"
+    ],
+    "duels": [
+      "Arthur / Samira"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "The patron chooses a physical assault on the exterior holding using real witnesses' route information.",
+    "new_viewer_orientation": "Samira is a thrill-seeking professional gunfighter, Draven a spectacle-loving executioner, and Dutch Arthur's former leader, not the Sins' boss.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#IV.4",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        68,
+        74
+      ],
+      "d": [
+        216,
+        222
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 4,
+    "historical_main_beats": [
+      "Draven wants an audience and a successful event; Tai Lung wants a demanding opponent rather than employment by a coward. The sponsor mistakes those interests for loyalty.",
+      "Arthur and Samira knowingly agree to a dangerous, limited prize confrontation, not a fake nonlethal guarantee. Cover, sidearms, blade transitions, ammunition and Arthur's cybernetic kit are real. Each can force the other to change plan. If overwhelming advantage closes it quickly, the spectacle moves into the sponsor's actual fraud instead of extending the fight.",
+      "The selected objective ends when Arthur takes the escrow marker and Samira cannot justify unpaid work after the sponsor fails to cover losses. She withdraws her own contract, not her courage. Their result humiliates the patron publicly.",
+      "Dutch offers to manage the victory as an organization. Arthur rejects permanent authority over his share; Chris's grief gives his response to another grand paternal promise actual heat.",
+      "Briar notices that refusal did not get Arthur expelled and does not automatically interpret that as a recruitment offer."
+    ],
+    "main_beats": [
+      "Source links: IV.4, I.2: Daniel/Tai Lung confrontation only\nIndividual fights: Arthur / Samira; Daniel / Tai Lung\nA paid spectacle connects Arthur’s fresh Samira duel, Daniel’s reset Tai Lung confrontation and the sponsor’s collapsing promises. These are distinct confrontations within the same event, not a tournament bracket or forced equal-length battles. Retain Samira’s appetite for danger, Tai Lung’s pride and Draven’s independent interest in spectacle. Each finish follows actual capability; no imposed parity.\nDutch already knows Arthur and carries the preserved Chris-arc losses, including Bob and Jack. He does not meet Arthur again or recover authority by default. Briar observes how this family handles refusal and ownership, then makes her own judgment. Her participation is still independent. Zid does not need a new power or a token duel to matter."
+    ]
+  },
+  {
+    "number": 15,
+    "episode": "V.1",
+    "location": "Exterior holding and persistent BELLY",
+    "title": "THE PLACE YOU THOUGHT YOU KEPT",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Meatwad (Aqua Teen Hunger Force)",
+      "Charles Manson (fictional transformed Charles the Fish)"
+    ],
+    "duels": [],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Matt's arrival remains about R82; no early magical return supplies the missing witness.",
+    "new_viewer_orientation": "Storage, a home and property rights are different things. Briar keeps agency after joining.",
+    "gate": "Meatwad origin/acid/route and exact RDR2 screen mechanic remain OPEN; no forced duel, death or spontaneous new immortality.",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#V.1",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "author_override": "NEWEST 2026-10-10 Meatwad survival/roommate + delayed identity scene, supersedes fatal V.1 plan only.",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        75,
+        81
+      ],
+      "d": [
+        223,
+        229
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 5,
+    "historical_main_beats": [
+      "Billy legitimately swallows the accessible house/structure before the fire destroys it. No soldier steals from the invulnerable private stores; saving the building does not save land rights or outside customers. Establish reachable building intake and separate its occupants through actual admission/destination routes; saving the structure does not save land or business access.",
+      "Meatwad survives and becomes an unwanted BOYS CLUB roommate; Billy bought and swallowed meat-containing market food whole, nameless mass emerged from acid, physical safe admission to Chris still UNKNOWN/gated. On actual TV screen little Jack goes over a cliff as Chris says EXACT “SEE YA CLIFFORD BOY!”; after Meatwad asks EXACT “how far are you into the game?” Chris turns and identity is revealed. No auto vanilla game push mechanic. Meatwad fatal fight is RETIRED.",
+      "Briar has already shared time with individuals since IV.3. She chooses to bring a wounded companion out when she could escape alone, then restrains herself around exposed blood. This contributes to trust; it is not one trick that purchases membership.",
+      "Afterward she expresses a desire to belong. Each then-current member freely agrees through actual dialogue or canine behavior as appropriate. Chris/Billy retain separate minds; Frank is absent and owes no vote; Charles is a resident with no admission authority.",
+      "If a real member refuses, the planned invitation waits for that concern to be addressed. Do not fake unanimity. The default complete construction resolves the concrete safety concern by Briar's own restraint choice and mutual boundaries, not coercive control."
+    ],
+    "main_beats": [
+      "Source links: V.1\nIndividual fights: No portfolio duel required.\nThe exposed sponsor conflict brings the attack on the gang’s exterior holding. Billy’s supported physical intake can preserve a reachable structure and its contents, but cannot preserve land rights or a business address. Briar chooses what to do during real danger and has meaningful contact with different members across Episodes 3–5. Her request to join follows those choices and genuine unanimous consent; if trust is not earned, defer admission rather than fake it.\nCharles stays the existing Manson resident. Meatwad’s latest approved living-resident update is carried into this rebuilt branch as a selective continuity exception Both have full BOYS CLUB access. Zid participates as an existing member. Chris and Billy remain separate consenting minds; Frank and the residents do not vote. No compulsory household gag interrupts the fight."
+    ]
+  },
+  {
+    "number": 16,
+    "episode": "V.2",
+    "location": "Noxian port, road station and airborne freight crossing",
+    "title": "NO ONE IS COLLECTING FOR YOU",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Matt Murdock",
+      "Jesse Pinkman",
+      "Talon",
+      "Katarina",
+      "Falkor (The NeverEnding Story, 1984 film)",
+      "Thor"
+    ],
+    "duels": [
+      "Falkor (The NeverEnding Story, 1984 film)"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Talon and Katarina bring different findings to their own employers. The imperial command now must distinguish private vendetta from military property.",
+    "new_viewer_orientation": "Falkor is a kindly flying luckdragon from the 1984 film; his luck is not an automatic victory power.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#V.2",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        82,
+        88
+      ],
+      "d": [
+        230,
+        236
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 6,
+    "historical_main_beats": [
+      "Talon has a paid identity target; Katarina is investigating which Noxian patron is exceeding a mandate. Neither automatically takes the other's side. Matt provides facts, not universal moral orders to the Sins.",
+      "Falkor attempts to lift an endangered wagon whose locked compartment contains the gang's seized property. The conflict is a short creature-versus-creature contest over access, not Falkor becoming a sadistic hunter.",
+      "A dropped load or exposed person changes the objective. The physical rescue and property separation change their immediate positions but do not end the selected fatal encounter; no mind-reading dog subtitles or omnipotent luck.",
+      "The exposed person or load can change the immediate rescue situation without ending this fight nonlethally. No omnipotent luck or miraculous after-death escape. The dead luckdragon's fall wrecks real cargo and denies travelers a helper; Matt sees that consequence without automatically commanding the gang or making Falkor secretly evil.",
+      "Thor independently follows the genuine portion of his tablet lead. A delayed written exchange establishes what he learns without bringing him instantly inland."
+    ],
+    "main_beats": [
+      "Source links: V.2\nIndividual fights: Falkor (The NeverEnding Story, 1984 film)\nAt the reached Noxian freight crossing, the recovery crew’s property claim collides with Falkor’s attempt to help endangered travelers. Keep Falkor’s helpful motive, real flight and bounded luck; the gang’s property interest does not make his death a moral victory.\nMatt’s return requires his preserved ordinary outbound/return voyages and witness interval. Put this episode late enough for that return, or show a real later meeting after he lands; never accelerate him to fill a slot. Katarina’s investigation and Talon’s contract stay distinct. Briar’s membership status reflects the actual outcome of Episode 5. The dead body and blocked crossing create immediate consequences."
+    ]
+  },
+  {
+    "number": 17,
+    "episode": "V.3",
+    "location": "Noxian military road and fortified crossing",
+    "title": "RELEASE THE WRONG THING",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Sion",
+      "Darius",
+      "Riven"
+    ],
+    "duels": [
+      "Sion"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "The found procurement chain identifies Urgot-backed machinery and a separate legitimate PURPLE PAIN supplier; these are not one loyal conspiracy.",
+    "new_viewer_orientation": "Sion is a resurrected Noxian war hero used as an unstable siege weapon.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#V.3",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        89,
+        98
+      ],
+      "d": [
+        237,
+        246
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 7,
+    "historical_main_beats": [
+      "Sion is conveyed and released through actual military custody. Fragmentary lucid memories and appetite alternate; he is not a contractor negotiating terms.",
+      "Sion's axe, mass and forward pressure alter the crossing.",
+      "The fight ends in a decisive defeat of the deployed body or actual separation/collapse that stops its attack. A destroyed Sion does not automatically stand up because the game passive exists. Record exactly whether his body remains recoverable; do not prespecify unlimited revival.",
+      "Darius preserves surviving soldiers and refuses to call a demolished route a successful deployment. Riven recognizes the empire spending lives and makes her own refusal tangible."
+    ],
+    "main_beats": [
+      "Source links: V.3\nIndividual fights: Sion\nA private faction’s misrepresentation triggers an actual military deployment at the crossing. the family deals with the surrounding operation. Preserve Sion’s individual portrayal and actual custody/release, with no imported automatic revival.\nDarius loses real soldiers or route capacity and changes his decisions from evidence. Riven acts for her own reasons. The family’s new damage and reputation now drive the departure decision. A brief, separately located Brusta development can establish organic progression and elapsed time; never mistake a flashback’s duration for days passing."
+    ]
+  },
+  {
+    "number": 18,
+    "episode": "V.4",
+    "location": "Noxian capital aftermath and departure harbor",
+    "title": "THE COST OF TAKING IT INTACT",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Dutch",
+      "Swain",
+      "LeBlanc",
+      "Magneto",
+      "Deadpool",
+      "Heisenberg",
+      "Agent 47",
+      "Ryuk"
+    ],
+    "duels": [],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "LeBlanc chooses to shift a vulnerable occult purchase away from the openly compromised contractor. This is a costly response, not proof she planned the Sins' victories.",
+    "new_viewer_orientation": "The journey follows a specific existing loss. Noxus continues acting when the main gang leaves the frame.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "After Sion’s loss, a distinct officer pays a real deposit for Naganeka’s ballista, creating the later procurement liability. Bastion heritage is not proof of an available current Mordekaiser."
+    ],
+    "cast_scope": {
+      "Heisenberg": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location",
+      "Agent 47": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location",
+      "Ryuk": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+    },
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#V.4",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        99,
+        106
+      ],
+      "d": [
+        247,
+        254
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 9,
+    "historical_main_beats": [
+      "Swain demands a bounded restitution and movement arrangement rather than declaring the Sins rulers or tools. Kaze refuses leadership over the family; each member accepts the journey for an actual reason: money, known home contacts, salvaged equipment, a threat or companionship.",
+      "Magneto evaluates Noxian promises through his selected disappointed but resolved 616 perspective. He refuses an offer to treat displaced people as property and preserves a shelter by his own demonstrated means, not global metal omnipotence.",
+      "Deadpool has a paid task whose employer withholds part of the fee; he pursues it without stealing narration again. His behavior can be funny while concrete debts remain.",
+      "Heisenberg receives an actual delayed report of counterfeit PURPLE PAIN. He uses existing management and bounded 47 reconnaissance, not a new laboratory origin. Ryuk watches but does not give him names or intelligence.",
+      "The Sins book and begin an ordinary 28-day Noxus-to-Zaun passage at R107. Billy carries their intact home and stock; the ship still needs water, crew and navigation. The original Noxian enemies continue reorganizing during their absence."
+    ],
+    "main_beats": [
+      "Source links: V.4, NEW: earned Charles appointment placement\nIndividual fights: No portfolio duel required.\nThe damaged Noxian operation forces an actual choice about leaving and pursuing its reachable stolen assets. Swain bargains within his actual authority; no mass meeting takes over the episode. Magneto’s local community choice, Deadpool’s unpaid job and the other independent actors continue only where their actions change this departure. Compress ordinary preparations and begin the real voyage.\nAfter actual prison need exists, Charles volunteers and Chris reluctantly permits the title. Preserve the résumé/appointment order and require both Chris and Billy’s actual signatures before authority is real. no repetitive roll call. Build any interview room with actual materials, costs and separate sealed atmospheres before use, potentially during the voyage. A title never gives Charles intake/release control. Keep roommate material selective. The Noxus-to-Zaun sea leg retains the source’s 28-day duration, with finite supplies and ordinary navigation."
+    ]
+  },
+  {
+    "number": 19,
+    "episode": "VI.1",
+    "location": "Zaun, damaged industrial district and private clinic",
+    "title": "THE DOCTOR WILL SEE YOU",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Dr. Mundo",
+      "Jesse Pinkman",
+      "Heisenberg"
+    ],
+    "duels": [
+      "Dr. Mundo"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "White has not lost his empire while absent from view. Jesse refuses to identify vulnerable users for him; the disagreement has a concrete commercial cost.",
+    "new_viewer_orientation": "Mundo is a mutated Zaunite who wrongly believes he is a doctor. He is not a licensed healer or a comic shield against consequences.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.1",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        135,
+        139
+      ],
+      "d": [
+        283,
+        287
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 10,
+    "historical_main_beats": [
+      "Introduce Mundo's sincerely deluded doctor identity through an attempted treatment, not a competent medical lecture. The clinic's suffering occupants and dangerous equipment make his intentions different from Urgot's deliberate cruelty.",
+      "Mundo's cleaver, strength, pain indifference and real regeneration force repeated useful changes of approach; no invented mathematical health reset or inexhaustible healing.",
+      "Chris retrieves reachable personal equipment only while the others create actual access. Briar recognizes blood-hunger cues without magically sharing Mundo's biology.",
+      "The intended force can be lethal if actually necessary; exact survivability follows damage and real regeneration rather than a saved future rematch.",
+      "The Sins recover machinery that matches their records, but the clinic's owner has already transferred a more valuable production line to Urgot's territory."
+    ],
+    "main_beats": [
+      "Source links: VI.1\nIndividual fights: Dr. Mundo\nAfter the actual sea passage, pursue the supplier’s machinery into Mundo’s occupied clinic. Mundo’s sincerely deluded treatment motive remains distinct from deliberate torture; his physical defeat follows supported regeneration and actual damage.\nChris recovers accessible equipment through the group’s work. The clinic’s victims make their own choices; the Sins came for their property and interests. Briar and Zid contribute according to their established capabilities and relationships. A real transfer of the more valuable production line points to Urgot."
+    ]
+  },
+  {
+    "number": 20,
+    "episode": "VI.2",
+    "location": "Zaun, Urgot’s machinery works and canal",
+    "title": "THE PRICE OF STRENGTH",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Urgot"
+    ],
+    "duels": [
+      "Urgot"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Heisenberg benefits from one competitor losing transport but must pay for replacement access; he does not obtain the Sins' stolen line by narration.",
+    "new_viewer_orientation": "Urgot is a former Noxian executioner remade into a mechanical enforcer of his own brutal doctrine.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.2",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        140,
+        145
+      ],
+      "d": [
+        288,
+        293
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 11,
+    "historical_main_beats": [
+      "Urgot frames suffering and survival as proof of strength and expects weak claimants to submit. His leg-mounted guns, chains, metal bulk and close machinery threaten different angles from Mundo's body.",
+      "He tears apart supports and weapon arcs that he can actually reach, not generic punches against an invincible chassis.",
+      "Chris/Billy face the selected one-exterior-body dilemma: an elevated shooting position can suppress the gun crew, while accessible machinery must be swallowed before the canal structure collapses. They negotiate a real switch and sacrifice a chosen smaller lot rather than acquire both roles simultaneously.",
+      "Lethal intent is not softened solely because Urgot is a named champion; any survival requires the actually surviving body and escape access.",
+      "Billy swallows the secured line intact. Urgot's following loses a leader or operative capacity and fractures according to who actually survives, while the Sins leave with valuable equipment and responsibility for the wrecked canal."
+    ],
+    "main_beats": [
+      "Source links: VI.2\nIndividual fights: Urgot\nFollow that transferred production line to Urgot’s works. Finish decisively when the actual advantage allows it. Retain the source’s material loss, ruined canal and machinery custody rather than declaring the gang saviors of Zaun.\nChris and Billy must make the real one-exterior-body tradeoff between shooting and swallowing the threatened equipment. Their choice costs something finite. Household/Vecna material appears only if it changes this action; no extra briefing or generic nightmare. This leads directly into the sale and existing Heisenberg/47 operation."
+    ]
+  },
+  {
+    "number": 21,
+    "episode": "VI.3",
+    "location": "Zaun, production market and deep salvage shaft",
+    "title": "WHAT THE LABEL HIDES",
+    "cast": [
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Heisenberg",
+      "Jesse Pinkman",
+      "Agent 47",
+      "Ryuk",
+      "Styraatu",
+      "Singed"
+    ],
+    "duels": [],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "A funded Noxian patron orders replacements through Bilgewater. That keeps the original grievance alive without making every ship part of the Black Rose.",
+    "new_viewer_orientation": "Hemomancy is blood magic; a Darkin weapon contains a person. Chireans are small batlike Zaunites, not automatically villains.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "A qualified keeper is physically reached in Zaun before departure; the Chirean carries Styraatu’s separately isolated harp there under actual handling. It is accepted for a concrete paid obligation, not vaguely stored forever."
+    ],
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.3",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        146,
+        151
+      ],
+      "d": [
+        294,
+        299
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 12,
+    "historical_main_beats": [
+      "A verified PURPLE PAIN customer receives the expected temporary enhancement and suffers a loss when it fades. Another receives falsely labeled stock. Their different experiences, receipts and surviving samples establish the distinction; color alone never does.",
+      "47 finds the individually responsible counterfeiter through ordinary reconnaissance. White obtains a real eligible name and face where the source rules permit, then actually uses the Death Note rather than ignoring it for convenience. A named maker's death does not transfer all customers or erase the quality scandal.",
+      "At the shaft, a Chirean salvager begins to respond to the harp's imprisoned presence. Styraatu wants a vessel and access, not to decorate Chris's shelf. The gang stops the transfer by separating the accessible weapon from the endangered bearer; this is interruption of contact, not proof of universal possession immunity.",
+      "Chris refuses a lucrative sale of a sentient weapon he cannot certify safe, partly because he hates being fooled by another living collectible. Billy can physically contain the quarantined harp but no psychic/soul immunity is inferred from invulnerable storage. Competent outside custodians must be physically reached before a transfer.",
+      "Singed offers genuinely useful identification within his surviving freedom/custody state, verified before scene placement. If unavailable, an existing qualified witness carries the bounded comparison; do not silently free him. White and the Sins make a limited paid bargain over the industrial line and separate afterward."
+    ],
+    "main_beats": [
+      "Source links: VI.3, VI.4\nIndividual fights: Billy / Nami\nThe PURPLE PAIN sale creates the maritime obligation. Show its victims, quality pressure and notebook consequence, then follow the paid buyer into the toll confrontation. Billy and Nami resolve their collision; cargo and a genuine grievance carry into Bilgewater.\nA damaged harbor survey travels with the paid maritime lead. It is a discrepancy to investigate, not knowledge of people currently trapped or a rescue countdown. Neither Nami nor the buyer supplies automatic realm expertise.\nPacing: Combine sale, buyer negotiation and departure into one causal sequence. Compress ordinary sea travel; retain actual elapsed days and the guarded harp’s separate custody."
+    ]
+  },
+  {
+    "number": 22,
+    "episode": "VI.4",
+    "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+    "title": "THE WATER IS NOT YOURS",
+    "cast": [
+      "Billy",
+      "Chris",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Nami"
+    ],
+    "duels": [
+      "Billy / Nami"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "Ibaaros's harpoon is identified in an actual shipboard record, not already present in the gang's hands.",
+    "new_viewer_orientation": "Nami is a sea-dwelling Marai tidecaller trying to protect her people; Billy is an independent aquatic predator, not her summoned animal.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "An actual deckhand describes an Ibaaros harpoon shipment he handled and gives its recipient/receipt without claiming a known host species."
+    ],
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VI.4",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        152,
+        169
+      ],
+      "d": [
+        300,
+        317
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 12,
+    "historical_main_beats": [
+      "The sea voyage has real elapsed days. Nami is already traveling for her people; no specific new moonstone theft or solved Targon pact is invented.",
+      "Billy values a profitable tow and dislikes being ordered away from water. Nami demands the marker and channel be restored. Their disagreement becomes a genuine aquatic fight when Billy refuses to yield the actual obstructing barge.",
+      "Use Nami's staff, moving water and mobility against Billy's deliberate swimming, banjo, weight and swallowing access. No universal charm, fish-command over Billy or cancellation of his bayou without a valid interaction.",
+      "The outcome is not a required death: Billy deliberately swallows the obstructing nonliving hull for his own salvage value, leaving the passage clear while denying the merchant the levy. Nami gets the immediate safe channel but not ownership of Billy.",
+      "They part with mutual irritation and observed limits. Nami keeps her unresolved search, and the Sins keep the salvaged hull rather than become a permanent rescue crew."
+    ],
+    "main_beats": [
+      "Source links: VI.3, VI.4\nIndividual fights: Billy / Nami\nThe PURPLE PAIN sale creates the maritime obligation. Show its victims, quality pressure and notebook consequence, then follow the paid buyer into the toll confrontation. Billy and Nami resolve their collision; cargo and a genuine grievance carry into Bilgewater.\nA damaged harbor survey travels with the paid maritime lead. It is a discrepancy to investigate, not knowledge of people currently trapped or a rescue countdown. Neither Nami nor the buyer supplies automatic realm expertise.\nPacing: Combine sale, buyer negotiation and departure into one causal sequence. Compress ordinary sea travel; retain actual elapsed days and the guarded harp’s separate custody."
+    ]
+  },
+  {
+    "number": 23,
+    "episode": "VII.1",
+    "location": "Bilgewater, auction wharf and cramped freight lanes",
+    "title": "THE OTHER MAN’S WINNINGS",
+    "cast": [
+      "Arthur",
+      "Graves",
+      "Twisted Fate",
+      "Chris",
+      "Billy",
+      "Kaze",
+      "Daniel",
+      "Briar"
+    ],
+    "duels": [
+      "Arthur / Graves",
+      "Arthur / Twisted Fate"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "A dock witness sells a partial report to Miss Fortune; it contains real acts, not automatic private BELLY knowledge.",
+    "new_viewer_orientation": "Graves is an explosive-tempered outlaw with a shotgun. Twisted Fate is his magical-card-playing partner, not another ordinary gunslinger.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.1",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        170,
+        172
+      ],
+      "d": [
+        318,
+        320
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 13,
+    "historical_main_beats": [
+      "Graves holds the escape lane with his shotgun while Twisted Fate moves the stake. Arthur first fights Graves through short cover and dirty timing; their shared outlaw charm does not create equal weapons or immunity.",
+      "Arthur forces Graves out of the lane by a material disarm/wound and captures the deposit bag. Graves's survival, if achieved, rests on cover and the changed cash objective; Arthur does not promise a fair rematch.",
+      "Twisted Fate then confronts Arthur separately to recover his partner's stake, using actual cards, deception and bounded transport rather than mind-reading every cybernetic trick. The second duel is its own principal exchange within the same theft pursuit.",
+      "Arthur trades neither his freedom nor the entire haul: he keeps the verified gang money and leaves a physically wounded/disarmed partner accessible to Twisted Fate. The thieves choose recovery over an already-lost second attempt.",
+      "The stolen paperwork exposes the auction's naval backer. Chris does not take either named weapon as an automatic trophy."
+    ],
+    "main_beats": [
+      "Source links: VII.1\nIndividual fights: Arthur / Graves; Arthur / Twisted Fate\nArthur’s separate Graves and Twisted Fate duels resolve the single robbery. The gang keeps its due money; the thieves’ grievance changes whom they will work for. The dispute produces the actual armed-cargo approach to Fortune’s gate.\nNo rescue countdown or mandatory cameo. Keep the existing harbor survey with its actual carrier until the destination is reached.\nPacing: One robbery setup and one accounting of the proceeds. Distinct opponents and duels; no repeated introduction or recruitment joke."
+    ]
+  },
+  {
+    "number": 24,
+    "episode": "VII.2",
+    "location": "Bilgewater harbor defenses",
+    "title": "WHO GETS TO TAX A THIEF?",
+    "cast": [
+      "Arthur",
+      "Miss Fortune",
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Briar"
+    ],
+    "duels": [
+      "Arthur / Miss Fortune"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "A captured crooked auction broker discovers his wealthy employer will not pay for him; prepare the ransom consequence with an actual person and custody.",
+    "new_viewer_orientation": "Miss Fortune is a Bilgewater power broker and gunslinger with a personal history of revenge against Gangplank.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "One independently dated Bandle-side seed shows a caretaker detecting the buyer’s graft at Baalkux’s staff. Removing the contacting root and refusing a bearer changes local custody; the gang has not received the refusal yet."
+    ],
+    "cast_scope": {},
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.2",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        173,
+        176
+      ],
+      "d": [
+        321,
+        324
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 14,
+    "historical_main_beats": [
+      "Miss Fortune is neither a random bounty hunter nor automatically a friendly anti-pirate hero. Her control and revenge are at stake; the gang's unregistered weapons are a real risk to her.",
+      "The confrontation begins with terms and becomes an armed contest over the actual cargo gate. Arthur and Fortune use movement, cover, their distinct firearms and firing angles; neither receives bullet immunity from reputation.",
+      "Arthur removes the immediate block without gaining rule of the harbor. Fortune can cut off their profitable market rather than endlessly duel an overwhelmingly augmented opponent.",
+      "They settle on a verified sale outside her contested quay and a bounded payment for the service actually used. It is a costly resolution of a real fight, not the Sins hired to kill every pirate.",
+      "Her information identifies Gangplank's buyer as the backer of the deposit theft. She supplies only what she wants them to know and retains her own plans."
+    ],
+    "main_beats": [
+      "Source links: VII.2\nIndividual fights: Arthur / Miss Fortune\nFortune and Arthur resolve the actual armed-cargo gate through fighting, bounded payment and a verified sale outside her disputed quay. Her chosen disclosure links the theft to Gangplank’s buyer. At that reachable waterfront, investigate the survey discrepancy, witness an actual existing gate and discover missing workers. Rescue those physically reachable through the opening while established creatures pursue. A specific inventory loss carries forward. End the immediate chase by defeating or evading those actual defenders and securing the ordinary approach; no invented magical gate-closure device.\nFirst substantial exterior collision: local evidence distinguishes psychic visions from an actual opening. A demonstrated, limited Demogorgon/Demodog presence supplies physical danger, with no army spawned by narration. A connected witness can alert Vecna; his response follows actual hive contact. Do not turn reflected scenery into proof he moved a whole building or created the local realm. Discovery and rescue remain in one continuous interval.\nPacing: Fortune’s refusal changes where the gang can trade and leads to the witnessed anomaly; no separate rescue briefing. Give the incursion and retreat sustained action instead of compressing the rescue to an end tag. The Sins choose their involvement through their actual interests and relationships; no automatic hired-rescuer identity."
+    ]
+  },
+  {
+    "number": 25,
+    "episode": "VII.3",
+    "location": "Gangplank’s reachable support vessel and supply anchorage",
+    "title": "TAKE THE SHIP, NOT THE STORY",
+    "cast": [
+      "Arthur",
+      "Gangplank",
+      "Kaze",
+      "Chris",
+      "Billy",
+      "Daniel",
+      "Briar"
+    ],
+    "duels": [
+      "Arthur / Gangplank"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "The unpaid broker is released after a finite bargain for truthful shipping information, or remains under an actual alternative disposition. Wealth alone never made him a target.",
+    "new_viewer_orientation": "Gangplank is a ruthless pirate trying to rebuild his power, not a generic arena boss.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "After legitimate capture Billy holds an actual quartermaster. A released carrier conveys a bounded ransom demand. The employer rejects it to deny complicity and treats him as replaceable. Through secure clear meat he later offers a shrine account for a negotiated release after verification. This particular action does not commit separate SBU rules."
+    ],
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.3",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        177,
+        180
+      ],
+      "d": [
+        325,
+        328
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 15,
+    "historical_main_beats": [
+      "The gang boards through real maritime access. Gangplank directs an independent crew using firearms, blade work, explosives and a captain's knowledge of his own ship.",
+      "Arthur faces him in the confined deck lanes while the other Sins fight for their chosen cargo. The Count's actual charge, firing lane and collateral cost govern use; barrels are physical explosives, not magical infinite game respawns.",
+      "Gangplank attempts to destroy a valuable load rather than lose it. Arthur's decisive counter ends his control of the deck. If the actual fight is lethal, do not preserve him for a future pirate arc; otherwise escape requires a real boat, passage and surviving body.",
+      "Billy swallows accessible secured cargo and an intact portion only after its living occupants are routed by the established intake rules. The sea, crew and ammunition do not vanish for convenience.",
+      "The seized amount materially cripples the Noxian buyer's planned replacement. Billy's prisoner can identify a harpoon shrine account, but he does not know every Darkin in the world."
+    ],
+    "main_beats": [
+      "Source links: VII.3, VII.4\nIndividual fights: Arthur / Gangplank; Billy / Pyke; Billy / Nautilus\nResolve the reachable pirate ship operation and the two different Billy obligations on the departure route. Retained cargo, lost access and harpoon custody have separate consequences.\nCarry the rescue’s actual equipment and access consequences into the operation. No return to the harbor or duplicate rescue. Gangplank remains independent; his accessible support vessel and Noxian procurement cargo remain the cause of this confrontation.\nPacing: One reachable support-vessel operation flows into the departure-channel grievances. Gangplank, Pyke and Nautilus keep distinct motives and resolutions. Begin each next collision from the preceding physical outcome rather than a fresh briefing. Allow source-supported decisive finishes; no equal-length battle quota."
+    ]
+  },
+  {
+    "number": 26,
+    "episode": "VII.4",
+    "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+    "title": "WHO GETS PAID BELOW?",
+    "cast": [
+      "Billy",
+      "Chris",
+      "Kaze",
+      "Daniel",
+      "Arthur",
+      "Briar",
+      "Pyke",
+      "Nautilus",
+      "Ibaaros"
+    ],
+    "duels": [
+      "Billy / Pyke",
+      "Billy / Nautilus"
+    ],
+    "causal_input": "Use rebuilt outline and current restart state; old delivered version is not the current event.",
+    "planned_exit": "Use rebuilt outline; old results are not pre-enacted.",
+    "consequential_secondary": "A legitimate sea-custodian carries the history of Taarosh's halberd on the Shadow Isles. The gang does not automatically sail into a second apocalypse.",
+    "new_viewer_orientation": "Pyke is a drowned avenger. Nautilus is an immense armored figure bound to a sea-tithe grievance. Neither is an ordinary pirate.",
+    "gate": "",
+    "status": "RESET_PROSPECTIVE_UNPLAYED",
+    "integration_links": [
+      "That shrine account reaches a maritime custodian’s actual Taarosh request. One dated Isles seed shows refusal of living-bearer contact; the guarded halberd remains local and a signed refusal travels back by sea."
+    ],
+    "implementation_status": "AUTHOR_COMMITTED_PROSPECTIVE_UNPLAYED",
+    "r9_storytelling_overlay": "topic_sources/Season_3_33_Card_Storytelling_Overlay_20261010.json#VII.4",
+    "r9_overlay_is_optional": "TRUE; future choices and endings not enacted",
+    "r9_status": "PROSPECTIVE_UNWRITTEN",
+    "post_chris_restart_owner": "state/Post_Chris_Restart.json",
+    "historical_calendar": {
+      "r": [
+        181,
+        185
+      ],
+      "d": [
+        329,
+        333
+      ]
+    },
+    "schedule_owner": "topic_sources/Season_3_Post_Chris_Rebuilt_Outline.json",
+    "historical_delivery_status": "PROSPECTIVE_AUTHORING_NOT_DELIVERED",
+    "rebuilt_episode": 15,
+    "historical_main_beats": [
+      "Pyke attacks Billy because the live capture and ship papers connect him to the current carrier of a listed grievance. This is Pyke's fallible, supernatural vendetta, not objective proof Billy once lived Pyke's source history.",
+      "Billy fights the revenant in flooded wreckage using genuine aquatic perception, banjo offense and swallowing access. Pyke's reappearance/physical condition obey his own mechanics; a wound or swallow is not automatically a final death or free escape from BELLY.",
+      "End Pyke's immediate hunt by a real defeat or loss of access to the list's relevant target. Then Nautilus rises at the unpaid route, independently demanding the concrete obligation instead of acting as Pyke's boss.",
+      "Billy and Nautilus clash over the vessel and tithe. The enormous anchor changes geography while Billy's movement and strength change the leverage. The Sins can satisfy an actual debt while fighting off an attempt to take more; no unlimited ocean command is bestowed on either.",
+      "Ibaaros's harpoon is recovered from its independently established local custody, not Nautilus secretly being a Darkin. A would-be bearer is stopped before a body claim completes. It remains separately isolated, not fused into Billy or the anchor."
+    ],
+    "main_beats": [

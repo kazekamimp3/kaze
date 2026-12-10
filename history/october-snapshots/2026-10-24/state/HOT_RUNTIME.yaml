@@ -1,0 +1,30 @@
+status: QAPX_E32_LOCAL_CANDIDATE_NOT_UI_INSTALLED
+branch_id: S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017
+current_state: state/E32_Current_QAPX_20261019.json
+rule: 'Two narrative positions: earlier Chris retelling, retained later campfire anchor. No superseded S3 event
+  is imported by an old cursor.'
+new_events: []
+latest_delivered_episode: 32
+next_episode: 33
+active_focus: ENSEMBLE
+KAZE_ROMANCE_ENABLED: false
+current_work_configuration: authority/QAPX_After_E32_Author_Override_20261019.md
+current_checkpoint: GITHUB:continuity/episodes/E32/S3_Episode_32_Checkpoint.json
+current_female_life_owner: state/work/Female_Roster_Restoration_20261018.json
+female_roster_audit: reference/Female_Roster_Audit_20261018.json
+mode: WORK_NO_PLAY_UNTIL_AUTHOR_REQUEST
+solo_opening_region: Noxus
+champion_region_owner: reference/Female_Champion_Regions_20261018.json
+noxus_research_owner: research/Noxus_Women_20261018.md
+ensemble_focus_rule: resumed after newer E32; old solo after E20 historical
+explicit_female_dead_exceptions:
+- Grayson
+- Sky Young
+- Cassandra Kiramman
+briar_first_meeting_override: state/work/Briar_First_Meeting_Author_Override_20261018.json
+narrator: DEADPOOL_ONLY_FROM_E33
+former_narrator: BLACK_MIMIR_ON_POST_VALHALLA_KRATOS_HIP
+character_exclusion: authority/Character_Removal_Teemo_20261019.json
+restored_loyal_sins: authority/Dana_Mana_Reinstated_20261019.json
+story_days_advanced: 0
+

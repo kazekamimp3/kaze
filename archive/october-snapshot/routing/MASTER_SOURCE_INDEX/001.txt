@@ -1,0 +1,2229 @@
+{
+  "schema": "S7NS_COMPLETE_SOURCE_LOCATORS_20261021",
+  "change_id": "S7NS_SOURCE_DIRECTIONS_PLAIN_LANGUAGE_20261021",
+  "policy": "Transport map only; latest scoped evidence controls. Existing standalone repository owners may be newer than bundled owners. Use full relevant owners; no semantic completeness claim. Bundled aliases supplied by ChatGPT do not change source identity.",
+  "start": "KAZE_READ_FIRST.txt",
+  "live_state": [
+    "continuity/CURRENT.json",
+    "continuity/DELIVERY_LEDGER.json"
+  ],
+  "authorial_fidelity_owner": "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md",
+  "plain_language_owner": "canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md",
+  "entries": {
+    "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Aatrox_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 245,
+      "byte_length": 2506,
+      "sha256": "0f104843a8a2c4a6637b55c7dd4fc2b380beb2ff1d43e762fc85aa6e7c30e4fa",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Akali_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Akali_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 2954,
+      "byte_length": 2357,
+      "sha256": "383fa0a013011fc0d82a2512afa5674279ea0e641555584e1f7570d24bca9df0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Akshan_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 5514,
+      "byte_length": 2399,
+      "sha256": "c4bacb55b96e944efc4edc996103367715ecf3ce90084e7e4c203467261164a2",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Anaakca_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 8118,
+      "byte_length": 2522,
+      "sha256": "6a676f162d13962a794bcba2ffc58e6d0bd516ebb390cf77732611c57c2b7988",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Aphelios_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Aphelios_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 10847,
+      "byte_length": 2894,
+      "sha256": "ab724894692ab836375fe21edd8760663ebddc8453ed556fb9153db412c5c8d8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Baalkux_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 13948,
+      "byte_length": 2392,
+      "sha256": "aa5bd5eaab1a2a5cf3ee44d7d6fdbe41ac03cc78a41d684dc1a770f844fe139f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Cebotaru_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 16547,
+      "byte_length": 2328,
+      "sha256": "b17912453e864e70d92938f7156104417696b475300be470220e0afdf4eb6bd2",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Corki_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Corki_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 19080,
+      "byte_length": 2641,
+      "sha256": "c5ec912258b3056c9a4fa908dac17d09746bf5a92891933b35cc6bf827a9bbf3",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Dr_Mundo_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Dr_Mundo_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 21926,
+      "byte_length": 2241,
+      "sha256": "b586c5ea788c61e3b5877df8dd37d2475291a18f002b961d9387549d91e758d9",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Enakai_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 24373,
+      "byte_length": 2133,
+      "sha256": "9125bfe8d7378d1a46df8cae681c374677607e9009d9407e5e0faefafefa8161",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Fiddlesticks_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Fiddlesticks_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 26716,
+      "byte_length": 2537,
+      "sha256": "d96be763f642c659be8199481c187aa09ebbd84b81046c0c009e44658160364d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Galio_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Galio_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 29462,
+      "byte_length": 2351,
+      "sha256": "3f90ad91af031d6f63cb03f17239350fbd7f1572a07c10697440b2beecbb4cf1",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Gangplank_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 32019,
+      "byte_length": 2398,
+      "sha256": "02999b01cf4649a130a6cd4eb15d1ba4c3370cd03031338c5349c2acf611563f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Gragas_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 34624,
+      "byte_length": 2408,
+      "sha256": "4739726f24c82ba8e53bd07031df61efb34d715a03401636cc4eb07c5d1587e6",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Graves_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Graves_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 37236,
+      "byte_length": 2362,
+      "sha256": "726e61ad9942d6368b7d628114f64a9787ec8c72617e112c4e08287617e5c19e",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Horazi_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 39802,
+      "byte_length": 2352,
+      "sha256": "7a255ee1c8bec8755e02e06102e5c4cba848498221cc622a5706f0d4bd425715",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Ibaaros_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 42359,
+      "byte_length": 2312,
+      "sha256": "b9a99f824c6434ffaaeaa39cda83bd1f1803b852e12d5223167104d44f5dc77e",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Illaoi_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 44876,
+      "byte_length": 2461,
+      "sha256": "b77622662715123d77ddb8809e21cbf7d461f27a5ca561b3ad94a8714e469c2d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Jhin_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Jhin_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 47539,
+      "byte_length": 2917,
+      "sha256": "d16dba2d7fc8f43c890b451946b132f1a5b0b60d888479e19cc38c7fc718ebd7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Joraal_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 50658,
+      "byte_length": 2406,
+      "sha256": "7d53e0abfaac33580555e7a7b33904043d7526f755ba2c51ec628e9805b39c2b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Kalista_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 53269,
+      "byte_length": 2439,
+      "sha256": "0110d0e36b961d8a4508300e21cb7c2f9b1209c41910fbf7f8bcb824134f191f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Kayn_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Kayn_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 55911,
+      "byte_length": 2426,
+      "sha256": "eaa41d580c108c7f95f749e764eee45feba1d16db6cecbe1a9309fe666526e61",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/KhaZix_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 58539,
+      "byte_length": 2501,
+      "sha256": "5289173b4e6ce9ba0f4aec2992f9dbfa54b0f4dce3638a8b42a9508246099a40",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Lee_Sin_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 61245,
+      "byte_length": 2374,
+      "sha256": "03a5f69d2a308fe3f8a242773e020bde886e103cc33ab53251479fe0e1e4b335",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Lucian_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 63824,
+      "byte_length": 2408,
+      "sha256": "366c2288740262c2a24b1df4f3d66ffb1dd98afea576e4592a94f83731a11124",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Malphite_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Malphite_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 66438,
+      "byte_length": 2550,
+      "sha256": "fc4af8c68af0d1660e96a0377a665287cef2c551f43ccfc8ae37ec467439c971",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Miss_Fortune_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 69200,
+      "byte_length": 2365,
+      "sha256": "c5aec021980dba0dba9bf5f1db722bf1800a0ddd20caa314519e5001f766e2c8",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Mordekaiser_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Mordekaiser_Fidelity_Source.txt",
+      "physical_source": "11_RUNETERRA_A_M.md",
+      "byte_offset": 71780,
+      "byte_length": 2428,
+      "sha256": "c4ab410c8c132609647d9838a6a3085575c5081aede9271d4125a41f30cf3659",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Naafiri_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 246,
+      "byte_length": 2451,
+      "sha256": "cb8210e58176b76d900bbf15669686959fcaec139f2c72c945f4dcc92e452f27",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Naganeka_of_Zuretta_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 2915,
+      "byte_length": 2367,
+      "sha256": "a9b8c2c502c08a15f73cf323f27707c911d90ec31890c40f07441f3a9b38184b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Nami_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Nami_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 5497,
+      "byte_length": 2379,
+      "sha256": "87511d6faeb8c103be2a0f3f02dff1297705b328fcff4c003c5100f332b17427",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Nautilus_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 8080,
+      "byte_length": 2440,
+      "sha256": "9fde6bd378b1f480d1782b7cb172c557d118f3432c1b263da8567f926d66da35",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Nidalee_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 10727,
+      "byte_length": 2402,
+      "sha256": "f3d1f8ad55105a565692d168eac4f59d925fb2c4f68248b387d549b6553cd60d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Praa_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Praa_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 13332,
+      "byte_length": 2375,
+      "sha256": "06bdffa7d9204deab89ffb1c606df5710981e67664655de92f0768485913ad38",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Pyke_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 15907,
+      "byte_length": 2412,
+      "sha256": "6d56678eec00a14bc47079501f55d83d6cd65f901b51971166f3c0117e60080c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/RekSai_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 18521,
+      "byte_length": 2281,
+      "sha256": "4feeda213ed8f103d637fb7c906e59b0dea438c31f117d78738123668956e486",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Rengar_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 21006,
+      "byte_length": 2313,
+      "sha256": "bac188f1fda659a3b2086bc55cc879743898223c3d3ab0a98adc068f37214aa3",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Rhaast_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 23523,
+      "byte_length": 2395,
+      "sha256": "285694619ea7f82a974360fcce30fe9bb642dc73bace6a3c0394888786c6a2b0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Sett_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Sett_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 26120,
+      "byte_length": 2487,
+      "sha256": "163c9ed7fe817b5a5d37d7dc2668934a56d6fa3c51ac773ab7de3ac897f8c5e0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Shabaka_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 28810,
+      "byte_length": 2130,
+      "sha256": "1486bb0f5143be7c0d5ab2cef578709c395a4c32972503793c17ce4c3aed0a60",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Shabake_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 31146,
+      "byte_length": 2134,
+      "sha256": "3092e3d7b69dadca0d27316fbf2d4da5b66ec94571c4932163f94485a40b5770",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Skarner_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 33486,
+      "byte_length": 2382,
+      "sha256": "4b5b2ab5ec9ebaa0772a66335f3822a4bc98e2008bcdcbe348b14e3c1463b4b6",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Styraatu_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 36075,
+      "byte_length": 2416,
+      "sha256": "7a99c4c14d0bedef1c2374fa8134a247bf124ee38751ab35b473efd5fa393e7a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Syphax_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 38697,
+      "byte_length": 2144,
+      "sha256": "e486518a0c0f4d012c57e4f983a1f094946cd7c1930a772c0b618c4e43e37a21",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Taanari_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 41046,
+      "byte_length": 2144,
+      "sha256": "65aa218a31acf6082d0a2f0b89a7a3467fb02c0ddc247c35048afc9758b34b16",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Taarosh_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 43396,
+      "byte_length": 2301,
+      "sha256": "e49a305fe43ba8e92ab56b9849c6659a9d0a5b803b4b9b7774e70c25875ad375",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Tahm_Kench_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 45906,
+      "byte_length": 2454,
+      "sha256": "97b5f2208a8b6407e3fe3a17e759d155bf593c78107c55775168b9303bd884ae",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Twisted_Fate_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 48574,
+      "byte_length": 2403,
+      "sha256": "bd2c838636d36e0b594c3aea3c08b6f7c7ebe4736998704eb20ae1c02aa94d43",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Twitch_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 51187,
+      "byte_length": 2810,
+      "sha256": "cf1fa2b9aa4d7157fd98c4420865601366174ec661210da84fcfcfcd16583dfc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Urgot_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 54200,
+      "byte_length": 2381,
+      "sha256": "f87b3d9bdca18f75639634ec74eb0c4e42eab46c0bcee7570d0a4b455840e1e7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Valeeva_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 56785,
+      "byte_length": 2423,
+      "sha256": "70e1eaf208711e603e19a9a881cbbd51f8df1c3dd2bec4b92d51c62d17d8fd89",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Vayne_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 59412,
+      "byte_length": 2443,
+      "sha256": "1360b7da92729b268d46a182fcc9444af96076e43bfc957d96740144d54b2718",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Wukong_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 62058,
+      "byte_length": 2454,
+      "sha256": "b441c3b6326f6d822c55c945b87ee5af076dc98b1865429c2959dd21059b4938",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Xolaani_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 64717,
+      "byte_length": 2508,
+      "sha256": "03dac084e70fa426f94a1e8e91969f5d7b9c0dac03caa7e5e26c4f7c223b12c0",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Xuuyan_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 67430,
+      "byte_length": 2125,
+      "sha256": "ec67959278aaaea7e41b2ae02824c327f4d6c2585e039f88e9bcd1a09e1c6afa",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Yone_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Yone_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 69757,
+      "byte_length": 2428,
+      "sha256": "d9ea809bfe3f3e40c708b23b1ec217066b8982443230ef5123ac077c894bc52b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Zaahen_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 72387,
+      "byte_length": 2342,
+      "sha256": "6795d50a656e87f01e643e6743214f10450184c6204442b2950be64af04e04be",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Zigantus_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 74935,
+      "byte_length": 2134,
+      "sha256": "456e349efa7b6681c066498fb74c1094274759aa4837a893c5fbf85e7e8ff105",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt": {
+      "module": "character_sources/runeterra_extended/Ziggs_Fidelity_Source.txt",
+      "physical_source": "12_RUNETERRA_N_Z.md",
+      "byte_offset": 77274,
+      "byte_length": 2717,
+      "sha256": "737e342d064b185168828eb0759a184e00c0c3b9a717f5f598e76ac7868c079e",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Frank_Castle_Research_Dossier.md": {
+      "module": "reference/research/Frank_Castle_Research_Dossier.md",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 247,
+      "byte_length": 33075,
+      "sha256": "c0be14b72739a2e48a9a7fb70b445310b6922c1aeb33acf382e348de1bec8ac6",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/League_Comics_Evidence_Ledger.md": {
+      "module": "reference/research/League_Comics_Evidence_Ledger.md",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 33513,
+      "byte_length": 31353,
+      "sha256": "c9ff749f75ce0b266cf9be189179765a184385f12737ca196e3b3fb55bc40eb8",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Season2_Cast_Fidelity_Audit.md": {
+      "module": "reference/research/Season2_Cast_Fidelity_Audit.md",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 65055,
+      "byte_length": 61602,
+      "sha256": "8de35e7e203b26860780ea4c56a4ea2259ea88191982f14d83e8f24fc8586c6c",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Arthur_Speech_Research.txt": {
+      "module": "research_sources/Arthur_Speech_Research.txt",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 126838,
+      "byte_length": 2393,
+      "sha256": "bc432bbe93de14e2bd0bd3dd644aeaac44e67e79e33b7fa6bc0a7a29d860b98e",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/BELLY_Drawing_Interpretation.txt": {
+      "module": "research_sources/BELLY_Drawing_Interpretation.txt",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 129412,
+      "byte_length": 5196,
+      "sha256": "7e4aa4225012abbf7835cbe30fd3b3364677b04792bdfddbe137acdb5051138e",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md": {
+      "module": "research_sources/Brian_Busta_Conjoined_Fidelity_20261007.md",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 134794,
+      "byte_length": 4553,
+      "sha256": "412b6ea955f15a5204c97937214b5c0b061260ad14d3f3478724ff20cb439bfb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Expanded_Cast_Public_Evidence.json": {
+      "module": "research_sources/Expanded_Cast_Public_Evidence.json",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 139546,
+      "byte_length": 46101,
+      "sha256": "697a5c4c16d1be821670ebce7ab3d50dea002a9fd40d3c7a39e1289db3a392eb",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Fourth_Wall_and_Teemo_Research.txt": {
+      "module": "research_sources/Fourth_Wall_and_Teemo_Research.txt",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 185838,
+      "byte_length": 1924,
+      "sha256": "c8bf26bfa7f085cec96e422dd23189cf52691970e81d40a9e9899a79c2393714",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Jormungandr_GOW_Research.txt": {
+      "module": "research_sources/Jormungandr_GOW_Research.txt",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 187947,
+      "byte_length": 4541,
+      "sha256": "793a5a8216c5c8a80552a69955c50a7461d1dd2d0129ce981c97bce56df5bf8e",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Nimbus_Targeted_Evidence_20261008.json": {
+      "module": "research_sources/Nimbus_Targeted_Evidence_20261008.json",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 192677,
+      "byte_length": 2571,
+      "sha256": "744a3aff249536ed4141f2bd7ff253070c1c6a6ec8fc2b343bb9e9aa0ab24fe1",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Street_Politics_and_Street_Smarts_Research.txt": {
+      "module": "research_sources/Street_Politics_and_Street_Smarts_Research.txt",
+      "physical_source": "20_RESEARCH_SUPPORT.md",
+      "byte_offset": 195455,
+      "byte_length": 6269,
+      "sha256": "b3e0f520ee6be43e08ad9c02ee40d522be8e87645c4d801a7baf449eb1426bc3",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/runeterra/core.md": {
+      "module": "reference/runeterra/core.md",
+      "physical_source": "10_RUNETERRA_CORE.md",
+      "byte_offset": 221,
+      "byte_length": 343032,
+      "sha256": "67510cc8287a6e46e3c7e1fb64cc4f1722f3b7cbf2fbb44b269378ff88c27227",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/runeterra/key_profiles.md": {
+      "module": "reference/runeterra/key_profiles.md",
+      "physical_source": "10_RUNETERRA_CORE.md",
+      "byte_offset": 343404,
+      "byte_length": 695369,
+      "sha256": "bc969f7b3a2eadab36160684992d43145bddb2c9fbdcaff4f9e45d84bd5fcc21",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part03.txt": {
+      "module": "archive/full_history_and_provenance.part03.txt",
+      "physical_source": "24_HISTORY_ARCHIVE_PART_03.md",
+      "byte_offset": 213,
+      "byte_length": 1478037,
+      "sha256": "6c9fbf416209f8914ab9f122135b910e770825f81cce8c2d92a62b417037ad65",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/runeterra/champion_appendix.md": {
+      "module": "reference/runeterra/champion_appendix.md",
+      "physical_source": "09_RUNETERRA_APPENDIX.md",
+      "byte_offset": 238,
+      "byte_length": 2354403,
+      "sha256": "9756e792e2b3a1cd594f7023203f4a32f5c832ef6e98a3c6f8396f288424cf2a",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part05.txt": {
+      "module": "archive/full_history_and_provenance.part05.txt",
+      "physical_source": "26_HISTORY_ARCHIVE_PART_05.md",
+      "byte_offset": 213,
+      "byte_length": 1470069,
+      "sha256": "154b16788318e76070228a1dbc52bb3ad7bef0c17380d7d2d91e5366b732de86",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "derived/JOURNAL_INDEX.yaml": {
+      "module": "derived/JOURNAL_INDEX.yaml",
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "byte_offset": 211,
+      "byte_length": 376,
+      "sha256": "217ced1e27b50739f41e7d3c789b92b57977d749efd461c97421d95fe6a7d1bd",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/accepted_events.jsonl": {
+      "module": "state/accepted_events.jsonl",
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "byte_offset": 730,
+      "byte_length": 1175285,
+      "sha256": "61bec779232b4c08590feefa0776ee8b0fa65764579028b5cf3da798b7fa0c4d",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.md": {
+      "module": "archive/full_history_and_provenance.md",
+      "physical_source": "21_HISTORICAL_STATE.md",
+      "byte_offset": 1176170,
+      "byte_length": 701,
+      "sha256": "8e986423b8be9f0fdf81c0ecf9775c691e71a5351d43e2eeba155fdeec6a6b5c",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part01.txt": {
+      "module": "archive/full_history_and_provenance.part01.txt",
+      "physical_source": "22_HISTORY_ARCHIVE_PART_01.md",
+      "byte_offset": 213,
+      "byte_length": 1474607,
+      "sha256": "4e1de66e9fa1bbd9f2f00e427f768d76e863283050c28dd5b940f3e03e9cf05e",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part06.txt": {
+      "module": "archive/full_history_and_provenance.part06.txt",
+      "physical_source": "27_HISTORY_ARCHIVE_PART_06.md",
+      "byte_offset": 213,
+      "byte_length": 1139610,
+      "sha256": "ac1c9617899c665b8411827ef1c05a1b05288e387878aaf2f9d228979083c90a",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part02.txt": {
+      "module": "archive/full_history_and_provenance.part02.txt",
+      "physical_source": "23_HISTORY_ARCHIVE_PART_02.md",
+      "byte_offset": 213,
+      "byte_length": 1798327,
+      "sha256": "7d1718210a28a77be57821a055629488423420a8cce89247d1797b39cd40d03a",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/full_history_and_provenance.part04.txt": {
+      "module": "archive/full_history_and_provenance.part04.txt",
+      "physical_source": "25_HISTORY_ARCHIVE_PART_04.md",
+      "byte_offset": 213,
+      "byte_length": 1471490,
+      "sha256": "fe7e5c2ba6a35b77e3b5be4dca1ba34ac6411adab80a7007639cee63b06ffa44",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt": {
+      "module": "topic_sources/Season_3_Billy_Prehistoric_Special_20261008.txt",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 1154,
+      "byte_length": 65679,
+      "sha256": "412a6cbd033b43f354473cde5dffadf6db02243e07d53b513f281e8dea30fe0c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Billy_Special_Episode_Cards.json": {
+      "module": "topic_sources/Season_3_Billy_Special_Episode_Cards.json",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 67027,
+      "byte_length": 8869,
+      "sha256": "065d7ad8c911150eb0bea5fd34426d9bc4237c16b640f3b0b3e9091cfb321021",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt": {
+      "module": "topic_sources/Billy_B2_Charles_Nightmare_20261009.txt",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 76082,
+      "byte_length": 11521,
+      "sha256": "8c0190d6c79bdb7f88a95b118b342538a623941ebec3c1afd3f6d20176dc6a9f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md": {
+      "module": "topic_sources/Billy_Backstory_Corrections_and_Selected_Encounters_20261009.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 87811,
+      "byte_length": 103163,
+      "sha256": "e725a8a262c1d21c012f56a9070879c9f89dbf8903e31852fa1fe93680097eac",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt": {
+      "module": "topic_sources/Billy_Jesus_Encounter_Scene_20261009.txt",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 191183,
+      "byte_length": 9842,
+      "sha256": "1ae40985a79ff1582b34faf76dca08dab37aa858e47fff68350204d8ffb0bc42",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt": {
+      "module": "topic_sources/Busta_Brian_Conjoined_Arc_20261008.txt",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 201209,
+      "byte_length": 37834,
+      "sha256": "2a09ff442b2c5f04e9f5b01b23602d4e8f9b1147676e25270b475ff3cedb925a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md": {
+      "module": "approved_rolloff/staged/MERGED_EPISODES/01_EULALIE_DEVADANDER_ABERCROMBIE.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 239266,
+      "byte_length": 14710,
+      "sha256": "315d738fd4c11459622cabb8978a86132d339016430a3c4be42c101551d09f45",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/02_A_GENTLEMANS_FINAL_FITTING.md": {
+      "module": "approved_rolloff/staged/MERGED_EPISODES/02_A_GENTLEMANS_FINAL_FITTING.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 254219,
+      "byte_length": 11025,
+      "sha256": "f1b9c5a021a85839516564ee9fd697587def5735a24ca87fadbd9778d22be91b",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/03_THE_KING_OF_MONSTERS.md": {
+      "module": "approved_rolloff/staged/MERGED_EPISODES/03_THE_KING_OF_MONSTERS.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 265477,
+      "byte_length": 10584,
+      "sha256": "d50d5d63f846c4071fefb569ba050d252ae61ad1293f7e94b3089097e69170ee",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/04_OLD_FRIENDS_BAD_APPETITES.md": {
+      "module": "approved_rolloff/staged/MERGED_EPISODES/04_OLD_FRIENDS_BAD_APPETITES.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 276293,
+      "byte_length": 10254,
+      "sha256": "ea15da90d54ab75037c7b147bdd00593c6154b3707846b6ded12b0822338e368",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/MERGED_EPISODES/05_THE_SKY_DONT_GIVE_A_FUCK.md": {
+      "module": "approved_rolloff/staged/MERGED_EPISODES/05_THE_SKY_DONT_GIVE_A_FUCK.md",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 286783,
+      "byte_length": 15296,
+      "sha256": "dee2e319855fa8a096538e15e45d30de2d0b298a810174467860d8342b423856",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json": {
+      "module": "approved_rolloff/staged/EXACT_QUOTE_REGISTER.json",
+      "physical_source": "14_BILLY_SPECIALS(3).md",
+      "byte_offset": 302293,
+      "byte_length": 6156,
+      "sha256": "ef86f10c895db868de4a25f89ad832a5d60fac547daabfe1540e8fade64d97db",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Briar_Character_Source.txt": {
+      "module": "character_sources/season3/Briar_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 867,
+      "byte_length": 6086,
+      "sha256": "888b526a1ab8646f96965431d753cefd348a56100867ada2a8c2593031732613",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Darius_Character_Source.txt": {
+      "module": "character_sources/season3/Darius_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 7136,
+      "byte_length": 3087,
+      "sha256": "56c9e98699106442ffa0b1629231835e016e87562afd6386c75ac7103c4f661d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Deadpool_Character_Source.txt": {
+      "module": "character_sources/season3/Deadpool_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 10409,
+      "byte_length": 6782,
+      "sha256": "170633b739bdd3d0ae324843c69add26d0102dd604cd8c1b6c1e92cb35f5f818",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Draven_Character_Source.txt": {
+      "module": "character_sources/season3/Draven_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 17377,
+      "byte_length": 2559,
+      "sha256": "392f30b5672c4ac136c953dda151418e24d8d4465b36cd6b77324e547a648d80",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Elise_Character_Source.txt": {
+      "module": "character_sources/season3/Elise_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 20119,
+      "byte_length": 3009,
+      "sha256": "123db809f5d29df0dfe7b7dd028c3ce6cb562e5d68e9179a1f8f50bd3d60f275",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Katarina_Character_Source.txt": {
+      "module": "character_sources/season3/Katarina_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 23313,
+      "byte_length": 3135,
+      "sha256": "b457f07b4942b3c40497c65ddcc876a8b60643ef7b073b8006d16caa435275d5",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/LeBlanc_Character_Source.txt": {
+      "module": "character_sources/season3/LeBlanc_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 26635,
+      "byte_length": 3722,
+      "sha256": "1795c97597d734fe24e2cc8f2f8c198e1347647be9bb9a5ce5e4414d2eeecd7c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Lord_Starkiller_Character_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1796164,
+      "byte_length": 8049,
+      "sha256": "cd08b2cf748a305270d111edaf2f6d5de907ec1a59fd1ad6226d237b9517633a",
+      "role": "current"
+    },
+    "character_sources/season3/Magneto_Character_Source.txt": {
+      "module": "character_sources/season3/Magneto_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 38264,
+      "byte_length": 3260,
+      "sha256": "e0ce640610020e478e632f54df317eb3ce71da8edd98868df4966493227eb440",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Maul_Character_Source.txt": {
+      "module": "character_sources/season3/Maul_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 41707,
+      "byte_length": 3492,
+      "sha256": "15ff4e9444215f0043e89126e5c44d0ab2e41c32ef9161e15b4ad4a9ccb75e99",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Riddick_Character_Source.txt": {
+      "module": "character_sources/season3/Riddick_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 45382,
+      "byte_length": 3159,
+      "sha256": "872deb1a5d50b3e88a7879eb77a9d1cb832461be96f9c03573d62067253bb54b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Riven_Character_Source.txt": {
+      "module": "character_sources/season3/Riven_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 48725,
+      "byte_length": 3604,
+      "sha256": "6f0f4cd2d97b1a2359c1da2b2b8d2e0397faa5c04cad540233f8637f8abd0582",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Samira_Character_Source.txt": {
+      "module": "character_sources/season3/Samira_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 52512,
+      "byte_length": 3544,
+      "sha256": "475700e0ddb141170639d482098d89e96bbba8d1ec3150fa5fcbaa0e0fb48bad",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Shang_Tsung_Character_Source.txt": {
+      "module": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 56245,
+      "byte_length": 3635,
+      "sha256": "51aee52b53840575328344dcc8bc0873b1e10d64082a32aa92c186e3dd4e4778",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Sion_Character_Source.txt": {
+      "module": "character_sources/season3/Sion_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 60067,
+      "byte_length": 2976,
+      "sha256": "ecfad9d40e4b0e98d559c95002490cc7f035ee944758adae73cefebac1c7f57c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Swain_Character_Source.txt": {
+      "module": "character_sources/season3/Swain_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 63224,
+      "byte_length": 3091,
+      "sha256": "edc1e09387c3abfef94f3ff9ee29f2aab2df809a917087d56850137ef66066f6",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Tai_Lung_Character_Source.txt": {
+      "module": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 66500,
+      "byte_length": 3068,
+      "sha256": "394afa2b7cf41a70f5e3a3f8d705f24cc51b38dd7c97ef2855e1ae56fd471bdb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Talon_Character_Source.txt": {
+      "module": "character_sources/season3/Talon_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 69753,
+      "byte_length": 2705,
+      "sha256": "4e9eab9ce24061c3f4744fee056038d95b077e4080d8061e77e6c3b22dd274aa",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/season3/Van_der_Linde_Dutch_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1908079,
+      "byte_length": 17179,
+      "sha256": "2e91c33cfe23bf457ad26580dc189033a574b056983a332e57b0e0d5b6ad57f5",
+      "role": "current"
+    },
+    "character_sources/season3/Vladimir_Character_Source.txt": {
+      "module": "character_sources/season3/Vladimir_Character_Source.txt",
+      "physical_source": "07_CROSSOVER_CAST(3).md",
+      "byte_offset": 89569,
+      "byte_length": 3342,
+      "sha256": "62255fac4f07b82ebefd94cc89677e3bc66a44059a2e9632ca63cfa512272cfc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt": {
+      "module": "character_sources/crossover_extended/Bob_Ross_Fictional_CoConsciousness_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 1179,
+      "byte_length": 9023,
+      "sha256": "b10e26d54ced68ab7e7e77086e393ec55bead94d639f133af785a6639fd62f4f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Brian_Fictional_Conjoined_Character_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1775209,
+      "byte_length": 20816,
+      "sha256": "59d18910f42668740d978aa8695bf9bacb3bf273e29bf04df35e0d9bfb7328cf",
+      "role": "current"
+    },
+    "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt": {
+      "module": "character_sources/crossover_extended/Busta_Rhymes_Conjoined_Brian_Fictional_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 30854,
+      "byte_length": 37497,
+      "sha256": "c41d7b58ea53d2694e18ec2775713a4e5fe866ff4db5069e3924472623cbfe56",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Charles_Manson_Fish_Reveal_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 68598,
+      "byte_length": 35592,
+      "sha256": "9d91b8d385da7b33b59791f29d525eca8d87c66002e4441ce5ba34f8fefff4bd",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt": {
+      "module": "character_sources/crossover_extended/Colm_ODriscoll_Individual_Duel_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 104429,
+      "byte_length": 11703,
+      "sha256": "eb6e21361e21d7e9053c4a82e4a6152d50ce9777c88c6267e6cd09b9cd03e0ab",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Eyehole_Man_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 116356,
+      "byte_length": 3142,
+      "sha256": "ccfe54f4e4c11c6878966e637ae7185c0043e6e31eb547e319c53104f3d24031",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Falkor_Luckdragon_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 119718,
+      "byte_length": 1110,
+      "sha256": "5991134fdcd5b2e2e1fc46db427ce4e2f8252a0d56c0da244e1b7a57612c5cbc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Jack_Marston_RDR1_Adult_1914_Duel_Source.txt": {
+      "physical_source": "15_SEASON3_PLOTS_R21_20261024.md",
+      "byte_offset": 1925416,
+      "byte_length": 10328,
+      "sha256": "3fca2e7f92c93145b5965270930b00b52b662fd02225cce5525d152056578c54",
+      "role": "current"
+    },
+    "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Meatwad_ATHF_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 131142,
+      "byte_length": 19636,
+      "sha256": "5ef9d3c1841cb5552f8c461081263157ec796b479a16e01441ad6f69b5b671ec",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt": {
+      "module": "character_sources/crossover_extended/Micah_Bell_Individual_Duel_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 150999,
+      "byte_length": 8659,
+      "sha256": "9c2941faa601701379d196d792e3e9a8094f9ea6d0f89243f5972a88af8bcdbc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Mr_Nimbus_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 159876,
+      "byte_length": 3685,
+      "sha256": "86a374d77255c9bbf2cbafd3193ddb286c1e6a85ae8e8e5a9aa9c8e7268d470c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Porkchop_Doug_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 163775,
+      "byte_length": 863,
+      "sha256": "152df3dabfdef0e9ff05f9e3e105e747079c70c42525c9b7581b7ad94d3f90fc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt": {
+      "module": "character_sources/crossover_extended/R2_D2_Movie_Fidelity_20261009.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 164856,
+      "byte_length": 7093,
+      "sha256": "cf791bec2b96af163defc9d15dcebe52ea267c8417698488dcbad71a88f8de07",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Squidbillies_Provisional_Early_Cuyler_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 172191,
+      "byte_length": 1214,
+      "sha256": "0fe0347611bce3782ea884ad98a38686423cbc9fe99e943300731d86f70a75ec",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt": {
+      "module": "character_sources/crossover_extended/Stephen_Hawking_Fictional_Disguise_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 173659,
+      "byte_length": 12074,
+      "sha256": "f77e0fb13bb94997a9835422d619a35975a4056b772cadb65dad8fd2f0dda37f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt": {
+      "module": "character_sources/crossover_extended/Wishbone_PBS_Fidelity_Source.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 185962,
+      "byte_length": 806,
+      "sha256": "c44f5d5937b39a67628bb9b9a2bc33537d4e78807db49f5b665503d9ed2f2866",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md": {
+      "module": "approved_rolloff/staged/VECNA_VERIFIED_LORE_AND_APPLICATION.md",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 186994,
+      "byte_length": 7582,
+      "sha256": "a794802d301a1550a427eedc07002d95ffd223e88358c3f1331a902eec057bf6",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/BRUSTA_ZID_JEALOUSY_INSERT.txt": {
+      "module": "approved_rolloff/staged/BRUSTA_ZID_JEALOUSY_INSERT.txt",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 194787,
+      "byte_length": 992,
+      "sha256": "d09d327a5a783a952c3eeeecafcccee0e1896634eaff3ee13b491b71424e2e6b",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/BRUSTA_ZID_INSERT_PLACEMENT.md": {
+      "module": "approved_rolloff/staged/BRUSTA_ZID_INSERT_PLACEMENT.md",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 195982,
+      "byte_length": 2951,
+      "sha256": "4663d09e096497e610005f3fa05a85770482097ff662597069b5499a67a34f69",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md": {
+      "module": "character_sources/crossover_extended/Clifford_Marston_Visual_20261019.md",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 199138,
+      "byte_length": 3719,
+      "sha256": "def849f6daf57e3355367a105d82ca2a736eff1b7927d6adb84d8f879a6614a3",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md": {
+      "module": "canon/tpp/TPP_After_E34_Absurd_Crime_20261019.md",
+      "physical_source": "08_CROSSOVER_EXTENDED(4)(1).md",
+      "byte_offset": 203055,
+      "byte_length": 3677,
+      "sha256": "87ffb5485934c7868a8f65b64f78ae61aadf18f0f98c676130baf0bde37e2a1b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "BELLY_Map_Remaster_Specification.txt": {
+      "module": "BELLY_Map_Remaster_Specification.txt",
+      "physical_source": "17_BELLY_COMBAT.md",
+      "byte_offset": 3846,
+      "byte_length": 5164,
+      "sha256": "1678b545230ee97634c1d9f61446b5dfbe8a1f12900fab9db91b682909234638",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt": {
+      "module": "topic_sources/Combat_Geography_and_Fatal_Outcomes_Source.txt",
+      "physical_source": "17_BELLY_COMBAT.md",
+      "byte_offset": 9184,
+      "byte_length": 5786,
+      "sha256": "061f8db90611cd7b179ece8b1dab3092e87001b105821076edcf984a729c1f68",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Shared_Combat_and_Power_Rules_Source.txt": {
+      "module": "topic_sources/Shared_Combat_and_Power_Rules_Source.txt",
+      "physical_source": "17_BELLY_COMBAT.md",
+      "byte_offset": 15162,
+      "byte_length": 7456,
+      "sha256": "98985f9e2d3a6ed8073110cbc33b68c470b85b7e6f3cae75081662bdf104a211",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "event/knockturnal.md": {
+      "module": "event/knockturnal.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 3178,
+      "byte_length": 9815,
+      "sha256": "9e86263b3cd6ef543d099324b1fd4907731f7a8f91bd7732137db5297c3ce83f",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "event/objectives.yaml": {
+      "module": "event/objectives.yaml",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 13112,
+      "byte_length": 10706,
+      "sha256": "0f02e14cda0237aab2f510772f3ecb7cbd30f43066d4fb1622abf58193515e5b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_Character_Research_and_Application.txt": {
+      "module": "KAZE_Character_Research_and_Application.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 23971,
+      "byte_length": 25687,
+      "sha256": "0fc87e4d44ea510b7af44f3a5a9077b69c28f91ec00fff0b53b4ce5736dc8371",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_Consolidated_Corrections_After_XIV2.txt": {
+      "module": "KAZE_Consolidated_Corrections_After_XIV2.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 49823,
+      "byte_length": 34486,
+      "sha256": "dde445220db9e17b3d6ce0f6a43c106dde5d6436b75e81891e721a01f487f8be",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_Current_Execution_Plan.txt": {
+      "module": "KAZE_Current_Execution_Plan.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 84462,
+      "byte_length": 891,
+      "sha256": "6a201176ba693e16bce7195363375f084474846ba99959ca119b701335fb610b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/PRESENTATION.md": {
+      "module": "canon/presentation/PRESENTATION.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 85508,
+      "byte_length": 98338,
+      "sha256": "09df3a8a9a9b9df52a597a8c5a2a2a486fd9569a67ee9105c302eeb8cc884837",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/imported_snapshot_fidelity.md": {
+      "module": "reference/imported_snapshot_fidelity.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 184009,
+      "byte_length": 127877,
+      "sha256": "0a68b6933e9cb8dfe127558fb37d4f71be9aaebb422f7f1ae7c8b70d1aa30dd9",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/near_term_readiness.yaml": {
+      "module": "reference/near_term_readiness.yaml",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 312037,
+      "byte_length": 357,
+      "sha256": "a53b49fb282177da1ecf41130667287702e7b7ab3f2a62808b22645d5af6ea82",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt": {
+      "module": "topic_sources/Arcane_Alliance_and_Hexgate_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 312558,
+      "byte_length": 12011,
+      "sha256": "83576853e2269ad06cfc21826cfd9b71538d11874a65d3a62773f6e498af8b55",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md": {
+      "module": "topic_sources/Billy_60_Ideas_R7_Final_Visit_and_SidZion_20261009.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 324766,
+      "byte_length": 14710,
+      "sha256": "4047daa22b1055a556b7c66f9417d47e6efb3b1e8899ac7722748291b5558eeb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Capability_and_Speech_Overrides.txt": {
+      "module": "topic_sources/Capability_and_Speech_Overrides.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 339670,
+      "byte_length": 2651,
+      "sha256": "4e6c7451634a9d6f8d78b7657a5ff5dc04b2a2642000e6b5ccc41f99f2a2d8c5",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Character_Application_Routes.txt": {
+      "module": "topic_sources/Character_Application_Routes.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 342494,
+      "byte_length": 8436,
+      "sha256": "f007144af2fb53f12dbea594760ec1bf955ac62742107fdfc1a5cb79cfb2a225",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Continuity_Supersessions.txt": {
+      "module": "topic_sources/Continuity_Supersessions.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 351096,
+      "byte_length": 6649,
+      "sha256": "562d51e993d00788bc2a46fa3dbd23d1adec3c317cd8662fdae21d07be9e5c28",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Crossover_Entry_and_Snapshot_Source.txt": {
+      "module": "topic_sources/Crossover_Entry_and_Snapshot_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 357918,
+      "byte_length": 5498,
+      "sha256": "b1135f9c647ec6971edbe2442963870539e4bfb3caa12edfa589759da3918a7f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Darkin_Continuity_and_Deployment_Source.txt": {
+      "module": "topic_sources/Darkin_Continuity_and_Deployment_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 363604,
+      "byte_length": 15585,
+      "sha256": "a9c20d3b58c3eb62e5ba300cc0c01cbd722e1822c0df1f9b7079685cb4ff84dd",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt": {
+      "module": "topic_sources/Death_Note_and_Heisenberg_Operations_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 379385,
+      "byte_length": 16300,
+      "sha256": "56dbc08f3c43802ee7825eef47ca382ed9d52599a66bf02a6f670cd3e1951efb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Ensemble_Scene_Application.txt": {
+      "module": "topic_sources/Ensemble_Scene_Application.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 395868,
+      "byte_length": 56057,
+      "sha256": "e5f316975604e85a4ff4de6894b964b7f4634e79b0e2176ae36df9fd88db160a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Expanded_Cast_Fidelity_Source.txt": {
+      "module": "topic_sources/Expanded_Cast_Fidelity_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 452094,
+      "byte_length": 10356,
+      "sha256": "7a12c004d0c26ff94fa056601d663b6cad1d8eb4b1e5a69000c430beb2264790",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Factions_and_Retaliation_Source.txt": {
+      "module": "topic_sources/Factions_and_Retaliation_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 462624,
+      "byte_length": 15213,
+      "sha256": "da451ffade1509d1aa0d401a487b6b54d477659fb75e35530e90dc8a215a1e2b",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Group_Relationships.txt": {
+      "module": "topic_sources/Group_Relationships.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 478001,
+      "byte_length": 20071,
+      "sha256": "0da2fe997b01781ec206f54464cd4b7be8124f8962104b79214f8238e2a88926",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt": {
+      "module": "topic_sources/Kaze_Street_Politics_and_Retaliation_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 498248,
+      "byte_length": 3929,
+      "sha256": "7f994157f517a372c1e446055073611d3961cf97bc50c0546443b0d304319b1a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Reputation_Propagation.txt": {
+      "module": "topic_sources/Reputation_Propagation.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 502356,
+      "byte_length": 9954,
+      "sha256": "9a03f96819013001e576fa525b3db8e3d61ebdbe873a718276085b777032a9ec",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Validation_and_Release_Checks.txt": {
+      "module": "topic_sources/Validation_and_Release_Checks.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 512475,
+      "byte_length": 4353,
+      "sha256": "91269b2d6d006cb4cce400367ec9e8fa4653489444cbb4b62ae77b91a288fe2d",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Van_der_Linde_Group_Fidelity_Source.txt": {
+      "module": "topic_sources/Van_der_Linde_Group_Fidelity_Source.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 517006,
+      "byte_length": 2670,
+      "sha256": "55b9cd91df5f084516cf9bf9164f0702122390469d576bcd8bebe9817302e16f",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Vi_Jinx_Conflict_Proposal.txt": {
+      "module": "topic_sources/Vi_Jinx_Conflict_Proposal.txt",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 519862,
+      "byte_length": 8044,
+      "sha256": "1209790034926293053b1aedbad1e36dba71dd6629cba0a202d2b4ca6b40606f",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "visuals/visual_manifest.yaml": {
+      "module": "visuals/visual_manifest.yaml",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 528055,
+      "byte_length": 7435,
+      "sha256": "880c5f7b381e12cdc9018c14bbe70ce503c903cdf398fdc4cf2a7d9254cb112a",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "archive/s36_objectives_superseded.yaml": {
+      "module": "archive/s36_objectives_superseded.yaml",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 535646,
+      "byte_length": 37638,
+      "sha256": "7907d4c729168d516fbe8c46b0cb79c3c75d847b582fac05ef08e2bd5cf6d258",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md": {
+      "module": "canon/presentation/Deadpool_Primary_Narration_After_E32_20261019.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 573468,
+      "byte_length": 1387,
+      "sha256": "550a2618d798a4f8e677c66469d8a1116ca5d4a11df038c49759d9112dd28f49",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md": {
+      "module": "canon/presentation/Deadpool_Rick_E34_Speech_Fidelity_20261019.md",
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 575063,
+      "byte_length": 3280,
+      "sha256": "b48efb0ea66c60ad74b5b7b1666f95d0e477715c7534d6c70e68f4d0d160b634",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "event/Expanded_Fidelity_Roster.json": {
+      "module": "event/Expanded_Fidelity_Roster.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 4612,
+      "byte_length": 36944,
+      "sha256": "1f7e40ae433eb2f4af395fdf758608c6b4ce20991c1634577858f78bff0b49b5",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "event/current_roster.json": {
+      "module": "event/current_roster.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 41694,
+      "byte_length": 13348,
+      "sha256": "b7e10b326f60ccab75c73fa67d5242603604964c578fce5dbecb8e390c9c7ff7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "event/roster.yaml": {
+      "module": "event/roster.yaml",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 55173,
+      "byte_length": 352989,
+      "sha256": "167ff7124bdf3eee7366c63da4183bbef0185b72866ebb8a05d7bd1d809cdae7",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Duel_Ledger.json": {
+      "module": "topic_sources/Season_3_Duel_Ledger.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 408296,
+      "byte_length": 21441,
+      "sha256": "778cd6d9c9a00c20a4cb5bf250c4255362f2ee7cccb43dff28b6ea4cf0d73d34",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Season_3_Travel_and_Information_Ledger.json": {
+      "module": "topic_sources/Season_3_Travel_and_Information_Ledger.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 429911,
+      "byte_length": 5217,
+      "sha256": "18c7505fafd9cfc3c71a25143aa6f55d7b1dedc90eedd2329f00e92b576fb2be",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Runeterra_World_and_Travel_Source.txt": {
+      "module": "topic_sources/Runeterra_World_and_Travel_Source.txt",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 435314,
+      "byte_length": 12412,
+      "sha256": "cb2d59a375d1f1a8ea104c79f69d7a055a3f81a9a528f1beba3c8414244f43bf",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/research/Runeterra_Travel_and_Noxus_Geography_Audit.md": {
+      "module": "reference/research/Runeterra_Travel_and_Noxus_Geography_Audit.md",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 447930,
+      "byte_length": 15491,
+      "sha256": "5c09f60141cc150cab8f90507a2cba8c826e4a4f9b1a88c798dc39837843bd4e",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Expanded_Cast_Fidelity_Matrix.json": {
+      "module": "research_sources/Expanded_Cast_Fidelity_Matrix.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 463625,
+      "byte_length": 75765,
+      "sha256": "0622cf9b1d7ddc74593e2562b947c21bea54d755e035d279b6b678d163d6d3e2",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Season_3_Roster_Fidelity_Audit.txt": {
+      "module": "research_sources/Season_3_Roster_Fidelity_Audit.txt",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 539581,
+      "byte_length": 25334,
+      "sha256": "be992680b593b834ce4cea7dc4978a6df3e42227acbe0f847d84acff9553f823",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research_sources/Season_3_Roster_Fidelity_Matrix.json": {
+      "module": "research_sources/Season_3_Roster_Fidelity_Matrix.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 565108,
+      "byte_length": 21942,
+      "sha256": "c4c69c09db8ee166336b4845a518f851f6282f0ad27798be7658bdfc0fe23fb3",
+      "role": "reference_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/Female_Roster_Audit_20261018.json": {
+      "module": "reference/Female_Roster_Audit_20261018.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 587226,
+      "byte_length": 299135,
+      "sha256": "a82a4d4816e7e7e3fbd5157070e82bd3388b4169a1731c9262de29a5ca908e55",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research/Female_Roster_Romance_Review_20261018.md": {
+      "module": "research/Female_Roster_Romance_Review_20261018.md",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 886532,
+      "byte_length": 8298,
+      "sha256": "716f9ab320a96bee42332f3264dad51ba8500bf5d81b0383173bb7dc2cdd37bb",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "reference/Female_Champion_Regions_20261018.json": {
+      "module": "reference/Female_Champion_Regions_20261018.json",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 895007,
+      "byte_length": 105972,
+      "sha256": "b780b3ff81ada552a588ed58825a99769fd490c1775c95ae564225d0e355611b",
+      "role": "reference",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "research/Noxus_Women_20261018.md": {
+      "module": "research/Noxus_Women_20261018.md",
+      "physical_source": "16_ROSTER_DUELS_TRAVEL.md",
+      "byte_offset": 1001139,
+      "byte_length": 6369,
+      "sha256": "14beaa08702bc1aa76cf94ae7ec878a45ac98c53bfa043c046d291f65aad520c",
+      "role": "reference",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_READ_FIRST.txt": {
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 481615,
+      "byte_length": 8590,
+      "sha256": "aacc77d6f0875534bb9af21804f23dbf83417b8a3fd8ce3dc55b7b816ce7307a",
+      "role": "current"
+    },
+    "authority/Dependency_Status.json": {
+      "module": "authority/Dependency_Status.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 12437,
+      "byte_length": 681,
+      "sha256": "e5053cef960ebb8975f3d9f0731b167a4c49792068d72bef55e880e8b3488b1b",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/ENGINE.md": {
+      "module": "authority/ENGINE.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 13259,
+      "byte_length": 225495,
+      "sha256": "98d492c940e3695fb2cbfd9ca3fc61a02b733bdfc850b4a332669d4877906321",
+      "role": "inherited_mechanics",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/RUNTIME.md": {
+      "module": "authority/RUNTIME.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 238871,
+      "byte_length": 1780,
+      "sha256": "becda21d105c68d70a80fd32d07da16823f1c50a9214ce423c38a930eb9a87c4",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/Resolution_Register.json": {
+      "module": "authority/Resolution_Register.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 240783,
+      "byte_length": 62742,
+      "sha256": "288397e999d4a8fe46432ae10fefd08a06bd789bbdcb45efd9f8095a1f1db9f7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/Season_3_ESKETIT_Commit_20261008.json": {
+      "module": "authority/Season_3_ESKETIT_Commit_20261008.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 303684,
+      "byte_length": 2354,
+      "sha256": "05105629b0c9de56cb153ca1d1111ba348d034654f933ab1f00c2e02e328f2a2",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/Season_3_SBU_Commit_20261008.json": {
+      "module": "authority/Season_3_SBU_Commit_20261008.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 306206,
+      "byte_length": 1672,
+      "sha256": "3a89d590a3944c80b071a67997743613f7bd82f9e0c1f85441fe3bb63ac73036",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/FINAL_CONSOLIDATED_HANDOFF.md": {
+      "module": "approved_rolloff/FINAL_CONSOLIDATED_HANDOFF.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 308062,
+      "byte_length": 1780,
+      "sha256": "becda21d105c68d70a80fd32d07da16823f1c50a9214ce423c38a930eb9a87c4",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/FINAL_AUTHOR_APPROVAL_RECORD.md": {
+      "module": "approved_rolloff/staged/FINAL_AUTHOR_APPROVAL_RECORD.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 310038,
+      "byte_length": 520,
+      "sha256": "12cceca5c9887aa42ffef4448fb7615f7318ce6e2686f12962cce5e78c655d6f",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "THE_SINS_PROJECT_INSTRUCTIONS.txt": {
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 506784,
+      "byte_length": 8037,
+      "sha256": "4dbcb61d83767f29e4e092f33d2b9ec784003bfb9888e8b0474a2bcce99ca7cf",
+      "role": "current"
+    },
+    "authority/Character_Removal_20261018.json": {
+      "module": "authority/Character_Removal_20261018.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 315752,
+      "byte_length": 449,
+      "sha256": "ff19ae53251128152bb1e69695a7e5de22ae6bd64dc2f11803d2367a310e774e",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/QAPX_After_E32_Author_Override_20261019.md": {
+      "module": "authority/QAPX_After_E32_Author_Override_20261019.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 316373,
+      "byte_length": 9971,
+      "sha256": "21a95b6400e2e89686215ef9255918cf1a3bd4f68b95ceb549dedf3cfdfc25f4",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/Character_Removal_Teemo_20261019.json": {
+      "module": "authority/Character_Removal_Teemo_20261019.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 326520,
+      "byte_length": 730,
+      "sha256": "41d5347d92ef189e0efd6183d10c45b845c471562bde473f48e5f8490141d360",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/Dana_Mana_Reinstated_20261019.json": {
+      "module": "authority/Dana_Mana_Reinstated_20261019.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 327418,
+      "byte_length": 1370,
+      "sha256": "6157d9cd76ac55f6feb90b373b113c4b50130af4e00c3023d89d8d2ae241d6b7",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/QAPX_E34_Current_Author_20261019.md": {
+      "module": "authority/QAPX_E34_Current_Author_20261019.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 328954,
+      "byte_length": 2625,
+      "sha256": "aa57df1f4ea5f94dc8c447e46a833051d68320e608de6db20cf2ac9d07940318",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "canon/presentation/S7NS_Four_Connector_Integrated_Brainstorm_PLAY_Workflow_20261019.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 578648,
+      "byte_length": 7869,
+      "sha256": "87bcfc8aa71696a1e64b9e0e1aeb05b6cc2beacb82733087929710df25e6b695",
+      "role": "current"
+    },
+    "canon/presentation/S7NS_Authorial_Intent_Raw_Note_Fidelity_Active_Comedy_v1_1_20261020.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 657411,
+      "byte_length": 27625,
+      "sha256": "6621fcacda058fc83ff18c9ba7a85561852b2f8749b0e24267da905fab4d39d8",
+      "role": "current"
+    },
+    "canon/presentation/S7NS_Plain_Language_Work_Communication_20261021.md": {
+      "physical_source": "18_WORLD_PRESENTATION(1)_R21_20261024.md",
+      "byte_offset": 685273,
+      "byte_length": 1892,
+      "sha256": "aba83659e80e6f34d4886ab7793e8ae4167d4c1bf330a74ac80269a8f781ecc3",
+      "role": "current"
+    },
+    "routing/S7NS_Complete_Source_Locators_20261021.json": {
+      "module": "routing/S7NS_Complete_Source_Locators_20261021.json",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 355151,
+      "byte_length": 116054,
+      "sha256": "932ae86a1e8bb69f71a503edc146cdbc83521f4ad4ad5dfff8a3bf8f6bf61266",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "authority/S7NS_Current_Start_20261021.md": {
+      "module": "authority/S7NS_Current_Start_20261021.md",
+      "physical_source": "01_BOOT_AUTHORITY_R21_20261024.md",
+      "byte_offset": 471374,
+      "byte_length": 2824,
+      "sha256": "0bd418a87235f2b9bc1a38a52ce35a9e71e391656c25cef77b36d45e69c54f23",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/HOT_RUNTIME.yaml": {
+      "module": "state/HOT_RUNTIME.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 928,
+      "byte_length": 1406,
+      "sha256": "2bf152d4bf69f97cadf6c10b7793c5717a49dcd6743bf7d4ce64950b1123c242",
+      "role": "historical_state_snapshot",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/current_state.yaml": {
+      "module": "state/current_state.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 2476,
+      "byte_length": 17199,
+      "sha256": "b001db641531ab7f2e4fb56ba3da503a1bcf31076bedfa1d9608597b1db66ddd",
+      "role": "historical_state_snapshot",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/accepted_checkpoint_evidence.md": {
+      "module": "state/evidence/accepted_checkpoint_evidence.md",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 19835,
+      "byte_length": 56394,
+      "sha256": "795e08c7dcbdc48ad044ef54833c3b2c478f8ff999d45e5a60b5eec256968af1",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/accepted_parts_1_3.md": {
+      "module": "state/evidence/accepted_parts_1_3.md",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 76401,
+      "byte_length": 43617,
+      "sha256": "9e40a37ee3d3e324d8dc765f71eda0c4228ef073ff4f65e8aef5a99f7023b43e",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/pre_update_objectives.yaml": {
+      "module": "state/evidence/pre_update_objectives.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 120185,
+      "byte_length": 16475,
+      "sha256": "61862d6a547c9d1307dd0b422d677eb852ba569bc4ac0a60b48598b28ce151a8",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/pre_update_selected_state.yaml": {
+      "module": "state/evidence/pre_update_selected_state.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 136836,
+      "byte_length": 106787,
+      "sha256": "a337911e56a8554bf460e23697c5ad7b29093a3e7d4e44cfd704341ce58d7144",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/pre_update_unresolved.yaml": {
+      "module": "state/evidence/pre_update_unresolved.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 243799,
+      "byte_length": 16735,
+      "sha256": "e3714f3bbcdb74c9f0c5ef80afee281b919e45f065cba1f34773f526c2a1d9ba",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/prior_season23_blueprint.md": {
+      "module": "state/evidence/prior_season23_blueprint.md",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 260707,
+      "byte_length": 127385,
+      "sha256": "5d5e4367c5efda8a3891880f1ec27ed0a4181b9242717b2ce8ca85714df26a89",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/s37_delivered_continuation.md": {
+      "module": "state/evidence/s37_delivered_continuation.md",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 388268,
+      "byte_length": 115738,
+      "sha256": "b2fe0c5dc85d794f0e252f5b5e50b3c7946e20018fb45bde20164d1eb5a0e8a9",
+      "role": "historical_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/unresolved.yaml": {
+      "module": "state/unresolved.yaml",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 504149,
+      "byte_length": 470,
+      "sha256": "477a3f0f0b426647050cb433243d453a3653ec23baf03638e1e9825aba338d53",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "topic_sources/Current_Continuity_Source.txt": {
+      "module": "topic_sources/Current_Continuity_Source.txt",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 504779,
+      "byte_length": 458,
+      "sha256": "c61977d900af0608932ce1225ef2532ef0e48981cd6269100d7d8b859c9927da",
+      "role": "historical_state_snapshot",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "approved_rolloff/staged/RESUME_CHECKPOINT.json": {
+      "module": "approved_rolloff/staged/RESUME_CHECKPOINT.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 505421,
+      "byte_length": 3464,
+      "sha256": "9b59e423d4755495ef7ac9b7ceabdd2932b4faa8add903c70c9beca7b20a8a01",
+      "role": "approved_staged_override",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/Post_Chris_Restart.json": {
+      "module": "state/Post_Chris_Restart.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 509038,
+      "byte_length": 85268,
+      "sha256": "dadd73b2226a3ae16df8cfa3fd4f8e70f64b1d4ae52df36b0008d6299bcdb1d2",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/episodes/Season_3_Episode_19_Checkpoint_Current.json": {
+      "module": "state/episodes/Season_3_Episode_19_Checkpoint_Current.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 594471,
+      "byte_length": 192033,
+      "sha256": "e672d8eca93cd6b4a22c2fb2956de8073f9dd2ec078d4efddf9928c1cfdc9fef",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/evidence/S3_Reset_Episode_19_20261018.txt": {
+      "module": "state/evidence/S3_Reset_Episode_19_20261018.txt",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 786698,
+      "byte_length": 24578,
+      "sha256": "bad564d22fd6064be29168de434d604d7aeeb48b1274277214a7fc3eb03fa126",
+      "role": "delivered_evidence",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/work/Kaze_Solo_Romance_20261018.json": {
+      "module": "state/work/Kaze_Solo_Romance_20261018.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 811445,
+      "byte_length": 5685,
+      "sha256": "2f31d3e8c1f18f610dc368eb77d8b1c1491e3d76b8d2de0ea03548a9c0762114",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/episodes/Season_3_Episode_20_Checkpoint_Current.json": {
+      "module": "state/episodes/Season_3_Episode_20_Checkpoint_Current.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 817309,
+      "byte_length": 12224,
+      "sha256": "a04da18712cfdc91c64a0c7c5ca810aa3ffdbb46b94642617a8f36b289c55a7c",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/work/Female_Roster_Restoration_20261018.json": {
+      "module": "state/work/Female_Roster_Restoration_20261018.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 829720,
+      "byte_length": 4770,
+      "sha256": "ffc1e32b43195c7c95460aa1aef6a2b36f056253fff0baf2c2e23ef4a264eb04",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/work/Briar_First_Meeting_Author_Override_20261018.json": {
+      "module": "state/work/Briar_First_Meeting_Author_Override_20261018.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 834679,
+      "byte_length": 3381,
+      "sha256": "640ef954ee0bf81972830004b0a7c73775d454973a288457de3e200bfe5b59cc",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/E32_Current_QAPX_20261019.json": {
+      "module": "state/E32_Current_QAPX_20261019.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 838234,
+      "byte_length": 2431,
+      "sha256": "2490e4127863e9984651b2f36cf62be1810a87e7901c929b68c1a5e3164f8854",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "state/E34_Current_QAPX_20261019.json": {
+      "module": "state/E34_Current_QAPX_20261019.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 840814,
+      "byte_length": 2958,
+      "sha256": "5450ebeac260e0a52556fe5c86a7dd4148877d162dafa0e814a2c3760085abf1",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/DELIVERY_LEDGER.json": {
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 1259709,
+      "byte_length": 117549,
+      "sha256": "b7751d006fb9e2a426c03df9028604964a526df902c60a3df2618adcc1249c1d",
+      "role": "current"
+    },
+    "continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json": {
+      "module": "continuity/work/S7NS_Cumulative_Replacement_Patch_Resume_20261022.json",
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 909993,
+      "byte_length": 699,
+      "sha256": "d0690cb06cfebcf5929d0784286b01038713a40557913a98964ea518168ba635",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "continuity/CURRENT.json": {
+      "physical_source": "02_CURRENT_STATE(1)_R21_20261024.md",
+      "byte_offset": 1377391,
+      "byte_length": 227528,
+      "sha256": "a6a9afbb604b71e2246c90927467548c16d6b23a61ff99660f7c147b81467282",
+      "role": "current"
+    },
+    "EXECUTION_INDEX.yaml": {
+      "module": "EXECUTION_INDEX.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 914,
+      "byte_length": 4137,
+      "sha256": "12a2b6573ab8250fc82a87963f287cec6703672238057002b376723d2791d304",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "KAZE_SOURCE_INDEX.json": {
+      "module": "KAZE_SOURCE_INDEX.json",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 5177,
+      "byte_length": 2166,
+      "sha256": "c05b9e7a512a9c89d37efef371e7df06dc48a79ff6d7eb69ffc8fb41e2eb7bd0",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "derived/OWNER_SECTIONS.yaml": {
+      "module": "derived/OWNER_SECTIONS.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 7476,
+      "byte_length": 620702,
+      "sha256": "cd165711a46d1126e83e9fe26c6364b12d5286fb71ea97a7bb4f44ca1aea831b",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "derived/PRESENTATION_MEMORY.yaml": {
+      "module": "derived/PRESENTATION_MEMORY.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 628315,
+      "byte_length": 28337,
+      "sha256": "1b4fa0e666886b39b1d11298935edf98a57a07e8b199b0e1e4b6cac76ebca685",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "derived/STATE_VIEWS.yaml": {
+      "module": "derived/STATE_VIEWS.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 656786,
+      "byte_length": 284,
+      "sha256": "b68e451c7dc7b1705e080ac86a134b2ad9a046c4114e29f5581ff36f0f9c27df",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "derived/WORLD_INDEX.yaml": {
+      "module": "derived/WORLD_INDEX.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 657196,
+      "byte_length": 284,
+      "sha256": "b68e451c7dc7b1705e080ac86a134b2ad9a046c4114e29f5581ff36f0f9c27df",
+      "role": "current",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "routing/ACTIVE_GATES.yaml": {
+      "module": "routing/ACTIVE_GATES.yaml",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 657613,
+      "byte_length": 1149,
+      "sha256": "f0762998fa504a1c462b7e515efcc40b0d02d32419e28d2efc14396ff34b7ae6",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "routing/DEPENDENCY_GRAPH.json": {
+      "module": "routing/DEPENDENCY_GRAPH.json",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 658900,
+      "byte_length": 887208,
+      "sha256": "84aeb8d001aa76cf36a7ddfe8ddff0901e9b15feef0ce2910d2f6706d8d9e808",
+      "role": "derived_route",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Aatrox_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Aatrox_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2739608,
+      "byte_length": 722,
+      "sha256": "4427101d537e749fe7b40cff3939ba9d2b4b49b1abbdbe2e612c77819fc5bc73",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Agent_47_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Agent_47_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2740552,
+      "byte_length": 936,
+      "sha256": "0eddf742a3462dfbb32e30e923487a6e9aa5a56b976b676d50a39ab18585c3ef",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Akali_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Akali_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2741709,
+      "byte_length": 720,
+      "sha256": "775016c4510f1232fdb1acf02a9f4a9efae99e69482dc4fda92084ab3c75c1c1",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Akshan_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Akshan_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2742647,
+      "byte_length": 722,
+      "sha256": "d33ca6e65dbd98229f224267a2fdbd8ea1dc691a56f26a0d4d1a8028cf2fab6f",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Anaakca_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Anaakca_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2743589,
+      "byte_length": 724,
+      "sha256": "be870f1bfc726396cee299e6dd9b86a7e7bd73165eeb137f4a59f7a54aeb5809",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Aphelios_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Aphelios_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2744535,
+      "byte_length": 742,
+      "sha256": "af786afd326b609a898cc7d26afe34353294c24863d8f5b9b4349372d0fe7e4e",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Arthur_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Arthur_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2745499,
+      "byte_length": 1853,
+      "sha256": "80816345809e3d2fac8877fc31a3dd116e766156261ec0fa9ad17dd5cc250769",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Baalkux_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Baalkux_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2747573,
+      "byte_length": 724,
+      "sha256": "1524b9e67be5992ee661f2c51ee3ccbab9c2ea32a5e85176df24494d3832451e",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Billy_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Billy_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2748517,
+      "byte_length": 2562,
+      "sha256": "9e9a7c868d33bce507d57072fedfce507f7aa46c8f8daf2060086f18df5fa996",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Black_Mimir_Narration_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Black_Mimir_Narration_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2751304,
+      "byte_length": 1277,
+      "sha256": "c0afe1357063678c0d8abfe66dc5d00ba274bf81aa171dfffdcec58cfddf0b9a",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Bob_Ross_Fictional_CoConsciousness_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Bob_Ross_Fictional_CoConsciousness_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2752825,
+      "byte_length": 743,
+      "sha256": "d76887d45cc2db2b61a4a00d656fc672d2f855deac64c857ea5e1cddf6975ce4",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Brian_Fictional_Conjoined_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Brian_Fictional_Conjoined_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2753826,
+      "byte_length": 983,
+      "sha256": "a688ca7d24ace018d3b99ef515eae7a252d3ddbe230a0c461a5ed178ce788e94",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Briar_Character_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Briar_Character_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2755048,
+      "byte_length": 710,
+      "sha256": "9cb5e1bde037bb4949110a5aa0eb81e95c4a1257efe39439765c963bbe50acc8",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Busta_Rhymes_Conjoined_Brian_Fictional_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Busta_Rhymes_Conjoined_Brian_Fictional_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2756000,
+      "byte_length": 979,
+      "sha256": "5476ecbf0cb775031d28b7330ce38a603468fc015f5b7348ec8eeffdb0c2ce04",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Cebotaru_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Cebotaru_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2757223,
+      "byte_length": 726,
+      "sha256": "eb2ed0fea75a298ee4afb9fe986a590988fbdcb6e37372e78b00877ef5da4357",
+      "role": "derived_retrieval_view",
+      "retrieval_role": "full_owner_with_dated_scope"
+    },
+    "complete_sources/characters/Charles_Manson_Fish_Reveal_Fidelity_Source_COMPLETE.txt": {
+      "module": "complete_sources/characters/Charles_Manson_Fish_Reveal_Fidelity_Source_COMPLETE.txt",
+      "physical_source": "03_INDEX_ROUTING_R21_20261024.md",
+      "byte_offset": 2758190,
+      "byte_length": 791,
+      "sha256": "2f727ca3b388ba17474048cc415639c51e876c379d788ab3387e6233be9c8d9d",
+      "role": "derived_retrieval_view",

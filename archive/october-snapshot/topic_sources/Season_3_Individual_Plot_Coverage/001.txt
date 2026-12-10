@@ -1,0 +1,3527 @@
+{
+  "scope": "106 retrieval identities: 102 with prospective plot roles, four retired Frank-only reference identities; Black Mimir narrator separate. No simultaneous scene roster.",
+  "records": [
+    {
+      "identity": "Kaze",
+      "source": "character_sources/Kaze_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing Sin; family and inland freight grievance",
+      "motive": "Keep family autonomy and profitable property",
+      "conflict": "Patrons seek control; his own anger can destroy a useful asset",
+      "decisive_choice": "Breaks the false route device, refuses ownership, then destroys the actual coercive operation",
+      "consequence": "Broken roads, mountain/shore damage and foregone profit remain; no permanent boss",
+      "key_episodes": [
+        11,
+        37,
+        43,
+        45,
+        46
+      ],
+      "role": "Personal freedom and family over permanent command. His pressure on outsiders sometimes becomes genuine destructive appetite, costing a useful asset. He has distinct duels, rejects false Aatrox identity and keeps full kit, shirtless appearance and absolute Frank protection.",
+      "episode_numbers": [
+        5,
+        7,
+        8,
+        10,
+        11,
+        14,
+        18,
+        32,
+        37,
+        38,
+        42,
+        43,
+        45,
+        46
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 7,
+          "episode": "III.1",
+          "r": [
+            36,
+            41
+          ],
+          "d": [
+            184,
+            189
+          ],
+          "location": "Return road and an inland exchange court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 11,
+          "episode": "IV.1",
+          "r": [
+            51,
+            55
+          ],
+          "d": [
+            199,
+            203
+          ],
+          "location": "Capital approach, private transit office and bridge",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 14,
+          "episode": "IV.4",
+          "r": [
+            68,
+            74
+          ],
+          "d": [
+            216,
+            222
+          ],
+          "location": "Noxian capital paid spectacle and public market",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 38,
+          "episode": "X.1",
+          "r": [
+            313,
+            320
+          ],
+          "d": [
+            461,
+            468
+          ],
+          "location": "Ionian coast and departed-warrior sanctuary",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 42,
+          "episode": "X.5",
+          "r": [
+            401,
+            420
+          ],
+          "d": [
+            549,
+            568
+          ],
+          "location": "Western return corridor and a claimed scarecrow site",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 45,
+          "episode": "XI.3",
+          "r": [
+            454,
+            457
+          ],
+          "d": [
+            602,
+            605
+          ],
+          "location": "Immortal Bastion outer works, breached facility; independent coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "III.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 7
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "IV.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 11
+        },
+        {
+          "episode": "IV.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 14
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "X.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 38
+        },
+        {
+          "episode": "X.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 42
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 45
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Daniel",
+      "source": "character_sources/Daniel_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing Sin chooses his own stake and opponent",
+      "motive": "Win escrow, answers and a drink on his own terms",
+      "conflict": "Sponsors alter terms; local fighters contest passage and custody",
+      "decisive_choice": "Initiates the Sett wager, obtains the messenger's bounded record, stops protecting the intermediary once his own objective is secured",
+      "consequence": "Distinct injuries, paid damages and altered passage terms replace an interchangeable tournament",
+      "key_episodes": [
+        33,
+        34,
+        35,
+        36,
+        39
+      ],
+      "role": "Initiates his own wagers and armed decisions. Five differently motivated martial confrontations distinguish wrestling, staff deception, disciplined perception, assassination and drunken brawling; humor develops through responses rather than neat one-liners.",
+      "episode_numbers": [
+        5,
+        9,
+        12,
+        14,
+        20,
+        33,
+        34,
+        35,
+        36,
+        39,
+        46
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 12,
+          "episode": "IV.2",
+          "r": [
+            56,
+            60
+          ],
+          "d": [
+            204,
+            208
+          ],
+          "location": "Capital freight road, reclaimed yard and wagon court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 14,
+          "episode": "IV.4",
+          "r": [
+            68,
+            74
+          ],
+          "d": [
+            216,
+            222
+          ],
+          "location": "Noxian capital paid spectacle and public market",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 20,
+          "episode": "VI.2",
+          "r": [
+            140,
+            145
+          ],
+          "d": [
+            288,
+            293
+          ],
+          "location": "Zaun, Urgot’s machinery works and canal",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 34,
+          "episode": "IX.2",
+          "r": [
+            287,
+            291
+          ],
+          "d": [
+            435,
+            439
+          ],
+          "location": "Ionian forest road and martial teaching ground",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 35,
+          "episode": "IX.3",
+          "r": [
+            292,
+            296
+          ],
+          "d": [
+            440,
+            444
+          ],
+          "location": "Ionian monastery approach and contested crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 36,
+          "episode": "IX.4",
+          "r": [
+            297,
+            301
+          ],
+          "d": [
+            445,
+            449
+          ],
+          "location": "Ionian rooftops and shadow-order exchange",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 39,
+          "episode": "X.2",
+          "r": [
+            321,
+            360
+          ],
+          "d": [
+            469,
+            508
+          ],
+          "location": "Northern sea passage, Freljord trading coast and snow route",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        },
+        {
+          "episode": "IV.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 12
+        },
+        {
+          "episode": "IV.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 14
+        },
+        {
+          "episode": "VI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 20
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "IX.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 34
+        },
+        {
+          "episode": "IX.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 35
+        },
+        {
+          "episode": "IX.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 36
+        },
+        {
+          "episode": "X.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 39
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Chris",
+      "source": "character_sources/Chris_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Exterior at D173; salvage leads directly into the five encounters",
+      "motive": "Collect useful loot and keep personal freedom; later live with chosen losses",
+      "conflict": "Fan recognition and appetite conflict with other people's agency",
+      "decisive_choice": "Chooses fatal actions against Micah/Bob and Jack with actual alternatives intact; later refuses unsafe living collectibles",
+      "consequence": "Grief changes RDR2 play, collecting and family behavior; Jack responsibility is not erased",
+      "key_episodes": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        21,
+        44,
+        46
+      ],
+      "role": "Five opening encounters culminate in Jack/Bob/Hawking consequences and Charles. His skill, actual RDR2 gaming, chef judgment, fabrication, possessions and grief then matter throughout the larger campaign rather than disappearing after his block.",
+      "episode_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14,
+        20,
+        21,
+        23,
+        32,
+        37,
+        43,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 6,
+          "episode": "II.3",
+          "r": [
+            32,
+            35
+          ],
+          "d": [
+            180,
+            183
+          ],
+          "location": "The same coastal landing, quay and tide channel",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 7,
+          "episode": "III.1",
+          "r": [
+            36,
+            41
+          ],
+          "d": [
+            184,
+            189
+          ],
+          "location": "Return road and an inland exchange court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 14,
+          "episode": "IV.4",
+          "r": [
+            68,
+            74
+          ],
+          "d": [
+            216,
+            222
+          ],
+          "location": "Noxian capital paid spectacle and public market",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 20,
+          "episode": "VI.2",
+          "r": [
+            140,
+            145
+          ],
+          "d": [
+            288,
+            293
+          ],
+          "location": "Zaun, Urgot’s machinery works and canal",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 23,
+          "episode": "VII.1",
+          "r": [
+            170,
+            172
+          ],
+          "d": [
+            318,
+            320
+          ],
+          "location": "Bilgewater, auction wharf and cramped freight lanes",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 32,
+          "episode": "VIII.5",
+          "r": [
+            229,
+            246
+          ],
+          "d": [
+            377,
+            394
+          ],
+          "location": "Ordinary overland journey to Shuriman border ruins",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "II.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 6
+        },
+        {
+          "episode": "III.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 7
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "IV.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 14
+        },
+        {
+          "episode": "VI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 20
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VII.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 23
+        },
+        {
+          "episode": "VIII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 32
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Billy",
+      "source": "character_sources/Billy_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Full-sized inside at D173; actual switches give exterior access",
+      "motive": "Keep sovereign hospitality, valuable property and his own pleasures",
+      "conflict": "Maritime claimants dispute access; one exterior body forces competing priorities",
+      "decisive_choice": "Mourns Hawking sincerely, admits only through his rules, preserves house/cargo and chooses which asset to save",
+      "consequence": "Home survives while land does not; paid obligations and real asset losses persist",
+      "key_episodes": [
+        9,
+        10,
+        15,
+        22,
+        26,
+        27,
+        44,
+        46
+      ],
+      "role": "Separate sovereignty, real attachment, appetite, ancient vanity, music and dark hospitality. The Hawking memorial is sincere; five maritime duels differ. Shared-body compromises create real loss without a storage breach.",
+      "episode_numbers": [
+        5,
+        6,
+        9,
+        10,
+        15,
+        20,
+        22,
+        26,
+        27,
+        31,
+        41,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 6,
+          "episode": "II.3",
+          "r": [
+            32,
+            35
+          ],
+          "d": [
+            180,
+            183
+          ],
+          "location": "The same coastal landing, quay and tide channel",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 15,
+          "episode": "V.1",
+          "r": [
+            75,
+            81
+          ],
+          "d": [
+            223,
+            229
+          ],
+          "location": "Exterior holding and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 20,
+          "episode": "VI.2",
+          "r": [
+            140,
+            145
+          ],
+          "d": [
+            288,
+            293
+          ],
+          "location": "Zaun, Urgot’s machinery works and canal",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 22,
+          "episode": "VI.4",
+          "r": [
+            152,
+            169
+          ],
+          "d": [
+            300,
+            317
+          ],
+          "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 26,
+          "episode": "VII.4",
+          "r": [
+            181,
+            185
+          ],
+          "d": [
+            329,
+            333
+          ],
+          "location": "Bilgewater departure channel, wreck field and sea-tithe marker",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 31,
+          "episode": "VIII.4",
+          "r": [
+            223,
+            228
+          ],
+          "d": [
+            371,
+            376
+          ],
+          "location": "Ixtali quarry fringe and unstable subterranean approach",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 41,
+          "episode": "X.4",
+          "r": [
+            394,
+            400
+          ],
+          "d": [
+            542,
+            548
+          ],
+          "location": "Demacian return road; separately dated Targon, Bandle and Isles custody sites",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "II.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 6
+        },
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "V.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 15
+        },
+        {
+          "episode": "VI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 20
+        },
+        {
+          "episode": "VI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 22
+        },
+        {
+          "episode": "VII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 26
+        },
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "VIII.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 31
+        },
+        {
+          "episode": "X.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 41
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Teemo",
+      "source": "character_sources/Teemo_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing Omega weapon mind through actual audible routes",
+      "motive": "Keep himself and his wielder effective without endorsing every choice",
+      "conflict": "Warnings compete with Chris's impatience, grief and compromised shooting position",
+      "decisive_choice": "Warns during Eyehole assault and reports only sensed threats; can disagree with handling",
+      "consequence": "Legitimate intervention changes survival; his voice remains audible support, not an omniscient scanner",
+      "key_episodes": [
+        5,
+        6,
+        8,
+        20,
+        44
+      ],
+      "role": "Audible independent Omega Teemo through actual weapon/listener routes. He gives a valid warning, can disagree about Chris's handling and reacts to grief without turning into a scanner or resurrected body.",
+      "episode_numbers": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        20,
+        21,
+        37,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 6,
+          "episode": "II.3",
+          "r": [
+            32,
+            35
+          ],
+          "d": [
+            180,
+            183
+          ],
+          "location": "The same coastal landing, quay and tide channel",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 7,
+          "episode": "III.1",
+          "r": [
+            36,
+            41
+          ],
+          "d": [
+            184,
+            189
+          ],
+          "location": "Return road and an inland exchange court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 20,
+          "episode": "VI.2",
+          "r": [
+            140,
+            145
+          ],
+          "d": [
+            288,
+            293
+          ],
+          "location": "Zaun, Urgot’s machinery works and canal",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 37,
+          "episode": "IX.5",
+          "r": [
+            302,
+            312
+          ],
+          "d": [
+            450,
+            460
+          ],
+          "location": "Ionian custody site, spirit threshold and physical forest",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "II.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 6
+        },
+        {
+          "episode": "III.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 7
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        },
+        {
+          "episode": "VI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 20
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "IX.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 37
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Frank Castle",
+      "source": "character_sources/Frank_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing enhanced full Sin through the opening",
+      "motive": "Keep his own judgment and limits",
+      "conflict": "Accumulated violence and the BELLY catastrophe cross his personal boundary",
+      "decisive_choice": "Speaks the exact final line at III.4; is absent before others wake",
+      "consequence": "Permanent on-page exit with enhancements intact; all five later matchups retired",
+      "key_episodes": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "role": "Remains enhanced, independently competent and a Sin through the opening. Final exact single-line decision at III.4, already absent next morning. No later on-page action or revived retired duels. This is a complete selected arc, not an omitted character.",
+      "episode_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "placements": [
+        {
+          "card": 5,
+          "episode": "II.2",
+          "r": [
+            26,
+            32
+          ],
+          "d": [
+            174,
+            180
+          ],
+          "location": "Capital departure, ordinary inland road, coastal salvage landing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 6,
+          "episode": "II.3",
+          "r": [
+            32,
+            35
+          ],
+          "d": [
+            180,
+            183
+          ],
+          "location": "The same coastal landing, quay and tide channel",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 7,
+          "episode": "III.1",
+          "r": [
+            36,
+            41
+          ],
+          "d": [
+            184,
+            189
+          ],
+          "location": "Return road and an inland exchange court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 9,
+          "episode": "III.3",
+          "r": [
+            47,
+            49
+          ],
+          "d": [
+            195,
+            197
+          ],
+          "location": "The exchange's remaining inland contact and courtyard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 10,
+          "episode": "III.4",
+          "r": [
+            49,
+            50
+          ],
+          "d": [
+            197,
+            198
+          ],
+          "location": "BELLY living area and real exterior resting place",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 5
+        },
+        {
+          "episode": "II.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 6
+        },
+        {
+          "episode": "III.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 7
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "III.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 9
+        },
+        {
+          "episode": "III.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 10
+        }
+      ]
+    },
+    {
+      "identity": "Heisenberg",
+      "source": "character_sources/Heisenberg_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Established Zaun empire; delayed receipts and samples reach him",
+      "motive": "Preserve PURPLE PAIN quality, control and profit",
+      "conflict": "Counterfeit stock damages real customers and his market",
+      "decisive_choice": "Commissions bounded 47 reconnaissance and uses the actual eligible notebook route",
+      "consequence": "One maker's death does not erase scandal; supplier/access losses cost the existing empire",
+      "key_episodes": [
+        18,
+        19,
+        21,
+        33,
+        46
+      ],
+      "role": "Already dominant in Zaun. Counterfeit scandal threatens quality and control; he uses a real notebook route where eligible, pays 47, loses a supplier and keeps an empire with opposition. No origin restart or automatic dominion over Noxus.",
+      "episode_numbers": [
+        18,
+        21,
+        24,
+        33,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 24,
+          "episode": "VII.2",
+          "r": [
+            173,
+            176
+          ],
+          "d": [
+            321,
+            324
+          ],
+          "location": "Bilgewater harbor defenses",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "VII.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 24
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Matt Murdock",
+      "source": "character_sources/Matt_Murdock_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Ordinary outbound voyage reaches Zaun R43; ordinary return R82",
+      "motive": "Establish what happened through willing witnesses and usable evidence",
+      "conflict": "Fear, counterfeit labels and the Sins' choices resist his preferred account",
+      "decisive_choice": "Respects witness disclosure, returns with bounded evidence and pursues his own case",
+      "consequence": "No teleporting report or permanent gang role; his later case travels by actual carrier",
+      "key_episodes": [
+        8,
+        16,
+        21,
+        46
+      ],
+      "role": "Ordinary voyage reaches Zaun R43, returns R82. Witnesses choose disclosure; he carries limited evidence. After the return he pursues his own case locally, without becoming a perpetual Sin or recalling departed Frank to perform it.",
+      "episode_numbers": [
+        8,
+        16,
+        18,
+        21,
+        46
+      ],
+      "placements": [
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "REMOTE Zaun arrival R43, no Noxian convoy appearance"
+        },
+        {
+          "card": 16,
+          "episode": "V.2",
+          "r": [
+            82,
+            88
+          ],
+          "d": [
+            230,
+            236
+          ],
+          "location": "Noxian port, road station and airborne freight crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "V.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 16
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Jesse Pinkman",
+      "source": "character_sources/Jesse_Pinkman_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing contact; meets Matt and later returning Sins in Zaun",
+      "motive": "Keep useful work and vulnerable people out of White's coercion",
+      "conflict": "Knowledge of genuine stock makes him valuable to both sides",
+      "decisive_choice": "Separates tested PURPLE PAIN from counterfeit evidence and refuses to supply victim names",
+      "consequence": "Commercial friction and witness autonomy survive the bargain",
+      "key_episodes": [
+        8,
+        16,
+        19,
+        21,
+        46
+      ],
+      "role": "Practical competence and refusal have consequences. He distinguishes a genuine product from counterfeit evidence, protects an actual witness choice and refuses coercive recruitment. He has time away that is not treated as suspicious disobedience.",
+      "episode_numbers": [
+        4,
+        8,
+        16,
+        18,
+        19,
+        21,
+        46
+      ],
+      "placements": [
+        {
+          "card": 4,
+          "episode": "II.1",
+          "r": [
+            15,
+            25
+          ],
+          "d": [
+            163,
+            173
+          ],
+          "location": "Noxian capital; separate coastal convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 8,
+          "episode": "III.2",
+          "r": [
+            42,
+            46
+          ],
+          "d": [
+            190,
+            194
+          ],
+          "location": "Inland river crossing and wage convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 16,
+          "episode": "V.2",
+          "r": [
+            82,
+            88
+          ],
+          "d": [
+            230,
+            236
+          ],
+          "location": "Noxian port, road station and airborne freight crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 19,
+          "episode": "VI.1",
+          "r": [
+            135,
+            139
+          ],
+          "d": [
+            283,
+            287
+          ],
+          "location": "Zaun, damaged industrial district and private clinic",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 4
+        },
+        {
+          "episode": "III.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 8
+        },
+        {
+          "episode": "V.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 16
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 19
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Agent 47",
+      "source": "character_sources/Agent_47_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Paid reconnaissance from White's existing operation",
+      "motive": "Complete a bounded accountable contract",
+      "conflict": "Employer wants conclusions wider than the obtained evidence",
+      "decisive_choice": "Identifies the actual maker and refuses unsupported expanded targets",
+      "consequence": "Payment and culpability attach to actual work, not divine intelligence",
+      "key_episodes": [
+        18,
+        21,
+        33,
+        46
+      ],
+      "role": "Reconnaissance, independent contract scope and information provenance remain visible. He identifies an accountable maker, refuses an employer's unsupported wider target list and gets paid for actual work rather than divine knowledge.",
+      "episode_numbers": [
+        18,
+        21,
+        33,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Ryuk",
+      "source": "character_sources/Ryuk_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing notebook relationship in Zaun",
+      "motive": "Observe human choices for his own amusement",
+      "conflict": "White seeks useful certainty from an independent observer",
+      "decisive_choice": "Watches rather than supplying names, targets or moral instructions",
+      "consequence": "White owns his decision and consequences; notebook conditions remain real",
+      "key_episodes": [
+        18,
+        21,
+        33,
+        46
+      ],
+      "role": "Autonomous observer of the existing notebook holder. His amusement exposes White's choices; he does not fetch names, control users, guarantee ownership or become a useful moral adviser.",
+      "episode_numbers": [
+        18,
+        21,
+        33,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        },
+        {
+          "card": 21,
+          "episode": "VI.3",
+          "r": [
+            146,
+            151
+          ],
+          "d": [
+            294,
+            299
+          ],
+          "location": "Zaun, production market and deep salvage shaft",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "REMOTE Zaun; bounded delayed report/contract, not automatic co-location"
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 21
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Thor",
+      "source": "character_sources/Thor_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing independent coast/tablet track",
+      "motive": "Find a credible route home",
+      "conflict": "Intermediaries sell false certainty and the coast changes",
+      "decisive_choice": "Tests the surviving lead and decides whether to punish its false seller or abandon it",
+      "consequence": "His coastal choice changes resupply through delayed news, never instant gang transport",
+      "key_episodes": [
+        16,
+        27,
+        43,
+        45,
+        46
+      ],
+      "role": "Tracks the surviving tablet and a real route-home claim while the coast changes around him. His actions can protect people or punish deception without making him the Sins' transport. Mulenear spelling and selected GOW history remain.",
+      "episode_numbers": [
+        4,
+        16,
+        18,
+        27,
+        33,
+        43,
+        45,
+        46
+      ],
+      "placements": [
+        {
+          "card": 4,
+          "episode": "II.1",
+          "r": [
+            15,
+            25
+          ],
+          "d": [
+            163,
+            173
+          ],
+          "location": "Noxian capital; separate coastal convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 16,
+          "episode": "V.2",
+          "r": [
+            82,
+            88
+          ],
+          "d": [
+            230,
+            236
+          ],
+          "location": "Noxian port, road station and airborne freight crossing",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 45,
+          "episode": "XI.3",
+          "r": [
+            454,
+            457
+          ],
+          "d": [
+            602,
+            605
+          ],
+          "location": "Immortal Bastion outer works, breached facility; independent coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 4
+        },
+        {
+          "episode": "V.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 16
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 45
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Heimdall",
+      "source": "character_sources/Heimdall_GOW_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Broker offers a route home at the capital approach",
+      "motive": "Obtain a valid way back without being patronized",
+      "conflict": "Correctly read sincere intent conceals a false map",
+      "decisive_choice": "Fights Kaze with full foresight, then takes the surviving real lead after the apparatus is exposed",
+      "consequence": "Bridge/escarpment and deal are ruined; no mandatory rematch or unexplained later death",
+      "key_episodes": [
+        11,
+        18,
+        46
+      ],
+      "role": "His early confrontation exposes that reading intent cannot verify a sincerely false map. Afterward his independent home search leads him to refuse one patron's repeated lie; no perpetual rematch or unexplained death.",
+      "episode_numbers": [
+        11,
+        18,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 11,
+          "episode": "IV.1",
+          "r": [
+            51,
+            55
+          ],
+          "d": [
+            199,
+            203
+          ],
+          "location": "Capital approach, private transit office and bridge",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 11
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Jörmungandr",
+      "source": "character_sources/Jormungandr_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Existing younger battle serpent at his actual coast",
+      "motive": "Pursue his own sea movement and threat response",
+      "conflict": "Harbor activity and humans' resupply cross his path",
+      "decisive_choice": "Changes his position independently rather than becoming a Sin mount",
+      "consequence": "Fisheries and shipping adapt through real geography and delayed reports",
+      "key_episodes": [
+        4,
+        22,
+        27,
+        43,
+        45,
+        46
+      ],
+      "role": "The younger battle serpent makes separate coastal choices. Harbors, fishing and resupply change through actual geography and delayed reports. He is not a universal mount or an instant capital rescue.",
+      "episode_numbers": [
+        4,
+        18,
+        22,
+        27,
+        33,
+        43,
+        45,
+        46
+      ],
+      "placements": [
+        {
+          "card": 4,
+          "episode": "II.1",
+          "r": [
+            15,
+            25
+          ],
+          "d": [
+            163,
+            173
+          ],
+          "location": "Noxian capital; separate coastal convoy",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 22,
+          "episode": "VI.4",
+          "r": [
+            152,
+            169
+          ],
+          "d": [
+            300,
+            317
+          ],
+          "location": "Ordinary sea passage, Serpent Isles approach and coastal shallows",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 27,
+          "episode": "VII.5",
+          "r": [
+            186,
+            191
+          ],
+          "d": [
+            334,
+            339
+          ],
+          "location": "Serpent Isles landing, temple approach and departing coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 45,
+          "episode": "XI.3",
+          "r": [
+            454,
+            457
+          ],
+          "d": [
+            602,
+            605
+          ],
+          "location": "Immortal Bastion outer works, breached facility; independent coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "II.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 4
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 22
+        },
+        {
+          "episode": "VII.5",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 27
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 45
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Deadpool",
+      "source": "character_sources/season3/Deadpool_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Independent paid job in Noxus",
+      "motive": "Collect a genuinely owed fee",
+      "conflict": "Employer withholds payment and expects continued obedience",
+      "decisive_choice": "Pursues the debt and accepts only a bounded later bargain",
+      "consequence": "Employer loses service; earned payment survives without a narrator takeover",
+      "key_episodes": [
+        18,
+        24,
+        43,
+        46
+      ],
+      "role": "Original comedic material follows a failed paid job, a fee dispute and a chosen later bargain. No repeat narrator takeover, copied lines, teleport utility or automatic immortal solution.",
+      "episode_numbers": [
+        18,
+        24,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 24,
+          "episode": "VII.2",
+          "r": [
+            173,
+            176
+          ],
+          "d": [
+            321,
+            324
+          ],
+          "location": "Bilgewater harbor defenses",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "VII.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 24
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Tai Lung",
+      "source": "character_sources/season3/Tai_Lung_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Played arena connection and IV.4 sponsor",
+      "motive": "Earn demanding recognition rather than serve a coward",
+      "conflict": "Sponsor confuses applause and employment with ownership",
+      "decisive_choice": "Refuses the fraudulent sponsor and later offers only an independently useful action",
+      "consequence": "Patron loses a fighter and credibility; Tai Lung retains his own pride and purpose",
+      "key_episodes": [
+        14,
+        43,
+        46
+      ],
+      "role": "Pride and desire for earned recognition make him refuse a sponsor's ownership. He can act against a coercive recruiter later for his own reason, not as Daniel's measuring stick or a rescued tame cat.",
+      "episode_numbers": [
+        2,
+        14,
+        18,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 2,
+          "episode": "I.2",
+          "r": [
+            5,
+            6
+          ],
+          "d": [
+            153,
+            154
+          ],
+          "location": "Noxian capital arena and yard",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 14,
+          "episode": "IV.4",
+          "r": [
+            68,
+            74
+          ],
+          "d": [
+            216,
+            222
+          ],
+          "location": "Noxian capital paid spectacle and public market",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "I.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 2
+        },
+        {
+          "episode": "IV.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 14
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Maul",
+      "source": "character_sources/season3/Maul_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Freight convoy offers a route contact",
+      "motive": "Gain information and an independent power base",
+      "conflict": "Recruiter tries to buy continuing service with scarce information",
+      "decisive_choice": "Bargains for a bounded route lead and later cooperates only for a concrete return",
+      "consequence": "Patron cannot claim a loyal imported faction; Maul retains independent leverage",
+      "key_episodes": [
+        12,
+        43,
+        46
+      ],
+      "role": "Pursues real information about displacement and a power base while recognizing attempts to use him. Works beside the Sins only for bounded benefit. No transported Shadow Collective or source-future knowledge of Starkiller.",
+      "episode_numbers": [
+        12,
+        18,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 12,
+          "episode": "IV.2",
+          "r": [
+            56,
+            60
+          ],
+          "d": [
+            204,
+            208
+          ],
+          "location": "Capital freight road, reclaimed yard and wagon court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 12
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Shang Tsung",
+      "source": "character_sources/season3/Shang_Tsung_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Transport operation presents a useful paid treatment",
+      "motive": "Keep research, payment and bargaining power",
+      "conflict": "His cure's hidden price and rival patrons threaten profit",
+      "decisive_choice": "Demands payment, sells a real offer through a letter/agent, and saves a chosen resource during collapse",
+      "consequence": "A real part of his operation is lost; no instant continent crossing",
+      "key_episodes": [
+        13,
+        36,
+        44,
+        45,
+        46
+      ],
+      "role": "A useful paid treatment earns a buyer before its exploitative price becomes clear. Correspondence and real travel connect his operations. In the finale he preserves his own research/payment interests, losing a real part of the operation.",
+      "episode_numbers": [
+        13,
+        18,
+        36,
+        43,
+        44,
+        45,
+        46
+      ],
+      "placements": [
+        {
+          "card": 13,
+          "episode": "IV.3",
+          "r": [
+            61,
+            67
+          ],
+          "d": [
+            209,
+            215
+          ],
+          "location": "Noxian outskirts, transport enclosure and drained marsh",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 36,
+          "episode": "IX.4",
+          "r": [
+            297,
+            301
+          ],
+          "d": [
+            445,
+            449
+          ],
+          "location": "Ionian rooftops and shadow-order exchange",
+          "scope": "Actual letter/agent from Noxus unless real prior travel establishes local presence"
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 45,
+          "episode": "XI.3",
+          "r": [
+            454,
+            457
+          ],
+          "d": [
+            602,
+            605
+          ],
+          "location": "Immortal Bastion outer works, breached facility; independent coast",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 13
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "IX.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 36
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 45
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Riddick",
+      "source": "character_sources/season3/Riddick_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Tracks coercive freight transport",
+      "motive": "Recover freedom of movement and a usable escape route",
+      "conflict": "Captor and later allies want further service",
+      "decisive_choice": "Uses earned terrain knowledge and bargains for a finite debt settled",
+      "consequence": "Assistance buys actual freedom rather than compulsory membership",
+      "key_episodes": [
+        12,
+        43,
+        46
+      ],
+      "role": "Pursues escape from coercive transport and a route he can use independently. His observations of local terrain are earned. Later assistance buys actual freedom or a debt settled, not enlistment.",
+      "episode_numbers": [
+        12,
+        18,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 12,
+          "episode": "IV.2",
+          "r": [
+            56,
+            60
+          ],
+          "d": [
+            204,
+            208
+          ],
+          "location": "Capital freight road, reclaimed yard and wagon court",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 12
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Magneto",
+      "source": "character_sources/season3/Magneto_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Noxian offer to displaced people reaches the selected 616 incarnation",
+      "motive": "Protect a chosen community and resist ownership",
+      "conflict": "Conditional belonging repeats the exploitation he rejects",
+      "decisive_choice": "Refuses the offer and protects an actual shelter through supported metal control",
+      "consequence": "Community survives with finite obligations; complete selected issue remains unverified",
+      "key_episodes": [
+        18,
+        43,
+        46
+      ],
+      "role": "Selected X-Men Red-era disappointment and resolve shape his response to Noxian conditional belonging. He builds/protects a chosen local community with actual metal and refuses state ownership. Full issue-level details remain an evidence gap; no late resurrection feats.",
+      "episode_numbers": [
+        18,
+        33,
+        43,
+        46
+      ],
+      "placements": [
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 33,
+          "episode": "IX.1",
+          "r": [
+            247,
+            286
+          ],
+          "d": [
+            395,
+            434
+          ],
+          "location": "Ordinary eastern sea passage, Ionian port and fighting pit",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "IX.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 33
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Lord Starkiller",
+      "source": "character_sources/season3/Lord_Starkiller_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Transport handler offers repairs for service",
+      "motive": "Obtain maintenance access without another master",
+      "conflict": "Useful support is tied to coercive ownership",
+      "decisive_choice": "Rejects the chain and accepts limited cooperation for actual access",
+      "consequence": "An independent repaired survivor is possible, not automatic redeemed obedience",
+      "key_episodes": [
+        13,
+        43,
+        44,
+        46
+      ],
+      "role": "Reconstructed coerced servant recognizes a new promise of service. Chooses limited cooperation for maintenance access and autonomy, keeping dark-ending snapshot and custom black sabers without future DLC memories.",
+      "episode_numbers": [
+        13,
+        18,
+        43,
+        44,
+        46
+      ],
+      "placements": [
+        {
+          "card": 13,
+          "episode": "IV.3",
+          "r": [
+            61,
+            67
+          ],
+          "d": [
+            209,
+            215
+          ],
+          "location": "Noxian outskirts, transport enclosure and drained marsh",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 18,
+          "episode": "V.4",
+          "r": [
+            99,
+            106
+          ],
+          "d": [
+            247,
+            254
+          ],
+          "location": "Noxian capital aftermath and departure harbor",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 43,
+          "episode": "XI.1",
+          "r": [
+            421,
+            449
+          ],
+          "d": [
+            569,
+            597
+          ],
+          "location": "Ordinary return passage and Noxian procurement district",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 44,
+          "episode": "XI.2",
+          "r": [
+            450,
+            453
+          ],
+          "d": [
+            598,
+            601
+          ],
+          "location": "The breached facility and separately placed weapon custody",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 46,
+          "episode": "XI.4",
+          "r": [
+            458,
+            465
+          ],
+          "d": [
+            606,
+            613
+          ],
+          "location": "Noxian capital, ordinary markets and persistent BELLY",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        }
+      ],
+      "scene_routes": [
+        {
+          "episode": "IV.3",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 13
+        },
+        {
+          "episode": "V.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 18
+        },
+        {
+          "episode": "XI.1",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 43
+        },
+        {
+          "episode": "XI.2",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 44
+        },
+        {
+          "episode": "XI.4",
+          "owner": "topic_sources/Season_3_Episode_Cards.json",
+          "card_number": 46
+        }
+      ]
+    },
+    {
+      "identity": "Swain",
+      "source": "character_sources/season3/Swain_Character_Source.txt",
+      "status": "PROSPECTIVE_NOT_CURRENT_FACT",
+      "entry_or_information_route": "Military reports and surviving procurement records",
+      "motive": "Protect imperial survival from private faction losses",
+      "conflict": "Destructive outsiders and fraudulent patrons impose real costs",
+      "decisive_choice": "Demands bounded restitution and revises terms after verifiable losses",
+      "consequence": "His final bargain reflects actual damage; no retroactive master plan",
+      "key_episodes": [
+        17,
+        18,
+        41,
+        45,
+        46
+      ],
+      "role": "Distinguishes imperial survival from private faction profit. Ravens and reports have real sources. His eventual bargain answers genuine losses; calm strategy is not omniscience or a guarantee he secretly planned every defeat.",
+      "episode_numbers": [
+        14,
+        17,
+        18,
+        41,
+        43,
+        45,
+        46
+      ],
+      "placements": [
+        {
+          "card": 14,
+          "episode": "IV.4",
+          "r": [
+            68,
+            74
+          ],
+          "d": [
+            216,
+            222
+          ],
+          "location": "Noxian capital paid spectacle and public market",
+          "scope": "Named plot involvement may be action, evidence, history or consequence; no automatic co-location."
+        },
+        {
+          "card": 17,
+          "episode": "V.3",
+          "r": [
+            89,

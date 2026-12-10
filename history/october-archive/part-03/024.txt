@@ -1,0 +1,1390 @@
+  current_branch_state_ref: state/current_state.yaml#/imported_actors/agent_47
+- entity_id: predator
+  display_name: Predator
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Non-Marvel Predator entry; exact film/source identity unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: predator
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Predator
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: xenomorph_queen
+  display_name: Xenomorph Queen
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Alien franchise; exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: xenomorph_queen
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Xenomorph Queen
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: doom_slayer
+  display_name: Doom Slayer
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: DOOM; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: doom_slayer
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Doom Slayer
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: hellboy
+  display_name: Hellboy
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact continuity/adaptation unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: hellboy
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Hellboy
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_mask
+  display_name: The Mask
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Dark Horse version
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: the_mask
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - The Mask
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sauron
+  display_name: Sauron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Tolkien; exact adaptation/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sauron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Sauron
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: gandalf
+  display_name: Gandalf
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Tolkien; exact adaptation/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: gandalf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Gandalf
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: light_yagami_ryuk
+  display_name: Light Yagami + Ryuk
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: pinned_reboot
+  legacy_detail: Experienced post-Higuchi/Yotsuba-memory-return Light + autonomous bounded Ryuk; Venn proves function;
+    no old cursor.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: paired_slot
+  identity_key: light_yagami_ryuk
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Light Yagami + Ryuk
+    verification: S33 explicit pin + preserved completed fidelity
+  member_refs:
+  - light_yagami_ryuk__light_yagami
+  - light_yagami_ryuk__ryuk
+  group_scope_status: specified_members
+  current_branch_state_ref: state/current_state.yaml#/light_ryuk
+- entity_id: goro
+  display_name: Goro
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — His established active service to General Shao at the MK1 main-story baseline, before
+    his first depicted defeat. No Kenshi-Goro composite; exact off-screen position stays unknown.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: goro
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Goro
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: scorpion_mortal_kombat
+  display_name: Scorpion (Mortal Kombat)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 present-day Hanzo Hasashi — After his duel with his younger counterpart, immediately before
+    D'Vorah's fatal ambush. Mature Shirai Ryu Grandmaster; no fatal poison, younger duplicate or MK1 Kuai identity.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: scorpion_mortal_kombat
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Scorpion
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: riddick
+  display_name: Riddick
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Riddick franchise; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: riddick
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Riddick
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: blade_wesley_snipes
+  display_name: Blade(Wesley Snipes)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: 'Wesley Snipes film incarnation; accepted exact snapshot is fixed by the retained resolution overlay
+    below: `Blade II` immediately before the Prague Reaper mission fully escalates.'
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: blade_wesley_snipes
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Blade
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: conan_arnold
+  display_name: Conan (Arnold)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arnold Schwarzenegger Conan film incarnation
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: conan_arnold
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Conan
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: highlander
+  display_name: Highlander
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact character/continuity not recovered
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: highlander
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Connor MacLeod / Highlander
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: he_man
+  display_name: He-man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: he_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - He-Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: skelator
+  display_name: Skelator
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label preserved; exact continuity/snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: skelator
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Skeletor
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: zohan
+  display_name: Zohan
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: You Don't Mess with the Zohan film character; exact state unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: zohan
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Zohan
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: scuba_steve_from_big_daddy
+  display_name: Scuba Steve from Big Daddy
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Big Daddy reference explicitly specified; exact diegetic status requires research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: scuba_steve_from_big_daddy
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: billy_madison_played_adam_sandler
+  display_name: Billy Madison played Adam Sandler
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Billy Madison film character, Adam Sandler portrayal
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: billy_madison_played_adam_sandler
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Billy Madison
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bernie_mac_don_t_be_a_menace
+  display_name: Bernie Mac (Don't be a menace)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label preserved; exact person/character binding unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: bernie_mac_don_t_be_a_menace
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Bernie Mac (Don't Be a Menace)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: chef_south_park
+  display_name: Chef (South Park)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: South Park; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: chef_south_park
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Chef
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: rick_morty
+  display_name: Rick & Morty
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: rick_morty
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Rick Sanchez C-137 + primary Morty
+    - Rick & Morty
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - rick_morty__rick_sanchez_c_137
+  - rick_morty__primary_traveling_morty
+  group_scope_status: specified_members
+- entity_id: mr_poopybutthole
+  display_name: Mr. Poopybutthole
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Rick and Morty; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mr_poopybutthole
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mr. Poopybutthole
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mr_meseeks
+  display_name: Mr. Meseeks
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Rick and Morty; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mr_meseeks
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Mr. Meeseeks
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: eyehole_man
+  display_name: Eyehole Man
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Rick and Morty; exact snapshot unresolved
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: eyehole_man
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Eyehole Man
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: eminem_marshall_mathers_slim_shady
+  display_name: Eminem / Marshall Mathers / Slim Shady
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: alias_persona; One person with stage/legal/persona aliases; not three participants.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: eminem_marshall_mathers_slim_shady
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Eminem / Marshall Mathers / Slim Shady
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: 50_cent
+  display_name: 50 Cent
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: 50_cent
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - 50 Cent
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: phish_original_four_band_members
+  display_name: Phish (original four band members)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: group_slot
+  variant_family: null
+  first_orientation_required: true
+  slot_type: group_slot
+  identity_key: phish_original_four_band_members
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Phish (original four)
+    - Phish original four
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs:
+  - phish_original_four_band_members__trey_anastasio
+  - phish_original_four_band_members__jon_fishman
+  - phish_original_four_band_members__mike_gordon
+  - phish_original_four_band_members__page_mcconnell
+  group_scope_status: specified_members
+- entity_id: king_kamehameha
+  display_name: King Kamehameha
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Exact monarch/identity not disambiguated by recovered wording.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: king_kamehameha
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - King Kamehameha
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: andre_the_giant
+  display_name: Andre the Giant
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: andre_the_giant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Andre the Giant
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: hulk_hogan
+  display_name: Hulk Hogan
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: hulk_hogan
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Hulk Hogan
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ultimate_warrior
+  display_name: Ultimate Warrior
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ultimate_warrior
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ultimate Warrior
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: the_undertaker
+  display_name: The Undertaker
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: the_undertaker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - The Undertaker
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: hacksaw_jim_duggan
+  display_name: Hacksaw Jim Duggan
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: hacksaw_jim_duggan
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Hacksaw Jim Duggan
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: rick_flair_prime
+  display_name: Rick Flair(prime)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label/spelling preserved; intended identity must be verified before portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: rick_flair_prime
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ric Flair (`Rick Flair(prime)`)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: rakeshi
+  display_name: Rakeshi
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label/spelling preserved; intended identity must be verified before portrayal.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: rakeshi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Rikishi (`Rakeshi`)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: genghis_khan
+  display_name: Genghis Khan
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: genghis_khan
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Genghis Khan
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: michael_jackson
+  display_name: Michael Jackson
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: michael_jackson
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Michael Jackson
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: michael_jackson_white
+  display_name: Michael Jackson(white)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: same_person_alt_snapshot; Explicit separate accepted state/snapshot label; do not collapse into the
+    other Michael Jackson entry.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: identity_state
+  identity_key: michael_jackson_white
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Michael Jackson(white)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: betty_white_80yrs_old
+  display_name: Betty white(80yrs old)
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: betty_white_80yrs_old
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Betty White (80yrs old)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: prince_the_king_of_purple_rain
+  display_name: Prince the king of Purple Rain
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Prince identity/association explicit; exact timeline snapshot unresolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: prince_the_king_of_purple_rain
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Prince the king of Purple Rain
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: some_guy_that_coincidentally_has_the_name_jesus_but_not_the_prophet_kind
+  display_name: Some guy that coincidentally has the name Jesus but not the prophet kind
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Explicitly not Jesus Christ/the prophet. Actual identity/source unknown; never substitute the religious
+    figure.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: some_guy_that_coincidentally_has_the_name_jesus_but_not_the_prophet_kind
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: yelawolf
+  display_name: Yelawolf
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: yelawolf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Yelawolf
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bob_ross
+  display_name: Bob Ross
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: bob_ross
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Bob Ross
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: harambe
+  display_name: Harambe
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: harambe
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Harambe
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: mr_rogers
+  display_name: Mr, Rogers
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: User label punctuation preserved; identity research required.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mr_rogers
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Fred Rogers / Mister Rogers (`Mr, Rogers`)
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: busta_rhymes
+  display_name: Busta Rhymes
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: null
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: busta_rhymes
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Busta Rhymes
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: optimus_prime
+  display_name: Optimus Prime
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: optimus_prime
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: megatron
+  display_name: Megatron
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: megatron
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ironhide
+  display_name: Ironhide
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ironhide
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: bumblebee
+  display_name: Bumblebee
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: bumblebee
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: drift
+  display_name: Drift
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: drift
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: lockdown
+  display_name: Lockdown
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: lockdown
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: sentinel_prime
+  display_name: Sentinel Prime
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: sentinel_prime
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: starscream
+  display_name: Starscream
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: starscream
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: shockwave
+  display_name: Shockwave
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: shockwave
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: soundwave
+  display_name: Soundwave
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: soundwave
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: grimlock
+  display_name: Grimlock
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: grimlock
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: barricade
+  display_name: Barricade
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Bayverse Transformers; individual peak-canonical snapshot policy, exact per-character date requires
+    research
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: barricade
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ratchet
+  display_name: Ratchet
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Recovered acceptance token; likely Bayverse but source binding not fully recovered
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ratchet
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Ratchet
+    verification: inherited_source_binding_not_new_full_scene_research
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: peter_cullen
+  display_name: Peter Cullen
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ontology_protected
+  snapshot_status: protected_blocker
+  legacy_detail: Recovered acceptance token; whether actor-as-participant or Optimus voice attribution is unresolved.
+    Do not instantiate until resolved.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: peter_cullen
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: warwick
+  display_name: Warwick
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane mature pre-Viktorized Season 2 Episode 6-era Warwick
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: warwick
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Warwick
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: viktor
+  display_name: Viktor
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: viktor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Viktor
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ambessa
+  display_name: Ambessa
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ambessa
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: jinx
+  display_name: Jinx
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: jinx
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: singed
+  display_name: Singed
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: singed
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Singed
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: ekko
+  display_name: Ekko
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: activation_gated
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: ekko
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref: null
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: vi
+  display_name: Vi
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: present_at_global_onset
+  snapshot_status: inherited_profile
+  legacy_detail: Arcane; individually researched optimal snapshot policy
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: vi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: null
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - Vi
+    verification: inherited_bounded_profile_material_use_requires_exact_check
+  member_refs: []
+  group_scope_status: not_group
+- entity_id: caitlyn_kiramman

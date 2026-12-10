@@ -1,0 +1,44 @@
+{
+  "schema": "S7NS_VERIFIED_GITHUB_AFTER_E32_STATE_OVERLAY_V1",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "state_class": "LOCAL_REPLACEMENT_PREPARED_NOT_PROJECT_INSTALLED",
+  "github_sources": [
+    "https://github.com/kazekamimp3/kaze808/blob/main/continuity/CURRENT.json",
+    "https://github.com/kazekamimp3/kaze808/blob/main/continuity/DELIVERY_LEDGER.json",
+    "https://github.com/kazekamimp3/kaze808/blob/main/continuity/work/RESUME_CHECKPOINT_20261019_QAPX_STAGED_AFTER_E32.json"
+  ],
+  "delivery": {
+    "last_episode": 32,
+    "title": "No Horizon",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_accepted": false,
+    "next_episode": 33,
+    "episode_33": "NOT_WRITTEN_NOT_PLAYED"
+  },
+  "focus": "ENSEMBLE",
+  "KAZE_ROMANCE_ENABLED": false,
+  "narrator_main": "Deadpool/Wade (not physical) from E33",
+  "previous_narrator": "Mimir same physical head on post-Valhalla Kratos hip",
+  "Sin_membership": {
+    "Dana": "loyal reinstated; precise E32 position unknown",
+    "Mana": "loyal reinstated; precise E32 position unknown",
+    "Zid": "still Sin, future betrayal not enacted"
+  },
+  "Teemo": "AUTHOR_EXCLUDED_NO_MEMORY_POWERS_OR_SUBSTITUTE",
+  "E32_observed": {
+    "scene": "early afternoon Noxian HARBOR not capital",
+    "Kaze": "outside Hessa Rook harbor; Black Marrow reintegrated; shoulder injury rapid recovery not observed finished",
+    "Arthur": "outside Rook landing, one HIGH NOON concentrated slug expended; UNShAKEN/THE COUNT retained with no COUNT or Hypercharge use in E32",
+    "Daniel": "outside harbor by Rook, bottle/spear/kit retained, ice wave response; no Beast in E32",
+    "Chris": "sole exterior, existing THE CRITIC and gear, repaired Rook linkage; no shots E32",
+    "Billy": "full-size inside BELLY, valid stored chests and residents",
+    "Thor": "chose not to attack serpent, turned inland",
+    "TPP": "Dutch, Tracy mistaken as Busta and tiny attached Brian, Clifford with wheelchair at harbor; stolen cargo-declaration ledger; debts unresolved",
+    "World_Serpent": "one older mature Lake-of-Nine serpent encircling Runeterra as delivered, bounded local damage and separate independent Bilgewater witness",
+    "Katarina": "independent post-kiss governor-warning route, no observed delivery",
+    "DANA_MANA": "location unknown, no invented E32 attendance"
+  },
+  "story_days_advanced_by_work": 0,
+  "episodes_generated_by_work": 0,
+  "no_reset": true
+}

@@ -1,0 +1,919 @@
+{
+  "scope": "Public lore text checked during this audit. Evidence status is per entry; no universal audiovisual claim.",
+  "sources": [
+    {
+      "id": "CHAMP_kayn",
+      "title": "Kayn and the contested Rhaast scythe: official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/kayn/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_fiddlesticks",
+      "title": "Fiddlesticks official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/fiddlesticks/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_yone",
+      "title": "Yone official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/yone/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_mordekaiser",
+      "title": "Mordekaiser official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/mordekaiser/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_zaahen",
+      "title": "Zaahen official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/zaahen/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "indexed official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_sion",
+      "title": "Sion official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/sion/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_urgot",
+      "title": "Urgot official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/urgot/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_galio",
+      "title": "Galio official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/galio/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_malphite",
+      "title": "Malphite official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/malphite/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_drmundo",
+      "title": "Dr. Mundo official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/drmundo/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_jhin",
+      "title": "Jhin official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/jhin/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_ziggs",
+      "title": "Ziggs official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/ziggs/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_corki",
+      "title": "Corki official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/corki/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_twitch",
+      "title": "Twitch official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/twitch/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_aphelios",
+      "title": "Aphelios official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/aphelios/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_tahmkench",
+      "title": "Tahm Kench official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/tahmkench/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_nautilus",
+      "title": "Nautilus official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/nautilus/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_pyke",
+      "title": "Pyke official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/pyke/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_illaoi",
+      "title": "Illaoi official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/illaoi/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_nami",
+      "title": "Nami official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/nami/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_monkeyking",
+      "title": "Wukong official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/monkeyking/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_gragas",
+      "title": "Gragas official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/gragas/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_leesin",
+      "title": "Lee Sin official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/leesin/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_sett",
+      "title": "Sett official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/sett/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_akali",
+      "title": "Akali official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/akali/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_graves",
+      "title": "Graves official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/graves/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_gangplank",
+      "title": "Gangplank official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/gangplank/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_twistedfate",
+      "title": "Twisted Fate official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/twistedfate/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_samira",
+      "title": "Samira official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/samira/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_missfortune",
+      "title": "Miss Fortune official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/missfortune/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_lucian",
+      "title": "Lucian official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/lucian/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_vayne",
+      "title": "Vayne official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/vayne/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_akshan",
+      "title": "Akshan official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/akshan/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_kalista",
+      "title": "Kalista official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/kalista/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_talon",
+      "title": "Talon official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/talon/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_rengar",
+      "title": "Rengar official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/rengar/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_reksai",
+      "title": "Rek’Sai official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/reksai/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_khazix",
+      "title": "Kha’Zix official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/khazix/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_nidalee",
+      "title": "Nidalee official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/nidalee/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_skarner",
+      "title": "Skarner official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/skarner/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_aatrox",
+      "title": "Aatrox official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/aatrox/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_naafiri",
+      "title": "Naafiri official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/naafiri/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CHAMP_briar",
+      "title": "Briar official champion profile",
+      "url": "https://www.leagueoflegends.com/en-us/champions/briar/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Readable profile and ability descriptions inspected; not a complete biography or audiovisual performance audit.",
+      "retrieval": "official page text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DEV_BRIAR",
+      "title": "Champion Insights: Briar",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-briar/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Developer article read. Pillory chronology, adult characterization and rejected resurrection concept.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DEV_SETT",
+      "title": "Champion Insights: Sett",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-sett/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Developer article read. Navori, mother/father, physical two-arm/no-tail design; rejected prototypes stay rejected.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DEV_FIDDLE",
+      "title": "The Latest on Fiddlesticks VGU",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-the-latest-on-fiddlesticks-vgu/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Developer article read. Nonhuman voice construction, chest entity and decorative head; early work-in-progress choices not all final feats.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DEV_APHELIOS",
+      "title": "Champion Insights: Aphelios",
+      "url": "https://nexus.leagueoflegends.com/en-au/2019/11/champion-insights-aphelios/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Cached full official article text inspected. Twins, noctum-related muteness, Alune sanctuary and weapon support; no audio claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DARKIN_LEGEND",
+      "title": "The Legend of the Darkin",
+      "url": "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Indexed official lore text inspected. Ascended origin, catastrophic war and weapon imprisonment; not a universal rule erasing individual exceptions.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "TWILIGHT",
+      "title": "Twilight of the Gods",
+      "url": "https://universe.leagueoflegends.com/en_GB/story/twilight-of-the-gods/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Indexed official passages inspected and checked against inherited account. Direct open returned an iframe-only page. Full continuous new reading is not claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CANON_POLICY",
+      "title": "Champs, Lore and More developer update",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/",
+      "publisher": "Riot Games",
+      "evidence_type": "primary",
+      "inspection": "Official single-canon direction checked; acknowledged legacy inconsistencies are not permission to treat all card-game stories as either already happened or entirely non-canon.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "MALPHITE_REVISION_SECONDARY",
+      "title": "Malphite biography/revision history",
+      "url": "https://leagueoflegends.fandom.com/wiki/Malphite",
+      "publisher": "leagueoflegends.fandom.com",
+      "evidence_type": "secondary",
+      "inspection": "Community reproduction supports Ixtali Monolith revision. Current short official webpage conflicts; retained current project Ixtal owner is not reverted.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "VALEEVA_RELATION",
+      "title": "Varus universe relationship notes",
+      "url": "https://wiki.leagueoflegends.com/en-us/Universe:Varus",
+      "publisher": "wiki.leagueoflegends.com",
+      "evidence_type": "secondary",
+      "inspection": "Creator-attributed sister relationship is reproduced; the exact nature of kinship is not independently established. No Varus deployment.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "ANAAKCA_TYPO",
+      "title": "Darkin Spear transcription and notes",
+      "url": "https://leagueoflegends.fandom.com/wiki/The_Darkin_Spear_(Legends_of_Runeterra)",
+      "publisher": "leagueoflegends.fandom.com",
+      "evidence_type": "secondary",
+      "inspection": "Anaakco/he in a Bloodweaver card is identified as an Anaakca typo, not another admitted Darkin.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "JOR_AEGIS",
+      "title": "Darkin Aegis and Joraal",
+      "url": "https://wiki.leagueoflegends.com/en-us/LoR:The_Darkin_Aegis",
+      "publisher": "wiki.leagueoflegends.com",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Card flavor and reproduced game dialogue inspected. No audio audition; game numbers are not crossover laws.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "HOR_LODESTONE",
+      "title": "Darkin Lodestone and Horazi",
+      "url": "https://wiki.leagueoflegends.com/en-us/LoR:The_Darkin_Lodestone",
+      "publisher": "wiki.leagueoflegends.com",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Card flavor and reproduced dialogue inspected. No direct Riot data-file retrieval succeeded.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "XOLAANI_VO",
+      "title": "Xolaani card and dialogue notes",
+      "url": "https://leagueoflegends.fandom.com/wiki/Xolaani/LoR",
+      "publisher": "leagueoflegends.fandom.com",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable dialogue and development-name notes inspected. Legacy internal Valeeva label is not identity equivalence.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "ZAAHEN_CINEMATIC_SCOPE",
+      "title": "Twilight’s End production account",
+      "url": "https://www.awn.com/news/fortiche-riot-games-deliver-twilights-end-league-legends-cinematic",
+      "publisher": "www.awn.com",
+      "evidence_type": "secondary_production_reporting",
+      "inspection": "Production reporting inspected; does not substitute for a fresh frame-by-frame viewing of the complete cinematic or certify Xin Zhao’s precise branch fate.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_xolaani",
+      "title": "Xolaani card flavor",
+      "url": "https://www.runeterrafire.com/cards/xolaani",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_the-darkin-bloodletters",
+      "title": "Bloodletters prison flavor",
+      "url": "https://www.runeterrafire.com/cards/the-darkin-bloodletters",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Prison-side card text inspected; no direct official JSON retrieval or new visual review claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_taarosh",
+      "title": "Taarosh card flavor",
+      "url": "https://www.runeterrafire.com/cards/taarosh",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_naganeka-of-zuretta",
+      "title": "Naganeka of Zuretta card flavor",
+      "url": "https://www.runeterrafire.com/cards/naganeka-of-zuretta",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_anaakca",
+      "title": "Anaakca card flavor",
+      "url": "https://www.runeterrafire.com/cards/anaakca",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_the-darkin-spear",
+      "title": "Spear prison flavor",
+      "url": "https://www.runeterrafire.com/cards/the-darkin-spear",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Prison-side card text inspected; no direct official JSON retrieval or new visual review claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_ibaaros",
+      "title": "Ibaaros card flavor",
+      "url": "https://www.runeterrafire.com/cards/ibaaros",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_baalkux",
+      "title": "Baalkux card flavor",
+      "url": "https://www.runeterrafire.com/cards/baalkux",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_the-darkin-staff",
+      "title": "Staff prison flavor",
+      "url": "https://www.runeterrafire.com/cards/the-darkin-staff",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Prison-side card text inspected; no direct official JSON retrieval or new visual review claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_praa-the-breachwalker",
+      "title": "Praa card flavor",
+      "url": "https://www.runeterrafire.com/cards/praa-the-breachwalker",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_the-darkin-fan",
+      "title": "Fan prison flavor",
+      "url": "https://www.runeterrafire.com/cards/the-darkin-fan",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Prison-side card text inspected; no direct official JSON retrieval or new visual review claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_styraatu",
+      "title": "Styraatu card flavor",
+      "url": "https://www.runeterrafire.com/cards/styraatu",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Readable card flavor inspected; numbers, animations and speculative scenario outcomes not promoted to branch facts.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_the-darkin-harp",
+      "title": "Harp prison flavor",
+      "url": "https://www.runeterrafire.com/cards/the-darkin-harp",
+      "publisher": "RuneterraFire (community reproduction of Riot card text)",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Prison-side card text inspected; no direct official JSON retrieval or new visual review claimed.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_xolaani-aspects-bane",
+      "title": "xolaani aspects bane",
+      "url": "https://www.runeterrafire.com/cards/xolaani-aspects-bane",
+      "publisher": "RuneterraFire",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Flavor inspected to distinguish conditional climax and typography errors; not an accomplished KAZE event.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "CARD_xolaani-the-bloodweaver",
+      "title": "xolaani the bloodweaver",
+      "url": "https://www.runeterrafire.com/cards/xolaani-the-bloodweaver",
+      "publisher": "RuneterraFire",
+      "evidence_type": "secondary_card_transcription",
+      "inspection": "Flavor inspected to distinguish conditional climax and typography errors; not an accomplished KAZE event.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "VIS_SKARNER",
+      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Skarner_0.jpg",
+      "title": "Skarner official base splash",
+      "publisher": "Riot Games",
+      "evidence_type": "primary_image",
+      "inspection": "Pixels opened this run: dark stone-armored large brackern, pale ridged plates, orange accents; no old purple crystal scorpion. Exact scale not measured.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "VIS_ZAAHEN",
+      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Zaahen_0.jpg",
+      "title": "Zaahen official base splash",
+      "publisher": "Riot Games",
+      "evidence_type": "primary_image",
+      "inspection": "Pixels opened this run: pale humanlike face, sculpted pale body, gold armor and large red-black curved glaive. Static art proves neither host identity nor a feat.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "VIS_BRIAR_PROXY",
+      "url": "https://ik.imagekit.io/skillcapped/ddragoncdn/cdn/img/champion/splash/Briar_0.jpg",
+      "title": "Briar base splash reproduced by Skill Capped",
+      "publisher": "Riot artwork through a third-party image proxy",
+      "evidence_type": "secondary_image_reproduction",
+      "inspection": "Image-search pixels inspected. Pale eye/face, gray-white pink-tipped hair and large dark hemolith restraint. Search engine generated caption discarded. Official direct image URL failed this run.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RM_EYEHOLE_EP",
+      "title": "Rick and Morty S2E8 Eyehole Man commercial and Jerry postcredits transcript",
+      "url": "https://rickandmorty.fandom.com/wiki/Interdimensional_Cable_2:_Tempting_Fate/Transcript",
+      "publisher": "Rick and Morty Wiki (fan transcript of Adult Swim episode)",
+      "evidence_type": "secondary_transcription_of_primary_episode",
+      "inspection": "Specific commercial and postcredits interaction text read; does not certify full audiovisual performance or teleport/detection powers.",
+      "retrieval": "scene transcript",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RM_NIMBUS_EP",
+      "title": "Rick and Morty S5E1 Mr Nimbus episode transcript",
+      "url": "https://rickandmorty.fandom.com/wiki/Mort_Dinner_Rick_Andre/Transcript",
+      "publisher": "Rick and Morty Wiki (fan transcript of Adult Swim episode)",
+      "evidence_type": "secondary_transcription_of_primary_episode",
+      "inspection": "Source speech, police command and negotiation/dialogue passages examined; no universal Runeterra police-power scaling.",
+      "retrieval": "episode transcript",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RM_NIMBUS_PRESS",
+      "title": "Rick and Morty producer interview on Mr Nimbus",
+      "url": "https://www.thewrap.com/rick-and-morty-mr-nimbus-dan-harmon-season-5-premiere-justin-roiland-jim-gaffigan-narnia/",
+      "publisher": "TheWrap",
+      "evidence_type": "interview_secondary",
+      "inspection": "Confirms ocean king, Rick nemesis and signature police control; no new audiovisual review.",
+      "retrieval": "web article",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "SP_KRAZY_KRIPPLES",
+      "title": "South Park Studios official episode recap, S7E2 Krazy Kripples",
+      "url": "https://southpark.cc.com/w/index.php?title=Krazy_Kripples",
+      "publisher": "South Park Studios / Paramount",
+      "evidence_type": "primary_publisher_episode_description",
+      "inspection": "Verified 2003-03-26 date; grotesque fetus-based cartoon stem-cell power accumulation; beyond-human strength, Legion of Doom, Gene Hackman opposition and Phantom-Zone-like exile. This satire is not actual medicine or a Superman capability list.",
+      "retrieval": "official episode synopsis text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "SP_CHRIS_REEVE",
+      "title": "South Park Studios official Christopher Reeve parody-character record",
+      "url": "https://southpark.cc.com/w/index.php/Christopher_Reeve",
+      "publisher": "South Park Studios / Paramount",
+      "evidence_type": "primary_publisher_character_record",
+      "inspection": "Verified name, alias Chris, Matt Stone vocal credit, debut Krazy Kripples, later cameo, and confinement ending; distinct from actual historical actor and film portrayal.",
+      "retrieval": "official character profile text",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RDR_OFFICIAL_MICAH",
+      "title": "Rockstar-produced Van der Linde gang character summary distributed on Xbox Wire, September 2018",
+      "url": "https://news.xbox.com/en-us/2018/09/07/meet-the-van-der-linde-gang-from-red-dead-redemption-2/",
+      "publisher": "Rockstar Games, distributed by Xbox Wire",
+      "evidence_type": "publisher_promotional_profile",
+      "inspection": "Micah is a career criminal/hitman, wild and unpredictable, lives for the action; Dutch and Arthur relationship baselines. This does not supply a whole complete source game chronology.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RDR_MICAH_SUMMARY",
+      "title": "Red Dead Redemption 2 character chronology, Micah Bell",
+      "url": "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+      "publisher": "Wikipedia contributors",
+      "evidence_type": "secondary_plot_summary",
+      "inspection": "Betrayal post-Guarma and ultimate death 1907; secondary, not audio certification.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RDR_COLM_HISTORY",
+      "title": "Colm ODriscoll history and death, source game",
+      "url": "https://reddead.fandom.com/wiki/Colm_O%27Driscoll",
+      "publisher": "Red Dead Wiki community",
+      "evidence_type": "secondary_character_encyclopedia",
+      "inspection": "Dutch killed Colms brother, Colm killed Annabelle; attempted truce trap, hanging in 1899, ODriscoll organization. Source Wikipedia/walkthrough crosscheck; not Rockstar primary timeline.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RDR_JACK_LEGACY_SNAPSHOT",
+      "title": "Already accepted project incarnation jack_marston_1914_adult",
+      "url": "",
+      "publisher": "KAZE VS. MULTIVERSE inherited project roster",
+      "evidence_type": "existing_local_project_source",
+      "inspection": "event/roster.yaml states 1914 adult immediately after Remember My Family killing Edgar Ross, continuity id rdr1_1914_post_remember_my_family. Not evidence of current Noxus appearance.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "RDR_JACK_EPILOGUE",
+      "title": "Remember My Family game epilogue quest documentation",
+      "url": "https://reddead.fandom.com/wiki/Remember_My_Family",
+      "publisher": "Red Dead Wiki community",
+      "evidence_type": "secondary_game_mission_record",
+      "inspection": "Jack confronts and kills Edgar Ross in final RDR1 mission, inherited selection fixes immediately after. Adult 1914 age and bereavement from associated character records.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "AUTHOR_MICAH_BOBROSS_20261007",
+      "title": "Direct author character-correction: Micah Bell literally carries Bob Ross consciousness",
+      "url": "",
+      "publisher": "KAZE VS. MULTIVERSE user-authored fictional premise",
+      "evidence_type": "user_authored_override_not_official_RDR_or_historical_fact",
+      "inspection": "Two minds in one Micah body, distinct from merely behaving like Bob Ross; no canonical medical diagnosis or proven real-world claims. Details of switching/transfer unspecified.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "AUTHOR_COLM_HAWKING_20261007",
+      "title": "Direct author identity-twist: apparent Colm revealed as Stephen Hawking after Chris kills him",
+      "url": "",
+      "publisher": "KAZE VS. MULTIVERSE user-authored fictional premise",
+      "evidence_type": "user_authored_override_not_official_RDR_or_historical_fact",
+      "inspection": "Planned but unwritten death then only afterward disguise deactivation; Chris initial pre-kill hesitation requires its own source of doubt; real Colm unchanged.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "title": "Targeted sourced baseline for Falkor (The NeverEnding Story, 1984 film)",
+      "url": "https://en.wikipedia.org/wiki/List_of_The_Neverending_Story_characters",
+      "publisher": "original broadcaster page or descriptive secondary reference as indicated",
+      "evidence_type": "bounded_research_and_user_selected_encounter_not_source_world_crossover_fact",
+      "inspection": "Text description only; full episodes/actor performance not reviewed. Early Cuyler is provisional choice for ambiguous show name; no compulsory lethal 1v1.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "title": "Targeted sourced baseline for Wishbone (PBS Wishbone)",
+      "url": "https://www.pbs.org/articles/13-shows-you-probably-forgot-were-originally-on-pbs",
+      "publisher": "original broadcaster page or descriptive secondary reference as indicated",
+      "evidence_type": "bounded_research_and_user_selected_encounter_not_source_world_crossover_fact",
+      "inspection": "Text description only; full episodes/actor performance not reviewed. Early Cuyler is provisional choice for ambiguous show name; no compulsory lethal 1v1.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "title": "Targeted sourced baseline for Porkchop (Doug)",
+      "url": "https://www.nickanimation.com/content/doug/",
+      "publisher": "original broadcaster page or descriptive secondary reference as indicated",
+      "evidence_type": "bounded_research_and_user_selected_encounter_not_source_world_crossover_fact",
+      "inspection": "Text description only; full episodes/actor performance not reviewed. Early Cuyler is provisional choice for ambiguous show name; no compulsory lethal 1v1.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "title": "Targeted sourced baseline for Early Cuyler (Squidbillies; provisional)",
+      "url": "",
+      "publisher": "original broadcaster page or descriptive secondary reference as indicated",
+      "evidence_type": "bounded_research_and_user_selected_encounter_not_source_world_crossover_fact",
+      "inspection": "Text description only; full episodes/actor performance not reviewed. Early Cuyler is provisional choice for ambiguous show name; no compulsory lethal 1v1.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "title": "Targeted sourced baseline for Meatwad (Aqua Teen Hunger Force)",
+      "url": "https://aqua-teen-hunger-force.fandom.com/wiki/Meatwad",
+      "publisher": "original broadcaster page or descriptive secondary reference as indicated",
+      "evidence_type": "bounded_research_and_user_selected_encounter_not_source_world_crossover_fact",
+      "inspection": "Text description only; full episodes/actor performance not reviewed. Early Cuyler is provisional choice for ambiguous show name; no compulsory lethal 1v1.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "DARKIN_WEAPON_CONTACT_RULE_20261007",
+      "title": "Darkin imprisonment and Kayn/Rhaast struggle; conditional LoR second weapon",
+      "url": "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/",
+      "publisher": "Riot Games official",
+      "evidence_type": "primary_lore_plus_conditional_card_art_not_universal_fusion",
+      "inspection": "Sentient weapons are individual prisons; one wielder can carry multiple physical weapons but fusion/power stacking not established. LoR conditional Rhaast/Xolaani is not settled mainline chronology.",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "AUTHOR_FINAL_BEATS_1_20261007",
+      "title": "Author correction: Bob Ross exact final statement and betrayed emotion after Chris fatal strike",
+      "url": "",
+      "publisher": "User-authored fictional crossover instruction",
+      "evidence_type": "user_authored_authoritative_future_outcome_not_real_historical_fact",
+      "inspection": "No episode generated; only future scenes selected, not source canonical or accepted past event",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "AUTHOR_FINAL_BEATS_2_20261007",
+      "title": "Author correction: Hawking wheelchair robot speech and failed cosmic self destruct with diarrhea gag",
+      "url": "",
+      "publisher": "User-authored fictional crossover instruction",
+      "evidence_type": "user_authored_authoritative_future_outcome_not_real_historical_fact",
+      "inspection": "No episode generated; only future scenes selected, not source canonical or accepted past event",
+      "date_accessed": "2026-10-07"
+    },
+    {
+      "id": "AUTHOR_CHRIS_CHARLES_MASON_BILLY_HAWKING_20261007",
+      "title": "Chris five-duel RDR2 comedown; fish sign becomes fictional Manson; Billy remembers Hawking sweet jumps and digests body and chair",
+      "url": "",
+      "publisher": "User-authored fictional creative direction",
+      "evidence_type": "author_selected_future_sequence_not_real_world_history_or_played_episode",
+      "inspection": "Direct author details preserved; no unasked external verification of impossible prehistoric celebrity backstory; physical access, game, monitoring, one-exterior and evidence custody gated.",
+      "date_accessed": "2026-10-07"
+    }
+  ],
+  "failed_access": [
+    "Riot LoR set6 JSON: no usable response",
+    "Several Universe direct pages returned iframe-only text",
+    "Full Zaahen biography and full cinematic scene verification not completed",
+    "Direct Briar, Aphelios and Fiddlesticks splash downloads failed; no repeated identical retry",
+    "Full selected Magneto comic remains a preserved evidence gap, not re-certified"
+  ]
+}

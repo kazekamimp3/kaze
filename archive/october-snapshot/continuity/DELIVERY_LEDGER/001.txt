@@ -1,0 +1,1994 @@
+{
+  "schema": "S7NS_CONNECTED_DELIVERY_LEDGER_V1",
+  "branch_id": "S3_RESET_CAMPFIRE_CANON_CHRIS_RETOLD_20261017",
+  "manifest_sha256": "6bd2e87d866cdf2c19b0db38ee45ebaef8a708a83919a2b141d733",
+  "current_delivered_episode": 67,
+  "next_episode": 68,
+  "acceptance_policy": "Delivery and continuation authorization do not imply author acceptance. Original prepared checkpoints remain unchanged. E33 chat rendering has a flagged repeated-text defect, not repeated story action.",
+  "preserved_complete_prior_ledger": {
+    "repository_full_name": "kazekamimp3/kaze808",
+    "path": "continuity/DELIVERY_LEDGER.json",
+    "ref": "18f89acbc89894c55ea651668f296caa6ae93e0c",
+    "git_blob_sha1": "c4a1c15e2cf818aaa02109352da32cd5d689ef98",
+    "scope": "The complete original E21-E32 entries, all preserved-file hashes and byte lengths, delivery bases, feedback, Drive IDs, Airtable references and historical author-override records remain verbatim at this immutable revision. The episode records below retain their primary continuation references; consult this original for all unchanged earlier metadata."
+  },
+  "episodes": [
+    {
+      "episode": 21,
+      "title": "Good Company",
+      "manuscript": "continuity/episodes/E21/S3_Episode_21_Good_Company.txt",
+      "manuscript_sha256": "f5ae63c7b5bb546d4224d651eb06fd03083fc7b9219a1317839b172ef1d151f5",
+      "checkpoint": "continuity/episodes/E21/S3_Episode_21_Checkpoint.json",
+      "checkpoint_sha256": "d04b5cb58f3e1165af9b6ac24a7ba853b9c8cd95638e8888769e940c2102b5ee",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/0"
+    },
+    {
+      "episode": 22,
+      "title": "A Bigger Hammer",
+      "manuscript": "continuity/episodes/E22/S3_Episode_22_A_Bigger_Hammer.txt",
+      "manuscript_sha256": "2390c2554bce87c4bc1d3b39d3db0c3934c663ff2dc9ba827dfd86ec043ad6fe",
+      "checkpoint": "continuity/episodes/E22/S3_Episode_22_Checkpoint.json",
+      "checkpoint_sha256": "e37b3909a3de1f541b2d1a2b0deedcf74aee88ce733babb33214b900a0a80526",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/1"
+    },
+    {
+      "episode": 23,
+      "title": "The Wrong Story",
+      "manuscript": "continuity/episodes/E23/S3_Episode_23_The_Wrong_Story.txt",
+      "manuscript_sha256": "9614e04b871c5b6cd3dc69596433ad9d59acdbb8380d5a82edd76fc81471bd63",
+      "checkpoint": "continuity/episodes/E23/S3_Episode_23_Checkpoint.json",
+      "checkpoint_sha256": "94e0f124edda35137c2ba5323ef8adc3fd82811e6f7ee36fa94794fb9a6cca68",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/2"
+    },
+    {
+      "episode": 24,
+      "title": "House Rules",
+      "manuscript": "continuity/episodes/E24/S3_Episode_24_House_Rules.txt",
+      "manuscript_sha256": "f2d763071b0d723184b4c5d26b3aff7a2e99b7795e217ccee4c13f278ad8d3fc",
+      "checkpoint": "continuity/episodes/E24/S3_Episode_24_Checkpoint.json",
+      "checkpoint_sha256": "8f92ff2cdcb7c4664388fbfcf1edd9a2f151e9afc8acbe7fd2186670098bb599",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/3"
+    },
+    {
+      "episode": 25,
+      "title": "No Promises",
+      "manuscript": "continuity/episodes/E25/S3_Episode_25_No_Promises.txt",
+      "manuscript_sha256": "da0967077bb28a30fa369dd173d1f155cce0c2381888fd4b99c688f5fbf9a13d",
+      "checkpoint": "continuity/episodes/E25/S3_Episode_25_Checkpoint.json",
+      "checkpoint_sha256": "ea313133936933caffddf00d8296ccc049d8b0b5c50f45da82a5b25ad21c1407",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/4"
+    },
+    {
+      "episode": 26,
+      "title": "Room to Move",
+      "manuscript": "continuity/episodes/E26/S3_Episode_26_Room_to_Move.txt",
+      "manuscript_sha256": "4f638b1d11a1677fc2c5e44d00695f77f28638b9f0c5b545e3b1f08cc27d8a21",
+      "checkpoint": "continuity/episodes/E26/S3_Episode_26_Checkpoint.json",
+      "checkpoint_sha256": "45fe3a13fb1bc92da93628cbdfcefeedf77b20b14d7ad4b8783a1e11d27a32c5",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/5"
+    },
+    {
+      "episode": 27,
+      "title": "The Highest Bidder",
+      "manuscript": "continuity/episodes/E27/S3_Episode_27_The_Highest_Bidder.txt",
+      "manuscript_sha256": "a1cb44bda3c6477e5740bb3094b66b1ef2a1c55de6c2035ad8424cfc24d051ee",
+      "checkpoint": "continuity/episodes/E27/S3_Episode_27_Checkpoint.json",
+      "checkpoint_sha256": "a52993f9602f9cfb31ef4040df2177034ae5340b88d598a57c7afbd541f527a1",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/6"
+    },
+    {
+      "episode": 28,
+      "title": "An Early Withdrawal",
+      "manuscript": "continuity/episodes/E28/S3_Episode_28_An_Early_Withdrawal.txt",
+      "manuscript_sha256": "761b672c08c3a7b6ca21585a0f25b0426d6b88342a3084800fab49e8e3dae332",
+      "checkpoint": "continuity/episodes/E28/S3_Episode_28_Checkpoint.json",
+      "checkpoint_sha256": "9d005a41a2c148fafc3173261f1e819a8d2c56c6001ed6718e7ce00664bc7f70",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/7"
+    },
+    {
+      "episode": 29,
+      "title": "Personal Property",
+      "manuscript": "continuity/episodes/E29/S3_Episode_29_Personal_Property.txt",
+      "manuscript_sha256": "8bbe15ee61a8e212e5184bf28cd5dace5f3d943c2a1fd78c02cd8325055d9e65",
+      "checkpoint": "continuity/episodes/E29/S3_Episode_29_Checkpoint.json",
+      "checkpoint_sha256": "c2477d40c92f9694eff61a3db5ce273a69eeae3a67415d9ff9cde975a0d2c521",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/8"
+    },
+    {
+      "episode": 30,
+      "title": "The Right of Passage",
+      "manuscript": "continuity/episodes/E30/S3_Episode_30_The_Right_of_Passage.txt",
+      "manuscript_sha256": "32dcc04c32d793b82cc8eb4737bbe10f19a22745f7b57d328bbe8cee54f4ad2f",
+      "checkpoint": "continuity/episodes/E30/S3_Episode_30_Checkpoint.json",
+      "checkpoint_sha256": "39f559cb2c4d48ed93cca3fb7d5e6af0ae2c6c06f228a25f0834662ca9bd4752",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/9"
+    },
+    {
+      "episode": 31,
+      "title": "Dead Money",
+      "manuscript": "continuity/episodes/E31/S3_Episode_31_Dead_Money.txt",
+      "manuscript_sha256": "8aff3a9fd9266b5a38477270099c35ac1eb9da859d7ace3d6352d9cd9f907845",
+      "checkpoint": "continuity/episodes/E31/S3_Episode_31_Checkpoint.json",
+      "checkpoint_sha256": "fb0623fe82036330e90f850d42530f0875e0012dca74b9087d86a553cb8fc698",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/10"
+    },
+    {
+      "episode": 32,
+      "title": "No Horizon",
+      "manuscript": "continuity/episodes/E32/S3_Episode_32_No_Horizon.txt",
+      "manuscript_sha256": "2ecb5636e02885b90e07b222a18b6865961173fecd7ca5a79424cc220b1849ad",
+      "checkpoint": "continuity/episodes/E32/S3_Episode_32_Checkpoint.json",
+      "checkpoint_sha256": "f85963d42eaa3aac908b24df3dc8523d3854e66ea68977089908257fe93da9b6",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "full_record": "preserved_complete_prior_ledger#/episodes/11"
+    },
+    {
+      "episode": 33,
+      "title": "Under New Management",
+      "manuscript": "continuity/episodes/E33/S3_Episode_33_Under_New_Management.txt",
+      "manuscript_git_blob_sha1": "455222e09195b6bc24b386dc1bb18ecba20ad29c",
+      "manuscript_sha256_recorded": "4449dd40c734b67d14578758994050ce12d2f4d0b221018a25dfaa95a1502625",
+      "checkpoint": "continuity/episodes/E33/S3_Episode_33_Checkpoint.json",
+      "checkpoint_git_blob_sha1": "bc2b14fafca94f36c3a22e5b727dc4e6745d4aec",
+      "original_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "delivery_status": "DELIVERED_PROVISIONAL_RENDER_DEFECT",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E33/DELIVERY_RECONCILIATION.json",
+      "delivery_basis": "Complete E33 is visible in this conversation, with an extra duplicated escaped-text passage. The saved manuscript is clean; no byte-identical chat-delivery claim. Subsequent failed PLAY produced no E34."
+    },
+    {
+      "episode": 34,
+      "title": "A Bad Influence",
+      "manuscript": "continuity/episodes/E34/S3_Episode_34_A_Bad_Influence.txt",
+      "manuscript_sha256_recorded": "f9258d22f226ff1cfeb9bfea0c1865c24e249aa2e88f9e9aca77403654feda3e",
+      "manuscript_git_blob_sha1": "76304350283229ed2433c25fac110098f6743804",
+      "checkpoint": "continuity/episodes/E34/S3_Episode_34_Checkpoint.json",
+      "checkpoint_git_blob_sha1": "a642296b25627915d2baf0bf809156ab3dc447b2",
+      "original_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E34/DELIVERY_RECONCILIATION.json",
+      "delivery_basis": "Observed full E34 chat delivery. Byte-identical equivalence to saved manuscript not machine verified, no reported E34 rendering defect."
+    },
+    {
+      "episode": 35,
+      "title": "A Controlled Environment",
+      "manuscript": "continuity/episodes/E35/S3_Episode_35_A_Controlled_Environment.txt",
+      "manuscript_sha256_recorded": "5973edf985a612fdf579fdb7dd3bd0791011c7a89e1dcdb76efe1b36f11d78c7",
+      "manuscript_git_blob_sha1": "ac3ba5e6fdfd30b59b7db2c4ad6dfa0f0c41ea0f",
+      "checkpoint": "continuity/episodes/E35/S3_Episode_35_Checkpoint.json",
+      "checkpoint_git_blob_sha1": "ac0ea9f9e4aa1c1dceaaa8b92fa5b10037499697",
+      "original_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E35/DELIVERY_RECONCILIATION.json",
+      "delivery_basis": "Observed complete E35 response in preceding chat; saved manuscript opening/ending match, full byte equality not externally proven."
+    },
+    {
+      "episode": 36,
+      "title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "feature_span": [
+        36,
+        37,
+        38
+      ],
+      "combined_feature": true,
+      "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+      "manuscript_sha256_recorded": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+      "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+      "delivery_status": "TWO_THREADS_BILLY_R2_DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "original_preserved": true,
+      "change_id": "S7NS_E36_E38_DIRECTORS_CUT_AUTHOR_CORRECTIONS_R1_20261019",
+      "delivery_basis": "Actual complete prior assistant response visible in current conversation. Opening The spoon made its choice; terminal The paper had survived the restaurant. Subsequent author states has not listened/read yet, asks humor appraisal, then requests next pair preparation.",
+      "directors_cut_selected_title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "directors_cut_author_owner": "continuity/author/E36_E38_Directors_Kaze_OptionB_TwistApproval_R3_20261019.md",
+      "directors_cut_status": "FULL_R8_REVISED_SAME_E36_38_CHAT_DELIVERED_PROVISIONAL; NO_NEW_EPISODES",
+      "directors_cut_latest_author_owner": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+      "original_delivered_manuscript": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_FINAL.txt",
+      "original_delivered_sha256": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "original_delivered_checkpoint": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_Checkpoint.json",
+      "original_delivery_status": "DELIVERED_PROVISIONAL_SUPERSEDED_BY_REVISED_R8_FOR_CONTINUATION",
+      "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+      "chat_delivery_verification": "VISIBLE_FULL_TEXT_AND_EXACT_TERMINAL_LINES; CHAT_SOURCE_BYTE_IDENTITY_NOT_MACHINE_VERIFIED",
+      "delivery_reconciliation_R9": "continuity/features/E36_E38/R8_CHAT_DELIVERY_RECONCILIATION_20261020.json",
+      "prior_R8_delivery_preserved": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_FINAL_20261019.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_Checkpoint_20261019.json",
+        "manuscript_sha256": "056544d5f8f79d7464ece7e7420da38f5981a127a37abba74d5b624e2c82659b",
+        "status": "REVISED_R8_DELIVERED_PROVISIONAL"
+      },
+      "prepared_replacement": null,
+      "prior_delivery_before_latest_R2": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+        "status": "REVISED_20261021_DELIVERED_PROVISIONAL"
+      }
+    },
+    {
+      "episode": 37,
+      "title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "feature_span": [
+        36,
+        37,
+        38
+      ],
+      "combined_feature": true,
+      "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+      "manuscript_sha256_recorded": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+      "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+      "delivery_status": "TWO_THREADS_BILLY_R2_DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "original_preserved": true,
+      "change_id": "S7NS_E36_E38_DIRECTORS_CUT_AUTHOR_CORRECTIONS_R1_20261019",
+      "delivery_basis": "Actual complete prior assistant response visible in current conversation. Opening The spoon made its choice; terminal The paper had survived the restaurant. Subsequent author states has not listened/read yet, asks humor appraisal, then requests next pair preparation.",
+      "directors_cut_selected_title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "directors_cut_author_owner": "continuity/author/E36_E38_Directors_Kaze_OptionB_TwistApproval_R3_20261019.md",
+      "directors_cut_status": "FULL_R8_REVISED_SAME_E36_38_CHAT_DELIVERED_PROVISIONAL; NO_NEW_EPISODES",
+      "directors_cut_latest_author_owner": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+      "original_delivered_manuscript": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_FINAL.txt",
+      "original_delivered_sha256": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "original_delivered_checkpoint": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_Checkpoint.json",
+      "original_delivery_status": "DELIVERED_PROVISIONAL_SUPERSEDED_BY_REVISED_R8_FOR_CONTINUATION",
+      "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+      "chat_delivery_verification": "VISIBLE_FULL_TEXT_AND_EXACT_TERMINAL_LINES; CHAT_SOURCE_BYTE_IDENTITY_NOT_MACHINE_VERIFIED",
+      "delivery_reconciliation_R9": "continuity/features/E36_E38/R8_CHAT_DELIVERY_RECONCILIATION_20261020.json",
+      "prior_R8_delivery_preserved": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_FINAL_20261019.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_Checkpoint_20261019.json",
+        "manuscript_sha256": "056544d5f8f79d7464ece7e7420da38f5981a127a37abba74d5b624e2c82659b",
+        "status": "REVISED_R8_DELIVERED_PROVISIONAL"
+      },
+      "prepared_replacement": null,
+      "prior_delivery_before_latest_R2": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+        "status": "REVISED_20261021_DELIVERED_PROVISIONAL"
+      }
+    },
+    {
+      "episode": 38,
+      "title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "feature_span": [
+        36,
+        37,
+        38
+      ],
+      "combined_feature": true,
+      "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+      "manuscript_sha256_recorded": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+      "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+      "delivery_status": "TWO_THREADS_BILLY_R2_DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "original_preserved": true,
+      "change_id": "S7NS_E36_E38_DIRECTORS_CUT_AUTHOR_CORRECTIONS_R1_20261019",
+      "delivery_basis": "Actual complete prior assistant response visible in current conversation. Opening The spoon made its choice; terminal The paper had survived the restaurant. Subsequent author states has not listened/read yet, asks humor appraisal, then requests next pair preparation.",
+      "directors_cut_selected_title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+      "directors_cut_author_owner": "continuity/author/E36_E38_Directors_Kaze_OptionB_TwistApproval_R3_20261019.md",
+      "directors_cut_status": "FULL_R8_REVISED_SAME_E36_38_CHAT_DELIVERED_PROVISIONAL; NO_NEW_EPISODES",
+      "directors_cut_latest_author_owner": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+      "original_delivered_manuscript": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_FINAL.txt",
+      "original_delivered_sha256": "4b376d490742c307819f20fe808009dfa50fb211e4d1a89b6e343855a2aeea81",
+      "original_delivered_checkpoint": "continuity/features/E36_E38/S3_Episodes_36_38_The_House_Special_Checkpoint.json",
+      "original_delivery_status": "DELIVERED_PROVISIONAL_SUPERSEDED_BY_REVISED_R8_FOR_CONTINUATION",
+      "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+      "chat_delivery_verification": "VISIBLE_FULL_TEXT_AND_EXACT_TERMINAL_LINES; CHAT_SOURCE_BYTE_IDENTITY_NOT_MACHINE_VERIFIED",
+      "delivery_reconciliation_R9": "continuity/features/E36_E38/R8_CHAT_DELIVERY_RECONCILIATION_20261020.json",
+      "prior_R8_delivery_preserved": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_FINAL_20261019.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_Checkpoint_20261019.json",
+        "manuscript_sha256": "056544d5f8f79d7464ece7e7420da38f5981a127a37abba74d5b624e2c82659b",
+        "status": "REVISED_R8_DELIVERED_PROVISIONAL"
+      },
+      "prepared_replacement": null,
+      "prior_delivery_before_latest_R2": {
+        "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+        "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+        "status": "REVISED_20261021_DELIVERED_PROVISIONAL"
+      }
+    },
+    {
+      "episode": 39,
+      "title": "A Place to Wait",
+      "feature_span": [
+        39,
+        40
+      ],
+      "combined_feature": true,
+      "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+      "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+      "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+      "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E39_E40/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "delivery_basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+      "originals_preserved": true
+    },
+    {
+      "episode": 40,
+      "title": "A Place to Wait",
+      "feature_span": [
+        39,
+        40
+      ],
+      "combined_feature": true,
+      "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+      "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+      "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+      "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E39_E40/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "delivery_basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+      "originals_preserved": true
+    },
+    {
+      "episode": 41,
+      "title": "Cluck Around and Find Out",
+      "manuscript": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt",
+      "manuscript_sha256": "1bb3a0098e8d1467afcac0d132fe08a09092d1f4588b6b2335d7a0c97392d2c0",
+      "manuscript_git_blob_sha1": "022304425e01c359b8a987e912711daafebbc8df",
+      "checkpoint": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "delivery_basis": "Full immediately preceding assistant response visible from title through Don't fucking coach him. Current user requests Episode42. Exact saved GitHub pair and Drive manuscript retrieved; no machine byte comparison against rendered chat asserted. Old His Own Two Feet remains explicitly rejected/nonactive.",
+      "originals_preserved": true
+    },
+    {
+      "episode": 42,
+      "title": "A Very Important Call",
+      "manuscript": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt",
+      "manuscript_sha256": "5ae27d3461cb6ea15e5d0d4d74aab5d420930646ef7b02bd5aae1d85bd7a0971",
+      "checkpoint": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "delivery_basis": "Complete Episode42 visibly rendered twice in this conversation, through Billy's I believe we should discuss the menu. User now says PLAY; continue43–44 under current two-episode default. No machine byte comparison against rendered chat or author acceptance claimed.",
+      "originals_preserved": true
+    },
+    {
+      "episode": 43,
+      "title": "Audience Participation",
+      "feature_span": [
+        43,
+        44
+      ],
+      "manuscript": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+      "manuscript_sha256": "b5fcfc4b99bd5218986b05394f21204c3a02a8bab669c2266cfab7b164bcc8a7",
+      "checkpoint": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 44,
+      "title": "Audience Participation",
+      "feature_span": [
+        43,
+        44
+      ],
+      "manuscript": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+      "manuscript_sha256": "b5fcfc4b99bd5218986b05394f21204c3a02a8bab669c2266cfab7b164bcc8a7",
+      "checkpoint": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 45,
+      "title": "Founding Father",
+      "feature_span": [
+        45,
+        46
+      ],
+      "manuscript": "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt",
+      "manuscript_sha256": "5d70134b9ad35c73fa1b8d4a023c621a77f79c71f0e819727f87f3af5c62d05a",
+      "checkpoint": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "pending_revision": null,
+      "preserved_original_feature_entry": {
+        "episode": 45,
+        "title": "Please and Thank You",
+        "feature_span": [
+          45,
+          46
+        ],
+        "manuscript": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_FINAL_20261021.txt",
+        "manuscript_sha256": "283a56b3a270c00bfdfa18b602ef859257d70498e1fb261529187472c76e01c4",
+        "checkpoint": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_Checkpoint_20261021.json",
+        "delivery_status": "DELIVERED_PROVISIONAL",
+        "author_acceptance": "NOT_ASSERTED",
+        "delivery_reconciliation": "continuity/features/E45_E46/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+        "pending_revision": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json"
+      },
+      "same_span_revision": true
+    },
+    {
+      "episode": 46,
+      "title": "The Upper Road",
+      "feature_span": [
+        45,
+        46
+      ],
+      "manuscript": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt",
+      "manuscript_sha256": "0b68dcc3ab7d3b453961fac0852d3e7f24494a8b0a05f0d2ae4c4daab770a516",
+      "checkpoint": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json",
+      "pending_revision": null,
+      "preserved_pre_R2_entry": {
+        "episode": 46,
+        "title": "Please and Thank You",
+        "feature_span": [
+          45,
+          46
+        ],
+        "manuscript": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_FINAL_20261021.txt",
+        "manuscript_sha256": "283a56b3a270c00bfdfa18b602ef859257d70498e1fb261529187472c76e01c4",
+        "checkpoint": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_Checkpoint_20261021.json",
+        "delivery_status": "DELIVERED_PROVISIONAL",
+        "author_acceptance": "NOT_ASSERTED",
+        "delivery_reconciliation": "continuity/features/E45_E46/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+        "pending_revision": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json"
+      },
+      "same_span_revision": true
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "episode": 47,
+      "title": "A Busta Rhymes Situation",
+      "feature_span": [
+        47
+      ],
+      "manuscript": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt",
+      "manuscript_sha256": "ed6438f01b36a6ecfeaad8eb0f7c6e72fb442e96d51822727a5b10c9b1878760",
+      "checkpoint": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 48,
+      "title": "A Little Off the Top",
+      "feature_span": [
+        48
+      ],
+      "manuscript": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt",
+      "manuscript_sha256": "daeb6fed3d3054576e003e54974126431dda527632e3d2f0221830e677541a6b",
+      "checkpoint": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 49,
+      "title": "Public Facing",
+      "feature_span": [
+        49
+      ],
+      "manuscript": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+      "manuscript_sha256": "b53561a3ee515efd9476a684db20d58246975e62060230888ec2e3b0495c9e8b",
+      "checkpoint": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 50,
+      "title": "All In",
+      "feature_span": [
+        50
+      ],
+      "manuscript": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+      "manuscript_sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+      "checkpoint": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "delivery_reconciliation": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+    },
+    {
+      "episode": 51,
+      "title": "Fetch",
+      "revision": "R3",
+      "manuscript": "continuity/episodes/E51/S3_E51_Fetch_R3_FINAL_20261022.txt",
+      "manuscript_sha256": "d0f7bb016a845e0bc1b632c5641b951b54075189aee7083d35544b7f1bb8c7ce",
+      "checkpoint": "continuity/episodes/E51/S3_E51_Fetch_R3_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E51/R3_CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 52,
+      "title": "Eye Contact",
+      "manuscript": "continuity/episodes/E52/S3_E52_Eye_Contact_FINAL_20261022.txt",
+      "manuscript_sha256": "211bb6fe49b63ee9a16467c1f4e244ca481d58671e1a86d53f740ff951d82f78",
+      "checkpoint": "continuity/episodes/E52/S3_E52_Eye_Contact_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E52/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 53,
+      "title": "Off the Record",
+      "feature_span": [
+        53,
+        54
+      ],
+      "manuscript": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_FINAL_20261022.txt",
+      "manuscript_sha256": "004c3743e5f89451474a28375554dec9d410901b9d7875de797a1e3fd4b97922",
+      "checkpoint": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E53_E54/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 54,
+      "title": "Range Anxiety",
+      "feature_span": [
+        53,
+        54
+      ],
+      "manuscript": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_FINAL_20261022.txt",
+      "manuscript_sha256": "004c3743e5f89451474a28375554dec9d410901b9d7875de797a1e3fd4b97922",
+      "checkpoint": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_Checkpoint_20261022.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E53_E54/CHAT_DELIVERY_RECONCILIATION_20261022.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 55,
+      "title": "Below the Belt",
+      "feature_span": [
+        55,
+        56
+      ],
+      "revision": "R3",
+      "manuscript": "continuity/features/E55_E56/S3_E55_E56_Below_the_Belt_R3_FINAL_20261023.txt",
+      "manuscript_sha256": "2ab33c97c0e80ddb57a80f2d6a82917e41922f557430041cc139402c0ec263ba",
+      "checkpoint": "continuity/features/E55_E56/S3_E55_E56_Below_the_Belt_R3_Checkpoint_20261023.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E55_E56/CHAT_DELIVERY_RECONCILIATION_20261023_R3.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 56,
+      "title": "Below the Belt",
+      "feature_span": [
+        55,
+        56
+      ],
+      "revision": "R3",
+      "manuscript": "continuity/features/E55_E56/S3_E55_E56_Below_the_Belt_R3_FINAL_20261023.txt",
+      "manuscript_sha256": "2ab33c97c0e80ddb57a80f2d6a82917e41922f557430041cc139402c0ec263ba",
+      "checkpoint": "continuity/features/E55_E56/S3_E55_E56_Below_the_Belt_R3_Checkpoint_20261023.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E55_E56/CHAT_DELIVERY_RECONCILIATION_20261023_R3.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 57,
+      "title": "Carry On",
+      "feature_span": [
+        57,
+        58
+      ],
+      "manuscript": "continuity/features/E57_E58/S3_E57_E58_Carry_On_FINAL_20261023.txt",
+      "manuscript_sha256": "2aa1275c87e00c4b09b5a6f65b9d9165d307fae5ce38e346c0390f8d45f42a45",
+      "checkpoint": "continuity/features/E57_E58/S3_E57_E58_Carry_On_Checkpoint_20261023.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E57_E58/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 58,
+      "title": "Carry On",
+      "feature_span": [
+        57,
+        58
+      ],
+      "manuscript": "continuity/features/E57_E58/S3_E57_E58_Carry_On_FINAL_20261023.txt",
+      "manuscript_sha256": "2aa1275c87e00c4b09b5a6f65b9d9165d307fae5ce38e346c0390f8d45f42a45",
+      "checkpoint": "continuity/features/E57_E58/S3_E57_E58_Carry_On_Checkpoint_20261023.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E57_E58/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "NOT_MACHINE_VERIFIED"
+    },
+    {
+      "episode": 59,
+      "title": "Family Business",
+      "manuscript": "continuity/episodes/E59/S3_E59_Family_Business_FINAL_20261023.txt",
+      "manuscript_sha256": "a615f876363b1c69ae02f2fe26d23a7b6c445ee0c0fde7df8d778c9f09257993",
+      "checkpoint": "continuity/episodes/E59/S3_E59_Family_Business_Checkpoint_20261023.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E59/S3_E59_Family_Business_Delivery_Reconciliation_20261023.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "Conversation evidence; no machine export comparison",
+      "author_feedback_owner": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md"
+    },
+    {
+      "episode": 60,
+      "title": "Customer Service",
+      "feature_span": [
+        60,
+        61
+      ],
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "d417bd2d56b4ccbc52ecab49df4d8c6453b47cdebc27912a2c35e4724d98d1f2",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E60_E61/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "Full response available in conversation; no machine-export byte comparison claimed"
+    },
+    {
+      "episode": 61,
+      "title": "Customer Service",
+      "feature_span": [
+        60,
+        61
+      ],
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "d417bd2d56b4ccbc52ecab49df4d8c6453b47cdebc27912a2c35e4724d98d1f2",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E60_E61/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED",
+      "chat_byte_identity": "Full response available in conversation; no machine-export byte comparison claimed"
+    },
+    {
+      "episode": 62,
+      "title": "A Better Picture",
+      "feature_span": [
+        62,
+        63
+      ],
+      "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7",
+      "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/features/E62_E63/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 63,
+      "title": "Force-Fed",
+      "feature_span": [
+        63
+      ],
+      "manuscript": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024.txt",
+      "manuscript_sha256": "33a8f5bff8ae51d8d215e5d172a536ba8816b1e8090b8abfaa148a19f9623444",
+      "checkpoint": "continuity/episodes/E63/S3_E63_Force_Fed_R21_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E63/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 64,
+      "title": "A Little Feeling",
+      "feature_span": [
+        64
+      ],
+      "manuscript": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024.txt",
+      "manuscript_sha256": "a4da9c7f1858cda7cf0e1bf42bbe255d313d3ca6343733a34676edb9fbb195a6",
+      "checkpoint": "continuity/episodes/E64/S3_E64_A_Little_Feeling_R21_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E64/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 65,
+      "title": "A Little Feeling",
+      "feature_span": [
+        65
+      ],
+      "manuscript": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024.txt",
+      "manuscript_sha256": "494a70e0aeb9e00296184453499ad610a6b26950610f016375a7b11ff3464437",
+      "checkpoint": "continuity/episodes/E65/S3_E65_A_Little_Feeling_R21_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "delivery_reconciliation": "continuity/episodes/E65/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+      "author_acceptance": "NOT_ASSERTED"
+    },
+    {
+      "episode": 66,
+      "title": "Professional Courtesy",
+      "feature_span": [
+        66,
+        67
+      ],
+      "manuscript": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024.txt",
+      "manuscript_sha256": "4bcb86f3b376f782878edbf80e9a229e8baec0f0f04f1adbf7eb1754a5ec0f02",
+      "checkpoint": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "pre_delivery_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+    },
+    {
+      "episode": 67,
+      "title": "Professional Courtesy",
+      "feature_span": [
+        66,
+        67
+      ],
+      "manuscript": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024.txt",
+      "manuscript_sha256": "4bcb86f3b376f782878edbf80e9a229e8baec0f0f04f1adbf7eb1754a5ec0f02",
+      "checkpoint": "continuity/features/E66_E67/S3_E66_E67_Professional_Courtesy_R21_20261024_Checkpoint.json",
+      "delivery_status": "DELIVERED_PROVISIONAL",
+      "author_acceptance": "NOT_ASSERTED",
+      "pre_delivery_status": "PREPARED_SAVED_NOT_YET_DELIVERED",
+      "reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json"
+    }
+  ],
+  "prepared_episode": {
+    "episode_span": [
+      60,
+      61
+    ],
+    "title": "Customer Service",
+    "status": "PRESERVED_R6_DRAFT_R7_REVISION_REQUIRED_BEFORE_DELIVERY",
+    "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023.txt",
+    "manuscript_sha256": "530dd2c24a7da5f26566f049ddabcdc0ef50674897f75a68cfdef357d5a79d04",
+    "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023_Checkpoint.json",
+    "drive_manuscript_id": "19FwW5sLC_-Ld8BqdCEQrJpZx4BR7_Fhy",
+    "drive_checkpoint_id": "12CmwEtviJpcxRgujZ_-VDBtGHZfhAxfk",
+    "airtable_record_ids": [
+      "rec8cj5veGRSW2owr",
+      "recATksnDNbPYkMZz"
+    ],
+    "author_acceptance": "NOT_ASSERTED",
+    "played": false,
+    "pre_R7_status": "DRAFT_COMPLETE_REVIEWED_NOT_PLAYED"
+  },
+  "playback_control": "LIFTED_ONLY_FOR_EXPLICIT_NEW66_67; no68 authorization",
+  "latest_scoped_author": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+  "current_author_configuration": "continuity/author/S7NS_E55_Deadpool_Bounded_Knowledge_No_Mystery_Spoilers_20261022.md",
+  "original_manuscripts_or_checkpoints_rewritten": false,
+  "project_ui_installation_performed": false,
+  "latest_editorial_feedback": "continuity/author/Deadpool_Deep_Fidelity_E34_Quality_Direction_20261019.json",
+  "narrator_research": "research/Deadpool_Three_Film_Transcripts_Fourth_Wall_DeepPass_20261019.md",
+  "latest_feature_editorial_direction": "continuity/author/S7NS_R9_Two_Episode_Play_Default_After_R8_20261020.md",
+  "feature_delivery_reconciliation": "continuity/features/E57_E58/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+  "selected_revised_E36_E38": {
+    "change_id": "S7NS_R9_TWO_EPISODE_DEFAULT_R8_CHAT_RECONCILE_20261020",
+    "author_path": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+    "research_path": "continuity/editorial/S7NS_R5_Rick_Morty_Creators_Reddit_DeepResearch_20261019.md",
+    "story_effect": "ENACTED_PROVISIONALLY_IN_FULL_VISIBLE_R8_CHAT",
+    "manuscript_status": "REVISED_R8_DELIVERED_PROVISIONAL",
+    "selected_title": "Stay Away From My Shitty Wall: Columbine Beijing Ting Ting Bang Ding Ow",
+    "prior_five_changes": "AUTHOR_APPROVED",
+    "fortune_setup": "PERSONALIZED_ROASTS_SELECTED",
+    "fortune_exact_wording": "NOT_FINAL",
+    "new_38_span_script": "UNWRITTEN_NOT_PLAYED",
+    "kaze_cookie_selected": "Your greatest enemy is five peaceful minutes, Kaze. And somehow, that motherfucker keeps beating you.",
+    "kaze_cookie_status": "AUTHOR_SELECTED_EXACT",
+    "latest_three_twists": "AUTHOR_APPROVED_FOR_REVISED_CUT",
+    "other_fortunes": "PROPOSED_ONLY",
+    "revised_manuscript_status": "REVISED_R8_DELIVERED_PROVISIONAL",
+    "source_integrity_audit": "continuity/work/S7NS_R5_Original_Owner_Integrity_And_Conflict_Audit_20261019.md",
+    "arthur_unified_reconfiguration": "SELECTED FUTURE",
+    "arthur_count_use": "NORMAL FIRE ALLOWED AND NEEDED IN VALID ACTION",
+    "arthur_fullcharge_permission": "REQUIRES_FUTURE_EXPLICIT_AUTHOR",
+    "arthur_hypercharge": "PROHIBITED_UNTIL_NEW_DIRECT_AUTHOR_OVERRIDE",
+    "noxus_fissure_scope": "ALL OF NOXUS, not merely to the Immortal Bastion",
+    "shock_language": "MORE CREATIVE PROFANITY AND REAL CHOICE-DRIVEN SHOCK",
+    "Arthur_combination_source": "continuity/author/S7NS_R5_Arthur_Unified_Weapon_Noxus_Wide_Fissure_20261019.md",
+    "Arthur_charge_policy_source": "continuity/author/S7NS_R4_Shock_Slang_Arthur_COUNT_Bastion_Author_20261019.md",
+    "Arthur_form_identity": "HIGH NOON = short sawed-off shotgun; THE COUNT = formidable long marksman rifle",
+    "Arthur_COUNT_normal_use": "UNRESTRICTED",
+    "Arthur_FULL_CHARGES": "WITHHELD_UNTIL_NEW_AUTHOR_APPROVAL",
+    "Arthur_Hypercharged_shots": "WITHHELD_UNTIL_NEW_AUTHOR_OVERRIDE",
+    "Noxus_crack_region": "ENTIRE NOXUS",
+    "source_audit": "continuity/work/S7NS_R5_Original_Owner_Integrity_And_Conflict_Audit_20261019.md",
+    "additional_comedy_research": "continuity/editorial/S7NS_R5_Rick_Morty_Creators_Reddit_DeepResearch_20261019.md",
+    "reconciled_delivery": "continuity/features/E36_E38/R8_CHAT_DELIVERY_RECONCILIATION_20261020.json",
+    "latest_effective_manuscript": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_FINAL_20261019.txt",
+    "latest_effective_checkpoint": "continuity/features/E36_E38/S3_E36_E38_Directors_Cut_R8_Checkpoint_20261019.json",
+    "latest_r8_sha256": "056544d5f8f79d7464ece7e7420da38f5981a127a37abba74d5b624e2c82659b",
+    "author_acceptance": "NOT_ASSERTED",
+    "original_r8_source_unchanged": true
+  },
+  "latest_Arthur_weapon_policy_author": "continuity/author/S7NS_R6_Arthur_HIGH_NOON_SawedOff_THE_COUNT_Marksman_20261019.md",
+  "delivery_status": "DELIVERED_PROVISIONAL",
+  "default_PLAY_episode_count": 2,
+  "default_PLAY_format": "TWO_CONSECUTIVE_EPISODES_ONE_SEAMLESS_FEATURE_UNLESS_OVERRIDDEN",
+  "default_PLAY_format_owner": "canon/presentation/S7NS_Two_Episode_Seamless_Feature_PLAY_Default_20261020.md",
+  "next_prospective_feature": {
+    "episodes": [
+      60,
+      61
+    ],
+    "status": "R7_OUTLINED; OLD_R6_DRAFT_REVISION_REQUIRED_BEFORE_DELIVERY"
+  },
+  "next_episode_authorized": false,
+  "last_reconciliation_id": "continuity/episodes/E59/S3_E59_Family_Business_Delivery_Reconciliation_20261023.json",
+  "latest_post_delivery_editorial_owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+  "latest_editorial_review": "continuity/editorial/S7NS_R10_KK_Billy_Clifford_Speech_Biology_Application_20261020.md",
+  "episode_count_unchanged": true,
+  "prepared_same_span_revision_20261021": {
+    "change_id": "S7NS_E36_E38_SHITTY_WALL_REVISED_PLAY_20261021",
+    "status": "DELIVERED_PROVISIONAL_BEFORE_R2_REWORK",
+    "episode_span": [
+      36,
+      37,
+      38
+    ],
+    "same_span_revision": true,
+    "manuscript": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_FINAL.txt",
+    "manuscript_sha256": "018f2a103e18448e15484700d70b2e0e3f78597c0745e26d3684735bee9ff7c1",
+    "manuscript_git_blob_sha1": "9194e35797bdf5d76830ce97ee5072b6d2ae00bb",
+    "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Shitty_Wall_Revised_20261021_Checkpoint.json",
+    "drive_manuscript_id": "1Vj3zjuD8SwhY32O_5mgEuL9EBQVOKXJHmQKebWlMn10",
+    "drive_checkpoint_id": "1Ll9M6Hmu399TCpcsipaZGoKttKLi4NIf1oz0yiQLDgY",
+    "author_acceptance": "NOT_ASSERTED",
+    "next_action": "Preserved historical delivered cut; current revised candidate is Two Threads/Billy R2. No acceptance inferred.",
+    "future_dependencies": "Daniel absent from restaurant and presumed gallivanting. Fatal rematch/discovery and other selected cast cuts/Dr Evil later. Rework dependent E39–40 material before any replay; preserve author-reported delivery discrepancy.",
+    "chat_byte_identity": "NOT_MACHINE_VERIFIED",
+    "delivery_basis": "Whole preceding chat response visible; opening spoon scene and final 'Noxus would have to be considerably more inventive.' line; current user requests specific further repairs."
+  },
+  "prepared_two_thread_Billy_R2_20261021": {
+    "change_id": "S7NS_E36_E38_TWO_THREADS_BILLY_ONEUP_R2_20261021",
+    "status": "DELIVERED_PROVISIONAL",
+    "episode_span": [
+      36,
+      37,
+      38
+    ],
+    "same_span_revision": true,
+    "author_owner": "continuity/author/S7NS_E36_E38_Two_Threads_Billy_Oneup_R2_20261021.md",
+    "manuscript": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "6633c0629b647ca3ccf42417e38559fe4266aaa7c3fdfb0e85922724e92f258e",
+    "manuscript_git_blob_sha1": "f1dbb74c081e3c80a1ebc9ff7c97014b26b113f9",
+    "checkpoint": "continuity/features/E36_E38/S3_E36_E38_Two_Threads_Billy_Oneup_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "ddb3fb7d6291b5551117f194b6230fb9206313bd",
+    "drive_manuscript_id": "1GZxyroAb0hYOQ6ywOxxjX93sSjgGrVWlQmd9e-l3xVg",
+    "drive_checkpoint_id": "1M_GPi-bvzX40QL30awEk_Ye3FNBUOoIIeB4dQUt8NRM",
+    "author_acceptance": "NOT_ASSERTED",
+    "next_action": "Continue from this delivered version. Prepared next pair separately.",
+    "continuity_boundary": "Daniel fatal rematch depicted in prepared candidate; gang ignorant until realistically elapsed days/evidence. TPP harbor outcomes absent,82silver unchanged. Frylock/other deaths/Dr Evil later.",
+    "readbacks": {
+      "GitHub_manuscript": true,
+      "GitHub_checkpoint": true,
+      "Drive_manuscript_native_index_exact": true,
+      "Drive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_status": true,
+      "Notion_new_section_hash": true
+    },
+    "delivery_reconciliation": "continuity/features/E36_E38/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E39_E40_A_Place_To_Wait_R2_20261021": {
+    "change_id": "S7NS_E39_E40_PREPARED_AFTER_SHITTY_WALL_R2_20261021",
+    "episode_span": [
+      39,
+      40
+    ],
+    "title": "A Place to Wait",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "0333b6de49451a5cd55853e3dcdf37880a495cf50aab2d0816920bc861acf088",
+    "manuscript_git_blob_sha1": "634817760643f735ddabb57c88e50a6e5723ca3a",
+    "checkpoint": "continuity/features/E39_E40/S3_E39_E40_A_Place_To_Wait_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "3b35951d42f29b33643b818105e7829f05028c25",
+    "drive_manuscript_id": "18qCfA1-zrgwgP3St_jtYSOm5QAEU1t45YpMuya8Yn9M",
+    "drive_checkpoint_id": "1_Lk4RZvgSpmLBVmQw3XT1bC4SrJJNy8egOYWotcyu7Y",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Prepare episodes39–40 using all four plugins; preparation only.",
+    "next_action": "Continue from complete actually delivered40; do not replay unless requested.",
+    "four_app_readbacks": {
+      "GitHub": true,
+      "GoogleDrive_native_index": true,
+      "Airtable_episode_rows": true,
+      "Notion_latest_section": true
+    },
+    "boundary": "New39–40 candidate deaths/discovery/resources not occurred state until full actual PLAY. Original36–38 R2 already delivered provisionally.",
+    "delivery_reconciliation": "S7NS_E39_E40_R2_CHAT_RECONCILE_20261021",
+    "basis": "Complete prior assistant response visible in this conversation, title through final The branch Daniel had hung from was empty. Exact matching GitHub text and Drive native manuscript/checkpoint read this turn. User explicitly requests reconciliation and continuation. No full machine byte comparison against chat message or author acceptance asserted.",
+    "original_preparation_status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED"
+  },
+  "prepared_E41_20261021": {
+    "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "His Own Two Feet",
+    "status": "AUTHOR_REJECTED_SUPERSEDED",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+    "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+    "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+    "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "GoogleDrive_manuscript_native_index_exact": true,
+      "GoogleDrive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_checkpoint_status": true,
+      "Notion_episode_index_hash_checkpoint_links": true,
+      "Notion_author_page_hash": true
+    },
+    "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+    "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback."
+  },
+  "E41_rejected_cut": {
+    "change_id": "S7NS_E41_HIS_OWN_TWO_FEET_PREPARED_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "His Own Two Feet",
+    "status": "AUTHOR_REJECTED_SUPERSEDED_AFTER_CHAT_DELIVERY",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "manuscript_sha256": "64264a14a8f682a0627e0141bb09e468512bac08cef2a5ec3460fc78a16f37b8",
+    "manuscript_git_blob_sha1": "caa989320b6ee3eb857aab067dab7b556dea1a7e",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_Checkpoint_20261021.json",
+    "checkpoint_sha256": "f15430e25ad639b3c3eec710548ded9d6fec7ce4f03390cf911f48db3e10a457",
+    "checkpoint_git_blob_sha1": "9f6e8dd14996c59dabcc81864abf1aee0e628c54",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "notion_author_page": "3fd4e1b7-29b3-817b-952d-e88c4e91f4cb",
+    "library_manuscript_id": "libfile_8c6db64e057c8191a438efa2bfb1fc7d",
+    "library_checkpoint_id": "libfile_f266a7af88ec81918d212ee4e9c46780",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single Episode41 WORK PREPARE request; NO PLAY. Two-episode global default unchanged.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "GoogleDrive_manuscript_native_index_exact": true,
+      "GoogleDrive_checkpoint_native_index_exact": true,
+      "Airtable_episode_hash_checkpoint_status": true,
+      "Notion_episode_index_hash_checkpoint_links": true,
+      "Notion_author_page_hash": true
+    },
+    "next_action": "On explicit PLAY EPISODE41, verify matching complete pair via four apps and render exact full saved text. No42 continuation.",
+    "boundary": "Latest actual delivered40; all41 deaths/body changes/custody/leadership and resources remain prepared candidate, not occurred. Do not alter manuscript wording during playback.",
+    "effective_story": false,
+    "reason": "Author intended three-person Mahnuh shoplifting collaboration in41; directly rejectspriorcut;Danieldeathretained."
+  },
+  "E41_replacement_authority": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+  "prepared_E41_Cluck_R2": {
+    "change_id": "S7NS_E41_CLUCK_REPLACEMENT_R2_20261021",
+    "episode": 41,
+    "episode_span": [
+      41
+    ],
+    "title": "Cluck Around and Find Out",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_FINAL_20261021.txt",
+    "manuscript_sha256": "1bb3a0098e8d1467afcac0d132fe08a09092d1f4588b6b2335d7a0c97392d2c0",
+    "manuscript_git_blob_sha1": "022304425e01c359b8a987e912711daafebbc8df",
+    "checkpoint": "continuity/episodes/E41/S3_Episode_41_Cluck_Around_R2_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "b9fbfbdfd611bec050a357c1c71c3241589b82f9",
+    "drive_manuscript_id": "1r7UFrab3h86fDcEf2lBUTqBYmhzO9LyVbqo9lWpY6o4",
+    "drive_checkpoint_id": "1a7yXAJDQ_jH8Lhg5n_kW6CBoxcqrcxdp3YnnGEwbX8w",
+    "airtable_episode_record_id": "rec5CQLb9Z3W32THu",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Prior replacement41PLAY completed; current user authorizes42.",
+    "next_action": "Continue with42.",
+    "four_app_readbacks": {
+      "GitHub_manuscript_exact": true,
+      "GitHub_checkpoint_exact": true,
+      "Drive": "Complete prose/checkpoint match after native terminal-newline normalization; not byte-identical plain-text export",
+      "Airtable_hash_checkpoint": true,
+      "Notion_hash_scope": true
+    },
+    "supersedes": "continuity/episodes/E41/S3_Episode_41_His_Own_Two_Feet_FINAL_20261021.txt",
+    "boundary": "Replacement41active provisionally; oldHisOwnTwoFeet rejected.",
+    "delivery_reconciliation": "continuity/episodes/E41/Cluck_R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E42_20261021": {
+    "change_id": "S7NS_E42_A_VERY_IMPORTANT_CALL_20261021",
+    "episode": 42,
+    "episode_span": [
+      42
+    ],
+    "title": "A Very Important Call",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_FINAL_20261021.txt",
+    "manuscript_sha256": "5ae27d3461cb6ea15e5d0d4d74aab5d420930646ef7b02bd5aae1d85bd7a0971",
+    "manuscript_git_blob_sha1": "69390d296c65530f20448f056660f7141fb7a9ab",
+    "checkpoint": "continuity/episodes/E42/S3_Episode_42_A_Very_Important_Call_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "8a3e74c2052aa173d63c5101830b770107fbdea8",
+    "drive_manuscript_id": "1KLp3EwdFp5kgywi1MdAB55N30ucqsfXHyN5Yh8wVWk0",
+    "drive_checkpoint_id": "1JZg2I4BrLFVg6FowiDPLUSyiy1wiuNtM3K_9Uzxpk2A",
+    "airtable_episode_record_id": "recqTrPfq1QzGkz5O",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit42 already rendered; latest barePLAY nowauthorizes43–44.",
+    "next_action": "Continue43–44; do not replay42 unless requested.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint": true,
+      "Notion_hash_checkpoint_and41receipt": true
+    },
+    "boundary": "Full visible42provisional; originalprepcheckpointunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E42/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E43_E44_Audience_Participation_20261021": {
+    "change_id": "S7NS_E43_E44_AUDIENCE_PARTICIPATION_20261021",
+    "episode_span": [
+      43,
+      44
+    ],
+    "title": "Audience Participation",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_FINAL_20261021.txt",
+    "manuscript_sha256": "b5fcfc4b99bd5218986b05394f21204c3a02a8bab669c2266cfab7b164bcc8a7",
+    "manuscript_git_blob_sha1": "1954a969d2c03cfb56a4916644749602905194cb",
+    "checkpoint": "continuity/features/E43_E44/S3_E43_E44_Audience_Participation_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "d795e0507f8ee79901830ba7280d1eafef78f447",
+    "drive_manuscript_id": "1AhzRbwdoBJ_MEfZirL5oTKOna0S_0GlPjuZp_vg4-LI",
+    "drive_checkpoint_id": "1RZ4vAYzUwu2NSbaV0NpK1EzCnI04fKPzdNaGVjPPAOo",
+    "airtable_episode_record_ids": [
+      "recpONsJbx0skpBsc",
+      "recpaBZMK0hWnRDeS"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Latest and reiterated barePLAY; currentdefaultnext43–44.",
+    "next_action": "Render exact whole savedfeature now; reconcileactualdeliverynextinteraction.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "boundary": "Latest actual42.43–44candidate onlyuntilfullresponse.",
+    "delivery_reconciliation": "continuity/features/E43_E44/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E45_E46_Please_and_Thank_You_20261021": {
+    "change_id": "S7NS_E45_E46_PLEASE_AND_THANK_YOU_20261021",
+    "episode_span": [
+      45,
+      46
+    ],
+    "title": "Please and Thank You",
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_FINAL_20261021.txt",
+    "manuscript_sha256": "283a56b3a270c00bfdfa18b602ef859257d70498e1fb261529187472c76e01c4",
+    "manuscript_git_blob_sha1": "26e3ed6b7e98f449e4889248e183eb60d01dc046",
+    "checkpoint": "continuity/features/E45_E46/S3_E45_E46_Please_and_Thank_You_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "3243b85c1b1d402c444f8d1f12fd3a7ece73a718",
+    "drive_manuscript_id": "1DWSjk6zw_5hujjwwWzSNGBhA3Y9KjxPs2wk5aN48Vbc",
+    "drive_checkpoint_id": "1MP6ArqZaDVjkB5zFizuwJ0GLZxLvwlgFS2y0D6VsGA4",
+    "airtable_episode_record_ids": [
+      "rec1dXpVJRGb4VQWt",
+      "recptj157R49poLo3"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "BarePLAY after completed43–44 authorizes45–46 under current two-consecutive-developed-units default. Repeated PLAY while working means finish this same pair; no47+ authorization.",
+    "next_action": "Render exact entire reviewed saved45–46 manuscript. Reconcile delivery only after full response exists; no47 authorization.",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "boundary": "Latestactual44.45–46 remainscandidate until complete chat response exists.",
+    "delivery_reconciliation": "continuity/features/E45_E46/CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "author_acceptance": "NOT_ASSERTED",
+  "prepared_E45_Founding_Father_R2_20261022": {
+    "change_id": "S7NS_E45_FOUNDING_FATHER_R2_20261022",
+    "episode_span": [
+      45
+    ],
+    "episode_count": 1,
+    "same_span_revision": true,
+    "title": "Founding Father",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_owner": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E45/S3_E45_Founding_Father_R2_FINAL_20261022.txt",
+    "manuscript_sha256": "5d70134b9ad35c73fa1b8d4a023c621a77f79c71f0e819727f87f3af5c62d05a",
+    "manuscript_git_blob_sha1": "597d29d99a57bbc2a4be168135729ef91c527847",
+    "checkpoint": "continuity/episodes/E45/S3_E45_Founding_Father_R2_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "ecaae9487a08758d366f57c7ca8aae12909e52c7",
+    "drive_manuscript_id": "1CRHPYLQohOI8Og3pFfnnPl9r3n6XsTOo17NjLD55_ic",
+    "drive_checkpoint_id": "1PAwzWcBC0JLnESzw3C7GVIEBjx08kD08ckNYPFEgnH0",
+    "airtable_episode_record_ids": [
+      "rec1dXpVJRGb4VQWt"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_status_checkpoint": true,
+      "Notion_hash_scope": true
+    },
+    "next_action": "Delivered; preservepettierdynamic/slowfuturetrajectory.",
+    "scope": "Explicit PLAYepisode45 overrides2-unitdefault. Focused revision of cartreturn/DrEvil/Brian portion of alreadydelivered45–46, not new47 and not repeated delivery/income. Other45–46 events remain valid.",
+    "delivery_reconciliation": "continuity/episodes/E45/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "latest_chat_delivered_episode": 67,
+  "prepared_E46_The_Upper_Road_R2_20261022": {
+    "change_id": "S7NS_E46_THE_UPPER_ROAD_R2_20261022",
+    "episode_span": [
+      46
+    ],
+    "episode_count": 1,
+    "same_span_revision": true,
+    "title": "The Upper Road",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_FINAL_20261022.txt",
+    "manuscript_sha256": "0b68dcc3ab7d3b453961fac0852d3e7f24494a8b0a05f0d2ae4c4daab770a516",
+    "manuscript_git_blob_sha1": "7490a7704d9aa4967150f432ea2be452fe711671",
+    "checkpoint": "continuity/episodes/E46/S3_E46_The_Upper_Road_R2_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "bea039f0fc806f71a15a8d23afe71da7c749782c",
+    "drive_manuscript_id": "17EnpdlbeEPyBGjHx5pj28fQxycm5KbYGiFe4P3qkMeI",
+    "drive_checkpoint_id": "1qzyUgiv2oAbz6X79KZg-PE9BNXVlob4yGZhdPOV4BcM",
+    "airtable_episode_record_ids": [
+      "recptj157R49poLo3"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit46only; no47+. Single46 recutofalreadydeliveredKK/Maul/Sinsthread, notnewdeaths.",
+    "next_action": "Actual46R2delivered; continue47authorizedseparately.",
+    "delivery_reconciliation": "continuity/episodes/E46/R2_CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E47_A_Busta_Rhymes_Situation_20261021": {
+    "change_id": "S7NS_E47_A_BUSTA_RHYMES_SITUATION_20261021",
+    "episode_span": [
+      47
+    ],
+    "episode_count": 1,
+    "title": "A Busta Rhymes Situation",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+    "manuscript": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_FINAL_20261021.txt",
+    "manuscript_sha256": "ed6438f01b36a6ecfeaad8eb0f7c6e72fb442e96d51822727a5b10c9b1878760",
+    "manuscript_git_blob_sha1": "612e0219bc8017d0f1c11833cb425724af891f03",
+    "checkpoint": "continuity/episodes/E47/S3_E47_A_Busta_Rhymes_Situation_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "36793ce907a0358b3229af408b19d86d1b55e612",
+    "drive_manuscript_id": "18NU9NFL7gIYENgvAoUXZQ4ZIx7cPKzYz-pedRRi2F1I",
+    "drive_checkpoint_id": "12LVkF2xaeyy7n1Og_HJ8wqpeQP0xOnvnPjCogz2qDK4",
+    "airtable_episode_record_ids": [
+      "recgvNR03U1v7Y9R6"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "DirectPLAY47 only; no48.",
+    "next_action": "Actualcompletepriorchat observed; frozen47preparationcheckpointunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E47/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "latest_Brian_character_direction": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+  "prepared_E48_A_Little_Off_the_Top_20261021": {
+    "change_id": "S7NS_E48_A_LITTLE_OFF_THE_TOP_20261021",
+    "episode_span": [
+      48
+    ],
+    "episode_count": 1,
+    "title": "A Little Off the Top",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E47_Brian_Busta_Rhymes_Obsession_20261021.md",
+    "continued_character_direction": "continuity/author/S7NS_E45_DrEvil_Brian_Slow_Burn_MiniMe_R2_20261022.md",
+    "manuscript": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_FINAL_20261021.txt",
+    "manuscript_sha256": "daeb6fed3d3054576e003e54974126431dda527632e3d2f0221830e677541a6b",
+    "manuscript_git_blob_sha1": "9d01a95e431cb972f1144f9cb66900df1a54ef8b",
+    "checkpoint": "continuity/episodes/E48/S3_E48_A_Little_Off_the_Top_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "eae786839dc07c15da35a2b8ab3be572004e4ff3",
+    "drive_manuscript_id": "1lGC0XPw-BclW8WEe_AR0eFnOI3bQ3QOuvtQaJ817e_0",
+    "drive_checkpoint_id": "1vBeD98WphI9wSQznDTOHCUV5-7n4Z7cCnpwJpC1Qhck",
+    "airtable_episode_record_ids": [
+      "recPjHMZ4Kd8m3y8A"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit PLAY48 only. No49.",
+    "next_action": "Completeprior48chatobserved;frozenpreparationCPunchanged.",
+    "delivery_reconciliation": "continuity/episodes/E48/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "prepared_E49_Public_Facing_20261021": {
+    "change_id": "S7NS_E49_PUBLIC_FACING_20261021",
+    "episode_span": [
+      49
+    ],
+    "episode_count": 1,
+    "title": "Public Facing",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+    "manuscript": "continuity/episodes/E49/S3_E49_Public_Facing_FINAL_20261021.txt",
+    "manuscript_sha256": "b53561a3ee515efd9476a684db20d58246975e62060230888ec2e3b0495c9e8b",
+    "manuscript_git_blob_sha1": "384cccbedb635d12dfb9f11f09a728b3e35edf27",
+    "checkpoint": "continuity/episodes/E49/S3_E49_Public_Facing_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "a2c83e1bd5c74af892d8fdfe8bf7ed9c3232a805",
+    "drive_manuscript_id": "1idR-7om7GCuzN2UoOzRfqvsjmlqpKfp_216f0YKy9-A",
+    "drive_checkpoint_id": "1ZQlbf_pudi_FterChbVnEuYjdRpwbZn9EPt8NnkN300",
+    "airtable_episode_record_ids": [
+      "recGPPRQIBdiSOOEy"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "ExplicitPLAY49only.No50.",
+    "next_action": "Complete previous49chat observed; frozenpreparationCP unchanged.",
+    "delivery_reconciliation": "continuity/episodes/E49/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "latest_Dana_dialogue_direction": "continuity/author/S7NS_E49_Dana_Brian_BELLY_Public_Chaos_20261021.md",
+  "prepared_E50_All_In_20261021": {
+    "change_id": "S7NS_E50_ALL_IN_20261021",
+    "episode_span": [
+      50
+    ],
+    "episode_count": 1,
+    "title": "All In",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "author_owner": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+    "manuscript": "continuity/episodes/E50/S3_E50_All_In_FINAL_20261021.txt",
+    "manuscript_sha256": "a4797d2634759a54fe6c19ae0484d7eb81acaa9b15ed00ffed1c8b70aaece377",
+    "manuscript_git_blob_sha1": "6775a71254249a00a6f60c250c4f753c2ff93f1a",
+    "checkpoint": "continuity/episodes/E50/S3_E50_All_In_Checkpoint_20261021.json",
+    "checkpoint_git_blob_sha1": "4f93033f7e3581b0a74615dfe58b19eb63ab92af",
+    "drive_manuscript_id": "1Iw9rR3ke_czzG-DSVDeX3Cd-kyZEtPDTMX4WMZD4m5g",
+    "drive_checkpoint_id": "1PCU5cSwq2VLkScefBkvPkFQBGnt4zWqACxrmcvMz8ZM",
+    "airtable_episode_record_ids": [
+      "recgzJP3OJ6uXFMrQ"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_native_index_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_hash_scope": true
+    },
+    "authorization": "Explicit PLAY50 only; no51.",
+    "next_action": "E50 delivered; new WORK audit only. Episode51 requires separate PLAY authorization.",
+    "delivery_reconciliation": "continuity/episodes/E50/CHAT_DELIVERY_RECONCILIATION_20261021.json"
+  },
+  "latest_Mahnuh_gambling_direction": "continuity/author/S7NS_E50_Brian_Sleep_Mana_Poker_Scale_Comedy_20261021.md",
+  "episode51_authorized": true,
+  "latest_work": {
+    "change_id": "S7NS_CONDENSED_WEAVE_R7_20261023",
+    "owner": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+    "story_days_advanced": 0,
+    "episode_generated": false,
+    "play_authorized_by_this_update": false,
+    "restored_existing_delivery": "continuity/episodes/E59/S3_E59_Family_Business_Delivery_Reconciliation_20261023.json"
+  },
+  "prepared_E51_Fetch_20261022": {
+    "change_id": "S7NS_E51_FETCH_20261022",
+    "episode_span": [
+      51
+    ],
+    "episode_count": 1,
+    "title": "Fetch",
+    "status": "DELIVERED_PROVISIONAL_REVISION_REQUESTED",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Latest direct user: play episode 51. Single51 only, no52.",
+    "manuscript": "continuity/episodes/E51/S3_E51_Fetch_FINAL_20261022.txt",
+    "manuscript_sha256": "c37c4647b6c4521fd8d2b04a1393c88ceac8f29ffbc0f744ba4208ba1d573ee7",
+    "manuscript_git_blob_sha1": "22fe44846f6573031e9a569a0e63581043c30a9c",
+    "checkpoint": "continuity/episodes/E51/S3_E51_Fetch_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "5364e56a5b1580ab62793a6111ed513b44d32618",
+    "drive_manuscript_id": "1G0PZ4-tx0TscbFl0ALo_9UTP55Gf-ZuA",
+    "drive_checkpoint_id": "1PdvtcdbNM2cFN51pQA0XBOb9m2FF9Mn-",
+    "drive_format": "Raw UTF-8 text/plain manuscript and application/json checkpoint; exact remote content/decoded bytes verified, not native Docs.",
+    "airtable_episode_record_ids": [
+      "recO0O1hxfH6Cc00F"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_manuscript_exact_text_and_checkpoint_base64_bytes": true,
+      "Airtable_hash_status_checkpoint": true,
+      "Notion_prepared_scope_hash_links": true
+    },
+    "words": 3804,
+    "assumed_wpm": 150,
+    "estimated_minutes": 25.36,
+    "next_action": "Render exact saved51 text in current authorized PLAY response; next interaction reconcile actual completion. No52 authorization.",
+    "delivery_reconciliation": "continuity/episodes/E51/R1_CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "episode52_authorized": true,
+  "preparation_rule": "Episode59 prepared only; render exact reviewed text, reconcile actual delivery next interaction; no author acceptance inferred.",
+  "last_delivered_episode": 65,
+  "prepared_E51_Fetch_R2_20261022": {
+    "change_id": "S7NS_E51_FETCH_JESUS_RECOGNITION_R2_20261022",
+    "episode_span": [
+      51
+    ],
+    "episode_count": 1,
+    "title": "Fetch",
+    "revision": "R2",
+    "same_episode_revision": true,
+    "status": "DELIVERED_PROVISIONAL_REVISION_REQUESTED",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit revise/resend51 with Billy whole Jesus story and Bible recovery jokes. No52.",
+    "author_owner": "continuity/author/S7NS_E51_Billy_Jesus_Priest_R2_20261022.md",
+    "manuscript": "continuity/episodes/E51/S3_E51_Fetch_R2_FINAL_20261022.txt",
+    "manuscript_sha256": "0477f3dd40caf0ca40547a4f1ffb2714865bc52bd8c1f50982e6be85c650e8be",
+    "manuscript_git_blob_sha1": "751181959e7aa0e692c32ee99c956d34a1ab6695",
+    "checkpoint": "continuity/episodes/E51/S3_E51_Fetch_R2_Checkpoint_20261022.json",
+    "drive_manuscript_id": "1oRFtAEIelowv8yGApdDfVYbPnvGPHD1s",
+    "drive_checkpoint_id": "1pNfxHmNsjnthfB13BwdrhEBIMD27T9gI",
+    "airtable_episode_record_ids": [
+      "recO0O1hxfH6Cc00F"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "words": 5010,
+    "estimated_minutes_at_150_wpm": 33.4,
+    "audio_generated": false,
+    "next_action": "Render exact frozen R2 in authorized same-episode resend; reconcile actual R2 only after full response exists.",
+    "reconciliation": "continuity/episodes/E51/R2_CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "prepared_E51_Fetch_R3_20261022": {
+    "change_id": "S7NS_E51_FETCH_FOURTH_WALL_R3_20261022",
+    "episode_span": [
+      51
+    ],
+    "episode_count": 1,
+    "title": "Fetch",
+    "revision": "R3",
+    "same_episode_revision": true,
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Latest user lock it all in / ready to send resumes specifically sameE51 resend after hold. No52.",
+    "author_owner": "continuity/author/S7NS_E51_Fourth_Wall_Rediscovery_R3_20261022.md",
+    "manuscript": "continuity/episodes/E51/S3_E51_Fetch_R3_FINAL_20261022.txt",
+    "manuscript_sha256": "d0f7bb016a845e0bc1b632c5641b951b54075189aee7083d35544b7f1bb8c7ce",
+    "manuscript_git_blob_sha1": "ffb00a276e63772c097a7506e798056dd6db8970",
+    "checkpoint": "continuity/episodes/E51/S3_E51_Fetch_R3_Checkpoint_20261022.json",
+    "drive_manuscript_id": "1AwfiSKKg8V8bvUjde-qTV-Ujsf_mIs1K",
+    "drive_checkpoint_id": "1FaEZv7ZXqamsPJpQKQKxzBAn7khIkIPL",
+    "words": 5655,
+    "estimated_minutes_at_150_wpm": 37.7,
+    "audio_generated": false,
+    "airtable_episode_record_ids": [
+      "recO0O1hxfH6Cc00F"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "next_action": "Render exact frozen R3 for explicitly resumed51 resend; reconcile only after full response exists.",
+    "delivery_reconciliation": "continuity/episodes/E51/R3_CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "latest_Brian_comedy_approval": "P1-P5 and all prior repertoire AUTHOR_APPROVED_FUTURE_NOT_ENACTED",
+  "prepared_E52_Eye_Contact_20261022": {
+    "change_id": "S7NS_E52_EYE_CONTACT_20261022",
+    "episode_span": [
+      52
+    ],
+    "episode_count": 1,
+    "title": "Eye Contact",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Explicit single52 PLAY; no53.",
+    "manuscript": "continuity/episodes/E52/S3_E52_Eye_Contact_FINAL_20261022.txt",
+    "manuscript_sha256": "211bb6fe49b63ee9a16467c1f4e244ca481d58671e1a86d53f740ff951d82f78",
+    "manuscript_git_blob_sha1": "29af44af3a8b97f0a57bcf9611a26b05f6999a38",
+    "checkpoint": "continuity/episodes/E52/S3_E52_Eye_Contact_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "cf3351a04446d2c9579eed5cf4a493ea74575b71",
+    "drive_manuscript_id": "1BJE3JE5CzSIssyjetoz5zKqmwlZ4wd1N",
+    "drive_checkpoint_id": "1kdbJfGCJlIqVbcMdK1J2rMtvp6t0Y6Gu",
+    "words": 3805,
+    "estimated_minutes_at_150_wpm": 25.366666666666667,
+    "audio_generated": false,
+    "airtable_episode_record_ids": [
+      "rec4NVhzCJK0ayaqi"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_pair_exact": true,
+      "Drive_pair_exact": true,
+      "Airtable_hash_checkpoint_status": true,
+      "Notion_scope_hash_links": true
+    },
+    "verification": "continuity/episodes/E52/S3_E52_Eye_Contact_Verification_20261022.json",
+    "Library_package": {
+      "library_file_id": "libfile_831415ca44f881919429ce683ccdb29c",
+      "path": "/workspace/scratch/e9b248a4a62a/S7NS_Episode_52_Eye_Contact_Reviewed_Package_20261022.zip",
+      "version": null
+    },
+    "next_action": "Full exact single52 PLAY; reconcile only after complete response exists.",
+    "delivery_reconciliation": "continuity/episodes/E52/CHAT_DELIVERY_RECONCILIATION_20261022.json"
+  },
+  "episode53_authorized": true,
+  "prepared_E53_E54_Off_the_Record_20261022": {
+    "change_id": "S7NS_E53_E54_OFF_THE_RECORD_20261022",
+    "episode_span": [
+      53,
+      54
+    ],
+    "episode_count": 2,
+    "title": "Off the Record",
+    "status": "DELIVERED_PROVISIONAL",
+    "author_acceptance": "NOT_ASSERTED",
+    "authorization": "Latest explicit play53&54,together; prior single53 scope superseded BEFORE any53delivery. No55.",
+    "manuscript": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_FINAL_20261022.txt",
+    "manuscript_sha256": "004c3743e5f89451474a28375554dec9d410901b9d7875de797a1e3fd4b97922",
+    "manuscript_git_blob_sha1": "aa03daebb07f96fa4de38d740fc6a51a0bb5e3cb",
+    "checkpoint": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_Checkpoint_20261022.json",
+    "checkpoint_git_blob_sha1": "3971a627d289eb692df46961f7105c5dc65abe4c",
+    "drive_manuscript_id": "1pLSaF3AmP-1saE3ShWi_Sj6aC-SLazEk",
+    "drive_checkpoint_id": "1urXDXL_L1Nv793hPGsqYBHkyaNjwFE_w",
+    "words": 7526,
+    "estimated_minutes_at_150_wpm": 50.17333333333333,
+    "audio_generated": false,
+    "airtable_episode_record_ids": [
+      "recHpqXWcT7KnnTVJ",
+      "recu0rekkVk9RL6ds"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "four_app_readbacks": {
+      "GitHub_feature_pair_exact": true,
+      "GitHub54_unit_pair_exact": true,
+      "Drive_feature_pair_exact": true,
+      "Airtable_both_hash_checkpoint_status": true,
+      "Notion_scope_hash_links": true
+    },
+    "verification": "continuity/features/E53_E54/S3_E53_E54_Off_the_Record_Verification_20261022.json",
+    "Library_package": {
+      "library_file_id": "libfile_1124b6e54a408191b2239f941cfd9e42",
+      "path": "/workspace/scratch/e9b248a4a62a/S7NS_Episodes_53_54_Off_the_Record_Reviewed_Package_20261022.zip",
+      "version": null
+    },
+    "next_action": "Render exact frozen one-title53–54 feature. Reconcile BOTH only after complete final response exists. No55."
+  },
+  "episode54_authorized": true,
+  "episode55_authorized": true,
+  "prepared_E55_E56_The_Last_Take_20261022": {
+    "change_id": "S7NS_E55_E56_THE_LAST_TAKE_20261022",
+    "episode_span": [
+      55,
+      56
+    ],
+    "episode_count": 2,
+    "title": "The Last Take",
+    "status": "PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+    "author_acceptance": "NOT_ASSERTED",
+    "manuscript": "continuity/features/E55_E56/S3_E55_E56_The_Last_Take_FINAL_20261022.txt",
+    "manuscript_sha256": "4f05302c89295c60baa8fcc4421b28ed9fb8dec570599d8a11526aa3ff327285",
+    "manuscript_git_blob_sha1": "33c0dd85deaadf7d5d4f2ad9b4a7bb1f23293b7b",
+    "checkpoint": "continuity/features/E55_E56/S3_E55_E56_The_Last_Take_Checkpoint_20261022.json",
+    "drive_manuscript_id": "1_5plUYyrxGt_XcbHc98EnYSY86F__aXV",
+    "drive_checkpoint_id": "1QBSWwvetWDdJQ_v3xpQd5VVGEbGidae4",
+    "words": 7601,
+    "estimated_minutes_at_150_wpm": 50.67333333333333,
+    "audio_generated": false,
+    "airtable_episode_record_ids": [
+      "rec1FBg7AMiObYrzQ",
+      "recxVQbmH5f4Hminh"
+    ],
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "next_action": "Renderexactfrozen55–56feature; reconciletwounitsonlyaftercompletefinalexists; no57."
+  },
+  "episode56_authorized": true,
+  "episode57_authorized": false,
+  "episode58_authorized": false,
+  "episode59_authorized": true,
+  "episode60_authorized": true,
+  "historical_preparation_policy": "Dated prepared_* keys record past preparation; current delivered cursor and latest receipt govern.",
+  "prepared_E59_Family_Business_20261023": {
+    "episode": 59,
+    "status": "DELIVERED_PROVISIONAL",
+    "manuscript": "continuity/episodes/E59/S3_E59_Family_Business_FINAL_20261023.txt",
+    "checkpoint": "continuity/episodes/E59/S3_E59_Family_Business_Checkpoint_20261023.json",
+    "manuscript_sha256": "a615f876363b1c69ae02f2fe26d23a7b6c445ee0c0fde7df8d778c9f09257993",
+    "checkpoint_sha256": "39a58532eecea4c20df432c12bfdc6f2858a6166bee3722b4969f3515631a52d",
+    "drive_manuscript_id": "1rqxEn8UYi0INi1j-BvfYTr4lOYKT9V2h",
+    "drive_checkpoint_id": "1NTKKqr9haneAVLXKPVkC07F6A0ySBdoQ",
+    "airtable_record_id": "recOldYFvq0l3zmJf",
+    "notion_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "word_count": 3833,
+    "scope": "Single59 authorized by current direct PLAY; reconcile completed final next interaction."
+  },
+  "prepared_E59_Still_Family_20261023": {
+    "change_id": "S7NS_E59_STILL_FAMILY_20261023",
+    "episode": 59,
+    "episode_span": [
+      59
+    ],
+    "episode_count": 1,
+    "title": "Still Family",
+    "status": "PRESERVED_ALTERNATE_PREPARATION_NOT_CONTINUATION_ANCHOR",
+    "manuscript": "continuity/episodes/E59/S3_Episode_59_Still_Family_FINAL_20261023.txt",
+    "manuscript_sha256": "7928514cad8c8b209b81a66e47f4701cb03abd950d9f26099a80cd66ad1b56e6",
+    "manuscript_git_blob_sha1": "b86a39c75a74b7d1b2433ce2e78960ec753fb694",
+    "checkpoint": "continuity/episodes/E59/S3_Episode_59_Still_Family_Checkpoint_20261023.json",
+    "checkpoint_sha256": "a69d83d59ff45d09ff4f84b20f40017314725bc70c00c6d04c4a45cb87a821a7",
+    "checkpoint_git_blob_sha1": "353ca817ea6074ede1d40ab62b63803f75ddc15a",
+    "drive_manuscript_id": "14m5Y7R_N_2f81cd7PpRc_qr8Z8P6ZIKq",
+    "drive_checkpoint_id": "1nNsaDY3Pehda1NBWCuWomR8B-XqCObEG",
+    "airtable_episode_record_id": "recjzpykM6HieQ7hJ",
+    "notion_episode_index_page": "3fd4e1b7-29b3-817c-a530-d91a167c9f1a",
+    "author_acceptance": "NOT_ASSERTED",
+    "words": 3904,
+    "body_words": 3898,
+    "assumed_wpm": 150,
+    "estimated_minutes": 25.99,
+    "audio_generated": false,
+    "authorization": "Latest direct user request: play episode 59. Single episode only; E60 not authorized.",
+    "next_action": "Render this exact saved final in the current response. Reconcile actual chat delivery at the next interaction; actual delivered cursor remains 58 until then.",
+    "four_app_readbacks": {
+      "github": "Exact final, checkpoint and review text matched.",
+      "google_drive": "Final exact text matched; checkpoint exact base64 bytes matched.",
+      "airtable": "Prepared record read back.",
+      "notion": "Prepared Still Family section and both paired links read back."
+    },
+    "concurrent_preparation_note": "Fresh control files also contain an undelivered Family Business candidate from another preparation. Preserve that record and its artifacts. This chat selects Still Family; no claim is made that another candidate was played or accepted."
+  },
+  "current_prepared_episode_count": 0,
+  "selected_prepared_response": null,
+  "continuation_authorization": {
+    "status": "DRAFT_GENERATION_AUTHORIZED_PLAY_HELD",
+    "authorized_episode_span": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "requested_pairs": [
+      [
+        60,
+        61
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        68,
+        69
+      ]
+    ],
+    "play_authorized": false,
+    "basis": "User: generate episode pairs; once fully generated save to draft; user will say when to send. Later extends sequence through69.",
+    "outline_authority": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md",
+    "draft_guard": "Preserve authorized draft-only spans; revise R6-dependent60–63 before building onward; new67–69 planning follows retained movements, not old R6 numbers. NoPLAY."
+  },
+  "playback_hold": "EXPLICIT_REPLAY66_67_ONLY; no NEW68 authorization",
+  "current_playback_request": {
+    "author_text": "play ep66-67",
+    "episode_span": [
+      66,
+      67
+    ],
+    "revision": false,
+    "mode": "REPLAY_SAVED_FEATURE",
+    "status": "AUTHORIZED_REPLAY",
+    "extends_to_other_episodes": false
+  },
+  "prepared_draft_features_60_69": [
+    {
+      "episode_span": [
+        60,
+        61
+      ],
+      "title": "Customer Service",
+      "status": "DELIVERED_PROVISIONAL",
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "d417bd2d56b4ccbc52ecab49df4d8c6453b47cdebc27912a2c35e4724d98d1f2",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023_Checkpoint.json",
+      "drive_manuscript_id": "1i49sbTKgP3xtxEFcL1FDm6sdCRCUIUxP",
+      "drive_checkpoint_id": "1MG9o7EOrKSY2f90AGinKAfAV_NQAup0A",
+      "played": true,
+      "author_acceptance": "NOT_ASSERTED",
+      "revision_owner": "continuity/work/S7NS_E60_E63_Draft_Rebuild_R7_20261023.md",
+      "delivery_reconciliation": "continuity/features/E60_E61/CHAT_DELIVERY_RECONCILIATION_20261023.json"
+    },
+    {
+      "episode_span": [
+        62,
+        63
+      ],
+      "title": "A Better Picture",
+      "status": "DELIVERED_PROVISIONAL",
+      "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+      "manuscript_sha256": "f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7",
+      "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json",
+      "drive_manuscript_id": "1LYxv6-kjaDo4FYQAWhDKdRTE7Qp8rKjS",
+      "drive_checkpoint_id": "1Sk7FUeovMzPnCCqoNUpigZKOpY1ykiaF",
+      "played": true,
+      "author_acceptance": "NOT_ASSERTED",
+      "revision_owner": "continuity/work/S7NS_E60_E63_Draft_Rebuild_R7_20261023.md",
+      "delivery_reconciliation": "continuity/features/E62_E63/CHAT_DELIVERY_RECONCILIATION_20261023.json"
+    },
+    {
+      "episode_span": [
+        64,
+        65
+      ],
+      "title": "A Little Feeling",
+      "status": "DELIVERED_PROVISIONAL",
+      "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+      "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+      "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+      "drive_manuscript_id": "1tq994IA13fdwaMuwvsyBpuqL_qZZI8-y",
+      "drive_checkpoint_id": "1uIPWwajYZzlgRZRPoZR_FLgx9AEieSac",
+      "played": true,
+      "author_acceptance": "NOT_ASSERTED",
+      "revision_owner": "continuity/author/S7NS_Cast_Focus_R8_20261023.md",
+      "delivery_reconciliation": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json"
+    }
+  ],
+  "pending_draft_pairs": [
+    [
+      66,
+      67
+    ],
+    [
+      68,
+      69
+    ]
+  ],
+  "delivery_reconciliation": "continuity/features/E66_E67/CHAT_DELIVERY_RECONCILIATION_R21_20261024.json",
+  "manuscript": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024.txt",
+  "manuscript_sha256": "8f84e290c0f6911c11fa0f780ca12b71f26afc42be228ad8684b57e799d09c20",
+  "checkpoint": "continuity/features/E64_E65/S3_E64_E65_A_Little_Feeling_R8_20261024_Checkpoint.json",
+  "current_actual_after_E59": {
+    "day": 22,
+    "time": "evening, no overnight elapsed",
+    "location": "concealed hollow back from inland freight yard road; lower-lane convoy robbery selected for before dawn",
+    "exterior": [
+      "Kaze",
+      "Chris",
+      "Arthur",
+      "Daynah",
+      "Mahnah"
+    ],
+    "Billy": "interior; voice through Chris headgear",
+    "household": "Charles, Meatwad, Master Shake back inside Billy after permitted physical exit/hugs/readmission",
+    "Daniel": "peacefully departed in white light to spirit realm after sincere family farewell; no second killing; no spirit-realm cutaway",
+    "Daniel_spear": "Daniel-owned, Kaze custodial possession, laid alongside Kaze at ending",
+    "Daniel_bottle": "faded with Daniel; absent from exterior inventory",
+    "Daniel_purse": {
+      "silver": 110,
+      "custodian": "Arthur",
+      "ownership": "Daniel",
+      "commingled": false
+    },
+    "common_silver": 2105,
+    "common_silver_delta": -6,
+    "expense": "bread, sausage, onions purchased from Pell",
+    "Kaze_personal_silver": 0,
+    "new_transport_chests": "four remain uncounted inside Billy; not same as older two chests",
+    "Chris_duck_pot": "used for supper, cooled, retained with silver-thread packing cloth",
+    "ammo": "no shots fired; prior spent amounts unchanged",
+    "healing": "no new injuries or invented switch-heal; prior recovery not assigned invented completion time; Mahnah forepaw rested",
+    "TPP": "no cutaway or new event; prior submarine endpoint preserved; Brian/Clifford/Dr Evil/Dutch and future Shake murder unadvanced",
+    "Pell": "alive, departed toward freight yard; knows gang appearance and suspicious questions; whether he reports remains open",
+    "target": "temporary coastward pooled freight convoy; notice lists spirits/perfume/silk/coin; guard count and actual dawn contents not yet known"
+  },
+  "prepared_E59_Family_Business_current_status": "DELIVERED_PROVISIONAL — actual chat version; immutable checkpoint preserved",
+  "alternate_E59_preparation_note": "Still Family preserved as alternate; actual Family Business delivered/reposted here anchors continuation.",
+  "prior_control_before_condensed_R7": {
+    "current": 58,
+    "next": 59,
+    "status": "DELIVERED_PROVISIONAL_THROUGH_58; E59_STILL_FAMILY_PREPARED_REVIEWED_SAVED_NOT_CHAT_PLAYED",
+    "source_ref": "9688647beeba94d31620a18523be0b34bf31ea03"
+  },
+  "undelivered_draft_compatibility_R7": [
+    {
+      "episode_span": [
+        60,
+        61
+      ],
+      "title": "Customer Service",
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023.txt",
+      "sha256": "530dd2c24a7da5f26566f049ddabcdc0ef50674897f75a68cfdef357d5a79d04",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023_Checkpoint.json",
+      "status": "HISTORICAL_R6_DRAFT_SUPERSEDED_BY_REVISED_R7_DRAFT",
+      "reason": "Old crash62/chart63; Shake alive and saber retained through63; incompatible with selected murder62 and rap/Easter63. No manuscript rewrite in this update.",
+      "replacement": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023.txt",
+      "original_preserved": true
+    },
+    {
+      "episode_span": [
+        62,
+        63
+      ],
+      "title": "A Better Picture",
+      "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_DRAFT_20261023.txt",
+      "sha256": "364b836e2e3773acd41c369db7c9dcdd6684a62945ea25c2a2e85bc4c2ed5fa7",
+      "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_DRAFT_20261023_Checkpoint.json",
+      "status": "HISTORICAL_R6_DRAFT_SUPERSEDED_BY_REVISED_R7_DRAFT",
+      "reason": "Old crash62/chart63; Shake alive and saber retained through63; incompatible with selected murder62 and rap/Easter63. No manuscript rewrite in this update.",
+      "replacement": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+      "original_preserved": true
+    }
+  ],
+  "pre_R7_play_request_history": {
+    "continuation_authorization": {
+      "status": "SINGLE_E59_PLAY_AUTHORIZED_PREPARED_PENDING_RESPONSE",
+      "authorized_episode_span": [
+        59
+      ],
+      "episode59_authorized": true,
+      "episode60_authorized": false,
+      "basis": "Latest direct request: play episode 59. This supersedes earlier holds for E59 only."
+    },
+    "playback_control": {
+      "hold": false,
+      "scope": "Single Episode59 only. Episode60 remains unauthorized. Reconcile delivered cursor after the final chat response exists."
+    },
+    "next_prospective_feature": {
+      "episodes": [
+        59,
+        60
+      ],
+      "status": "OUTLINED_UNWRITTEN_NOT_PLAY_AUTHORIZED"
+    }
+  },
+  "pre_R7_concurrent_work_preserved": {
+    "commit": "6cbffc78cd90d33999774f588bb776f21f545e1f",
+    "continuation_authorization": {
+      "status": "DRAFT_GENERATION_AUTHORIZED_PLAY_HELD",
+      "authorized_episode_span": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "requested_pairs": [
+        [
+          60,
+          61
+        ],
+        [
+          62,
+          63
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          66,
+          67
+        ],
+        [
+          68,
+          69
+        ]
+      ],
+      "play_authorized": false,
+      "basis": "User: generate episode pairs; once fully generated save to draft; user will say when to send. Later extends sequence through69."
+    }
+  },
+  "next_draft_work_order_R7": "R7 revisions60–63 now saved; retain them as active draft dependencies. No send/PLAY. Pending64–69 must use revised63 candidate endpoint and selected future sequence, not old R6 draft endpoints.",
+  "pre_draft_rebuild_R7_originals": [
+    {
+      "episode_span": [
+        60,
+        61
+      ],
+      "title": "Customer Service",
+      "status": "PRESERVED_R6_DRAFT_R7_REVISION_REQUIRED_BEFORE_DELIVERY",
+      "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023.txt",
+      "manuscript_sha256": "530dd2c24a7da5f26566f049ddabcdc0ef50674897f75a68cfdef357d5a79d04",
+      "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_DRAFT_20261023_Checkpoint.json",
+      "drive_manuscript_id": "19FwW5sLC_-Ld8BqdCEQrJpZx4BR7_Fhy",
+      "drive_checkpoint_id": "12CmwEtviJpcxRgujZ_-VDBtGHZfhAxfk",
+      "airtable_record_ids": [
+        "rec8cj5veGRSW2owr",
+        "recATksnDNbPYkMZz"
+      ],
+      "author_acceptance": "NOT_ASSERTED",
+      "played": false,
+      "pre_R7_status": "DRAFT_COMPLETE_REVIEWED_NOT_PLAYED",
+      "revision_owner": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md"
+    },
+    {
+      "episode_span": [
+        62,
+        63
+      ],
+      "title": "A Better Picture",
+      "status": "PRESERVED_R6_DRAFT_R7_REVISION_REQUIRED_BEFORE_DELIVERY",
+      "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_DRAFT_20261023.txt",
+      "manuscript_sha256": "364b836e2e3773acd41c369db7c9dcdd6684a62945ea25c2a2e85bc4c2ed5fa7",
+      "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_DRAFT_20261023_Checkpoint.json",
+      "drive_manuscript_id": "1hyMc1-qr7kWc5_IuLWIFe2YIVk5gLozN",
+      "drive_checkpoint_id": "1zJVsgymkqNEgwF5Fj7PHMACPI2_-_m1v",
+      "airtable_record_ids": [
+        "recdbgNozZ73lMUrX",
+        "recAByyTrxrLjeGyU"
+      ],
+      "author_acceptance": "NOT_ASSERTED",
+      "played": false,
+      "pre_R7_status": "DRAFT_COMPLETE_REVIEWED_NOT_PLAYED",
+      "revision_owner": "continuity/author/S7NS_Condensed_Weave_R7_20261023.md"
+    }
+  ],
+  "draft_rebuild_R7": {
+    "change_id": "S7NS_E60_E63_DRAFT_REBUILD_R7_20261023",
+    "status": "REVISED_DRAFT_REVIEWED_NOT_PLAYED",
+    "owner": "continuity/work/S7NS_E60_E63_Draft_Rebuild_R7_20261023.md",
+    "actual_delivered_cursor": 59,
+    "prepared_pairs": [
+      {
+        "episode_span": [
+          60,
+          61
+        ],
+        "title": "Customer Service",
+        "status": "REVISED_DRAFT_REVIEWED_NOT_PLAYED",
+        "manuscript": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023.txt",
+        "manuscript_sha256": "d417bd2d56b4ccbc52ecab49df4d8c6453b47cdebc27912a2c35e4724d98d1f2",
+        "checkpoint": "continuity/features/E60_E61/S3_E60_E61_Customer_Service_R7_DRAFT_20261023_Checkpoint.json",
+        "drive_manuscript_id": "1i49sbTKgP3xtxEFcL1FDm6sdCRCUIUxP",
+        "drive_checkpoint_id": "1MG9o7EOrKSY2f90AGinKAfAV_NQAup0A",
+        "played": false,
+        "author_acceptance": "NOT_ASSERTED",
+        "revision_owner": "continuity/work/S7NS_E60_E63_Draft_Rebuild_R7_20261023.md"
+      },
+      {
+        "episode_span": [
+          62,
+          63
+        ],
+        "title": "A Better Picture",
+        "status": "REVISED_DRAFT_REVIEWED_NOT_PLAYED",
+        "manuscript": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023.txt",
+        "manuscript_sha256": "f6b0a1b4d5234c1d15f260eca7be622fcebb7f962b1de5a74cd888a9bc304ea7",
+        "checkpoint": "continuity/features/E62_E63/S3_E62_E63_A_Better_Picture_R7_DRAFT_20261023_Checkpoint.json",
+        "drive_manuscript_id": "1LYxv6-kjaDo4FYQAWhDKdRTE7Qp8rKjS",
+        "drive_checkpoint_id": "1Sk7FUeovMzPnCCqoNUpigZKOpY1ykiaF",
+        "played": false,
+        "author_acceptance": "NOT_ASSERTED",
+        "revision_owner": "continuity/work/S7NS_E60_E63_Draft_Rebuild_R7_20261023.md"
+      }
+    ],
+    "outline_alignment": "selected_chronology_R7",
+    "runtime": "Approx23–25 minutes/unit at150wpm; estimates only, below25 target in several units; no measured audio or runtime lock",
+    "all_season_audit": "unfinished"
+  },
+  "manuscript_git_blob_sha1": null,
+  "checkpoint_sha256": null,
+  "checkpoint_git_blob_sha1": "154b04da22fea6f2fc44a2eb4e5427f94a6e64f2",
+  "state_owner": "continuity/features/E64_E65/CHAT_DELIVERY_RECONCILIATION_20261023.json",
+  "state_rule": "Actual delivered through65; R9 comedy-core/signed-rap direction in current scoped owner controls forward work. Playback held.",
+  "current_actual_after_E61": {
+    "candidate_only": false,
+    "day": 24,
+    "time": "evening",
+    "location": "Coastal export depot; Sins ashore, TPP submarine at outer berth after real surface voyage",
+    "exterior": "Billy; Chris full-size interior",
+    "Daniel": "Departed actual59; no repeat farewell; spear inside Billy in Kaze custody; purse110 with Arthur separate; bottle absent",
+    "household": "Charles and Meatwad inside; Shake returned physically to submarine, alive",
+    "funds": {
+      "Sins_common": 2461,
+      "Daniel_separate": 110,
+      "Kaze_personal": 0,
+      "TPP_common": 66,
+      "TPP_separate_receipt": 5,
+      "TPP_contingent_spirit_balance_owed_to_Sins": 30
+    },
+    "cargo": {
+      "perfume_crates": 5,
+      "silk_rolls": 2,
+      "spirit_casks": 0,
+      "lamp_oil_barrels": 4,
+      "Noll_toolbox": 1,
+      "brass_barrier_post": 1,
+      "bronze_admission_sign": 1,
+      "older_unopened_chests": "unchanged, contents unresolved"
+    },
+    "TPP": "Three instruments recovered, fourth in Harl upper store. Borrowed launch sunk; service boat intact. Dutch true head injury, Clifford rescue and Brian LEFT-cheek portrait fuss. Dutch withdrawal reverses toward finishing operation; tattoos retained. Brian research acquired and partly wet, competence recognized. Evil purpose remains selected calculated long con.",
+    "Jack": "Headset physically returned inside Billy beside original console; voluntary safe fishing arranged for following day. Real saber with Jack aboard, not stolen yet.",
+    "casualties": "Three convoy escorts and Noll dead60; Harl watchman shot61. Varr beaten/surrenders, not killed. Tai Lung wins and remains alive. Merrit abducted, alive.",
+    "shots": "Arthur3 in60; Dutch1 and Jack1 in61; no exact reserve invented",
+    "pressure": "Money wagon escaped; recognition and closure deny freight/cargo options. Exhibition fire, theft and broken pier; witnesses retain faces/ship.",
+    "knowledge": "Sins recognize Tai Lung as Daniel killer from actual51; no new confession. Brian hears Arthur intended inland route; no current remote coordinates."
+  },
+  "current_actual_after_E63": {
+    "candidate_only": false,

@@ -1,0 +1,1263 @@
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Motaro
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_nightwolf
+  display_name: Nightwolf — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath, living Grey Cloud — Immediately before his confrontation with crown-bearing Shang
+    Tsung at the final betrayal. Specific living mantle-holder; preserve condition from preceding events, exclude
+    later absorption.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_nightwolf
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Nightwolf
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_nitara
+  display_name: Nitara — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her own ending, when she adopts the captive-breeding plan for Vaeternus. A
+    source-world plan does not import captives, establish facilities or complete that plan in KAZE.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_nitara
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Nitara
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_noob_saibot
+  display_name: Noob Saibot — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 Khaos Reigns Bi-Han — End of his own ending, after awakening following Sektor's rescue and
+    choosing to retain the chaos transformation. Active Noob, not unconscious temple prisoner; female New Era Sektor
+    remains source history, not roster robot Sektor's history.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_noob_saibot
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Noob Saibot
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_onaga
+  display_name: Onaga — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon, classic Dragon King — Published Armageddon bio state, with restored physical form and
+    the alliance preceding the final battle. Latest full classic profile; no invented New Era escape/taming state,
+    no simultaneous Reptile host, no restored destroyed relics.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_onaga
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Onaga
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_quan_chi
+  display_name: Quan Chi — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, free from Lei Chin and pursuing greater power. Ambition to
+    seize the Hourglass is not achievement; no automatic omnipotence.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_quan_chi
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Quan Chi
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_raiden
+  display_name: Raiden — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, when he seeks training to master anger from the Shirai Ryu
+    Grandmaster. Mortal champion with lightning amulet; chosen mentor is his source-world Kuai Liang, not automatic
+    training history with roster Hanzo.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_raiden
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Raiden
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_rain
+  display_name: Rain — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — His ending's decision to accept judgment after the Seido flood, before any unshown
+    later sentence. Guilt and intended surrender retained; do not reset him into the earlier satisfied conspirator.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_rain
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Rain
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_reiko
+  display_name: Reiko — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, after accepting the mission to confront Onaga. Mission accepted,
+    success not granted; roster classic Onaga is not automatically the beast he was sent to tame.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_reiko
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Reiko
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_reptile
+  display_name: Reptile — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era Syzoth — End of his own ending, after discovering the records of persecution of shapeshifting
+    Zaterrans. Emissary with an unresolved investigation; no automatic knowledge of who ordered the killings.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_reptile
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Reptile
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sareena
+  display_name: Sareena — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of Ashrah's ending, after Liu Kang breaks Quan Chi's hold and Sareena joins the
+    Order of Light. Freed agency; later source-world liberation is not a new KAZE scene or extra actor admission.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sareena
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sareena
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sektor
+  display_name: Sektor — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 cyborg — During the Special Forces base attack, immediately before his fight with Johnny Cage.
+    Still acts and speaks independently; not the later captured explosive payload.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sektor
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sektor
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shang_tsung
+  display_name: Shang Tsung — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of his own ending, after discovering the island's Well of Souls. Discovery recorded;
+    complete mastery, invincibility and possession of the entire site are not granted.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shang_tsung
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shang Tsung
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shao_kahn
+  display_name: General Shao — Armageddon Shao Kahn slot
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 General Shao, same roster slot — End of his own ending, after escaping prison and starting
+    to recruit a new army. General seeking the throne, not an emperor who already owns it; source army is not imported
+    manpower.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shao_kahn
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases:
+  - Shao Kahn (roster slot only)
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shao Kahn
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sheeva
+  display_name: Sheeva — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Aftermath — At the dungeon confrontation with Sindel, immediately before their fight. Active
+    queen who objects to Sindel's betrayal; later defeat not yet incurred.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sheeva
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sheeva
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shinnok
+  display_name: Shinnok — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MKX full-bodied Shinnok — At the Sky Temple before he begins absorbing the Jinsei. Active signature
+    body, prior to the temporary corrupted boss transformation and later decapitation.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shinnok
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shinnok
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_shujinko
+  display_name: Shujinko — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon classic elder — Immediately after Taven frees him in Konquest and he states his plan
+    against Shao Kahn's alliance. Latest full elder portrayal; not MK1's reset young pupil or an unexplained old
+    Kameo/New Era hybrid.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_shujinko
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Shujinko
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sindel
+  display_name: Sindel — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 living Empress — Chapter 12, immediately before Dark Sindel inflicts the fatal wound. Living
+    mother and ruler; paired with pre-absorption Ermac, not a recreated body or a soul copied out of him.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sindel
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sindel
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_smoke
+  display_name: Smoke — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era Tomas — End of his own ending, after the hungry young Hanzo is accepted as an initiate.
+    Shirai Ryu history remains his timeline's; no automatic relationship equivalence with adult roster Hanzo.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_smoke
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Smoke
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sonya
+  display_name: Sonya — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 present-day General Sonya Blade — During the Netherrealm cathedral operation, before the collapse
+    traps and fatally injures her. Mature command profile and its actual knowledge; no younger-self merger.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sonya
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sonya
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_stryker
+  display_name: Stryker — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK2011 living Stryker — After the street-fighting sequence and joining the defenders, before Sindel's
+    lethal attack. Last fully characterized living police portrayal; later brief revenant/Kameo appearances do not
+    supply a new full independent profile.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_stryker
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Stryker
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_sub_zero
+  display_name: Sub-Zero — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK11 Kuai Liang — After the Aftermath Fire Gardens misunderstanding is resolved and Fujin's urgent
+    news is accepted. Lin Kuei Grandmaster; neither MK1 Bi-Han nor MK1 Kuai-as-Scorpion.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_sub_zero
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_netherrealm_pre_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Sub-Zero
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_tanya
+  display_name: Tanya — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: MK1 New Era — End of her own ending, after exposing the Matrons Superior's responsibility and being
+    appointed to reform the Umgadi. Loyalty and institutional reform; old habitual treachery is not imported.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_tanya
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_new_era
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Tanya
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+- entity_id: mk_taven
+  display_name: Taven — Mortal Kombat
+  entity_class: imported_participant
+  status: accepted
+  onset_presence: ADMITTED_UNPLACED_S29_NO_RETROACTIVE_SCENE
+  snapshot_status: source_point_selected_bounded_profile
+  legacy_detail: Armageddon Konquest — After defeating Daegon, before his confrontation with Blaze is resolved.
+    Campaign source point selected; no completed Blaze victory, godhood or successful prevention of Armageddon.
+  variant_family: null
+  first_orientation_required: true
+  slot_type: individual
+  identity_key: mk_taven
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+  continuity_id: mk_classic_midway
+  aliases: []
+  snapshot_ref:
+    module_id: imported_snapshots
+    selectors:
+    - S29 MK Taven
+    verification: USER_APPROVED_ACTIVE_SOURCE_POINT; bounded text fidelity reference; material unknowns remain gated
+  member_refs: []
+  group_scope_status: not_group
+  s29_roster_membership: Armageddon Wii named roster; identity-specific active-version policy
+entities:
+- entity_id: kaze
+  display_name: Kaze
+  admission_rows:
+  - kaze
+  continuity_id: null
+  identity_key: kaze
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: jason_voorhees
+  display_name: Jason Voorhees
+  admission_rows:
+  - jason_voorhees
+  continuity_id: null
+  identity_key: jason_voorhees
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: freddy_krueger
+  display_name: Freddy Krueger
+  admission_rows:
+  - freddy_krueger
+  continuity_id: null
+  identity_key: freddy_krueger
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: michael_myers
+  display_name: Michael Myers
+  admission_rows:
+  - michael_myers
+  continuity_id: null
+  identity_key: michael_myers
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: chucky
+  display_name: Chucky
+  admission_rows:
+  - chucky
+  continuity_id: null
+  identity_key: chucky
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: joker
+  display_name: Joker
+  admission_rows:
+  - joker
+  continuity_id: null
+  identity_key: joker
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: batman_who_laughs
+  display_name: Batman Who Laughs
+  admission_rows:
+  - batman_who_laughs
+  continuity_id: null
+  identity_key: batman_who_laughs
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: spawn
+  display_name: Spawn
+  admission_rows:
+  - spawn
+  continuity_id: null
+  identity_key: spawn
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: voldemort
+  display_name: Voldemort
+  admission_rows:
+  - voldemort
+  continuity_id: null
+  identity_key: voldemort
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: alucard
+  display_name: Alucard
+  admission_rows:
+  - alucard
+  continuity_id: null
+  identity_key: alucard
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mahito
+  display_name: Mahito
+  admission_rows:
+  - mahito
+  continuity_id: null
+  identity_key: mahito
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sukuna
+  display_name: Sukuna
+  admission_rows:
+  - sukuna
+  continuity_id: null
+  identity_key: sukuna
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: makima
+  display_name: Makima
+  admission_rows:
+  - makima
+  continuity_id: null
+  identity_key: makima
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: woody
+  display_name: Woody
+  admission_rows:
+  - woody
+  continuity_id: null
+  identity_key: woody
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: buzz_lightyear
+  display_name: Buzz Lightyear
+  admission_rows:
+  - buzz_lightyear
+  continuity_id: null
+  identity_key: buzz_lightyear
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: master_shifu
+  display_name: Master Shifu
+  admission_rows:
+  - master_shifu
+  continuity_id: null
+  identity_key: master_shifu
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: tai_lung
+  display_name: Tai Lung
+  admission_rows:
+  - tai_lung
+  continuity_id: null
+  identity_key: tai_lung
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: po_kung_fu_panda
+  display_name: Po (Kung Fu Panda)
+  admission_rows:
+  - po_kung_fu_panda
+  continuity_id: null
+  identity_key: po_kung_fu_panda
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sergio
+  display_name: Sergio
+  admission_rows:
+  - sergio
+  continuity_id: null
+  identity_key: sergio
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: saitama
+  display_name: Saitama
+  admission_rows:
+  - saitama
+  continuity_id: null
+  identity_key: saitama
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: denji_chainsaw_man
+  display_name: Denji / Chainsaw Man
+  admission_rows:
+  - denji_chainsaw_man
+  continuity_id: null
+  identity_key: denji_chainsaw_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: courage_the_cowardly_dog
+  display_name: Courage the Cowardly Dog
+  admission_rows:
+  - courage_the_cowardly_dog
+  continuity_id: null
+  identity_key: courage_the_cowardly_dog
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: king
+  display_name: King
+  admission_rows:
+  - king
+  continuity_id: null
+  identity_key: king
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: mike_wazowski
+  display_name: Mike Wazowski
+  admission_rows:
+  - mike_wazowski
+  continuity_id: null
+  identity_key: mike_wazowski
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: tow_mater
+  display_name: Tow Mater
+  admission_rows:
+  - tow_mater
+  continuity_id: null
+  identity_key: tow_mater
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: nemo
+  display_name: Nemo
+  admission_rows:
+  - nemo
+  continuity_id: null
+  identity_key: nemo
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: puss_in_boots
+  display_name: Puss in Boots
+  admission_rows:
+  - puss_in_boots
+  continuity_id: null
+  identity_key: puss_in_boots
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: herobrine
+  display_name: Herobrine
+  admission_rows:
+  - herobrine
+  continuity_id: null
+  identity_key: herobrine
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peppa_pig
+  display_name: Peppa Pig
+  admission_rows:
+  - peppa_pig
+  continuity_id: null
+  identity_key: peppa_pig
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: big_bird_sesame_street
+  display_name: Big Bird(Sesame Street)
+  admission_rows:
+  - big_bird_sesame_street
+  continuity_id: null
+  identity_key: big_bird_sesame_street
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: barney
+  display_name: Barney
+  admission_rows:
+  - barney
+  continuity_id: null
+  identity_key: barney
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: cailou
+  display_name: Cailou
+  admission_rows:
+  - cailou
+  continuity_id: null
+  identity_key: cailou
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: tomas_the_tank_engine
+  display_name: Tomas the tank engine
+  admission_rows:
+  - tomas_the_tank_engine
+  continuity_id: null
+  identity_key: tomas_the_tank_engine
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: thanos
+  display_name: Thanos
+  admission_rows:
+  - thanos
+  continuity_id: marvel_earth_616
+  identity_key: thanos
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: doctor_doom
+  display_name: Doctor Doom
+  admission_rows:
+  - doctor_doom
+  continuity_id: null
+  identity_key: doctor_doom
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: magneto
+  display_name: Magneto
+  admission_rows:
+  - magneto
+  continuity_id: null
+  identity_key: magneto
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: daredevil
+  display_name: Daredevil
+  admission_rows:
+  - daredevil
+  continuity_id: null
+  identity_key: daredevil
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: bullseye
+  display_name: Bullseye
+  admission_rows:
+  - bullseye
+  continuity_id: null
+  identity_key: bullseye
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ultron
+  display_name: Ultron
+  admission_rows:
+  - ultron
+  continuity_id: mcu_age_of_ultron
+  identity_key: ultron
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: nick_fury
+  display_name: Nick Fury
+  admission_rows:
+  - nick_fury
+  continuity_id: null
+  identity_key: nick_fury
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: miles_morales_spider_man
+  display_name: Miles Morales / Spider-Man
+  admission_rows:
+  - miles_morales_spider_man
+  continuity_id: sony_animated_across_spider_verse
+  identity_key: miles_morales_spider_man
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peter_parker_spider_man_night_monkey_tom_holland
+  display_name: Peter Parker / Spider-Man / Night Monkey (Tom Holland)
+  admission_rows:
+  - peter_parker_spider_man_night_monkey_tom_holland
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: mcu_peter_parker
+  identity_key: peter_parker_spider_man_night_monkey_tom_holland
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peter_parker_spider_man_tobey_maguire
+  display_name: Peter Parker / Spider-Man (Tobey Maguire)
+  admission_rows:
+  - peter_parker_spider_man_tobey_maguire
+  continuity_id: raimi_peter_no_way_home_extraction
+  identity_key: peter_parker_spider_man_tobey_maguire
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: peter_parker_spider_man_andrew_garfield
+  display_name: Peter Parker / Spider-Man (Andrew Garfield)
+  admission_rows:
+  - peter_parker_spider_man_andrew_garfield
+  continuity_id: tasm_peter_no_way_home_extraction
+  identity_key: peter_parker_spider_man_andrew_garfield
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: doctor_strange
+  display_name: Doctor Strange
+  admission_rows:
+  - doctor_strange
+  - avengers_mcu_endgame_battle_of_earth_contingent
+  continuity_id: null
+  identity_key: doctor_strange
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: savage_hulk
+  display_name: Savage Hulk
+  admission_rows:
+  - savage_hulk
+  continuity_id: null
+  identity_key: savage_hulk
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: world_breaker_hulk
+  display_name: World Breaker Hulk
+  admission_rows:
+  - world_breaker_hulk
+  continuity_id: null
+  identity_key: world_breaker_hulk
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: toba_hulk
+  display_name: TOBA Hulk
+  admission_rows:
+  - toba_hulk
+  continuity_id: null
+  identity_key: toba_hulk
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: wolverine
+  display_name: Wolverine
+  admission_rows:
+  - wolverine
+  continuity_id: null
+  identity_key: wolverine
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: abomination
+  display_name: Abomination
+  admission_rows:
+  - abomination
+  continuity_id: null
+  identity_key: abomination
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: deadpool
+  display_name: Deadpool — Ryan Reynolds MCU
+  admission_rows:
+  - deadpool
+  continuity_id: ryan_reynolds_mcu_film_deadpool
+  identity_key: deadpool
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: galactus
+  display_name: Galactus
+  admission_rows:
+  - galactus
+  continuity_id: null
+  identity_key: galactus
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: loki
+  display_name: Loki
+  admission_rows:
+  - loki
+  continuity_id: marvel_earth_616
+  identity_key: loki
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: ghost_rider
+  display_name: Ghost Rider
+  admission_rows:
+  - ghost_rider
+  continuity_id: null
+  identity_key: ghost_rider
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: punisher
+  display_name: Punisher
+  admission_rows:
+  - punisher
+  continuity_id: BERNTHAL_THE_PUNISHER_POST_SEASON_2
+  identity_key: punisher
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: gambit
+  display_name: Gambit
+  admission_rows:
+  - gambit
+  continuity_id: null
+  identity_key: gambit
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: black_bolt
+  display_name: Black Bolt
+  admission_rows:
+  - black_bolt
+  - inhumans
+  continuity_id: marvel_earth_616
+  identity_key: black_bolt
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: venom
+  display_name: Venom
+  admission_rows:
+  - venom
+  continuity_id: null
+  identity_key: venom
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: carnage
+  display_name: Carnage
+  admission_rows:
+  - carnage
+  continuity_id: null
+  identity_key: carnage
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: predator_marvel_comics
+  display_name: Predator(Marvel Comics)
+  admission_rows:
+  - predator_marvel_comics
+  continuity_id: null
+  identity_key: predator_marvel_comics
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: nolan_grayson
+  display_name: Nolan Grayson
+  admission_rows:
+  - nolan_grayson
+  continuity_id: null
+  identity_key: nolan_grayson
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: batman
+  display_name: Batman
+  admission_rows:
+  - batman
+  continuity_id: null
+  identity_key: batman
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: beast_boy
+  display_name: Beast Boy
+  admission_rows:
+  - beast_boy
+  continuity_id: null
+  identity_key: beast_boy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: superman_christopher_reeves
+  display_name: Superman (Christopher Reeves)
+  admission_rows:
+  - superman_christopher_reeves
+  continuity_id: null
+  identity_key: superman_christopher_reeves
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: hancock_will_smith
+  display_name: Hancock(will Smith)
+  admission_rows:
+  - hancock_will_smith
+  continuity_id: null
+  identity_key: hancock_will_smith
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_spot
+  display_name: The Spot
+  admission_rows:
+  - the_spot
+  continuity_id: null
+  identity_key: the_spot
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: anakin_skywalker_darth_vader
+  display_name: Anakin Skywalker / Darth Vader
+  admission_rows:
+  - anakin_skywalker_darth_vader
+  continuity_id: null
+  identity_key: anakin_skywalker_darth_vader
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: obi_wan_kenobi
+  display_name: Obi-Wan Kenobi
+  admission_rows:
+  - obi_wan_kenobi
+  continuity_id: null
+  identity_key: obi_wan_kenobi
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: yoda
+  display_name: Yoda
+  admission_rows:
+  - yoda
+  continuity_id: null
+  identity_key: yoda
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: general_grievous
+  display_name: General Grievous
+  admission_rows:
+  - general_grievous
+  continuity_id: null
+  identity_key: general_grievous
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: darth_maul
+  display_name: Darth Maul
+  admission_rows:
+  - darth_maul
+  continuity_id: null
+  identity_key: darth_maul
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: emperor_palpatine
+  display_name: Emperor Palpatine
+  admission_rows:
+  - emperor_palpatine
+  continuity_id: null
+  identity_key: emperor_palpatine
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: harry_potter
+  display_name: Harry Potter
+  admission_rows:
+  - harry_potter
+  continuity_id: null
+  identity_key: harry_potter
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: draco_malfoy
+  display_name: Draco Malfoy
+  admission_rows:
+  - draco_malfoy
+  continuity_id: null
+  identity_key: draco_malfoy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: cole_macgrath
+  display_name: Cole MacGrath
+  admission_rows:
+  - cole_macgrath
+  continuity_id: null
+  identity_key: cole_macgrath
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: delsin_rowe
+  display_name: Delsin Rowe
+  admission_rows:
+  - delsin_rowe
+  continuity_id: null
+  identity_key: delsin_rowe
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: alex_mercer
+  display_name: Alex Mercer
+  admission_rows:
+  - alex_mercer
+  continuity_id: null
+  identity_key: alex_mercer
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: agent_47
+  display_name: Agent 47
+  admission_rows:
+  - agent_47
+  continuity_id: HITMAN_WORLD_OF_ASSASSINATION_POST_HITMAN_3
+  identity_key: agent_47
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: predator
+  display_name: Predator
+  admission_rows:
+  - predator
+  continuity_id: null
+  identity_key: predator
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: xenomorph_queen
+  display_name: Xenomorph Queen
+  admission_rows:
+  - xenomorph_queen
+  continuity_id: null
+  identity_key: xenomorph_queen
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: doom_slayer
+  display_name: Doom Slayer
+  admission_rows:
+  - doom_slayer
+  continuity_id: null
+  identity_key: doom_slayer
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: hellboy
+  display_name: Hellboy
+  admission_rows:
+  - hellboy
+  continuity_id: null
+  identity_key: hellboy
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: the_mask
+  display_name: The Mask
+  admission_rows:
+  - the_mask
+  continuity_id: null
+  identity_key: the_mask
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: sauron
+  display_name: Sauron
+  admission_rows:
+  - sauron
+  continuity_id: null
+  identity_key: sauron
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: gandalf
+  display_name: Gandalf
+  admission_rows:
+  - gandalf
+  continuity_id: null
+  identity_key: gandalf
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: goro
+  display_name: Goro
+  admission_rows:
+  - goro
+  continuity_id: mk_new_era
+  identity_key: goro
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: scorpion_mortal_kombat
+  display_name: Scorpion (Mortal Kombat)
+  admission_rows:
+  - scorpion_mortal_kombat
+  continuity_id: mk_netherrealm_pre_new_era
+  identity_key: scorpion_mortal_kombat
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: riddick
+  display_name: Riddick
+  admission_rows:
+  - riddick
+  continuity_id: null
+  identity_key: riddick
+  entity_kind: participant
+  soul_ontology: source_specific_unresolved_unless_owner_establishes
+- entity_id: blade_wesley_snipes
+  display_name: Blade(Wesley Snipes)
+  admission_rows:
+  - blade_wesley_snipes
+  continuity_id: null
+  identity_key: blade_wesley_snipes
+  entity_kind: participant

@@ -1,0 +1,479 @@
+      "obstacle": "Information/access and Camille damaged equipment",
+      "next_result": "Orders issued, not completed investigation, installed tracker, ambush or known workshop location."
+    },
+    {
+      "thread": "Prison society",
+      "actors": [
+        "Orianna",
+        "three Bandle yordles",
+        "Chitauri prisoners",
+        "Teemo"
+      ],
+      "want": "Survival, space, protection, resources, freedom under individual motives",
+      "obstacle": "Armed group separation, injuries, access and Billy-controlled exit",
+      "next_result": "Inmate-driven continuation; brief material highlight only when warranted. No additional unseen intake."
+    },
+    {
+      "thread": "Three Chitauri release obligation",
+      "actors": [
+        "Chris",
+        "Catfish Billy",
+        "three release-pending Chitauri"
+      ],
+      "want": "Fulfill the agreed release with equipment on open ground away from inhabitants",
+      "obstacle": "Suitable actual location and Billy authorized egress",
+      "next_result": "Pending, neither forgotten nor silently completed. No new interview loop."
+    },
+    {
+      "thread": "Existing remote/native centers",
+      "actors": [
+        "Bandle witnesses",
+        "Noxian observers",
+        "Swain",
+        "Singed",
+        "MCU allied responders and surviving forces"
+      ],
+      "want": "Already established independent goals",
+      "obstacle": "Real travel/information/resource limits and unresolved current observations",
+      "next_result": "Advance only through legitimate interval; do not invent off-screen completed campaigns or current omniscience."
+    },
+    {
+      "thread": "Wider imported and host-world ensemble",
+      "actors": "Admitted source-ready participants with legitimate current-scene eligibility",
+      "want": "Actor-specific independent goals, not mandatory Kaze contact",
+      "obstacle": "Resolve material identity/snapshot/access details for selected candidates",
+      "next_result": "Consider meaningful current first portrayals as the existing engine allows. No predetermined participant, convenient arrival or retroactive adventure."
+    }
+  ],
+  "presentation": {
+    "episode_number": null,
+    "episode_number_status": "PROTECTED_UNKNOWN; existing episode continuation may omit a new header; no restart or fabricated number.",
+    "coverage": {
+      "registry_rows": 237,
+      "fixed_runeterra_roster": 103,
+      "represented_domains": [
+        "MCU Endgame",
+        "Red Dead Redemption (Arthur)",
+        "Runeterra"
+      ],
+      "wider_imported_meaningful_scene_status": "User confirms later Jungle Hunter, Hulk and Doom encounters. Other later centers are protected but exact scenes unrecovered; no full transcript/coverage claim.",
+      "diagnostic": "Do not select only MCU/Zaun/prison by recent-use inertia.",
+      "omitted_participants_positions_and_histories": "UNKNOWN; do not manufacture backfill.",
+      "recent_local_centers": [
+        "MEAT CANYON",
+        "Zaun routes",
+        "Jayce workshop",
+        "Piltover rooftops/Camille",
+        "Sun Gates"
+      ],
+      "remote_current_placements_not_created_by_repair": true
+    },
+    "completed_questions_not_to_repeat": [
+      "Where the blue lens connects at basic level",
+      "Whether the group will leave the battlefield for Zaun",
+      "First revelation to Tony of Arthur erased-branch rebuild",
+      "Whether Billy captured Jayce/Caitlyn",
+      "Whether flashing salvage attracts patrols",
+      "Whether Caitlyn and Jayce will be released from the initial abduction",
+      "Whether the first technician can provide maintenance records and be released",
+      "Whether the three transport-related Chitauri have agreed terms",
+      "Whether the group reaches Jayce workshop",
+      "First display/examination of Kaze maintained detached hand",
+      "Whether Kaze took Camille cable mechanism",
+      "Whether Kaze caused the Sun Gates incident",
+      "Whether the vessel was freed / ruined gate removed from the channel",
+      "Whether Jayce declined Kaze proposal but continued Chris separate work",
+      "Whether Kaze killed Jungle Hunter (1987) and retained his mask",
+      "Whether Kaze encountered Hulk",
+      "Whether Kaze reached Noxian information routes and exchanged information with Swain",
+      "Whether Kaze learned Doctor Doom name/location route and met him",
+      "Initial Doctor Kaze/science joke payoff"
+    ],
+    "recent_repetition_warning": "Function-level comparison: curiosity -> investigate -> useful lead -> interesting next actor/object/location -> useful lead is a novelty conveyor even when replacing the workshop loop. Information can terminate, ordinary intervals are legal, and independent consequences/camera centers need no Kaze discovery. Do not force a different loop.",
+    "user_corrections": {
+      "inmate_driven_ecosystem": true,
+      "mixed_species_recurring_population_direction": true,
+      "prison_updates_brief_occasional": true,
+      "chris_not_default_warden": true,
+      "kaze_interest_and_impatience_have_causal_effect": true,
+      "boredom_not_compulsory_destruction": true,
+      "wider_ensemble_not_subordinate_to_local_workshop": true,
+      "retroactive_capture_or_gang_insertion": false,
+      "story_restart": false,
+      "anti_novelty_conveyor": true,
+      "causal_latency_without_added_aggression": true,
+      "doctor_kaze_science_joke_saturated": true
+    }
+  },
+  "negative_facts": [
+    "No second Zaun arrival, second Jayce/Caitlyn capture or repeated Tony reveal.",
+    "No yordle release, homeward escort, farewell or recapture.",
+    "No living Sanctuary II crew in object storage.",
+    "No more than one exterior Chris/Billy body.",
+    "No new actor knowledge from roster/source retrieval.",
+    "No current-world replay of earned gamma or ordinary THE COUNT acquisition.",
+    "No automatic acceptance from ESKETIT or PLAY.",
+    "No return to the Caitlyn-briefing cursor; it is the verified predecessor, not the newest endpoint.",
+    "Caitlyn and Jayce are free, not current inmates.",
+    "No surviving detached hand remains in Jayce workshop.",
+    "Orianna is currently imprisoned; her capture is not repeated.",
+    "Three promised Chitauri releases remain pending.",
+    "No functional firearm upgrade, repaired cable unit, repaired Sun Gates or newly found engineer is created by this repair.",
+    "No unsupported industrial site, missing-half trail or second-boundary evidence is active.",
+    "No replay of user-confirmed Jungle Hunter/Hulk/Swain/Doom encounters.",
+    "No assumption that s26 last-observed positions are synchronized current positions after later playback."
+  ],
+  "protected_unknowns": [
+    "Exact audience episode number",
+    "Exact elapsed story seconds and unshown remote timings",
+    "Unknown surviving enemy/MCU disposition after last observation",
+    "Unshown imported locations and unrecovered snapshots",
+    "Temporary injuries/forms not established by valid prose",
+    "Detailed shared-versus-adjacent captive cell layout from conflicting duplicate prose",
+    "Exact remaining elapsed duration and unobserved travel of remote actors",
+    "Any final closure of the workshop/harbor scar not narrated",
+    "Exact final condition of injured workers and inmates beyond observed injuries",
+    "Camille whereabouts/repair after the last Ferros report; Kaze does not know her name by narration alone",
+    "Exact post-s26 PLAY transcript, valid Doom encounter endpoint and latest simultaneous independent-center deltas",
+    "Hulk incarnation in the user-confirmed encounter",
+    "Exact Swain/Doom exchange payloads, route directions and dialogue; cannot reconstruct from preservation summary"
+  ],
+  "update_contract": "Advance this namespace only from actually delivered/verified continuation or explicit local correction. Keep accepted root untouched until explicit story acceptance. Supersede derived standalone exports when this revision changes.",
+  "completed_events_order": "Index, not an invented total timestamp order; causal dependencies below control.",
+  "causal_order": [
+    [
+      "W-MCU-THANOS-DEATH",
+      "W-SANCTUARY-CAPTURE"
+    ],
+    [
+      "W-SANCTUARY-CAPTURE",
+      "W-PRISON-COUNT-10003"
+    ],
+    [
+      "W-ARTHUR-HYPERCHARGE",
+      "W-NANO-TO-TONY"
+    ],
+    [
+      "W-NANO-TO-TONY",
+      "W-LEAVE-BATTLEFIELD"
+    ],
+    [
+      "W-TONY-ARTHUR-REBUILD-DISCLOSURE",
+      "W-LEAVE-BATTLEFIELD"
+    ],
+    [
+      "W-LEAVE-BATTLEFIELD",
+      "W-ARRIVE-ZAUN"
+    ],
+    [
+      "W-ARRIVE-ZAUN",
+      "W-CAPTURE-JAYCE"
+    ],
+    [
+      "W-CAPTURE-JAYCE",
+      "W-CAPTURE-CAITLYN"
+    ],
+    [
+      "W-CAPTURE-CAITLYN",
+      "W-TRACKER-PATROL-RESOLVED"
+    ],
+    [
+      "W-TRACKER-PATROL-RESOLVED",
+      "W-CAITLYN-BRIEFING-START"
+    ],
+    [
+      "W-CAITLYN-BRIEFING-START",
+      "W-RELEASE-CAITLYN-JAYCE"
+    ],
+    [
+      "W-RELEASE-CAITLYN-JAYCE",
+      "W-SANCTUARY-INSPECTION-RECORDS"
+    ],
+    [
+      "W-SANCTUARY-INSPECTION-RECORDS",
+      "W-RELEASE-CHITAURI-TECHNICIAN"
+    ],
+    [
+      "W-RELEASE-CHITAURI-TECHNICIAN",
+      "W-THREE-CHITAURI-RELEASE-AGREEMENT"
+    ],
+    [
+      "W-UPPER-ROUTE-AND-TREATMENT-HANDOFF",
+      "W-ORIANNA-CAPTURE"
+    ],
+    [
+      "W-ORIANNA-CAPTURE",
+      "W-MEAT-CANYON-BOTTLENECK-CONFLICT"
+    ],
+    [
+      "W-WORKSHOP-HAND-EXAMINATION",
+      "W-CAMILLE-CABLE-THEFT"
+    ],
+    [
+      "W-CAMILLE-CABLE-THEFT",
+      "W-SUN-GATES-DAMAGE-AND-EXTRACTION"
+    ],
+    [
+      "W-SUN-GATES-DAMAGE-AND-EXTRACTION",
+      "W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS"
+    ],
+    [
+      "W-JAYCE-REFUSES-KAZE-CONTINUES-CHRIS",
+      "W-KAZE-LEAVES-WORKSHOP-STREET"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-JUNGLE-HUNTER-1987-KILLED-MASK-RETAINED"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-KAZE-HULK-ENCOUNTER"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-KAZE-NOXIAN-INFORMATION-ACCESS"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-KAZE-SWAIN-EXCHANGE"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-KAZE-LEARNS-DOOM-ROUTE"
+    ],
+    [
+      "W-KAZE-LEAVES-WORKSHOP-STREET",
+      "W-KAZE-DOOM-INITIAL-EXCHANGE"
+    ],
+    [
+      "W-KAZE-NOXIAN-INFORMATION-ACCESS",
+      "W-KAZE-SWAIN-EXCHANGE"
+    ],
+    [
+      "W-KAZE-SWAIN-EXCHANGE",
+      "W-KAZE-LEARNS-DOOM-ROUTE"
+    ],
+    [
+      "W-KAZE-LEARNS-DOOM-ROUTE",
+      "W-KAZE-DOOM-INITIAL-EXCHANGE"
+    ]
+  ],
+  "projection_application": "For this requested continuation, pending_event reality/knowledge/custody/cursor overrides corresponding accepted baseline fields only within PROVISIONAL. Unchanged earned mechanics inherit accepted owners. Read pending event/global-onset/MCU changes before instantiating a scene; do not restart the accepted pre-Snap branch. Absent unshown details remain unknown, not automatically completed.",
+  "base_accepted_projection_sha256": "16ef46e4ecc71092a852afebe4d2b4285010f88f298c38649c1b10eaa21fc88e",
+  "projection_sha256": "86ee43de17324e8c95f2652861f669622862719b28a478e09ef8c73e55e85ace",
+  "predecessor_working_checkpoint_id": "S27-WORKING-KAZE-DOOM-LOCAL-REPAIR",
+  "predecessor_working_revision": 4,
+  "predecessor_working_projection_sha256": "eef14820adab86fb51822fc412e44250f4db77178e7075b9ad255bbeaa95e348",
+  "accepted_domain_sha256": "25bee411e6fecc53c97822ebe16bd519b41d19843bec536b07692815bfe32fa0",
+  "suffix_evidence": "archive/full_history_and_provenance.md#s27-user-preservation-directive; bounded current user facts, not original dialogue or complete later transcript",
+  "recovery_lineage": [
+    {
+      "checkpoint_id": "S24-WORKING-ZAUN-CAITLYN-BRIEFING",
+      "revision": 1,
+      "projection_sha256": "7e58796b29069c7c90018ea98e0a1e7da564056671d2a89c37a84b2d700b4974",
+      "role": "uploaded s25 package provisional predecessor"
+    },
+    {
+      "checkpoint_id": "S25-WORKING-PILTOVER-KAZE-STREET",
+      "revision": 2,
+      "projection_sha256": "f948c5040b73034444d03440196c2f3f8128ce2e4dd10a47126117a9031d36de",
+      "role": "recovered delivered suffix; staged repair before configuration commit"
+    },
+    {
+      "checkpoint_id": "S25-WORKING-PILTOVER-KAZE-STREET",
+      "revision": 3,
+      "projection_sha256": "49cb66336c855b0e204e797c78f803b89e5053c8ff0fb75fc808dfabc702b5eb",
+      "role": "Complete supplied s26 working prefix; preserved as predecessor, not current cursor"
+    },
+    {
+      "checkpoint_id": "S27-WORKING-KAZE-DOOM-LOCAL-REPAIR",
+      "revision": 4,
+      "projection_sha256": "eef14820adab86fb51822fc412e44250f4db77178e7075b9ad255bbeaa95e348",
+      "role": "Validated s27 candidate; same provisional story cursor, configuration now committed"
+    }
+  ],
+  "configuration_rebind": {
+    "transaction_id": "S30-APPROVED-POST-S29-COMMIT-2026-10-01",
+    "status": "COMMITTED_CONFIGURATION_NOT_STORY_ACCEPTANCE",
+    "authorization": "Current explicit user esketit",
+    "story_event_delta": 0,
+    "story_time_delta": 0,
+    "story_acceptance": false,
+    "reason": "Approved post-s29 configuration; unchanged S27 rev5 story cursor and facts"
+  },
+  "local_repair": {
+    "authority": "Newest user SCOPED EXECUTION PATCH REQUEST sections 3–4",
+    "status": "APPLIED_COMMITTED_CONFIGURATION_STORY_REMAINS_PROVISIONAL",
+    "accepted_domain_changed": false,
+    "story_time_delta": 0,
+    "restart": false,
+    "rejected_claims": [
+      "anonymous displaced industrial structure as established geography/evidence",
+      "conclusions dependent solely on that structure",
+      "missing half may leave a trail progression if solely structure-dependent",
+      "second-boundary research progression if solely structure-dependent"
+    ],
+    "independent_support_rule": "Retain only conclusions with a complete valid support set independent of rejected evidence. No substitute site identified; none inserted.",
+    "rejected_claims_have_actor_knowledge_effect": false,
+    "replacement_site": null,
+    "original_later_transcript_available": false,
+    "valid_initial_dialogue_status": "Preserved as completed history; verbatim unavailable, not rewritten or replayed",
+    "preserved_independent_centers": [
+      "Arthur/Van der Linde",
+      "Chris/Jayce",
+      "Light/Ryuk",
+      "Ferros",
+      "Chitauri",
+      "MCU",
+      "MEAT CANYON"
+    ],
+    "unrecovered_later_deltas": "Protected, not erased or reconstructed. Supplied s26 observations are not asserted to be the latest simultaneous positions."
+  },
+  "observation_validity": {
+    "default_for_unchanged_reality_and_open_threads": "Last supplied s26 observation. Persistence is not proof that transient positions, activities, injury recovery or open obligations stayed unchanged throughout unrecovered later playback.",
+    "later_independent_history": "Preserve valid later developments when recovered; no absence inferred from missing records.",
+    "material_gap_policy": "Resolve only the dependent missing fact before portrayal; never restart or invent backfill."
+  }
+}
+```
+
+
+<a id="s30-full-validation-corrections"></a>
+## S30 FULL VALIDATION — CONFIGURATION ONLY
+
+The full validation maintenance transaction preserves the complete revision-6 current_state and accepted journal byte-for-byte. No recovery event is appended. Historical generation labels are not selectors. The following superseded readiness view is retained as dated evidence, never current readiness or missing-research authority.
+
+```yaml
+schema_version: 1
+authority: false
+record_domain: RESEARCH_READINESS_NOT_CANON
+candidate: KAZE-CUTOVER-2026-10-01-GENII-s30
+scope: Project observations refreshed from current selected state without new public-source research. Older official-source
+  inspection claims remain historical, not reverified by this audit.
+sources:
+- id: NETFLIX-S1
+  url: https://www.netflix.com/tudum/articles/arcane-season-1-recap
+  inspected: '2026-09-30'
+  type: official_recap
+  limits: Recap has compressed/misleading details; not exact episode transcript.
+- id: NETFLIX-CAST
+  url: https://www.netflix.com/tudum/articles/arcane-every-league-of-legends-character
+  inspected: '2026-09-30'
+  type: official_character_guide
+  limits: Mixes seasons; never establishes extraction frame.
+- id: NETFLIX-S2
+  url: https://www.netflix.com/tudum/articles/arcane-season-2-release-date-photos
+  inspected: '2026-09-30'
+  type: official_season_guide
+  limits: Season overview, not full scene/voice/combat verification.
+records:
+- actor: Caitlyn Kiramman
+  priority: EXISTING_NATIVE_THREAD_WHEN_MATERIAL
+  project_evidence:
+    custody: FREE
+    location: 'Latest confirmed activity: investigating Marek Venn’s unexplained death with Kaze voluntarily accompanying.
+      Exact current investigation site or subsequent micro-position UNKNOWN.'
+    equipment: Her rifle retained
+    knowledge: Preserves prior legitimate knowledge; knows the unidentified-young-man/alias clue. No confirmed identification
+      as Light Yagami or Death Note causation. Kaze accompaniment and chemistry do not transfer private case knowledge
+      to Vi.
+    relationship_observation: Kaze flirted persistently; Caitlyn increasingly showed amusement/chemistry while maintaining
+      boundaries. Caitlyn/Vi relationship remains active; no new sexual/romantic agreement inferred.
+  source_findings: Arcane identifies her as a Piltover Enforcer with investigative skill and a strong commitment
+    to her city. The season-two guide distinguishes her post-council-attack outlook from her earlier hope for peace.
+  sources:
+  - NETFLIX-CAST
+  - NETFLIX-S2
+  exact_snapshot: UNKNOWN; current files specify Arcane but no season/episode pin
+  fidelity_boundary: Do not import later grief, command office, injury, rifle upgrade or relationships without selected
+    snapshot and source verification.
+  result: BOUNDED_RESEARCH_READY; EXACT_SNAPSHOT_STILL_BLOCKED
+  selection_reason: The provided working summary cannot uniquely identify season/timeline. Choosing a date would
+    invent current source-state canon.
+- actor: Jayce Talis
+  priority: CURRENT_WORKSHOP_THREAD_WHEN_MATERIAL
+  project_evidence:
+    custody: FREE
+    location: Latest confirmed Chris/Jayce mechanical work in Piltover; exact current micro-position UNKNOWN.
+    equipment: Mercury Hammer retained
+    task: Chris/Jayce revolver modification reached mechanically functional status; no invented specifications,
+      ammunition, firing result or further completed project.
+  source_findings: Official material identifies him as Hextech inventor and politician. The season-one recap records
+    the hammer raid, a child casualty, and his subsequent peace negotiation. Those markers distinguish outlooks;
+    they are not current-branch events.
+  sources:
+  - NETFLIX-CAST
+  - NETFLIX-S1
+  exact_snapshot: UNKNOWN; no surviving exact source-state pin in supplied owners
+  fidelity_boundary: Engineering competence is bounded by source systems and received evidence. No automatic alien-engineering
+    mastery, later timeline knowledge or equipment upgrade.
+  result: BOUNDED_RESEARCH_READY; EXACT_SNAPSHOT_STILL_BLOCKED
+  selection_reason: Current carrying a hammer does not uniquely distinguish source dates.
+- actor: Singed
+  priority: UNADVANCED_EXISTING_THREAD_WHEN_MATERIAL
+  project_evidence: Earlier sample observation shown; no new meeting or completed bargain.
+  source_findings: Official character guidance separates Arcane Singed from the game portrayal and identifies chemical
+    research and his daughter as important motives. The season-one recap identifies his Shimmer work and assistance
+    to Viktor.
+  sources:
+  - NETFLIX-CAST
+  - NETFLIX-S1
+  exact_snapshot: UNKNOWN; inherited Arcane binding needs exact source-state check
+  fidelity_boundary: Do not give knowledge of projects, future bargains, daughter outcomes or unfamiliar systems
+    without legitimate source and information carrier.
+  result: BOUNDED_RESEARCH_READY; EXACT_SNAPSHOT_STILL_BLOCKED
+  selection_reason: No unique extraction time is recoverable from retained sample observation.
+not_researched_now:
+- Jinx
+- Ekko
+- Viktor
+- entire remote roster
+deferral_basis: Resolve only a selected materially relevant participant's source gap. Neither this list nor familiarity
+  fixes the next camera center.
+source_dependencies:
+  state/current_state.yaml: da4ef38c9cd9c07ff5cb0a88e0e05babc855b0c9caab61b7ef331cd3a910534b
+  reference/imported_snapshot_fidelity.md: bb9efee93135c128f2df2dec70f230dfa7d32da6e4e6c469c2622483ca05f720
+  EXECUTION_INDEX.yaml: 8e4b9bb83f8cccda64839cd7ba30d11901d7c4d8683fe003f259073ef83f77c7
+recovery_limits: Camille/Orianna delivered events are retained provisionally; recovery does not certify unperformed
+  official-source or exact-snapshot research.
+observation_validity:
+  default_for_unchanged_reality_and_open_threads: Earlier observations remain historical/persistent only to the
+    extent their nature supports it; transient current positions are not frozen.
+  latest_explicit_source: archive/full_history_and_provenance.md#s30-newest-user-addendum
+  later_independent_history: Section 32 confirmed facts supersede earlier corresponding observations, without reconstructing
+    unsupplied prose.
+  material_gap_policy: Resolve only materially dependent unknowns; no restart, invented chronology or actor knowledge.
+invalidation: Reject on any source dependency mismatch; rebuild current observation fields, never fabricate external
+  research or selected snapshots.
+regeneration_scope: Declared exact-copy maps plus owner-specific index/summary compiler. Hash validity and content
+  parity both required.
+
+```
+
+
+## S30 coordinated living-world configuration receipt
+Newest user architecture addendum sections0–33 authorizes one coordinated selective loop with18 capabilities, five HOT functions, nine demand functions and four infrastructure/QA functions. All current/provisional state, accepted journal, exact prose evidence and protected unknowns are unchanged. All examples are schema/TEST inputs. Current source architecture stays16 physical files/36 logical modules. No new CRE, actor, goal, claim, time interval, resource, encounter or completed event is instantiated by installation.
+
+## S31 PLAYBACK REALISM / RESEARCH UTILIZATION / VIOLENCE / SOCIAL COMMIT — 2026-10-01
+
+**Authority:** explicit user `esketit` followed by full validation/corrective clean-cutover request. **Transaction:** `S31-PLAYBACK-REALISM-ESKETIT-2026-10-01`. Configuration only: zero story-time advance, zero accepted-part change, no new encounter/hookup/death/injury/knowledge event. The selected provisional continuation remains revision 6; configuration rebinding is separate from story acceptance.
+
+Committed corrections consolidate the staged batch: 15–20 minute meaningful-progression playback; Kaze “do hoodrat shit with his homies” downtime motive; bolder consenting-adult pursuit without consent override; Vi and wider ensemble independent story presence; active Runeterra/Arcane research utilization before camera selection; Death Note anti-drag/experienced-Light execution and Ryuk knowledge firewall; Kaze abdomen-name identification cue; permanent current Sasuke eye lock / white-eye purge; DNR varied social reactions and ironic+dark off-switch psychology; Daniel's uniquely potent/flammable replenishing liquor; Kaze lung-smoke ability; hard-R violence/gore/injury/witness/aftermath physics; global force/ballistic mismatch inference; Kaze black blood; Catfish Billy green blood; episode violence cadence; and adult female visual-appraisal/non-graphic intimacy presentation.
+
+Supersessions: “hootrat” → **hoodrat**; current white-eye Kaze → RIGHT red Eternal Mangekyō / LEFT purple Six-Tomoe; no-kill-compulsion may not be interpreted as pacifism or violence suppression; Kaze-only impact examples generalize to all actors/weapons; Vi story presence is independent of Kaze contact; earlier DNR motive drafts are replaced by the ironic survivability + understated theoretical-off-switch meaning. No explicit sexual-act mechanics were added; adult presentation remains suggestive/fade-to-black.
+
+
+## 2026-10-02 GEN-II s32 — POST-PLAYBACK CORRECTIVE / PREDATOR MASK / KAZE COMBAT COMMIT PROVENANCE
+
+Transaction `S32-POST-PLAYBACK-CORRECTIVE-ESKETIT-2026-10-02` is authorized by explicit user `esketit` after staged-batch scope lock. Accepted story root remains Second Temporal Relaunch PRE-PART-1 with zero accepted parts. WORK generates no new story time. Revision-7 pending state records only user-supplied delivered provisional facts; exact unsupplied prose/micropositions/total chronology remain unknown.
+
+Committed staged scope: snowball/living-world/camera-starvation repair; Black Mimir production-commentary firewall and dialogue repetition repair; Kaze no-`finna`, active nonexclusive adult pursuit and latest relationship-state corrections; experienced Light / high-competence Caitlyn / bounded Ryuk; Camille/Ferros, Arthur, Warwick/Singed/Orianna/Sevika, Firelight/Zeri/Jinx/Ekko, Renata/Sun Gates, MEAT CANYON and toolkit continuity; Chris exterior THE CRITIC correction; authentic Jungle Hunter mask handoff/incomplete integration; complete resolved transforming-mask design destination; future on-screen layered Teemo prank with irreversible Omega Squad transition; Omega memory/competence/collaboration architecture; unique encrypted unlimited-range/cross-dimensional Chris/Teemo↔Arthur call/data link; Kaze asymmetrical BLACKLIGHT baseline with deliberate zero/full visibility; Black Marrow body-summon/reintegration baseline; integrated Kaze body-horror + EMS/Rinnegan + BLACKCURRENT Lightning Blade + SHINIGAMI SHRINE execution priority.
+
+Omega Squad Teemo fidelity research for the future transition was rechecked during this commit against Riot-copyrighted Omega Squad voice assets indexed by the League wiki plus the full voice-line corpus. The owner stores only characterization conclusions, not copied long dialogue. No external research becomes actor knowledge.
+
+Scope guards: current Teemo remains post-ASU and bound only to THE CRITIC until the future first mask test actually occurs; mask complete functionality remains unresolved; no extra Jungle Hunter salvage; no cloak/plasmacaster; no Ferros omniscient observer branch; no story acceptance; no fresh-context PLAY audition claim.
+
+
+# S33 SEASON 2 REBOOT CONFIGURATION COMMIT — HISTORICAL EVIDENCE BOUNDARY
+
+<a id="s33-predecessor-state"></a>

@@ -1,0 +1,177 @@
+status: S2_delivered_S3_through_II1_delivered_remaining_prospective
+S2_owner: KAZE_Current_Execution_Plan.txt
+S2_cards: 0
+S3_owner: topic_sources/Season_3_Full_46_Card_Master_Plan.txt
+S3_cards: 46
+S3_count_status: AUTHOR_COMMITTED_PROSPECTIVE_CONFIGURATION
+Vi_Jinx_route: topic_sources/Current_Continuity_Source.txt
+unchanged_full_old_prospects: state/evidence/prior_season23_blueprint.md
+rule: Only nonconflicting original functions survive; old scheduling and superseded events cannot override the current
+  plan.
+active:
+- id: S3_FULL_PLOT_REVIEW
+  owner: topic_sources/Season_3_Full_46_Card_Master_Plan.txt
+  status: PROSPECTIVE_NOT_ENACTED
+  next_episode: S3 II.2
+  next_card_subject: Eyeholes / helicopter / near-fatal assault / immediate Nimbus
+  latest_outcomes: Chris kills Jack; Kaze huge geographic damage
+- id: S3_CONSOLIDATED_20261007_CORRECTIONS
+  status: APPROVED_AUTHORING_AND_LOCAL_REPLAY_CORRECTION_NO_NEW_STORY
+  last_delivered: S3 II.1 D173/R25
+  next_unwritten: S3 II.2 D174/R26 (prospective only, held for PLAY/NEXT)
+  owners:
+  - topic_sources/Current_Continuity_Source.txt
+  - topic_sources/Season_3_Condensed_Outline.txt
+  - character_sources/Kaze_Character_Source.txt
+  - character_sources/Chris_Character_Source.txt
+  - character_sources/Chris_Billy_BELLY_Source.txt
+  - topic_sources/Narration_and_Episode_Presentation_Source.txt
+  rule: Correct local played prose without changing events; preserve original and replay versions. Protect accepted
+    vs provisional status, deaths, identity, equipment/loot, storage privacy, first impressions, character fidelity,
+    motivations, report routes and chapter pacing. No unearned collectibles or new story acts.
+- id: FIXED_ENSEMBLE_MEANINGFUL_POV
+  status: active_season_obligation_while_causally_available
+  rule: The committed S2/S3 blueprint assigns season-level portrayal for the selected ensemble while causally available.
+    S2-onset displacement is not an S2 cameo deadline for the S3 cohort. Other admitted roster identities are not
+    automatically added to this selected cast. Meaningful use remains viewpoint-bearing action/consequence; coverage
+    never creates survival, access or fight delay. Explicit S37 authoring protections are separately owned.
+- id: BILLY_CLOSED_29
+  status: future_objective
+  recognition_rule: Once Billy legitimately knows and recognizes an exact listed target with real opportunity, he
+    attempts to swallow on sight; no auto-hit.
+  completion_rule: exact intended incarnation swallowed + Chris obtains target-specific value
+  egress_rule: Billy owns current BELLY OF THE BILLY egress; no independent prisoner escape
+  refusal_escalation: Chris may call Kaze; Kaze acts independently
+  no_survival_armor: If legitimate causality permanently removes a target before completion, preserve the result
+    and reclassify the objective unless an established return route reopens it.
+- id: BANDLE_DIRECT_TEEMO_REVEAL
+  status: later_causal_destination_not_Act_I_opening
+  rule: Bandle must directly encounter Catfish Billy as Teemo's killer and exterior Chris carrying THE CRITIC with
+    Teemo soul-consciousness, preserving distinct reactions and Teemo's reunion response.
+  no_survival_armor: This destination never grants Billy/Chris/Teemo/Bandle actors survival, access, hesitation
+    or immunity. If legitimate accepted causality permanently forecloses the exact route, preserve the result and
+    reclassify rather than rig causality.
+- id: CATFISH_PENITENTIARY_CUMULATIVE_GROWTH
+  status: active_season_causal_thread
+  rule: Legitimate Billy captures may cumulatively grow MEAT CANYON into CATFISH PENITENTIARY with persistent inmate
+    society/history and on-camera scenes when materially active; no prisoner quota, fabricated inmate or prestige-based
+    capture.
+  no_survival_armor: Prison growth never spares or captures someone merely because the thread needs inmates; population
+    follows actual Billy choices and causality.
+- id: KAZE_OUTSTANDING_RUNETERRA_ASSIMILATIONS
+  status: future_objective
+  targets:
+  - Atakhan
+  - Camphor
+  - Aurelion Sol
+  - Bel'Veth
+  - Evelynn
+  - Shaco
+  rule: legitimate encounter/access/target-specific qualifying route required; no in-world checklist, forced choreography
+    or target survival protection
+- id: THE_COUNT_MAIN_CHARACTER_TRYOUTS_AND_EMERGENCY_HANDOFFS
+  status: future_presentation_objective_while_causally_available
+  rule: Each returning main character should receive at least one meaningful Arthur-authorized THE COUNT tryout
+    when legitimate opportunity/operation exists; repeat use is allowed. If Arthur cannot use it, an already-authorized
+    character may take over. Kaze first authorized use is a major episode event.
+  no_survival_armor: This objective never protects a character, forces access, teleports THE COUNT, suppresses combat,
+    or guarantees an opportunity; retire/reclassify if causality permanently forecloses a route.
+- id: CHRIS_VIOLET_ASCENDANCY_ONSCREEN
+  status: DELIVERED_PROVISIONAL_VII_2_COMPLETE_DO_NOT_REPLAY
+  rule: Successful administration is already reconciled from repaired VII.2; current-state evidence controls. Billy
+    evolution VII.3 is already delivered.
+  no_survival_armor: No participant, material or desired outcome is protected from actual causality.
+  timing_owner: state/current_state.yaml#/chris_catfish_billy
+- id: CHRIS_HIDDEN_BLADE_BUILD
+  status: CHECK_CURRENT_EVIDENCE_NOT_AUTOMATICALLY_FUTURE
+  rule: Current availability comes from state/current_state.yaml and delivered evidence. Preserve existing build/equipment
+    if evidenced; never repeat a completed build or infer missing equipment from concept art.
+  no_survival_armor: No automatic parts, capture, construction success or donor cooperation.
+enabled_not_forced:
+- id: ARTHUR_STILL_1899_GANG_REUNION
+  gate: satisfied by completed RDR2 + RDR1
+  rule: Gate satisfaction permits normal-causality meeting; it does not teleport, force forgiveness, force reunion,
+    freeze faction agency or protect Arthur/other participants from combat consequences.
+fulfilled_before_second_relaunch:
+- id: ARTHUR_WRONG_COWBOY_BLAST
+  resolution: completed in erased pre-second-relaunch history as prerequisite to current carried Cyber-Arthur
+- id: ARTHUR_RESCUE_DEATH_VISION
+  resolution: completed in erased pre-second-relaunch history; required Dutch line -> WHITE -> wake sequence remains
+    historical canon
+- id: ARTHUR_POST_CRISIS_OFFSCREEN_PROGRESSION
+  resolution: completed; Cyber-Arthur + TB cure + permanent compatible BLACKLIGHT + red cyber-eye + AllSpark/IDC
+    Power Stone integration + UNSHAKEN + HIGH NOON/THE COUNT + established weapon architecture are current carried
+    state
+- id: THE_COUNT_FIRST_FULL_CHARGE_SHOWCASE
+  resolution: completed in accepted pre-reset Paragon Canon; established charging-system presentation and Black
+    Mimir reaction already occurred
+- id: CHRIS_TEEMO_REVEAL_CRITIC_REVISION_SOUL_BIND
+  resolution: completed in accepted pre-reset Paragon Canon; reveal/Mimir reaction, Teemo-derived optic/toxic revisions
+    and permanent Teemo soul-consciousness bind to THE CRITIC are current carried history
+- {}
+retired_by_s19_reset:
+- RELAUNCH_CHITAURI_TRANSPORT_PURSUIT
+- THANOS_FORCE_COMMAND_FRAGMENTATION
+- TEMPORAL_RELAUNCH_PART3_PROVISIONAL_BRANCH
+retired_by_s18:
+- Chris training as future objective
+- core THE CRITIC construction/first functional shot as future prerequisite
+- Kaze BLACKCURRENT acquisition as future objective
+- Kaze SHINIGAMI SHRINE acquisition as future objective
+- Kaze Naruto-derived ocular acquisition/destination
+retired_by_s30:
+- THE APRON
+- THE EXPEDITOR
+- MEAT THERMOMETER
+- SERVICE WINDOW
+- LAST CALL
+- FINAL DRAFT variants
+- detachable helper arm
+- Chris-made indestructible Daniel bottle commission
+s37_survival_constraints:
+  protected:
+  - Kaze
+  - Chris
+  - Catfish Billy
+  - Daniel
+  - Arthur
+  - Jesse
+  Frank: Voluntarily joined in delivered XVI.1; now one of eight Sins. Kaze non-retaliation/protection and Frank
+    independence remain current.
+  Heisenberg: Continues beyond Season 2 with delivered dominant Zaun organization, genuine cure and initial Bilgewater
+    foothold. These accomplishments are not future gates or universal ownership.
+  method: Choose feasible setups and consequences before release; serious injury, near-death, loss, damage and defeat
+    remain. No valid completed fatal outcome is later undone by author fiat.
+  other_casualties: Realistic and undisclosed. No victim/method/episode spoilers in user handoff.
+  Viktor: Dead; body destroyed and burned in delivered XV.3. Earlier first-killing/recovery planning is history,
+    not a new resurrection or repeat-death objective.
+future_activation_gates:
+  completed_milestones: Completed branch achievements remain earned under current character owners. Chris VIOLET
+    ASCENDANCY VII.2 and Billy evolution VII.3 are delivered, alongside firearms mentorship and Dead Eye. No repeat
+    development or administration is required.
+  Frank_and_47: Use current individual owners and delivered branch evidence; full past kit remains, but no unwritten
+    upgrade is granted by a design.
+  Viktor: Dead in XV.3; use Current_Continuity_Source for surviving patient/anomaly consequences. Do not restore
+    a living role or replay restraints.
+  Mel: Preserve only actual evidenced ability; do not replay awakening if delivered, do not import unseen IX choreography.
+  Noxian_native_phases: Use roster plus blueprint branch placements; Riven/Briar/Sion access on page, no publication-order
+    chronology.
+  unsupported_details: Gate only the specific unknown fact/ability/performance; do not redo already verified research.
+count_fourth_occasion:
+  status: SOURCE_EVIDENCE_GATED_CUMULATIVE_REQUIREMENT
+  rule: At least four legitimate Arthur full-charge uses overall; inspect delivered occasions and never assume old
+    count current or delay valid fire to a quota slot.
+  state_owner: state/episodes/Season_3_Episode_19_Checkpoint_Current.json; complete current-branch delivered use
+    evidence required; tally unestablished
+future_supplement: state/evidence/pre_update_objectives.yaml retains every original objective and fact; only nonconflicting
+  prospective functions survive, with all current owner corrections applied. Old locations/custody, executed milestones
+  and schedule constraints are not reset.
+S2_historical_cards: 5
+S2_status: COMPLETE_THROUGH_XVI_1_D120
+next_unwritten: S3 II.2
+Vi_Jinx_historical_proposal: topic_sources/Vi_Jinx_Conflict_Proposal.txt
+current_endpoint: S3 II.1 D173/R25
+episode_generation_hold: Await PLAY/NEXT; current correction is WORK only
+S3_delivered: 4
+S3_remaining: 42
+S3_commit_id: KAZE-S3-ESKETIT-QAPX-20261008

@@ -1,0 +1,1593 @@
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "dcb753bc8917100d526172908842cae378ff029ca7f72b3a96814da9941bedd3"
+    },
+    {
+      "name": "Hejian",
+      "key": "hejian",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#hejian",
+      "source_role": "Sejuani grandmother and former leader",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "d5f34f8c4dbc8c2e1a817761dcfb6a22e6dc8190fd6ab95be6d6525b45cc1eca"
+    },
+    {
+      "name": "Mayym Jhomen Tethi",
+      "key": "mayym",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#mayym",
+      "source_role": "Former Fist of Shadow",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "cb1aa21c878db9795b73170549b364490c60e1c709455b73913903587bdf5fe9"
+    },
+    {
+      "name": "Shadya",
+      "key": "shadya",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#shadya",
+      "source_role": "Murdered Lost Sentinel and Akshan mentor",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "cd9952cf9e4f321b5bc57bb061f95870410a77e2e4a0e63203aea4ead287225d"
+    },
+    {
+      "name": "Tope aunt",
+      "key": "tope_aunt",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#tope_aunt",
+      "source_role": "Family intermediary who delivered journal",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b3b1ea13ebf4148bd6a4be895c35602a2b885f0d4bf540780d9272642a959557"
+    },
+    {
+      "name": "Iula",
+      "key": "iula",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#iula",
+      "source_role": "Pylas widow, farmer and Atreus friend",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "07af8c93a9d672a88acebc51b2517dfbfcbb8dc0967ed1813300ea364d15f172"
+    },
+    {
+      "name": "Lupé",
+      "key": "lupe",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#lupe",
+      "source_role": "Exiled elemental grandmother",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "9fac481f16468b8e5871e872ccd383b4bfd1417878c04d2b1b87a348125202db"
+    },
+    {
+      "name": "Luné",
+      "key": "lune",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#lune",
+      "source_role": "Imprisoned former Yun Tal conspirator",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "a0905e9c3da5abbdf3e20233dcea47639381a31094c3620cf77d7d4ddb2cdb5a"
+    },
+    {
+      "name": "Nami’s mother",
+      "key": "nami_mother",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#nami_mother",
+      "source_role": "Marai parent",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "01ddedbf887a45d63af9c31a2b93daa05e58cf02b3aa4dd211e2e8623c16a4b5"
+    },
+    {
+      "name": "Tama / Marai Songstress",
+      "key": "tama",
+      "group": "Native supporting women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#tama",
+      "source_role": "Marai singer and partner",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "d12f7970a578f3873e4f8a59d0a93cabe18680d8831d9a7d8f04a93ce4445402"
+    },
+    {
+      "name": "Lux",
+      "key": "lux",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#lux",
+      "source_role": "Crownguard light mage and Illuminator helper",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Secret young mage, public rebel crisis and Terbisia leadership are separate phases.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Jarvan III reign, assassination crisis, mage rebellion and post-game disbandment are separate. No active Mageseeker mandate after selected abolition. Secret young mage, public rebel crisis and Terbisia leadership are separate phases."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "23c3d48a0f496fae974128854d2e007ae232e245c758ae6655ff4390f5a5ae50",
+      "region_affiliation": "Demacia",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Taliyah",
+      "key": "taliyah",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#taliyah",
+      "source_role": "Nomadic stoneweaver",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Rumor Azir seeks enslavement is her received fear, not objective policy; age and travels source-bounded.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. Rumor Azir seeks enslavement is her received fear, not objective policy; age and travels source-bounded."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "8b1b3c9f3839c047799871c5b7ef5a9c79e666645019248cff08c6d30eacadc5",
+      "region_affiliation": "Shurima",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Zeri",
+      "key": "zeri",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#zeri",
+      "source_role": "Community-backed electrical fighter; working-class neighbor.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Post-community-built-rifle League profile",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Specific Arcane episode insertion and current patrol unknown",
+        "excluded": "No automatically commanded resistance faction, infinite electricity grid access or inherited knowledge of Kaze.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_zeri"
+        ]
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "6e28c35cddb364f66a42d3132b5d44d4d0dccc72bdb95015c1299d4fd54ce5f1",
+      "region_affiliation": "Zaun",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Seraphine",
+      "key": "seraphine",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#seraphine",
+      "source_role": "Singer with Zaunite immigrant parents; public bridge between audiences.",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Legacy brackern crystal consciousness is gated against current crystal/Arcane continuity; no soul omniscience or forced audience agreement.",
+        "excluded": "Legacy brackern crystal consciousness is gated against current crystal/Arcane continuity; no soul omniscience or forced audience agreement.",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_seraphine"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b10aa9e45e62a3a28d0f649da50bf2d828916f4143d57c00d424eaf0a69024d7",
+      "region_affiliation": "Piltover",
+      "region_note": "Piltover-born to Zaunite parents; twin-city ties, not a Zaun birthplace assumption."
+    },
+    {
+      "name": "Orianna",
+      "key": "orianna",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#orianna",
+      "source_role": "Ball-equipped clockwork person as explicit profile/equipment pin; Singed daughter relation; exact physical-origin synthesis protected",
+      "source_snapshot": {
+        "classification": "REBOOT_SELECTED_BOUNDED",
+        "selected_point_or_bounds": "Ball-equipped clockwork person as explicit profile/equipment pin; Singed daughter relation; exact physical-origin synthesis protected",
+        "reason": "Explicit s33 temporal-relaunch branch, not untouched Arcane chronology",
+        "protected_fields": "Unprovided coordinates, private plans, quantities and later-state transitions remain unknown",
+        "excluded": "No incompatible later phase, restored death, current toolkit union or discarded-route history",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_orianna",
+          "ARC_CHAR",
+          "ARC_EPISODES",
+          "S30_STATE"
+        ],
+        "present_use": "Only selected branch phase; current_state determines life, custody and scene availability"
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "a3c3dacefe3ef6f051dec1eafd34e6023849e363eaf5763934ef0222f6c51a5c",
+      "region_affiliation": "Piltover",
+      "region_note": "Piltover champion affiliation; use the retained Arcane/clockwork snapshot for origin/body specifics, not an incompatible composite."
+    },
+    {
+      "name": "Lillia",
+      "key": "lillia",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#lillia",
+      "source_role": "Fae dream-tender",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Dream access follows actual mechanics, never unrestricted thought-reading.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Dream access follows actual mechanics, never unrestricted thought-reading."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "83605a053c9cb40d31265b610b100a1c5790e83fc41a2e0565bfb1b03bf6eb6e",
+      "region_affiliation": "Ionia",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Neeko",
+      "key": "neeko",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#neeko",
+      "source_role": "Oovi-Kat survivor and shapeshifter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Emotional impressions do not grant complete memories, passwords or omniscience; lost tribe not silently repopulated.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Emotional impressions do not grant complete memories, passwords or omniscience; lost tribe not silently repopulated."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "c70950521d846120967d817ecae16a2f29878ab2f218d4c40f517fa198297d42",
+      "region_affiliation": "Ixtal",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Invetia Varn",
+      "key": "invetia",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#invetia",
+      "source_role": "Quilletta daughter and successor at Basilich",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Comic-stage status is Layer A only; no present death or succession enacted by research.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Comic-stage status is Layer A only; no present death or succession enacted by research."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b0c30abb5ce660736d32c1b008f4a5109aa2f9a0d4ae9559b84b48fd0899bc25"
+    },
+    {
+      "name": "Ayelia",
+      "key": "ayelia",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#ayelia",
+      "source_role": "Enslaved servant who enabled escape",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "843d9b115d6f64570a9e5174219df6ed37933ad1b3c85efb2e6843f3cf053985"
+    },
+    {
+      "name": "Ava",
+      "key": "ava",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#ava",
+      "source_role": "Bandle Scout",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "019539a161aeb5a42e9e56337c66729b6b616074aeb75e9dcca4aaaebadbc59b"
+    },
+    {
+      "name": "Jun",
+      "key": "jun",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#jun",
+      "source_role": "Wuju pupil in LoR Darkin scenario",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "a6e3d9e07facd729bb678fd646b9fbfd6ae43f7827857b56ddb42f1b9e9d339e"
+    },
+    {
+      "name": "Camille’s grand-niece",
+      "key": "ferros_grandniece",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#ferros_grandniece",
+      "source_role": "Unnamed installed Ferros clan master",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Name not invented; not Camille daughter or current independent army",
+        "excluded": "Name not invented; not Camille daughter or current independent army",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "BIO_camille"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "d28ccc15e98c66db36f71cb18265bf5bbcc6cce192e87e16f0e62d32e2ac8ea0"
+    },
+    {
+      "name": "Inessa",
+      "key": "inessa",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#inessa",
+      "source_role": "Eldest Yunalai and designated successor",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "53c293b9a57d9d3afc406a15b7daceb61b283518f2f3c95458e9539c9d4254ac"
+    },
+    {
+      "name": "Mhyra",
+      "key": "mhyra",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/champion_appendix.md#mhyra",
+      "source_role": "Sivir childhood betrayer",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "e00e6c32dbd07be4af052ccc73c10c765c883dcefee2fbb625757eaa3ec2a89e"
+    },
+    {
+      "name": "Gert",
+      "key": "gert",
+      "group": "Age or selected-phase clarification",
+      "adult_status": "ADULTHOOD_OR_SOURCE_PHASE_NOT_CERTIFIED_FOR_ROMANCE",
+      "source": "reference/runeterra/key_profiles.md#gert",
+      "source_role": "Prominent Jinxer in source S2; allegiance is not personal command by Jinx; AU counterpart distinct",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Prominent Jinxer in source S2; allegiance is not personal command by Jinx; AU counterpart distinct",
+        "excluded": "Prominent Jinxer in source S2; allegiance is not personal command by Jinx; AU counterpart distinct",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_EPISODES"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "5cc8ac496922fbb9f9e5ec1f93771f2e92dfbcccbc450d545bae572fe9278552"
+    },
+    {
+      "name": "Annie",
+      "key": "annie",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#annie",
+      "source_role": "Child pyromancer",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Child; no adult romantic framing. Bio and later Ravenbloom/LoR school events require chronological selection.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Child; no adult romantic framing. Bio and later Ravenbloom/LoR school events require chronological selection."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "b58a75b1bab6338ebd93932e4269a49f44ed09d37e0b64161e6502e0a890bcda",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Rell",
+      "key": "rell",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#rell",
+      "source_role": "Escaped academy weapon and rebel",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Current source identity/profile; exact branch time, location, quantities and disposition not inferred.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Current source identity/profile; exact branch time, location, quantities and disposition not inferred."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "086b001f312650422dac5b5b6d3b191d4afc18690b6eca8b06dba1628a48476b",
+      "region_affiliation": "Noxus",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Zoe",
+      "key": "zoe",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#zoe",
+      "source_role": "Aspect of Twilight host and cosmic messenger",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unlimited knowledge despite great power; child-presenting character excluded from adult romance mechanics.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Older friendship-only biographies supplemented by explicit romance source. Aspects are not interchangeable hosts; no current divine parliament. No unlimited knowledge despite great power; child-presenting character excluded from adult romance mechanics."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "a2860fd768185180a0c6121d15b6f4149b9734716d16bab45e5f9ee886844041",
+      "region_affiliation": "Targon",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Lulu",
+      "key": "lulu",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#lulu",
+      "source_role": "Wandering yordle enchanter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No unrestricted wish power or current Ionia location from biography.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. No unrestricted wish power or current Ionia location from biography."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "f21e23af696b80edce362f13e3882a0c56231c4fe7f3c8b6030604a7711eaca6",
+      "region_affiliation": "Bandle City",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Vex",
+      "key": "vex",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/champion_appendix.md#vex",
+      "source_role": "Disaffected yordle and Shadow companion",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Pre-help versus rejected romantic motive phases distinct; no current alliance default.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Pre-help versus rejected romantic motive phases distinct; no current alliance default."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "a82ceaaceab1442cbd7af394bcaaa1a055051a3507652bf645504c290481c849",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Bandle origin; Shadow Isles association; youthful depiction not adult-romance cleared."
+    },
+    {
+      "name": "Isha",
+      "key": "isha",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/key_profiles.md#isha",
+      "source_role": "Child attached to Jinx in S2",
+      "source_snapshot": {
+        "classification": "FUTURE_GATED",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Absent before S2E2; sacrifice at S2E6; no active status chosen; never sexualized Membership/leadership and live participants must resolve local chronology; no empty substitute leadership invented.",
+        "excluded": "Absent before S2E2; sacrifice at S2E6; no active status chosen; never sexualized",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_CAST"
+        ],
+        "present_use": "Not active at reboot opening; just-in-time fidelity and earned prerequisites required"
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "bd70928d882c888e1c40d0edaaeabe24bb9b1191f419f81d3c702dba1f2d5fb8"
+    },
+    {
+      "name": "Ren",
+      "key": "ren",
+      "group": "Child or adolescent portrayal; no sexual application",
+      "adult_status": "EXCLUDED_FROM_SEXUAL_APPLICATION",
+      "source": "reference/runeterra/key_profiles.md#ren",
+      "source_role": "Marcus young daughter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Mother/current guardian and current whereabouts unestablished; never sexualized",
+        "excluded": "Mother/current guardian and current whereabouts unestablished; never sexualized",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_EPISODES"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "bbd25a7809bf60e9d34b3447ab31a30af0a1853af79bf8a3de8037d9e8171ad7"
+    },
+    {
+      "name": "Anivia",
+      "key": "anivia",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#anivia",
+      "source_role": "Reborn Freljord guardian spirit",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Tribal songs are attributed traditions; no automatic current manifestation or audience.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Tribal songs are attributed traditions; no automatic current manifestation or audience."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "af8ca676fb85f39e0601d1af6680e6283337bed40989b5610590f07ee02dda20",
+      "region_affiliation": "Freljord",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Bel’Veth",
+      "key": "belveth",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#belveth",
+      "source_role": "Lavender Sea emergent empress",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Threatened future total consumption is ambition, not achieved omniscience or inevitable branch outcome.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Threatened future total consumption is ambition, not achieved omniscience or inevitable branch outcome."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "f5829034e219054d296cbfec6c82a1a1bbd8a79c851da6258017b067b03cf01b",
+      "region_affiliation": "Void",
+      "region_note": "Lore association; actual current location requires branch evidence."
+    },
+    {
+      "name": "Rek'Sai",
+      "key": "reksai",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#reksai",
+      "source_role": "Xer'Sai brood mother and apex predator",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Not a generic general under every Void leader; apparent no-escape source rhetoric not automatic outcomes.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Not a generic general under every Void leader; apparent no-escape source rhetoric not automatic outcomes."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "b7bb12aeb0ed48838e659ec5facc70ca4f4a133abad225140ed4f7b46b950f54",
+      "region_affiliation": "Shurima / Void",
+      "region_note": "Void creature hunting beneath Shurima; not an adult humanoid woman."
+    },
+    {
+      "name": "Naafiri",
+      "key": "naafiri",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#naafiri",
+      "source_role": "Darkin distributed across dune-hound pack",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "No free humanoid body or omniscient control of unrelated hounds.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient imperial court and revived city separate. Taliyah fears are rumors. Ascended military claims do not erase independent communities. No free humanoid body or omniscient control of unrelated hounds."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2466747810d78ae319cc65e2b6ff0f63c8ccfd791431314d4aee977a713b1161",
+      "region_affiliation": "Shurima",
+      "region_note": "Shuriman Darkin identity in a hound pack; no human body granted."
+    },
+    {
+      "name": "Xolaani",
+      "key": "xolaani",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#xolaani",
+      "source_role": "Darkin hemomancer with domination agenda",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "ed1ea476eb6cbe91ab46083fce32a5609d0b23446f1b4ea1d2b38dcb662b9c51"
+    },
+    {
+      "name": "Kalista",
+      "key": "kalista",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#kalista",
+      "source_role": "Composite vengeance specter",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Fading memories prevent perfect recollection; contract not automatic knowledge of every betrayal.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Fading memories prevent perfect recollection; contract not automatic knowledge of every betrayal."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "7d90e2b1a95f1e7cc15e5a853821bd2cca9464008a64dc1b2e89dca41d634b0a",
+      "region_affiliation": "Shadow Isles / Sentinels",
+      "region_note": "Camavorian origin, Shadow Isles revenant identity; no automatic humanization or release."
+    },
+    {
+      "name": "Kindred",
+      "key": "kindred",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#kindred",
+      "source_role": "Lamb and Wolf; paired faces of death",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Two aspects under one champion identity; no automatic knowledge of all deaths or authority over every crossover afterlife.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Two aspects under one champion identity; no automatic knowledge of all deaths or authority over every crossover afterlife."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "9d92a68184255f3b497d0d756e203b4e98b2e174c84cf32c3520d75f35208d8b",
+      "region_affiliation": "Runeterra / transregional",
+      "region_note": "Kindred is the Lamb-and-Wolf pair; Lamb is the female component, not both members."
+    },
+    {
+      "name": "Maiden of the Mist",
+      "key": "maiden_mist",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#maiden_mist",
+      "source_role": "Mist presence tied to Yorick",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "47c1b02cd26cd69df4d76a33182ede7dbfa386ddb19b636e3fb0b138a9b0c7a0"
+    },
+    {
+      "name": "Soul Shepherd",
+      "key": "soul_shepherd",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#soul_shepherd",
+      "source_role": "Protector of weaker spirits",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Living Blessed Isles society is historical; later Ruined King/Sentinels chronology cannot be collapsed. Source Viego/Thresh endpoints conflict unless phase chosen. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "122a5098d1f287d5726f97e1fcb77cf53fd54771dc70f2ff9551ca0c10218dff"
+    },
+    {
+      "name": "Mask Mother",
+      "key": "mask_mother",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#mask_mother",
+      "source_role": "LoR death-mask origin figure",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "e6455018a0c9cd2ffbb3533e916b2f5d119f72e92e4d60871d598bc7de77c68c"
+    },
+    {
+      "name": "Nagakabouros / Mother Serpent",
+      "key": "nagakabouros",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#nagakabouros",
+      "source_role": "Buhru deity associated with life, growth and motion",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Burning Tides, Ruined King and Sentinels outcomes are separate phases. No automatic global Ruination or current fleet restoration. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2a2ab84931e6c28900462685b7fc477845c228d8e1bc9e91642be41a89759239"
+    },
+    {
+      "name": "Yvva",
+      "key": "yvva",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#yvva",
+      "source_role": "Shyvana hostile dragon mother",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "d6b0043a57fe168f5c8c0b0549f32cde71bb74532c6b913223bd37c830680d83"
+    },
+    {
+      "name": "Smolder’s mother",
+      "key": "smolder_mother",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#smolder_mother",
+      "source_role": "Imperial dragon parent and teacher",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "2170e183145cb76aec64d5e2e326e76ca37da51f4561a4f58173fcef466d2603"
+    },
+    {
+      "name": "Nixalẹ",
+      "key": "nixale",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#nixale",
+      "source_role": "Skarner legendary broodmother",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Skarner current brackern origin excludes old Shuriman hextech souls; Qiyana not empress; Milio not admitted; Malphite original alien lore excluded. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "3079b2b4435dbe47080a06b96adb3b4892fec2427f32e436ab6c0d9ccb7cb5e7"
+    },
+    {
+      "name": "Yuumi",
+      "key": "yuumi",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#yuumi",
+      "source_role": "Magical cat and Norra familiar",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Norra author-known death is not automatically Yuumi knowledge; torn pages and destination constraints persist.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Current Teemo ASU baseline versus older assassin profile separated; Arcane visible yordles not forced into legacy glamour. Norra source alive/missing versus branch dead distinct. Norra author-known death is not automatically Yuumi knowledge; torn pages and destination constraints persist."
+      },
+      "season_scope": "fixed native S2 roster, current S3 use still causal",
+      "source_record_sha256": "97bd7282908d886b910cade09bacfa629be8a7643282e16c02bf8a1bf69939f1",
+      "region_affiliation": "Bandle City",
+      "region_note": "Bandle magical cat; not an adult-woman romance entry."
+    },
+    {
+      "name": "Rio",
+      "key": "rio",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/key_profiles.md#rio",
+      "source_role": "Experimented creature",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Applicable sourced profile/history only; no exact current date selected",
+        "reason": "Current branch/source constraints, not convenient scene composition",
+        "protected_fields": "Condition depends on snapshot; not portable endless Shimmer source",
+        "excluded": "Condition depends on snapshot; not portable endless Shimmer source",
+        "life_status_rule": "Layer A source status never automatically becomes Layer C branch mutation",
+        "sources": [
+          "ARC_EPISODES"
+        ]
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "ab48e6d19ef4cd45d8ed0f209fe4a3ef8f69258dbb4a9cc4f57784bd01bb9d54"
+    },
+    {
+      "name": "Skaarl",
+      "key": "skaarl",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#skaarl",
+      "source_role": "Kled drakalops companion",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Darkwill rule and post-coup Trifarix are distinct. Later Arcane/cinematic events are not globally simultaneous with imported Ambessa/Mel. Source military campaigns do not overwrite branch reports. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "e989b742278dde129593385552def29c00e42bd11dba68d2782f80806e3d2cc9"
+    },
+    {
+      "name": "Daisy",
+      "key": "daisy_golem",
+      "group": "Female or feminine nonhuman identities; no automatic romance eligibility",
+      "adult_status": "ONTOLOGY_FORM_OR_CAPACITY_MUST_NOT_BE_ASSUMED",
+      "source": "reference/runeterra/champion_appendix.md#daisy_golem",
+      "source_role": "Golem restored by Ivern",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Pre-invasion, postwar and later comic/game outcomes distinct. Kinkou versus Shadow leadership not merged. No new national army. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "4f4c7f548676ef6f4e8c8290970ffce64ce45da92c33b05c0394ac0fe197f313"
+    },
+    {
+      "name": "Setaka",
+      "key": "setaka",
+      "group": "Historical adult women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#setaka",
+      "source_role": "Historical Ascended commander",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Source phases, myth, LoR possibilities and actual events remain distinct. No universal pantheon chain of command, shared demon intelligence or automatic all-world notice. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "4a45624decffc2c9b52faabfe1c0885ef426ff2ff139b33d4b06e9ddf0606c9a"
+    },
+    {
+      "name": "Avarosa and Serylda",
+      "key": "avarosa_serylda",
+      "group": "Historical adult women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#avarosa_serylda",
+      "source_role": "Dead sisters whose legacies shape tribes",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Ancient Sisters, current tribal leaders and dead Hearthblood remain distinct; Song of Nunu/Ruined King outcomes need compatible phase. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "c1fdb1bf14f60f730e5be1db5afabfaa4ce54cfc1a9ef7e0afa0741786c811a4"
+    },
+    {
+      "name": "Kassadin wife",
+      "key": "kassadin_wife",
+      "group": "Historical adult women",
+      "adult_status": "ADULT_SOURCE_PORTRAYAL_NO_EXACT_NUMERICAL_AGE_CLAIM",
+      "source": "reference/runeterra/champion_appendix.md#kassadin_wife",
+      "source_role": "Lost tribal spouse",
+      "source_snapshot": {
+        "classification": "BOUNDED_COMPATIBILITY_PROFILE",
+        "selected_point_or_bounds": "Exact present membership, life status, headcount and location require compatible source time and current_state.",
+        "justification": "Use researched source conditions, then selected project snapshot and branch override; no convenient chronological splice.",
+        "incompatible_states_excluded": "Old Institute/Summoner material excluded. Modern profiles constrain older cosmic rumors. Source future possibilities never become present alliance/outcome. Exact present membership, life status, headcount and location require compatible source time and current_state."
+      },
+      "season_scope": "broader native world reference; not a mandatory S3 appearance",
+      "source_record_sha256": "f4ffe7d0553339e22746d5ab4e8d8484dd953ec921e48423366556c2e54da414"
+    },
+    {
+      "name": "Makima",
+      "key": "makima",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#makima",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "makima",
+        "display_name": "Makima",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "Chainsaw Man; exact snapshot unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "individual",
+        "identity_key": "makima",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Makima"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [],
+        "group_scope_status": "not_group"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Elastigirl / Helen Parr",
+      "key": "parr_family_block__elastigirl_helen_parr",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#parr_family_block__elastigirl_helen_parr",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "parr_family_block",
+        "display_name": "Parr family block",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; The Incredibles; exact film snapshot unresolved",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "parr_family_block",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Parr family",
+            "Parr family block"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "parr_family_block__mr_incredible_bob_parr",
+          "parr_family_block__elastigirl_helen_parr",
+          "parr_family_block__violet_parr",
+          "parr_family_block__dash_parr"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Susan Storm Richards",
+      "key": "fantastic_4__susan_storm_richards",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#fantastic_4__susan_storm_richards",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "fantastic_4",
+        "display_name": "Fantastic 4",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; Explicit group slot. Exact adaptation/snapshot unresolved.",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "fantastic_4",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": "marvel_earth_616",
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Fantastic Four",
+            "Fantastic Four core four"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "fantastic_4__reed_richards",
+          "fantastic_4__susan_storm_richards",
+          "fantastic_4__johnny_storm",
+          "fantastic_4__ben_grimm"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Wanda Maximoff / Scarlet Witch",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Okoye",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Carol Danvers / Captain Marvel",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Hope van Dyne / Wasp",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Mantis",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Nebula",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "2014 Gamora",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Valkyrie",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
+          "avengers_mcu_endgame_battle_of_earth_contingent__drax",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mantis",
+          "avengers_mcu_endgame_battle_of_earth_contingent__groot",
+          "avengers_mcu_endgame_battle_of_earth_contingent__rocket",
+          "avengers_mcu_endgame_battle_of_earth_contingent__nebula",
+          "avengers_mcu_endgame_battle_of_earth_contingent__2014_gamora",
+          "avengers_mcu_endgame_battle_of_earth_contingent__valkyrie",
+          "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+          "avengers_mcu_endgame_battle_of_earth_contingent__korg",
+          "avengers_mcu_endgame_battle_of_earth_contingent__mbaku",
+          "avengers_mcu_endgame_battle_of_earth_contingent__allied_battle_of_earth_forces"
+        ],
+        "group_scope_status": "specified_members"
+      },
+      "status": "REGISTRY_MEMBERSHIP_NOT_CURRENT_LOCATION_OR_S3_SELECTION"
+    },
+    {
+      "name": "Pepper Potts / Rescue",
+      "key": "avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+      "group": "Adult crossover women, retained wider registry",
+      "source": "event/roster.yaml#avengers_mcu_endgame_battle_of_earth_contingent__pepper_potts_rescue",
+      "snapshot_owner": "reference/imported_snapshot_fidelity.md",
+      "registry_record": {
+        "entity_id": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "display_name": "Avengers / MCU Endgame Battle-of-Earth contingent",
+        "entity_class": "imported_participant",
+        "status": "accepted",
+        "onset_presence": "present_at_global_onset",
+        "snapshot_status": "inherited_profile",
+        "legacy_detail": "group_slot; MCU Endgame temporal anchor; named members recovered, allied-force outer scope not fully enumerated",
+        "variant_family": null,
+        "first_orientation_required": true,
+        "slot_type": "group_slot",
+        "identity_key": "avengers_mcu_endgame_battle_of_earth_contingent",
+        "soul_ontology": "source_specific_unresolved_unless_owner_establishes",
+        "continuity_id": null,
+        "aliases": [],
+        "snapshot_ref": {
+          "module_id": "imported_snapshots",
+          "selectors": [
+            "Avengers / MCU Endgame Battle-of-Earth contingent"
+          ],
+          "verification": "inherited_source_binding_not_new_full_scene_research"
+        },
+        "member_refs": [
+          "avengers_mcu_endgame_battle_of_earth_contingent__steve_rogers_captain_america",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tony_stark_iron_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__thor",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bruce_banner_mcu_endgame_hulk",
+          "avengers_mcu_endgame_battle_of_earth_contingent__clint_barton_hawkeye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__james_rhodes_war_machine",
+          "avengers_mcu_endgame_battle_of_earth_contingent__sam_wilson_falcon",
+          "avengers_mcu_endgame_battle_of_earth_contingent__bucky_barnes_winter_soldier",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wanda_maximoff_scarlet_witch",
+          "doctor_strange",
+          "avengers_mcu_endgame_battle_of_earth_contingent__wong",
+          "avengers_mcu_endgame_battle_of_earth_contingent__tchalla_black_panther",
+          "avengers_mcu_endgame_battle_of_earth_contingent__shuri",
+          "avengers_mcu_endgame_battle_of_earth_contingent__okoye",
+          "avengers_mcu_endgame_battle_of_earth_contingent__carol_danvers_captain_marvel",
+          "avengers_mcu_endgame_battle_of_earth_contingent__scott_lang_ant_man",
+          "avengers_mcu_endgame_battle_of_earth_contingent__hope_van_dyne_wasp",
+          "peter_parker_spider_man_night_monkey_tom_holland",
+          "avengers_mcu_endgame_battle_of_earth_contingent__peter_quill_star_lord",
