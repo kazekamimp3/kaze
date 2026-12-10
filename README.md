@@ -24,3 +24,5 @@ rg -in 'leatherwing|strongbox' stories/pirate-saga
 rg -in 'bee moo|b[.] moo' characters world
 rg -in 'black marrow' history archive/october-snapshot/character_sources
 ```
+
+See the [Gemini 3.8 Flash TTS and listening checks](production/pirate-saga/tagpass/AIStudio_tagpass_instructions_v10.txt) for pirate script drafts and repairs.
