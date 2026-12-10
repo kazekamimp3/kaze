@@ -15,7 +15,7 @@ Start with [VENICE_START_HERE.txt](VENICE_START_HERE.txt). This repo contains S7
 
 ## Use in Venice
 
-In Venice chat, attach `VENICE_START_HERE.txt`, the matching act or character file, and any relevant continuity checkpoint. If you're using a Venice-powered client with an authenticated checkout, point it to this README and let it read the linked files as needed. The repository is private, so a GitHub URL by itself will not give Venice's public web scraper access.
+This repository is public. Give Venice the link to [VENICE_START_HERE.txt](VENICE_START_HERE.txt), then ask it to open the matching act, character file, or continuity checkpoint.
 
 From a checkout, search the current-facing material first.
 
